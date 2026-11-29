@@ -11,6 +11,8 @@ import { desenhoDoTema } from '@/lib/aulas-desenho';
 import { TelaDesenho, TelaProporcoes, TelaSentido } from '@/components/simulado/telas-desenho';
 import { TelaEstaQuestao, TelaPasso, useAulaDaQuestao } from '@/components/simulado/resolver-esta-questao';
 import { AulaLousa } from '@/components/aula-lousa/aula-lousa';
+import { BotaoAulaSistema } from '@/components/simulado/botao-aula-sistema';
+import { semTelaVelha } from '@/lib/aula-lousa/sistema';
 import type { QuestaoTutor } from '@/components/tutor/explicacao-tutor';
 import { TITULO_FORMULAS, TITULO_REGRAS } from '@/lib/visual/especificacao';
 
@@ -102,6 +104,7 @@ export function AulaDoTema({ tema, questao, className }: { tema: string | null |
   if (lousa) {
     return (
       <>
+        <BotaoAulaSistema questionId={questao?.id} className={className} />
         {botao}
         <Dialog open={aberta} onOpenChange={setAberta}>
           <DialogContent
@@ -110,7 +113,7 @@ export function AulaDoTema({ tema, questao, className }: { tema: string | null |
           >
             <DialogTitle className="sr-only">{tema ?? 'Aula da questão'}</DialogTitle>
             <DialogDescription className="sr-only">Aula desta questão: o professor desenha na lousa e explica passo a passo.</DialogDescription>
-            <AulaLousa aula={lousa} onFechar={() => setAberta(false)} />
+            <AulaLousa aula={semTelaVelha(questao?.id, lousa)} onFechar={() => setAberta(false)} />
           </DialogContent>
         </Dialog>
       </>
