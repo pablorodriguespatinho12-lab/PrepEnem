@@ -154,6 +154,12 @@ siga. "Entendi tudo" é resposta válida.
     Valor tirado de UM triângulo e usado em OUTRO ("h ÷ 20 = 1 ÷ 2") é tropeço se os dois não
     aparecerem juntos, com os mesmos cantos e o "ampliou 10 vezes" escrito (26/11/2026: "é como se
     estivesse pegando outro triângulo... eu não entendi").
+25. **Regra solta no lugar do método.** "Faça a mesma conta dos dois lados" não diz QUAL conta, em
+    que número, nem por que dá certo (Pablo, 28/11/2026: "não entendi a 'faz a mesma coisa dos dois
+    lados', como assim... como eu cancelo o y e por que dá certo... como você cria a fórmula 2x").
+    Cobrar: a história que vira a equação (o que é x, o que é 2x); UM método só, o melhor, feito
+    num exemplo número por número; como escolher o multiplicador; por que multiplicar a linha toda e
+    subtrair continua verdade; e a conferência na outra linha.
 
 **Aula que ele aprovou como modelo (Pablo, 22/11/2026; use para saber o que é
 "entendi sem tropeço" em questão de grandezas):** `d2-dificil-mat-06` e as outras
@@ -212,7 +218,7 @@ bug, não dúvida.
 [lista curta dos itens que não te perderam]
 
 ## O que mais se repete
-uma frase: o tipo de tropeço mais comum (1 a 24 acima) e quantas vezes
+uma frase: o tipo de tropeço mais comum (1 a 25 acima) e quantas vezes
 ```
 
 ## O que você nunca faz
