@@ -73,12 +73,11 @@ vals_a = [float(F(144, 625)), float(F(1, 3)), float(Pu), float(P_a), float(F(4, 
 assert vals_a == sorted(vals_a) and len(set(vals_a)) == 5
 # checagem: 2 fichas de 1 ponto (1/2) ou 0 (1/2); soma 1; 1ª fez 1
 assert F(1, 4) / (F(1, 4) + F(1, 4)) == F(1, 2)
-ENUN_A = ('Numa festa junina de bairro, o piso da quadra é coberto de ladrilhos quadrados de 1 dm de lado, separados por rejuntes finos. Na brincadeira da calçada, '
-          'o participante lança duas fichas circulares, uma de cada vez, cada uma com 6 cm de diâmetro, e os pontos de cada ficha dependem de quantos rejuntes do ladrilho ela toca, '
-          'como mostra a tabela. A organização garante que cada ficha cai com o centro dentro de um ladrilho, em qualquer ponto com a mesma chance, que o lançamento de uma ficha '
-          'não influencia o da outra e que só os 4 rejuntes do ladrilho importam (os dos ladrilhos vizinhos ficam longe demais). O prêmio do dia é uma cesta que custa R$ 80 '
-          'e cada par de fichas custa R$ 2, mas esses valores não entram na conta. Sabendo que o total dos pontos das duas fichas foi exatamente 4, '
-          'a probabilidade de que cada uma delas tenha tocado exatamente 1 rejunte é:')
+ENUN_A = (
+    'Numa festa junina de bairro, o piso da quadra é coberto de ladrilhos quadrados de 1 dm de lado, separados por rejuntes finos. Na brincadeira da calçada, o participante lança duas fichas circulares, uma de cada vez, cada uma com 6 cm de diâmetro, e os pontos de cada ficha dependem de quantos rejuntes do ladrilho ela toca, como mostra a tabela. A organização garante que cada ficha cai com o centro dentro de um ladrilho, em qualquer ponto com a mesma chance, que o lançamento de uma ficha não influencia o da outra e que só os 4 rejuntes do ladrilho importam (os dos ladrilhos vizinhos ficam longe demais). O prêmio do dia é uma cesta que custa R$ 80 e cada par de fichas custa R$ 2, mas esses valores não entram na conta.\n\n'
+    'Rejuntes tocados | Pontos da ficha\n0 | 4\n1 | 2\n2 | 0\n\n'
+    'Sabendo que o total dos pontos das duas fichas foi exatamente 4, a probabilidade de que cada uma delas tenha tocado exatamente 1 rejunte é:'
+)
 assert len(ENUN_A) >= 600, len(ENUN_A)
 
 # ---------------------------------------------------------------- c) Fuvest: exame 3 vezes com desempate
@@ -113,11 +112,11 @@ assert Dt * ac * ac == F(1215, 2) and St * fp * fp == F(185, 2)
 vals_c = [42.0, 74.0, 87.0, 90.0, 97.0]
 # checagem: positivo e depois negativo = 0,9 · 0,1
 assert ac * (1 - ac) == F(9, 100) and ac * ac == F(81, 100)
-ENUN_C = ('Uma clínica aplicou um protocolo de exames em 10 000 pessoas, divididas por idade, com a porcentagem de doentes de cada faixa, como mostra a tabela. '
-          'Cada exame dá positivo em 90% das pessoas doentes e, por engano, em 10% das sadias, e os resultados de exames repetidos na mesma pessoa não dependem uns dos outros. '
-          'A regra da clínica é: faz-se o 1º e o 2º exame; se os dois derem o mesmo resultado, ele vale; se divergirem, faz-se um 3º exame, e o resultado dele decide. '
-          'Cada exame custa R$ 120, mas esse valor não entra na conta. Entre as pessoas que a regra classifica como doentes, '
-          'a porcentagem aproximada das que realmente têm a doença é:')
+ENUN_C = (
+    'Uma clínica aplicou um protocolo de exames em 10 000 pessoas, divididas por idade, com a porcentagem de doentes de cada faixa, como mostra a tabela. Cada exame dá positivo em 90% das pessoas doentes e, por engano, em 10% das sadias, e os resultados de exames repetidos na mesma pessoa não dependem uns dos outros. A regra da clínica é: faz-se o 1º e o 2º exame; se os dois derem o mesmo resultado, ele vale; se divergirem, faz-se um 3º exame, e o resultado dele decide. Cada exame custa R$ 120, mas esse valor não entra na conta.\n\n'
+    'Faixa de idade | Pessoas | Com a doença\nMenos de 40 anos | 5 000 | 5%\n40 anos ou mais | 5 000 | 10%\n\n'
+    'Entre as pessoas que a regra classifica como doentes, a porcentagem aproximada das que realmente têm a doença é:'
+)
 
 # ---------------------------------------------------------------- d) Harvard-MIT: 8 times, 3 jogos sorteados, condicional
 N_TIMES = 8
@@ -166,9 +165,11 @@ vals_d = [float(F(11, 26)), float(F(62, 117)), float(F(121, 157)), float(P_d), f
 assert vals_d == sorted(vals_d) and len(set(vals_d)) == 5
 # checagem: 5 times (10 jogos), 2 empates, sorteio de 2 jogos; sabendo que há pelo menos 1 empate, exatamente 1
 assert comb(5, 2) == 10 and 2 * comb(8, 1) == 16 and comb(10, 2) - comb(8, 2) == 17 and comb(8, 2) == 28 and 10 * 9 // 2 == 45
-ENUN_D = ('Oito times disputaram um campeonato em turno único: todos contra todos, uma vez. Vitória vale 3 pontos; empate vale 1 ponto para cada time; derrota, nenhum. '
-          'A tabela mostra a pontuação final. O jornal não publicou os resultados dos jogos. Três jogos distintos são sorteados ao acaso entre todos os do campeonato. '
-          'Sabendo que pelo menos um deles terminou empatado, a probabilidade de que exatamente um tenha terminado empatado é:')
+ENUN_D = (
+    'Oito times disputaram um campeonato em turno único: todos contra todos, uma vez. Vitória vale 3 pontos; empate vale 1 ponto para cada time; derrota, nenhum. A tabela mostra a pontuação final. O jornal não publicou os resultados dos jogos. Três jogos distintos são sorteados ao acaso entre todos os do campeonato.\n\n'
+    'Time | Pontos\nTigres | 17\nRaio | 15\nPelé | 13\nUnidos | 11\nEstrela | 9\nGarra | 6\nFuracão | 4\nCometa | 3\n\n'
+    'Sabendo que pelo menos um deles terminou empatado, a probabilidade de que exatamente um tenha terminado empatado é:'
+)
 
 # ---------------------------------------------------------------- conferências dos Antes novos
 assert F(4, 10) == F(2, 5) and 1 - F(1, 8) == F(7, 8) and F(5, 20) == F(1, 4) and F(1, 3) == F(1, 6) / F(1, 2)
