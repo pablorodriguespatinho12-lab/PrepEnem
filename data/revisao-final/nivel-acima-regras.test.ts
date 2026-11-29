@@ -35,6 +35,11 @@ describe.each([...NOVOS, ...LEGADO])('nível acima novo: %s', (arq) => {
     for (const [tema, letras] of Object.entries(porTema)) expect(letras.sort().join(''), tema).toBe('abcd');
   });
 
+  it('o enunciado não resume os dados no fim, e quem cita tabela traz a tabela', () => {
+    const ruins = ler(arq).filter((q) => /\n\s*Dados:/.test(q.enunciado) || (/como mostra a tabela|a tabela mostra/i.test(q.enunciado) && !/\||\n[^\n.?]+: /.test(q.enunciado)));
+    expect(ruins.map((q) => q.id)).toEqual([]);
+  });
+
   it('nenhum passo passa de 300 letras (não rolar a tela)', () => {
     const longos = qs.flatMap((q) => q.explicacao.passos.filter((p) => p.texto.length > MAX_PASSO).map((p) => `${q.id}: ${p.titulo} (${p.texto.length})`));
     expect(longos).toEqual([]);

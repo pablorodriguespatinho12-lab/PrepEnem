@@ -79,7 +79,6 @@ def montar(q):
     assert len({a[0] for a in alts}) == 5, q['id']
     erros = '; '.join(f'Alternativa {LETRAS[i]} = {a[2]}' for i, a in enumerate(alts) if i != certa)
     conferencia = f"{q['resumo']} Resposta: alternativa {LETRAS[certa]}. Erros: {erros}."
-    dados = '; '.join(f'{k}: {v}' for k, v in q['dados'])
     passos = [
         {'titulo': 'As fórmulas desta questão', 'texto': q.get('intro_formulas', 'Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.'),
          'visual': {'tipo': 'formulas', 'itens': [{'figura': f[0], 'nome': f[1], 'formula': f[2]} for f in q['formulas']]}},
@@ -110,7 +109,7 @@ def montar(q):
         'id': q['id'], 'materia': q.get('materia', 'Física'), 'tema': q['tema'], 'nivel': 'acima', 'origem': 'Escada',
         **({'ancora': q['ancora']} if q.get('ancora') else {}),
         **({'canal': q['canal']} if q.get('canal') else {}),
-        'enunciado': f"{q['enunciado']}\n\nDados: {dados}.",
+        'enunciado': q['enunciado'],  # sem resumo "Dados:" no fim: o aluno acha os números no texto (Pablo, 29/11/2026)
         **{LETRAS[i]: a[0] for i, a in enumerate(alts)}, 'resposta': LETRAS[certa],
         'explicacao': {
             'conferencia': conferencia, 'ideia': ideia_em_duas_frases(q['ideia']),

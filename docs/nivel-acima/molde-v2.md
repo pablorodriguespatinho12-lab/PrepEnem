@@ -14,7 +14,7 @@ ANTES_NOVOS = { 'id-do-conceito': {'titulo': ..., 'linhas': [...], 'visual': {..
 
 ## Campos do dict de cada questão (todos obrigatórios, salvo "opcional")
 - `id`, `materia` ('Física' ou 'Matemática'), `tema` (texto exato do degrau em `data/escadas.ts`), `calc` (número da resposta certa; a conta tem que estar num `assert` do módulo), `pos` (opcional).
-- `enunciado` (SEM a linha "Dados:", o programa acrescenta) e `dados` = lista de (rótulo, valor); cada valor até 60 letras.
+- `enunciado` (sem resumo "Dados:" no fim; todo número que a conta usa está no texto ou numa tabela dele) e `dados` = lista de (rótulo, valor); cada valor até 60 letras.
 - `alts` = 5 tuplas (texto, valor numérico, motivo do erro); a certa tem motivo `'OK'`; ordem crescente; cada erro é um erro típico com a conta que o gera.
 - `resumo` (a conta da resolução em 1 frase), `ideia` (até 300 letras e 2 frases), `pecas` (até 3 termos com significado), `pista`, `rec1`, `rec3`.
 - `formulas` = lista de (figura, nome até 30 letras, fórmula até 60). Figuras válidas: quadrado, retangulo, triangulo, triangulo-retangulo, circulo, trapezio, cilindro, caixa, cone, esfera, porcentagem, grafico, contagem, media, carro, onda, termometro, lente, circuito, texto, fala, livro.
