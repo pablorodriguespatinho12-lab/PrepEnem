@@ -31,6 +31,7 @@ model User {
   customExams       CustomExam[]
   studyProgress     StudyProgress[]
   calculoProgresso  CalculoProgresso[]
+  leituras          RegistroLeitura[]
 
   @@index([username])
 }
@@ -380,4 +381,20 @@ model TentativaLogin {
   criadaEm DateTime @default(now())
   @@index([ipHash, criadaEm])
   @@index([criadaEm])
+}
+
+// Leitura: um registro por livro em cada dia fechado (30/11/2026).
+model RegistroLeitura {
+  id           String   @id @default(cuid())
+  userId       String
+  livro        String
+  dia          String // "AAAA-MM-DD" no fuso de Brasília
+  paginaInicio Int
+  paginaFim    Int
+  createdAt    DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, livro, dia])
+  @@index([userId, dia])
 }
