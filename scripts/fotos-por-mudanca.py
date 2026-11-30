@@ -5,7 +5,8 @@ Em cada janela de 2 min fica a miniatura com o quadro mais cheio, e só se o qua
 Onde a imagem mexe o tempo todo (o professor) não conta como mudança.
 
 Uso: python3 scripts/fotos-por-mudanca.py ID...
-Saída: docs/universo-narrado/bruto/fotos/<ID>/ (fora do git) e linha-do-tempo/<ID>.json.
+Vale para quadro branco e lousa verde (o script decide pela cor do fundo).
+Saída (fora do git): docs/universo-narrado/bruto/fotos/<ID>/ e linha-do-tempo/<ID>.json.
 """
 import json, re, subprocess, sys, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -21,8 +22,10 @@ TINTA = 200           # canal mais escuro abaixo disso, em área clara, é traç
 MEXE = 0.15           # pixel que muda em mais de 15% dos pares é professor ou animação
 MUDOU = 0.12          # fração do traço que precisa ser diferente da última foto
 TINTA_MINIMA = 0.005  # quadro quase vazio não vira foto
-CLARO_MINIMO = 0.6    # menos que isso de claro na área = câmera ou vinheta, não é o quadro
+CLARO_MINIMO = 0.6    # menos que isso de fundo na área = câmera ou vinheta, não é o quadro
 INTERVALO = 60        # duas fotos nunca a menos de 1 min
+GIZ = 90              # vermelho acima disso (e verde >= vermelho) na lousa é giz
+BLOCO = 400           # miniaturas processadas por vez
 
 
 def decodificar(dados, largura, altura):
@@ -58,21 +61,44 @@ def miniaturas(vid):
         for y in range(0, h - ALT + 1, ALT):
             for x in range(0, w - LARG + 1, LARG):
                 quadros.append(img[y:y + ALT, x:x + LARG])
-    total = int(info["duration"] * sb["fps"])
+    total = min(len(quadros), int(info["duration"] * sb["fps"]))
     return np.stack(quadros[:total]), 1 / sb["fps"]
 
 
+def cores(bloco):
+    """Por pixel: claro (quadro branco), verde (lousa) e giz (traço claro esverdeado ou neutro)."""
+    r, g, b = (bloco[..., k].astype(np.int16) for k in range(3))
+    claro = bloco.min(axis=3) >= TINTA
+    verde = (g > r + 15) & (g >= b)
+    giz = (r > GIZ) & (g >= r)
+    return claro, verde, giz
+
+
 def mascaras(quadros):
-    """Traço de cada miniatura: pixel escuro ou colorido dentro da parte parada e clara da tela."""
-    escuro = quadros.min(axis=3)
-    cinza = quadros.mean(axis=3, dtype=np.float32)
-    parado = (np.abs(np.diff(cinza, axis=0)) > 30).mean(axis=0) < MEXE
-    # quadro branco = onde a tela é clara na maior parte do vídeo (fora ficam barra lateral e faixa)
-    claro = (escuro >= TINTA).mean(axis=0) > 0.5
-    area = parado & claro
-    tinta = (escuro < TINTA) & area
-    no_quadro = tinta.sum(axis=(1, 2)) <= (1 - CLARO_MINIMO) * area.sum()
-    return tinta & no_quadro[:, None, None], area
+    """Traço de cada miniatura dentro da parte parada do quadro, branco ou lousa verde.
+
+    Em blocos: o vídeo de 28 h inteiro em ponto flutuante não cabe na memória.
+    """
+    n = len(quadros)
+    mudou, n_claro, n_verde = (np.zeros((ALT, LARG), np.int64) for _ in range(3))
+    for ini in range(0, n, BLOCO):
+        cinza = quadros[max(ini - 1, 0):ini + BLOCO].mean(axis=3, dtype=np.float32)
+        mudou += (np.abs(np.diff(cinza, axis=0)) > 30).sum(axis=0)
+        claro, verde, _ = cores(quadros[ini:ini + BLOCO])
+        n_claro += claro.sum(axis=0)
+        n_verde += verde.sum(axis=0)
+    lousa = n_verde.sum() > n_claro.sum()
+    # o quadro = onde a tela tem a cor do fundo na maior parte do vídeo (fora ficam barra lateral e faixa)
+    area = (mudou / max(1, n - 1) < MEXE) & ((n_verde if lousa else n_claro) > n / 2)
+    tinta = np.zeros((n, ALT, LARG), bool)
+    for ini in range(0, n, BLOCO):
+        claro, verde, giz = cores(quadros[ini:ini + BLOCO])
+        traco = (giz if lousa else ~claro) & area
+        # menos fundo à vista que o mínimo = câmera, slide ou vinheta, não é o quadro
+        fundo = ((verde | giz) if lousa else claro) & area
+        no_quadro = fundo.sum(axis=(1, 2)) >= CLARO_MINIMO * area.sum()
+        tinta[ini:ini + BLOCO] = traco & no_quadro[:, None, None]
+    return tinta, area
 
 
 def escolher(tinta, area, passo):

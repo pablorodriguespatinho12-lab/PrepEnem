@@ -15,6 +15,11 @@ falhou ou quase falhou naquele dia.
 3. Resumir com agentes **Haiku**, levas de 4 em segundo plano (mais que 4 arrisca 429),
    instruções em `RESUMIR.md`. Comparar com o site: 1 agente **Sonnet**.
 4. `tirar-quadros.py LOTE...`: foto por horário, direto da transmissão (`ffmpeg -ss` na URL).
+5. `fotos-por-mudanca.py ID...`: progressão do quadro ligada à fala (miniaturas do YouTube,
+   320x180, sem baixar o vídeo). Quadro branco e lousa verde. Saída em `bruto/fotos/<ID>/` e
+   `linha-do-tempo/<ID>.json` (o JSON é o índice válido; os dois fora do git). Um vídeo por vez:
+   28 h = 705 fotos, 8 min, pico 3,6 GB (a máquina tem 5,6). Conferir folha de contato: em 30/11
+   a lousa verde saiu com 1 foto em 8 h porque o script só via quadro branco.
 
 ## Medidas preventivas (cada uma vem de um aviso real)
 - **Legenda erra** (número, unidade, sinal, nome). Nada numérico vai ao site só porque está
