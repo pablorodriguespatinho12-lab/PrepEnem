@@ -4,7 +4,7 @@ import { useCallback, useEffect, useState } from 'react';
 /* Mundo pixel animado (Pablo, 12/11/2026: "quero bastante animação" e "deixa
    como padrão do site; quem quiser mudar vai nas configurações").
    Ligado por padrão, mesmo com "reduzir movimento" no sistema (o Windows dele
-   reduz). Quem quiser parado desliga em Perfil > "Mundo pixel animado". A
+   reduz). Quem quiser parado desliga em Perfil > "Animações". A
    escolha fica no navegador e o evento sincroniza as telas abertas. */
 const CHAVE = 'prepenem:mundo-animado';
 const EVENTO = 'prepenem:mundo-animado';

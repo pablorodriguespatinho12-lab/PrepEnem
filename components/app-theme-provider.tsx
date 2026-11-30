@@ -34,7 +34,9 @@ export function AppThemeProvider({ children }: { children: React.ReactNode }) {
     // durante SSR); até lá, assume claro — mesmo fallback que o next-themes usa internamente.
     const mode = resolvedTheme === 'dark' ? set.dark : set.light;
     const root = document.documentElement;
-    root.toggleAttribute('data-jardim', color === 'jardim');
+    // Os 4 visuais usam a divisão de tela do Jardim; data-visual troca cor e letra.
+    root.toggleAttribute('data-jardim', true);
+    root.setAttribute('data-visual', color);
     root.style.setProperty('--primary', mode.primary);
     root.style.setProperty('--primary-foreground', mode.primaryForeground);
     root.style.setProperty('--ring', mode.ring);
@@ -64,6 +66,23 @@ export function AppThemeProvider({ children }: { children: React.ReactNode }) {
     root.style.setProperty('--muted-foreground', mode.mutedForeground);
     root.style.setProperty('--border', mode.border);
     root.style.setProperty('--input', mode.border);
+  }, [color, resolvedTheme]);
+
+  // "Paisagem escura" é escura também com o sistema claro: segura a classe .dark
+  // que o next-themes tira, e devolve quando o aluno troca de visual.
+  useEffect(() => {
+    if (color !== 'paisagem') return;
+    const root = document.documentElement;
+    const escurecer = () => {
+      if (!root.classList.contains('dark')) root.classList.add('dark');
+    };
+    escurecer();
+    const observador = new MutationObserver(escurecer);
+    observador.observe(root, { attributes: true, attributeFilter: ['class'] });
+    return () => {
+      observador.disconnect();
+      if (resolvedTheme !== 'dark') root.classList.remove('dark');
+    };
   }, [color, resolvedTheme]);
 
   return (

@@ -1,0 +1,71 @@
+/* Os 3 visuais que o Pablo votou na vitrine (30/11/2026), em Perfil > Visual.
+   A divisão das telas é a do Jardim (app/jardim.css); aqui só mudam cor, letra,
+   cartão, botão e fundo. data-visual vem de components/app-theme-provider.tsx. */
+
+/* ---------- Jardim limpo ---------- */
+html[data-jardim][data-visual="limpo"] {
+  --m-bg: #f4f8ef; --m-card: #fff; --m-card2: #eaf3e4; --m-line: #dce8d5; --m-fg: #1b2a1d; --m-mut: #4c6350;
+  --m-sombra: 0 1px 2px rgba(31, 77, 46, .08), 0 12px 32px rgba(31, 77, 46, .06);
+  --v-botao: #f6ce4b; --v-botao-tinta: #1b2a1d; --v-ativo: #1f4d2e; --v-ativo-tinta: #fff; --v-raio-botao: 999px;
+}
+html.dark[data-jardim][data-visual="limpo"] {
+  --m-bg: #101710; --m-card: #18211a; --m-card2: #233224; --m-line: #2d3d2f; --m-fg: #eef5e9; --m-mut: #a8bba8;
+  --m-sombra: 0 14px 34px rgba(0, 0, 0, .35); --v-ativo: #a9dc9b; --v-ativo-tinta: #10210f;
+}
+html[data-visual="limpo"] :is(.m-cartao, .px-cartao, .m-capa) { border-radius: 24px; }
+html[data-visual="limpo"] .px-alt { border-color: transparent; border-radius: 16px; background: var(--m-card2); box-shadow: none; }
+
+/* ---------- Revista creme ---------- */
+html[data-jardim][data-visual="revista"] {
+  --m-bg: #faf7f0; --m-card: #fffdf8; --m-card2: #f0e9da; --m-line: #ddd6c8; --m-fg: #181612; --m-mut: #625a4b;
+  --m-sombra: none;
+  --v-botao: #181612; --v-botao-tinta: #faf7f0; --v-ativo: #181612; --v-ativo-tinta: #faf7f0; --v-raio-botao: 8px;
+}
+html.dark[data-jardim][data-visual="revista"] {
+  --m-bg: #16140f; --m-card: #1f1c16; --m-card2: #2e2920; --m-line: #3a3429; --m-fg: #f4efe3; --m-mut: #b5ac99;
+  --m-sombra: none; --v-botao: #f4efe3; --v-botao-tinta: #16140f; --v-ativo: #f4efe3; --v-ativo-tinta: #16140f;
+}
+html[data-jardim][data-visual="revista"] body { --font-display: var(--font-instrumento); --font-sans: var(--font-inter); --font-sora: var(--font-inter); }
+/* Instrument Serif só tem um peso: sem negrito falso, e um pouco maior. */
+html[data-visual="revista"] body :is(h1, h2, h3, .font-display) { font-weight: 400 !important; font-synthesis: none; letter-spacing: .005em !important; word-spacing: .08em; }
+html[data-visual="revista"] :is(.m-cartao, .px-cartao, .m-capa, .m-linha, .jv-banner) { border-radius: 6px; }
+html[data-visual="revista"] :is(.m-trilho, .m-doca, .m-mais, .m-item::before, .m-opcao) { border-radius: 8px; }
+html[data-visual="revista"] .px-alt { border-width: 0 0 1px; border-radius: 0; background: transparent; box-shadow: none; }
+html[data-visual="revista"] .px-alt:is([data-state="selecionada"], [data-state="correta"], [data-state="errada"]) { border-width: 2px; border-radius: 8px; }
+html[data-visual="revista"] .px-letra { border-radius: 50%; }
+/* Paisagem do Jardim em tom de papel antigo. Na cena animada é um véu liso por cima:
+   filter nas camadas que se mexem derrubou o computador de 59 para 32 quadros/s. */
+html[data-visual="revista"] .jv-cena::after { content: ""; position: absolute; inset: 0; z-index: 5; background: rgba(190, 158, 112, .34); pointer-events: none; }
+html.dark[data-visual="revista"] .jv-cena::after { background: rgba(120, 84, 50, .22); }
+html[data-visual="revista"] .m-capa-texto { position: relative; z-index: 6; }
+html[data-visual="revista"] :is(.jv-arte, .jv-faixa-arte, .jv-planta) { filter: sepia(.5) saturate(.65); }
+
+/* ---------- Paisagem escura (sempre escura) ---------- */
+html[data-jardim][data-visual="paisagem"], html.dark[data-jardim][data-visual="paisagem"] {
+  --m-bg: #191512; --m-card: #241f1a; --m-card2: #2e2721; --m-line: #3a322a; --m-fg: #f3e9d8; --m-mut: #bcad95;
+  --m-sombra: 0 14px 34px rgba(0, 0, 0, .35);
+  --v-botao: #f3e9d8; --v-botao-tinta: #191512; --v-ativo: #2e2721; --v-ativo-tinta: #f0c56a; --v-raio-botao: 10px;
+}
+html[data-jardim][data-visual="paisagem"] body { --font-display: var(--font-newsreader); --font-sans: var(--font-figtree); --font-sora: var(--font-figtree); }
+html[data-visual="paisagem"] :is(.m-cartao, .px-cartao, .m-capa, .m-linha, .jv-banner) { border-radius: 14px; }
+html[data-visual="paisagem"] :is(.m-trilho, .m-doca, .m-mais) { border-radius: 14px; }
+html[data-visual="paisagem"] :is(.m-item::before, .m-opcao) { border-radius: 10px; }
+html[data-visual="paisagem"] .px-alt { border-radius: 10px; background: var(--m-card2); box-shadow: none; }
+html[data-visual="paisagem"] .px-letra { border-radius: 50%; }
+/* a pintura da vitrine no lugar da cena animada */
+html[data-visual="paisagem"] .jv-cena { background: url("/paisagem.svg") center / cover no-repeat; }
+html[data-visual="paisagem"] .jv-cena > * { display: none; }
+html[data-visual="paisagem"] .jv-arte { filter: sepia(.6) saturate(.7) brightness(.85); }
+html[data-visual="paisagem"] :is(.jv-banner .jv-arte, .jv-faixa-arte) { filter: none; background: url("/paisagem.svg") center / cover no-repeat; }
+html[data-visual="paisagem"] :is(.jv-banner .jv-arte, .jv-faixa-arte) > * { display: none; }
+
+/* ---------- comum aos 3: botão principal e item do menu ---------- */
+html[data-visual]:not([data-visual="jardim"]) .moderno.moderno.moderno .m-vai,
+html[data-visual]:not([data-visual="jardim"]) .jv-vai-pequeno {
+  background: var(--v-botao); color: var(--v-botao-tinta); border-radius: var(--v-raio-botao); box-shadow: none;
+}
+html[data-visual]:not([data-visual="jardim"]) .moderno.moderno.moderno .m-vai:is(:hover, :active) { box-shadow: none; }
+html[data-visual]:not([data-visual="jardim"]) .m-item::before { background: var(--v-ativo); }
+html[data-visual]:not([data-visual="jardim"]) .m-item[aria-current] { color: var(--v-ativo-tinta); }
+html[data-visual]:not([data-visual="jardim"]) .m-logo rect { fill: var(--v-ativo); }
+html[data-visual]:not([data-visual="jardim"]) .m-logo g { fill: var(--v-ativo-tinta); }

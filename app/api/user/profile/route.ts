@@ -3,6 +3,7 @@ import { NextResponse } from 'next/server';
 import { prisma } from '@/lib/db';
 import { getServerSession } from 'next-auth';
 import { authOptions } from '@/lib/auth';
+import { themeColors } from '@/lib/theme-colors';
 
 export async function GET() {
   try {
@@ -32,7 +33,7 @@ export async function PUT(request: Request) {
     const { name, themeColor } = body ?? {};
     const data: any = {};
     if (name) data.name = name;
-    if (themeColor) data.themeColor = themeColor;
+    if (typeof themeColor === 'string' && Object.prototype.hasOwnProperty.call(themeColors, themeColor)) data.themeColor = themeColor;
     const user = await prisma.user.update({ where: { id: userId }, data });
     return NextResponse.json({ name: user.name, themeColor: user.themeColor });
   } catch (error: any) {
