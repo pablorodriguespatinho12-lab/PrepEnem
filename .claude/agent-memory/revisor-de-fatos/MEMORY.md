@@ -1,1 +1,2 @@
 - [Definição de primo](erro-definicao-de-primo.md) — sem "maior que 1" o 1 vira primo
+- [Resumo que afirma demais](erro-resumo-das-alternativas-erradas.md) — conferir frase contra cada alternativa e parte x todo

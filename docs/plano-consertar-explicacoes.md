@@ -30,3 +30,4 @@ Pedido do Pablo: "conserta e faz o plano para consertar", com agentes e economia
 - 41 explicações gravadas, 40 aulas refeitas. Palavra difícil solta: 30 para 19 questões. Passo longo: 108 para 116 (explicar alonga).
 - Custo medido: 3 executores 290 mil + 2ª rodada ~40 mil + revisor 62 mil + 2 alunos 112 mil.
 - Aprendi: executor que explica cria letra ou sigla nova sem dizer o que é (5 de 10 tropeços). Pôr isso no pedido.
+- Lote 2 (30/11, sem agente): 23 explicações; palavra sem explicar 19 para 0 (peça "antes"), tabela inexistente 4 para 0. A aula à mão do trapézio já explicava o 40.

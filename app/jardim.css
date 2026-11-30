@@ -107,6 +107,7 @@ html[data-jardim] .px-alt[data-state="errada"] { border-color: hsl(var(--danger)
 html[data-jardim] .px-letra { border-radius: 11px; }
 html[data-jardim] .px-chip.px-chip { font-family: var(--font-sans); font-weight: 700; font-size: 14px; padding: 10px 18px; border: 1px solid var(--m-line); border-radius: 999px; background: var(--m-card); box-shadow: var(--m-sombra); clip-path: none; }
 html[data-jardim] .px-chip::before, html[data-jardim] .px-chip::after { content: none; }
+html[data-jardim] .px-chip.px-chip[aria-pressed="true"] { background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); border-color: hsl(var(--primary)); }
 @keyframes jv-pulo {50% { transform: scale(1.03); } }
 @keyframes jv-nao { 25% { transform: translateX(-7px); } 75% { transform: translateX(7px); } }
 

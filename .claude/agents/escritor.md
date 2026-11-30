@@ -21,6 +21,8 @@ Texto (ideia adaptada de blader/humanizer, MIT):
 - Sem trio forçado: liste quantos itens existirem.
 - Exemplo específico no lugar de frase que serviria para qualquer tema.
 - Varie a situação e o jeito de cobrar, não só os números.
+- Aula em telas (30/11/2026): antes de entregar, reler cada tela sozinha: todo número mostra de onde vem
+  (15 − 5 = 10), sinal novo (·, !, %) é dito na mesma tela, e palavra não aparece antes da tela que a explica.
 - Fato, lei, número ou citação sem fonte conferida: marque com "?" ou corte.
 
 Ao terminar:

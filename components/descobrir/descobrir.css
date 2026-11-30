@@ -27,6 +27,8 @@
 .dsc-linha { display: flex; align-items: center; gap: 14px; }
 .dsc-linha .dsc-op { font-size: 15px; font-weight: 800; color: var(--dsc-az); white-space: nowrap; font-family: var(--font-sans), system-ui, sans-serif; }
 .dsc-linha .dsc-op::before { content: "↓ "; }
+/* metade da tela: a legenda desce em vez de passar por cima da coluna vizinha */
+.dsc-corpo:not(.dsc-largo) .dsc-linha { flex-wrap: wrap; row-gap: 2px; }
 .dsc-m { display: inline-flex; align-items: center; gap: .28em; white-space: nowrap; font-family: 'Cambria Math', 'STIX Two Math', Georgia, serif; }
 @media (max-width: 720px) {
   .dsc-eq { font-size: 20px; gap: 4px; }

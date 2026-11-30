@@ -20,11 +20,14 @@ export const LUGARES: Lugar[] = [
   { id: 'reta-e-distancia', nome: 'Reta e distância', x: 115, y: 240, ordem: 4, formula: 'd² = Δx² + Δy²' },
   { id: 'area-distancia', nome: 'Área = distância', x: 525, y: 240, ordem: 5, formula: 'd = (v₀ + v) ÷ 2 · t' },
   { id: 'torricelli', nome: 'Torricelli', x: 320, y: 262, ordem: 6, formula: 'v² = v₀² + 2ad' },
+  { id: 'contagem', nome: 'Contagem', x: 115, y: 150, ordem: 7, formula: 'e multiplica' },
+  { id: 'probabilidade', nome: 'Probabilidade', x: 525, y: 150, ordem: 8, formula: 'quero ÷ tudo' },
 ];
 
 export const CAMINHOS: [string, string][] = [
   ['plano', 'velocidade-media'], ['plano', 'funcao-afim'], ['plano', 'reta-e-distancia'], ['plano', 'area-distancia'],
   ['velocidade-media', 'funcao-afim'], ['funcao-afim', 'pa-pg'], ['area-distancia', 'torricelli'],
+  ['plano', 'contagem'], ['plano', 'probabilidade'],
 ];
 
 /** As aulas na ordem da escadinha (sem o centro). */

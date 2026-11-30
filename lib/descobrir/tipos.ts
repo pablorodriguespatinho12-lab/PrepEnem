@@ -12,6 +12,8 @@ export interface PassoDaAula {
   esquerda: ReactNode;
   /** Lado do desenho; sem ele, a esquerda ocupa a largura toda. */
   direita?: ReactNode;
+  /** Segundo em que o professor ensina isto no vídeo da aula. */
+  noVideo?: number;
 }
 
 /** Uma etapa do "Prove você": a pergunta, os botões e a linha que aparece no acerto. */
@@ -41,4 +43,6 @@ export interface Aula {
   prova: ProveVoce;
   /** Prova da escada que treina este conteúdo, pelo nome (lib/prova-da-escada.ts). */
   treino: string[];
+  /** Vídeo do canal que ensina o conteúdo (id do YouTube): vira o link "Ver no vídeo". */
+  video?: string;
 }
