@@ -53,7 +53,7 @@
 .dsc-aviso.certo { color: var(--dsc-vd); } .dsc-aviso.errado { color: var(--dsc-risco); }
 
 /* mapa */
-.dsc-mapa { width: 100%; max-width: 640px; height: auto; }
+.dsc-mapa { width: 100%; max-width: 640px; height: auto; margin-inline: auto; }
 .dsc-mapa text { font-family: var(--font-sans), system-ui, sans-serif; font-weight: 800; font-size: 13px; fill: var(--dsc-tinta); }
 .dsc-mapa a { cursor: pointer; }
 .dsc-mapa a:focus { outline: none; }
