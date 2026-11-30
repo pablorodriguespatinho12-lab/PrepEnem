@@ -36,3 +36,9 @@ Regras:
 - Corrija a grafia óbvia da legenda, mas marque com "?" o que ficou duvidoso.
 - Português. Sem elogio, sem introdução, direto nas seções.
 - Grave com a ferramenta Write no arquivo pedido. Não altere outros arquivos.
+
+Arquivos `res-` (resolução do ENEM 2025) e `sun-` (simulado de Física e Matemática) são cortes de 40 min
+sem capítulo, com várias questões. Uma seção `## <nome do arquivo sem .txt>` por arquivo, até 600 palavras;
+no item 6 liste TODAS as questões do pedaço.
+
+No fim do arquivo do lote, uma tabela de cobertura: arquivo | li inteiro (sim/não) | último horário lido.
