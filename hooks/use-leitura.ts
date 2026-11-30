@@ -2,6 +2,7 @@
 import { useEffect, useState } from 'react';
 import { LEITURAS, type Leitura } from '@/data/leituras';
 import type { MetaDeLeitura } from '@/lib/meta-leitura';
+import type { EntradaDeLeitura } from '@/lib/leitura-cartoes';
 
 const CHAVE_PAGINAS = 'prepenem-leitura-paginas';
 /* Livros que ele adiciona e os que tira da lista (Pablo, 18/11/2026: "um maisinho no
@@ -10,6 +11,9 @@ const CHAVE_EXTRAS = 'prepenem-leitura-livros';
 const CHAVE_TIRADOS = 'prepenem-leitura-tirados';
 
 type Paginas = Record<string, number>;
+
+export type Registro = { livro: string; dia: string; paginaInicio: number; paginaFim: number };
+type Dia = MetaDeLeitura & { historico: Registro[] };
 
 function ler<T>(chave: string, vazio: T): T {
   try {
@@ -31,13 +35,13 @@ function gravar(chave: string, valor: unknown) {
 const idDoTitulo = (titulo: string) =>
   `${titulo.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}-${Date.now().toString(36)}`;
 
-/* Os livros, a página onde o Pablo parou em cada um e a meta do dia (livros e páginas no navegador; meta e dias fechados na conta).
+/* Os livros, a página onde o Pablo parou em cada um e a meta do dia (livros e página marcada no navegador; meta e histórico na conta).
    Usado pelo cartão flutuante e pela seção Leitura do Início. */
 export function useLeitura() {
   const [paginas, setPaginas] = useState<Paginas>({});
   const [extras, setExtras] = useState<Leitura[]>([]);
   const [tirados, setTirados] = useState<string[]>([]);
-  const [dia, setDia] = useState<MetaDeLeitura | null>(null);
+  const [dia, setDia] = useState<Dia | null>(null);
 
   useEffect(() => {
     setPaginas(ler<Paginas>(CHAVE_PAGINAS, {}));
@@ -72,7 +76,7 @@ export function useLeitura() {
   }
 
   /* Devolve a frase do erro, ou null quando fechou. */
-  async function fecharDia(entradas: { livro: string; texto: string }[]): Promise<string | null> {
+  async function fecharDia(entradas: EntradaDeLeitura[]): Promise<string | null> {
     try {
       const r = await fetch('/api/leitura', {
         method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ entradas }),
@@ -80,6 +84,14 @@ export function useLeitura() {
       const d = await r.json();
       if (!r.ok) return d.error ?? 'Não salvou. Aperte de novo.';
       setDia(d);
+      // A página marcada acompanha o que foi confirmado.
+      const novas = { ...paginas };
+      for (const livro of [...LEITURAS, ...extras]) {
+        const entrada = entradas.find((e) => e.livro === livro.titulo);
+        if (entrada) novas[livro.id] = entrada.ate;
+      }
+      setPaginas(novas);
+      gravar(CHAVE_PAGINAS, novas);
       return null;
     } catch (e) {
       console.error('Leitura não salvou:', e);

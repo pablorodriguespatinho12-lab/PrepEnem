@@ -3,12 +3,13 @@ import { useState } from 'react';
 import { useLeitura } from '@/hooks/use-leitura';
 import { AdicionarLivro, LivrosDaLeitura } from '@/components/livros-da-leitura';
 import { DiaFechado, FecharLeitura } from '@/components/inicio/fechar-leitura';
+import { HistoricoLeitura } from '@/components/inicio/historico-leitura';
 
 /* Bloco Leitura: a meta de páginas em número grande; fechar o dia e os livros abrem nos botões. */
 export function BlocoLeitura() {
   const leitura = useLeitura();
-  const [aberto, setAberto] = useState<'fechar' | 'pagina' | null>(null);
-  const alternar = (qual: 'fechar' | 'pagina') => setAberto((v) => (v === qual ? null : qual));
+  const [aberto, setAberto] = useState<'fechar' | 'pagina' | 'historico' | null>(null);
+  const alternar = (qual: 'fechar' | 'pagina' | 'historico') => setAberto((v) => (v === qual ? null : qual));
   const dia = leitura.dia;
   return (
     <section aria-labelledby="leitura" className="m-cartao m-col4">
@@ -25,10 +26,18 @@ export function BlocoLeitura() {
         <button type="button" className="m-sec" aria-expanded={aberto === 'pagina'} onClick={() => alternar('pagina')}>
           Marcar página
         </button>
+        <button type="button" className="m-sec" aria-expanded={aberto === 'historico'} onClick={() => alternar('historico')}>
+          Histórico
+        </button>
       </div>
-      {aberto === 'fechar' && !dia?.fechadoHoje && (
+      {aberto === 'fechar' && dia && !dia.fechadoHoje && (
         <div className="mt-4">
-          <FecharLeitura livros={leitura.livros} fechar={leitura.fecharDia} />
+          <FecharLeitura livros={leitura.livros} paginas={leitura.paginas} historico={dia.historico} meta={dia.meta} fechar={leitura.fecharDia} />
+        </div>
+      )}
+      {aberto === 'historico' && dia && (
+        <div className="mt-4">
+          <HistoricoLeitura registros={dia.historico} />
         </div>
       )}
       {aberto === 'pagina' && (
