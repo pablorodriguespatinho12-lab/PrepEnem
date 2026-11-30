@@ -175,8 +175,12 @@ function separarTermo(p: Record<string, unknown>): Record<string, unknown> {
    nunca falha: primeiro passo sem desenho ganha uma tabela com as peças
    (termo × o que é) ou, sem peças, com os passos. */
 const primeiraFrase = (t: string): string => frases(t)[0]?.trim() ?? t;
+// Tabela de reserva já gravada no banco veio cortada em 60 letras: é cópia dos passos, então se refaz.
+const ehReserva = (v: PassoExplicacao['visual'], passos: PassoExplicacao[]): boolean =>
+  v?.tipo === 'tabela' && v.cabecalho.join('/') === 'Passo/O que fazer'
+  && v.linhas.every(([titulo]) => passos.some((p) => p.titulo === titulo));
 function comAlgumDesenho(passos: PassoExplicacao[], pecas: { termo: string; significado: string }[]): PassoExplicacao[] {
-  if (passos[0].visual) return passos;
+  if (passos[0].visual && !ehReserva(passos[0].visual, passos)) return passos;
   const reserva = pecas.length > 0
     ? { tipo: 'tabela', cabecalho: ['Termo', 'O que é'], linhas: pecas.map((p) => [p.termo, primeiraFrase(p.significado)]) }
     : { tipo: 'tabela', cabecalho: ['Passo', 'O que fazer'], linhas: passos.map((p) => [p.titulo, primeiraFrase(p.texto)]) };

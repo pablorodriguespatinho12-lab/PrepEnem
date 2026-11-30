@@ -403,10 +403,12 @@ function transformacao(v: Record<string, unknown>): VisualTransformacao | null {
     : null;
 }
 
+// Com 60 a célula saía cortada no meio da frase: 226 células em 83 questões (30/11/2026).
+const MAX_CELULA = 600;
 function tabela(v: Record<string, unknown>): VisualTabela | null {
   const cabecalho = lista(v.cabecalho).map((c) => texto(c, 40) ?? '').slice(0, 5);
   if (cabecalho.length < 2) return null;
-  const linhas = lista(v.linhas).map((l) => lista(l).map((c) => (typeof c === 'number' ? String(c) : texto(c, 60) ?? '')))
+  const linhas = lista(v.linhas).map((l) => lista(l).map((c) => (typeof c === 'number' ? String(c) : texto(c, MAX_CELULA) ?? '')))
     .filter((l) => l.length === cabecalho.length).slice(0, MAX_LINHAS);
   return linhas.length > 0 ? { tipo: 'tabela', titulo: texto(v.titulo), cabecalho, linhas } : null;
 }
