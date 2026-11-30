@@ -7,6 +7,7 @@ import { pedirJson } from '@/lib/pedir-json';
 import { comCache } from '@/lib/cache-ia';
 import { promptResumo, validarResumos } from '@/lib/tutor/resumo';
 import { MODELO_IA } from '@/lib/ia-modelos';
+import { IA_NO_ESTUDO } from '@/lib/ia-no-estudo';
 
 const TOKENS_BASE = 2000;
 const TOKENS_POR_ASSUNTO = 850; // +150 com "antes" e "oQueE" (07/10/2026)
@@ -21,6 +22,7 @@ const MAX_ASSUNTOS = 4;
 export async function POST(req: Request) {
   const session = await getServerSession(authOptions);
   if (!session?.user) return NextResponse.json({ error: 'Não autenticado' }, { status: 401 });
+  if (!IA_NO_ESTUDO) return NextResponse.json({ error: 'A IA está desligada no estudo.' }, { status: 404 });
 
   const body = await req.json().catch(() => ({}));
   const brutos: unknown[] = Array.isArray(body?.subtemas) ? body.subtemas : [];

@@ -312,7 +312,7 @@ export default function ProvaDetailPage() {
                       className="flex items-center gap-2 type-meta text-primary-text font-medium hover:underline underline-offset-4"
                     >
                       <Brain className="w-4 h-4" />
-                      {acertou ? 'Ver explicação' : 'Me explica com desenho'}
+                      Ver explicação
                     </button>
                   )}
                 </div>

@@ -31,6 +31,7 @@ import { AulaDoTema } from '@/components/simulado/aula-do-tema';
 import { temaDaQuestao } from '@/lib/aulas-dia-2';
 import { FiguraPixel } from '@/components/visual/figura-pixel';
 import { cenaDaQuestao } from '@/lib/cenas-das-questoes';
+import { IA_NO_ESTUDO } from '@/lib/ia-no-estudo';
 
 
 const MathText = dynamic(() => import('@/components/math-text'), { ssr: false });
@@ -272,6 +273,7 @@ export default function TreinoPage() {
           }
         }
         const subtemas = Array.from(subtemaMap.values()).slice(0, 8);
+        if (!IA_NO_ESTUDO) { setResumoDismissed(true); return; }
         const chaveResumo = JSON.stringify(subtemas);
         if (resumoEmCursoRef.current === chaveResumo) return;
         resumoEmCursoRef.current = chaveResumo;
@@ -320,7 +322,7 @@ export default function TreinoPage() {
   const currentQ = questions?.[currentIdx];
   // Assunto que a Revisão de Conceitos não cobriu: o conceito vem antes da questão.
   const conceito = useConceitoAntes(questions ?? [], currentIdx,
-    sessionStarted && !loading && !finished && !answered && (resumoDismissed || !showResumo) && !isReview && !isErrosReview && !isFiltered,
+    IA_NO_ESTUDO && sessionStarted && !loading && !finished && !answered && (resumoDismissed || !showResumo) && !isReview && !isErrosReview && !isFiltered,
     resumoData);
   // Só no treino do dia: revisão e filtro por assunto continuam todos para resolver.
   const resolvida = !isReview && !isErrosReview && !isFiltered && ehExemploResolvido(questions ?? [], currentIdx);

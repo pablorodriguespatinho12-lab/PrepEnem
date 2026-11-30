@@ -8,6 +8,7 @@ import { materiaColors } from '@/lib/theme-colors';
 import { rotuloDaQuestao } from '@/lib/treino-etapas';
 import { toast } from 'sonner';
 import dynamic from 'next/dynamic';
+import { IA_NO_ESTUDO } from '@/lib/ia-no-estudo';
 
 // O enunciado tem fórmula em $...$: em <p> cru aparecia "$\\log_2$" (passeio do iniciante, 02/11/2026).
 const MathText = dynamic(() => import('@/components/math-text'), { ssr: false });
@@ -197,7 +198,7 @@ export default function BancoQuestoesPage() {
       )}
 
       {/* AI Generate CTA - only when materia is selected */}
-      {materia && (
+      {IA_NO_ESTUDO && materia && (
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}

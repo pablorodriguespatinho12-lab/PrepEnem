@@ -19,8 +19,12 @@ import { useTelaGrande } from '@/hooks/use-tela-grande';
 import { CaberNaCaixa } from './caber-na-caixa';
 import { SuaVez } from './sua-vez';
 import { PergunteAIa, type Mensagem } from './pergunte-a-ia';
+import { IA_NO_ESTUDO } from '@/lib/ia-no-estudo';
 
 const LARGURA_LADO_A_LADO = 700;
+
+/* IA desligada: questão sem texto escrito não tem o que tentar de novo. */
+const SEM_AULA = 'Esta questão ainda não tem explicação escrita.';
 
 const DESLIZE_DO_PASSO = {
   entra: (s: number) => ({ opacity: 0, x: 24 * s }),
@@ -107,7 +111,9 @@ export function ExplicacaoTutor({ questao, respostaDada, iniciarSozinha = false,
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok || !data?.explicacao) {
-        setErro(data?.error ?? 'Não deu para gerar a explicação agora.');
+        setErro(!IA_NO_ESTUDO && res.status === 404
+          ? `${SEM_AULA} Resposta certa: ${questao.respostaCorreta}.`
+          : data?.error ?? 'Não deu para abrir a explicação agora.');
         return;
       }
       setExplicacao(data.explicacao);
@@ -115,7 +121,7 @@ export function ExplicacaoTutor({ questao, respostaDada, iniciarSozinha = false,
       // Veio pronta do banco (feita sem saber o que ele marcou): se errou, o
       // "onde você desviou" chega depois e entra como primeira tela.
       const errou = !!respostaDada && respostaDada !== questao.respostaCorreta;
-      if (data.pronta && errou) {
+      if (IA_NO_ESTUDO && data.pronta && errou) {
         fetch('/api/tutor/seu-erro', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
@@ -227,12 +233,15 @@ export function ExplicacaoTutor({ questao, respostaDada, iniciarSozinha = false,
   }, [explicacao, conversaAberta, atual, ir]);
 
   if (!explicacao) {
+    if (erro?.startsWith(SEM_AULA)) {
+      return <p className="surface-1 rounded-[var(--radius-surface)] p-5 type-meta text-muted-foreground">{erro}</p>;
+    }
     return (
       <div className="surface-1 rounded-[var(--radius-surface)] p-5">
         {carregando ? (
           <div className="flex items-center gap-3 text-muted-foreground" role="status">
             <Loader2 className="w-5 h-5 animate-spin" />
-            <span className="type-meta">Montando o desenho e a explicação...</span>
+            <span className="type-meta">Abrindo a explicação...</span>
           </div>
         ) : (
           <>
@@ -242,7 +251,7 @@ export function ExplicacaoTutor({ questao, respostaDada, iniciarSozinha = false,
               className="flex items-center gap-2 px-4 py-2.5 bg-primary text-primary-foreground rounded-[var(--radius-control)] font-medium type-meta shadow-elev-1 t-colors hover:bg-[hsl(var(--primary-hover))]"
             >
               {erro ? <RefreshCcw className="w-4 h-4" /> : <Brain className="w-4 h-4" />}
-              {erro ? 'Tentar de novo' : 'Me explica com desenho'}
+              {erro ? 'Tentar de novo' : 'Ver explicação'}
             </button>
           </>
         )}
@@ -265,7 +274,7 @@ export function ExplicacaoTutor({ questao, respostaDada, iniciarSozinha = false,
   );
 
   return (
-    <NaoEntendiContext.Provider value={(texto) => { void perguntar(texto); }}>
+    <NaoEntendiContext.Provider value={IA_NO_ESTUDO ? (texto) => { void perguntar(texto); } : null}>
       {erroNaLateral && lateral && createPortal(sobreAQuestao, lateral)}
       <section
         ref={cartao}
@@ -337,14 +346,16 @@ export function ExplicacaoTutor({ questao, respostaDada, iniciarSozinha = false,
           >
             Voltar
           </button>
-          <button
-            onClick={() => setConversaAberta(true)}
-            aria-label="Perguntar para a IA sobre a explicação"
-            title="Perguntar para a IA"
-            className="w-11 h-11 grid place-items-center rounded-full text-muted-foreground hover:text-primary-text hover:bg-primary/10 t-colors active:scale-95"
-          >
-            <Sparkles className="w-5 h-5" />
-          </button>
+          {IA_NO_ESTUDO ? (
+            <button
+              onClick={() => setConversaAberta(true)}
+              aria-label="Perguntar para a IA sobre a explicação"
+              title="Perguntar para a IA"
+              className="w-11 h-11 grid place-items-center rounded-full text-muted-foreground hover:text-primary-text hover:bg-primary/10 t-colors active:scale-95"
+            >
+              <Sparkles className="w-5 h-5" />
+            </button>
+          ) : <span />}
           <button
             onClick={() => ir(atual + 1)}
             disabled={atual === total - 1}

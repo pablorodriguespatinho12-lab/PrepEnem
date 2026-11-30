@@ -1,6 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { bancoFalso as db, entrarComo, gravacoes, pedido, zerar } from '../apoio/banco-falso';
 
+vi.mock('@/lib/ia-no-estudo', () => ({ IA_NO_ESTUDO: true })); // testa o código desligado
 vi.mock('@/lib/db', async () => ({ prisma: (await import('../apoio/banco-falso')).bancoFalso }));
 vi.mock('next-auth', async () => (await import('../apoio/banco-falso')).nextAuthFalso);
 vi.mock('@/lib/ai-client', () => ({ getAbacusApiKey: () => '' }));

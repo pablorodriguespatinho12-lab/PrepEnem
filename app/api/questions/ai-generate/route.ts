@@ -5,6 +5,7 @@ import { prisma } from '@/lib/db';
 import { getServerSession } from 'next-auth';
 import { authOptions } from '@/lib/auth';
 import { gerarQuestoesConferidas } from '@/lib/questoes-geradas';
+import { IA_NO_ESTUDO } from '@/lib/ia-no-estudo';
 
 const MATERIAS_VALIDAS = [
   'Matemática', 'Português', 'Biologia', 'Química', 'Física',
@@ -19,6 +20,7 @@ export async function POST(req: Request) {
     if (!session?.user) {
       return NextResponse.json({ error: 'Não autenticado' }, { status: 401 });
     }
+    if (!IA_NO_ESTUDO) return NextResponse.json({ error: 'A IA está desligada no estudo.' }, { status: 404 });
 
     const { materia, subtema, dificuldade = 'medio', quantidade: pedida = 5, save = true } = await req.json();
     // Sem teto, "quantidade: 500" ia direto para o prompt (custo e banco cheio).

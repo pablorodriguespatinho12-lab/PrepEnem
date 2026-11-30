@@ -10,6 +10,7 @@ import { validarExplicacao } from '@/lib/tutor/validar';
 import { gerarExplicacao } from '@/lib/tutor/gerar';
 import { VERSAO_EXPLICACAO } from '@/lib/tutor/pronta';
 import { lerQuestao } from '@/lib/tutor/entrada';
+import { IA_NO_ESTUDO } from '@/lib/ia-no-estudo';
 
 const PRAZO_TOTAL_MS = 55_000;
 
@@ -31,7 +32,7 @@ export async function POST(req: Request) {
     if (valida) return NextResponse.json({ explicacao: { ...valida, seuErro: null }, pronta: true });
   }
   // A aula antes de responder ("Não sei isso") só usa a pronta: nunca gasta a IA.
-  if (corpo?.soPronta === true) return NextResponse.json({ error: 'Esta questão ainda não tem aula pronta.' }, { status: 404 });
+  if (!IA_NO_ESTUDO || corpo?.soPronta === true) return NextResponse.json({ error: 'Esta questão ainda não tem aula pronta.' }, { status: 404 });
 
   // Mesma questão e mesma alternativa marcada = mesmo prompt (lib/cache-ia.ts).
   // A conferência roda dentro do cache: cada questão é conferida uma vez.

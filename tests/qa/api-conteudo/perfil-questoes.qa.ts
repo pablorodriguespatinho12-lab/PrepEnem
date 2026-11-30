@@ -11,6 +11,7 @@ import { GET as subtemas } from '@/app/api/questions/subtemas/route';
 import { MAX_LINHAS, MAX_TAMANHO } from '@/lib/caneta/tex-para-svg';
 
 const { gerarConferidas } = vi.hoisted(() => ({ gerarConferidas: vi.fn() }));
+vi.mock('@/lib/ia-no-estudo', () => ({ IA_NO_ESTUDO: true })); // testa o código desligado
 vi.mock('@/lib/db', async () => ({ prisma: (await import('../apoio/banco-falso')).bancoFalso }));
 vi.mock('next-auth', async () => (await import('../apoio/banco-falso')).nextAuthFalso);
 vi.mock('@/lib/questoes-geradas', () => ({ gerarQuestoesConferidas: gerarConferidas }));

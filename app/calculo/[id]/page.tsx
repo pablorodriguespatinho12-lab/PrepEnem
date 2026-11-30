@@ -8,6 +8,7 @@ import { NaoEntendiContext } from '@/components/visual/quadro';
 import { NOME_MODULO, buscarDegrau } from '@/data/calculo/trilha';
 import { LICOES_ESCRITAS } from '@/data/calculo/licoes';
 import type { LicaoCompleta } from '@/lib/calculo/tipos';
+import { IA_NO_ESTUDO } from '@/lib/ia-no-estudo';
 /* Lição escrita à mão já está no bundle: abre na hora, sem esperar a rota
    (pedido do Pablo, 06/10/2026: "a tela de carregamento demora"). A rota
    continua sendo chamada para a lição que ainda não está escrita. */
@@ -53,11 +54,11 @@ export default function LicaoCalculoPage({ params }: { params: { id: string } })
             <p className="type-caption text-muted-foreground" data-numeric>{NOME_MODULO[licao.modulo]} · {licao.minutos} min</p>
             <h1 className="font-display type-headline font-bold">{licao.titulo}</h1>
           </header>
-          <div className="grid gap-6 lg:grid-cols-[minmax(0,46rem)_minmax(0,1fr)]">
-            <NaoEntendiContext.Provider value={naoEntendi}>
+          <div className={`grid gap-6 ${IA_NO_ESTUDO ? 'lg:grid-cols-[minmax(0,46rem)_minmax(0,1fr)]' : 'w-full max-w-[46rem] mx-auto'}`}>
+            <NaoEntendiContext.Provider value={IA_NO_ESTUDO ? naoEntendi : null}>
               <LicaoPlayer licao={licao} onTela={setNaTela} />
             </NaoEntendiContext.Provider>
-            <DuvidaLicao licaoId={licao.id} naTela={naTela} pronta={pronta} />
+            {IA_NO_ESTUDO && <DuvidaLicao licaoId={licao.id} naTela={naTela} pronta={pronta} />}
           </div>
         </>
       )}

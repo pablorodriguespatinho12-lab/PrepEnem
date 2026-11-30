@@ -1,6 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { bancoFalso as db, gravacoes, zerar } from '../apoio/banco-falso';
 
+vi.mock('@/lib/ia-no-estudo', () => ({ IA_NO_ESTUDO: true })); // testa o código desligado
 vi.mock('@/lib/db', async () => ({ prisma: (await import('../apoio/banco-falso')).bancoFalso }));
 const ia = vi.hoisted(() => ({ chave: '', resposta: vi.fn() }));
 vi.mock('@/lib/ai-client', () => ({ getAbacusApiKey: () => ia.chave }));

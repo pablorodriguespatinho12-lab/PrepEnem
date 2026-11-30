@@ -10,6 +10,7 @@ import { gerarExplicacao } from '@/lib/tutor/gerar';
 import { VERSAO_EXPLICACAO } from '@/lib/tutor/pronta';
 
 const { pedirJson, cache } = vi.hoisted(() => ({ pedirJson: vi.fn(), cache: vi.fn() }));
+vi.mock('@/lib/ia-no-estudo', () => ({ IA_NO_ESTUDO: true })); // testa o código desligado
 vi.mock('@/lib/db', async () => ({ prisma: (await import('../apoio/banco-falso')).bancoFalso }));
 vi.mock('next-auth', async () => (await import('../apoio/banco-falso')).nextAuthFalso);
 vi.mock('@/lib/pedir-json', () => ({ pedirJson }));

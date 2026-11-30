@@ -13,6 +13,7 @@ import { TRILHA } from '@/data/calculo/trilha';
 import { LICOES_ESCRITAS } from '@/data/calculo/licoes';
 
 const { pedirJson, resolver } = vi.hoisted(() => ({ pedirJson: vi.fn(), resolver: vi.fn() }));
+vi.mock('@/lib/ia-no-estudo', () => ({ IA_NO_ESTUDO: true })); // testa o código desligado
 vi.mock('@/lib/db', async () => ({ prisma: (await import('../apoio/banco-falso')).bancoFalso }));
 vi.mock('next-auth', async () => (await import('../apoio/banco-falso')).nextAuthFalso);
 vi.mock('@/lib/pedir-json', () => ({ pedirJson }));

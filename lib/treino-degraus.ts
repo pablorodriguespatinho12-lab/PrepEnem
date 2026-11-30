@@ -13,6 +13,7 @@ import { getAbacusApiKey } from '@/lib/ai-client';
 import { pedirJson } from '@/lib/pedir-json';
 import { MODELO_IA } from '@/lib/ia-modelos';
 import { concorda, resolverIndependente } from '@/lib/verificar-respostas';
+import { IA_NO_ESTUDO } from '@/lib/ia-no-estudo';
 
 const DEGRAUS_BASE = 2;
 const DEGRAUS_INTERMEDIARIOS = 2;
@@ -206,7 +207,7 @@ export async function degrausDasAncoras(ancoras: Question[]): Promise<Map<string
 
   const inicio = Date.now();
   const faltando = ancoras.filter((a) => (porAncora.get(a.id)?.length ?? 0) === 0);
-  if (faltando.length > 0 && getAbacusApiKey()) {
+  if (IA_NO_ESTUDO && faltando.length > 0 && getAbacusApiKey()) {
     // Uma âncora de cada vez: em paralelo, as duas estouravam juntas o limite
     // de tokens por minuto do modelo na Groq gratuita.
     for (const a of faltando) {
@@ -224,7 +225,7 @@ export async function degrausDasAncoras(ancoras: Question[]): Promise<Map<string
     return qs.length > 0 && !qs.some(ehAcima);
   });
   for (const a of semAcima) {
-    if (!getAbacusApiKey() || Date.now() - inicio > ORCAMENTO_ACIMA_MS) break;
+    if (!IA_NO_ESTUDO || !getAbacusApiKey() || Date.now() - inicio > ORCAMENTO_ACIMA_MS) break;
     const novas = await gerarAcima(a).catch((erro) => {
       console.error('Nível acima: falha ao gerar para a âncora', a.id, erro);
       return [] as Question[];
