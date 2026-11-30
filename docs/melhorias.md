@@ -1,0 +1,1 @@
+- 30/11: aulas de lousa já gravadas cortam o tema da capa em 30 letras (do-antigo corrigido; conferir do-robo e regravar com --refazer).
