@@ -32,6 +32,8 @@ async function main() {
   if (!pasta) throw new Error('uso: aplicar.ts <pasta> [--gravar]');
   const consertos = readdirSync(pasta).filter((f) => /^feito-.*\.json$/.test(f))
     .flatMap((f) => JSON.parse(readFileSync(join(pasta, f), 'utf8')) as Conserto[]);
+  const repetidas = consertos.map((c) => c.id).filter((id, i, ids) => ids.indexOf(id) !== i);
+  if (repetidas.length) throw new Error(`mesma questão em dois feito-*.json: ${repetidas.join(', ')}`);
   const linhas = await prisma.explicacaoPronta.findMany({ where: { questionId: { in: consertos.map((c) => c.id) } }, include: { question: true } });
   const porId = new Map(linhas.map((l) => [l.questionId, l]));
   const aGravar: { id: string; conteudo: Record<string, unknown> }[] = [];
