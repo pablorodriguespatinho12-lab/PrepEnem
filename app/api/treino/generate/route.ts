@@ -10,6 +10,7 @@ import { getActiveStudyDay, upsertStudyProgress } from '@/lib/study-progress';
 import { getAbacusApiKey } from '@/lib/ai-client';
 import { cotasDoDia, etapaDaQuestao, isQuestaoEnem, montarEscada } from '@/lib/treino-etapas';
 import { degrausDasAncoras } from '@/lib/treino-degraus';
+import { IA_NO_ESTUDO } from '@/lib/ia-no-estudo';
 // Quantas questões do ENEM viram bloco com degraus por sessão. Cada bloco tem
 // ~7 questões (5 degraus + a do ENEM + 1 de nível acima): 2 blocos deixam
 // espaço para o aquecimento.
@@ -129,7 +130,7 @@ export async function POST(req: Request) {
       const seenIds = new Set<string>(selected.map((q) => q.id));
       const geradasIA: any[] = [];
       // Faltou questão do conteúdo do dia: a IA gera, só para a matéria do cronograma.
-      if (selected.length < sessionSize && getAbacusApiKey()) {
+      if (IA_NO_ESTUDO && selected.length < sessionSize && getAbacusApiKey()) {
         for (const topic of topicosDaMateria) {
           if (selected.length + geradasIA.length >= sessionSize) break;
           try {
@@ -196,7 +197,7 @@ Retorne SOMENTE JSON válido.`;
     const selected = [...porMateria.flat(), ...(vestibular ? [vestibular] : [])];
     if (selected.length === 0) {
       return NextResponse.json({
-        error: 'Sem questões para as matérias de hoje. Importe um PDF ou gere questões com IA no Banco de Questões.',
+        error: 'Sem questões para as matérias de hoje. Importe um PDF no Banco de Questões.',
       }, { status: 404 });
     }
     // Build schedule info for header

@@ -14,6 +14,7 @@ import { ACERTOS_PARA_DOMINAR } from '@/lib/flashcard-dominio';
 import { CapituloLido } from '@/components/flashcards/capitulo-lido';
 import { EsqueletoQuestao } from '@/components/esqueletos';
 import { EscolhaDeNumero } from '@/components/escolha-de-numero';
+import { IA_NO_ESTUDO } from '@/lib/ia-no-estudo';
 
 interface CardCandidato {
   frente: string;
@@ -561,13 +562,15 @@ export default function FlashcardDeckPage() {
           <Plus className="w-3.5 h-3.5" />
           Adicionar card
         </button>
-        <button
-          onClick={() => setShowGerarDialog(true)}
-          className="px-3 py-2 rounded-[var(--radius-control)] font-medium type-meta bg-[hsl(var(--surface-2))] border border-border hover:bg-muted t-colors flex items-center gap-1.5"
-        >
-          <Sparkles className="w-3.5 h-3.5" />
-          Gerar com IA
-        </button>
+        {IA_NO_ESTUDO && (
+          <button
+            onClick={() => setShowGerarDialog(true)}
+            className="px-3 py-2 rounded-[var(--radius-control)] font-medium type-meta bg-[hsl(var(--surface-2))] border border-border hover:bg-muted t-colors flex items-center gap-1.5"
+          >
+            <Sparkles className="w-3.5 h-3.5" />
+            Gerar com IA
+          </button>
+        )}
         </>}
       </div>}
 
@@ -853,15 +856,17 @@ export default function FlashcardDeckPage() {
                 <Plus className="w-4 h-4" />
                 Adicionar manualmente
               </motion.button>
-              <motion.button
-                whileHover={{ y: -2 }}
-                whileTap={{ scale: 0.97 }}
-                onClick={() => setShowGerarDialog(true)}
-                className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-[var(--radius-control)] font-semibold type-meta shadow-elev-2 t-lift hover:shadow-elev-3"
-              >
-                <Sparkles className="w-4 h-4" />
-                Gerar com IA
-              </motion.button>
+              {IA_NO_ESTUDO && (
+                <motion.button
+                  whileHover={{ y: -2 }}
+                  whileTap={{ scale: 0.97 }}
+                  onClick={() => setShowGerarDialog(true)}
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-[var(--radius-control)] font-semibold type-meta shadow-elev-2 t-lift hover:shadow-elev-3"
+                >
+                  <Sparkles className="w-4 h-4" />
+                  Gerar com IA
+                </motion.button>
+              )}
             </div>
           </div>
         )}

@@ -9,6 +9,7 @@ import { maxSimilarity } from '@/lib/text-similarity';
 import { pedirJson } from '@/lib/pedir-json';
 import { MODELO_IA } from '@/lib/ia-modelos';
 import { validarCartoesGerados } from '@/lib/flashcards-gerados';
+import { IA_NO_ESTUDO } from '@/lib/ia-no-estudo';
 
 // Abaixo disso, dois cards contam como o mesmo conceito repetido — limiar
 // ajustável pelo chamador (query "limiar" ou body.limiarSimilaridade) pra
@@ -25,6 +26,7 @@ export async function POST(request: Request) {
     if (!session?.user) {
       return NextResponse.json({ error: 'Não autenticado' }, { status: 401 });
     }
+    if (!IA_NO_ESTUDO) return NextResponse.json({ error: 'A IA está desligada no estudo.' }, { status: 404 });
 
     const user = await prisma.user.findUnique({ where: { id: (session.user as any).id } });
     if (!user) return NextResponse.json({ error: 'Usuário não encontrado' }, { status: 404 });

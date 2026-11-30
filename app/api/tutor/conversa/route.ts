@@ -9,12 +9,14 @@ import { validarRespostaTutor } from '@/lib/tutor/validar';
 import { pedirJson } from '@/lib/pedir-json';
 import { lerHistorico, lerQuestao } from '@/lib/tutor/entrada';
 import { MODELO_IA } from '@/lib/ia-modelos';
+import { IA_NO_ESTUDO } from '@/lib/ia-no-estudo';
 
 // Dúvida depois da explicação: o aluno pergunta, o tutor responde um passo
 // por vez. O histórico vem do navegador (a conversa não é salva no banco).
 export async function POST(req: Request) {
   const session = await getServerSession(authOptions);
   if (!session?.user) return NextResponse.json({ error: 'Não autenticado' }, { status: 401 });
+  if (!IA_NO_ESTUDO) return NextResponse.json({ error: 'A IA está desligada no estudo.' }, { status: 404 });
 
   const body = await req.json().catch(() => null);
   const questao = lerQuestao(body?.questao);

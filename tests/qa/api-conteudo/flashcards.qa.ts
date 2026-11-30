@@ -10,6 +10,7 @@ import { POST as progresso } from '@/app/api/flashcards/progresso/route';
 import { GET as revisao } from '@/app/api/flashcards/revisao/route';
 
 const { pedirJson } = vi.hoisted(() => ({ pedirJson: vi.fn() }));
+vi.mock('@/lib/ia-no-estudo', () => ({ IA_NO_ESTUDO: true })); // testa o código desligado
 vi.mock('@/lib/db', async () => ({ prisma: (await import('../apoio/banco-falso')).bancoFalso }));
 vi.mock('next-auth', async () => (await import('../apoio/banco-falso')).nextAuthFalso);
 vi.mock('@/lib/pedir-json', () => ({ pedirJson }));

@@ -10,6 +10,7 @@ import { validarRespostaTutor } from '@/lib/tutor/validar';
 import { lerHistorico } from '@/lib/tutor/entrada';
 import { pedirJson } from '@/lib/pedir-json';
 import { MODELO_IA } from '@/lib/ia-modelos';
+import { IA_NO_ESTUDO } from '@/lib/ia-no-estudo';
 
 const MAX_NA_TELA = 1500;
 
@@ -19,6 +20,7 @@ const MAX_NA_TELA = 1500;
 export async function POST(req: Request) {
   const session = await getServerSession(authOptions);
   if (!session?.user) return NextResponse.json({ error: 'Não autenticado' }, { status: 401 });
+  if (!IA_NO_ESTUDO) return NextResponse.json({ error: 'A IA está desligada no estudo.' }, { status: 404 });
 
   const body = await req.json().catch(() => null);
   const id = typeof body?.licaoId === 'string' ? body.licaoId : '';

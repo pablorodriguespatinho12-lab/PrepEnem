@@ -9,6 +9,7 @@ import { getCycleInfoForDay, getWeekTopics } from '@/lib/schedule-data';
 import { getActiveStudyDay } from '@/lib/study-progress';
 import { getAbacusApiKey } from '@/lib/ai-client';
 import { ordenarPorEtapa, etapaDaQuestao } from '@/lib/treino-etapas';
+import { IA_NO_ESTUDO } from '@/lib/ia-no-estudo';
 
 const MAX_POR_MATERIA = 10;
 
@@ -150,7 +151,7 @@ export async function POST(req: Request) {
     }
 
     // If still not enough and it's weekly simulado, generate AI questions
-    if (selected.length < limit && isWeeklySimulado && weekTopics.length > 0) {
+    if (IA_NO_ESTUDO && selected.length < limit && isWeeklySimulado && weekTopics.length > 0) {
       if (getAbacusApiKey()) {
         const neededPerTopic = Math.ceil((limit - selected.length) / weekTopics.length);
         for (const topic of weekTopics) {
