@@ -184,7 +184,8 @@ export function dividirEnunciado(bruto: string): string[] {
   // "[IMAGEM]" é marca do banco: no papel da lousa vira um aviso que o aluno entende.
   const enunciado = bruto.replace(/\[IMAGEM[^\]]*\]/g, '(figura na questão)');
   if (enunciado.length <= MAX_PAPEL_POR_TELA) return [enunciado];
-  const frases = enunciado.match(/[^.!?]+[.!?]+(?:\s|$)|[^.!?]+$/g) ?? [enunciado];
+  // Corte sem perda: o jeito antigo (match) apagava endereço de site, número com ponto e aspas depois de "!".
+  const frases = enunciado.split(/(?<=[.!?]\s)/);
   const partes: string[] = [];
   let atual = '';
   for (const f of frases) {

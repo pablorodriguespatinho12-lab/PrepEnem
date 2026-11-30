@@ -1,1 +1,2 @@
 - 30/11: aulas de lousa já gravadas cortam o tema da capa em 30 letras (do-antigo corrigido; conferir do-robo e regravar com --refazer).
+- 30/11: aula de `d2-escada-mat-ita-equ-00a`, passo "Volta na equação" diz "Daqui a pouco confiro..." e entrega a resposta antes da conta (1 aula; regravar com a explicação).
