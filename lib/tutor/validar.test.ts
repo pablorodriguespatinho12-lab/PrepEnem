@@ -258,3 +258,11 @@ test('"sua vez" com a certa fora das opções fica só com pergunta e resposta',
     checagem: { pergunta: 'Em que dia?', resposta: 'Dia 3.', opcoes: ['Dia 2', 'Dia 6'], certa: 'Dia 3' } });
   expect(r?.checagem).toEqual({ pergunta: 'Em que dia?', resposta: 'Dia 3.' });
 });
+
+test('tabela de reserva gravada cortada é refeita com a frase inteira (30/11/2026)', () => {
+  const frase = 'A enzima é uma proteína que acelera uma reação sem ser gasta no meio do caminho.';
+  const cortada = { tipo: 'tabela', cabecalho: ['Passo', 'O que fazer'], linhas: [['Pista', frase.slice(0, 60)]] };
+  const e = validarExplicacao({ ideia: 'Ideia.', passos: [{ titulo: 'Pista', texto: frase, visual: cortada }] });
+  const v = e?.passos[0].visual;
+  expect(v?.tipo === 'tabela' && v.linhas[0][1]).toBe(frase);
+});
