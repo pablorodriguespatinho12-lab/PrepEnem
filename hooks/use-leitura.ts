@@ -1,7 +1,7 @@
 'use client';
 import { useEffect, useState } from 'react';
-import { LEITURAS, PLANO_DE_LEITURA, type Leitura } from '@/data/leituras';
-import { metaDePaginas } from '@/lib/meta-leitura';
+import { LEITURAS, type Leitura } from '@/data/leituras';
+import type { MetaDeLeitura } from '@/lib/meta-leitura';
 
 const CHAVE_PAGINAS = 'prepenem-leitura-paginas';
 /* Livros que ele adiciona e os que tira da lista (Pablo, 18/11/2026: "um maisinho no
@@ -31,20 +31,22 @@ function gravar(chave: string, valor: unknown) {
 const idDoTitulo = (titulo: string) =>
   `${titulo.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}-${Date.now().toString(36)}`;
 
-/* Os livros, a página onde o Pablo parou em cada um e a meta do dia (tudo no navegador).
+/* Os livros, a página onde o Pablo parou em cada um e a meta do dia (livros e páginas no navegador; meta e dias fechados na conta).
    Usado pelo cartão flutuante e pela seção Leitura do Início. */
 export function useLeitura() {
   const [paginas, setPaginas] = useState<Paginas>({});
   const [extras, setExtras] = useState<Leitura[]>([]);
   const [tirados, setTirados] = useState<string[]>([]);
-  const [meta, setMeta] = useState<number | null>(null);
+  const [dia, setDia] = useState<MetaDeLeitura | null>(null);
 
   useEffect(() => {
     setPaginas(ler<Paginas>(CHAVE_PAGINAS, {}));
     setExtras(ler<Leitura[]>(CHAVE_EXTRAS, []).filter((l) => l && typeof l.titulo === 'string'));
     setTirados(ler<string[]>(CHAVE_TIRADOS, []));
-    // No efeito, não no render: a data do servidor e a do navegador podem divergir.
-    setMeta(metaDePaginas(PLANO_DE_LEITURA, new Date()));
+    fetch('/api/leitura')
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+      .then((d) => { if (typeof d?.meta === 'number') setDia(d); })
+      .catch((e) => console.error('Leitura não abriu:', e));
   }, []);
 
   const livros = [...LEITURAS, ...extras].filter((l) => !tirados.includes(l.id));
@@ -69,5 +71,21 @@ export function useLeitura() {
     gravar(CHAVE_TIRADOS, novos);
   }
 
-  return { livros, paginas, meta, mudarPagina, adicionarLivro, tirarLivro };
+  /* Devolve a frase do erro, ou null quando fechou. */
+  async function fecharDia(entradas: { livro: string; texto: string }[]): Promise<string | null> {
+    try {
+      const r = await fetch('/api/leitura', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ entradas }),
+      });
+      const d = await r.json();
+      if (!r.ok) return d.error ?? 'Não salvou. Aperte de novo.';
+      setDia(d);
+      return null;
+    } catch (e) {
+      console.error('Leitura não salvou:', e);
+      return 'Não salvou. Confira a internet e aperte de novo.';
+    }
+  }
+
+  return { livros, paginas, dia, meta: dia?.meta ?? null, mudarPagina, adicionarLivro, tirarLivro, fecharDia };
 }
