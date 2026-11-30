@@ -4,6 +4,7 @@
 import { ALTURA, CORES, LARGURA, type Ancora, type AulaLousa, type Cena, type Cor, type Desenho, type Fala } from './tipos';
 import { expandirEquacao } from './equacao';
 import { DIAGRAMAS } from '../visual/especificacao';
+import { respostaPorExtenso } from '../resposta-por-extenso';
 
 const MIN_CENAS = 3;
 const MAX_CENAS = 44;
@@ -30,7 +31,7 @@ const lista = (v: unknown): unknown[] => (Array.isArray(v) ? v : []);
 function texto(v: unknown, max: number): string | null {
   if (typeof v !== 'string') return null;
   const limpo = v.replace(/[\u0000-\u001f\u007f]+/g, ' ').replace(/\s+/g, ' ').trim();
-  return limpo ? limpo.slice(0, max) : null;
+  return limpo ? respostaPorExtenso(limpo.slice(0, max)) : null;
 }
 
 function numero(v: unknown, min: number, max: number): number | null {
