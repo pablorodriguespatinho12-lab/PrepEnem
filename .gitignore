@@ -33,3 +33,6 @@ __pycache__/
 # transcrição bruta e fotos do canal: só no computador
 docs/universo-narrado/bruto/
 docs/universo-narrado/linha-do-tempo/
+# Material do canal: só no computador, fora do repositório público (30/11/2026)
+docs/universo-narrado/capitulos/
+docs/universo-narrado/quadros/
