@@ -4,6 +4,7 @@
 import { validarVisual, type Visual } from '@/lib/visual/especificacao';
 import type { AulaLousa } from '@/lib/aula-lousa/tipos';
 import { validarLousa } from '@/lib/aula-lousa/validar';
+import { respostaPorExtenso } from '@/lib/resposta-por-extenso';
 
 export interface PassoExplicacao { titulo: string; texto: string; visual: Visual | null }
 
@@ -85,7 +86,7 @@ const texto = (v: unknown, max: number, maxFrases = Infinity): string | null => 
     saida = junto;
   }
   if (!saida && limpas[0]) saida = limpas[0].slice(0, max).replace(/\s+\S*$/, '') + '…';
-  return saida || null;
+  return saida ? respostaPorExtenso(saida) : null;
 };
 /* Passo escrito em linhas (uma ideia por linha, Pablo, 12/11/2026): limpa cada
    linha e para na que estoura o teto. Antes o texto() juntava tudo com espaço

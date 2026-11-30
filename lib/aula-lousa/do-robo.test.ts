@@ -77,8 +77,8 @@ describe('lousa a partir da aula do robô', () => {
     expect(textosDe(cenas[cenas.length - 1]).map((d) => d.s)).toContain('Resposta: alternativa A');
     const volta = cenas[cenas.length - 2];
     expect(textosDe(volta).map((d) => d.s)).toEqual(expect.arrayContaining(['S', '=', '3', '×', '4', '12']));
-    expect(textosDe(volta).some((d) => /Letra/.test(d.s))).toBe(false);
-    expect(volta.fala.map((f) => f[1]).join(' ')).toContain('Letra A');
+    expect(textosDe(volta).some((d) => /Letra|Alternativa/.test(d.s))).toBe(false);
+    expect(volta.fala.map((f) => f[1]).join(' ')).toContain('Alternativa A');
   });
 
   it('escala 1 : 50 000 não é cortada em duas falas', () => {

@@ -112,7 +112,7 @@ describe('validarExplicacao limpa o texto da IA', () => {
   });
 });
 test('passo escrito em linhas guarda as quebras (Pablo, 12/11/2026: uma ideia por linha)', () => {
-  const texto = 'Letra B, 2,25 m.\nA (1,50 m): faz 3 ÷ 2.\nD (4,50 m): divide 45 só por 10.';
+  const texto = 'Alternativa B, 2,25 m.\nA (1,50 m): faz 3 ÷ 2.\nD (4,50 m): divide 45 só por 10.';
   const e = validarExplicacao({ ideia: 'Ideia.', passos: [{ titulo: 'A resposta', texto }] });
   expect(e?.passos[0].texto).toBe(texto);
   expect(validarExplicacao(e)?.passos[0].texto).toBe(texto);
