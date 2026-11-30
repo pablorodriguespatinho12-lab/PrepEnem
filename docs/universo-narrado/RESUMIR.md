@@ -42,3 +42,5 @@ sem capítulo, com várias questões. Uma seção `## <nome do arquivo sem .txt>
 no item 6 liste TODAS as questões do pedaço.
 
 No fim do arquivo do lote, uma tabela de cobertura: arquivo | li inteiro (sim/não) | último horário lido.
+
+- Nunca complete resposta ou número com conta sua: se a fala não diz, escreva "?" (em 29/11 um resumo trouxe 2 valores calculados pelo agente).
