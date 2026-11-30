@@ -25,6 +25,11 @@ describe('latexParaTexto', () => {
     expect(latexParaTexto('\\varepsilon = 3')).toBe('ε = 3');
     expect(latexParaTexto('2;\\ \\boxed{3};\\ 4')).toBe('2; 3; 4');
   });
+  it('escreve fração pequena e fórmula química (30/11/2026)', () => {
+    expect(latexParaTexto('\\tfrac{1}{4}\\,\\text{L}')).toBe('1/4 L');
+    expect(latexParaTexto('\\text{CH}_3\\text{=CH}_2')).toBe('CH₃=CH₂');
+    expect(latexParaTexto('\\text{HC}\\equiv\\text{CH}')).toBe('HC≡CH');
+  });
   it('recusa comando desconhecido', () => {
     expect(latexParaTexto('\\sum_{i} x')).toBeNull();
   });

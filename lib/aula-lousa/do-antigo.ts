@@ -10,7 +10,9 @@ import {
 } from './do-robo';
 
 const SUPERESCRITO: Record<string, string> = { '2': '²', '3': '³' };
+const SUBSCRITO = '₀₁₂₃₄₅₆₇₈₉';
 const SIMBOLOS: [RegExp, string][] = [
+  [/\\equiv/g, '≡'],
   [/\\\$/g, '$'], [/\\times/g, '×'], [/\bR(\d+,\d{2})\b/g, 'R$$ $1'], // dinheiro que veio sem o cifrão ("R6,00")
   [/\\lceil/g, '⌈'], [/\\rceil/g, '⌉'], [/\\max/g, 'máx'], [/\\div/g, '÷'], [/\\cdot/g, '·'], [/\\approx/g, '≈'], [/\\neq/g, '≠'],
   [/\\leq?/g, '≤'], [/\\geq?/g, '≥'], [/\\pi/g, 'π'], [/\\Delta/g, 'Δ'], [/\\circ/g, '°'],
@@ -30,10 +32,12 @@ export function latexParaTexto(entrada: string): string | null {
     s = s
       .replace(/\\text\{([^{}]*)\}/g, '$1')
       .replace(/\\(?:mathrm|textbf|mathbf|boxed)\{([^{}]*)\}/g, '$1')
-      .replace(/\\d?frac\{([^{}]*)\}\{([^{}]*)\}/g, (_m, a: string, b: string) => `${agrupa(a)}/${agrupa(b)}`)
+      .replace(/\\[dt]?frac\{([^{}]*)\}\{([^{}]*)\}/g, (_m, a: string, b: string) => `${agrupa(a)}/${agrupa(b)}`)
       .replace(/\\sqrt\{([^{}]*)\}/g, (_m, a: string) => `√${agrupa(a)}`)
       .replace(/\^\{?([0-9])\}?/g, (_m, n: string) => SUPERESCRITO[n] ?? `^${n}`)
       .replace(/\^\{([^{}]*)\}/g, '^$1')
+      // Índice de fórmula química (CH₃): só depois de letra maiúscula ou parêntese.
+      .replace(/(?<=[A-Z)])_\{?([0-9])\}?/g, (_m, n: string) => SUBSCRITO[Number(n)])
       .replace(/_\{([^{}]*)\}/g, '_$1');
   }
   for (const [re, troca] of SIMBOLOS) s = s.replace(re, troca);

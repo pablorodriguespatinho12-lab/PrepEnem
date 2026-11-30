@@ -33,7 +33,7 @@ export const contagem: Aula = {
       direita: arvore },
     { nome: 'E multiplica, ou soma', frase: 'Quando é um OU o outro, os caminhos se juntam.', noVideo: 78360,
       esquerda: <Eq>
-        <Linha op="camisa E short: os dois">3 · 2 = 6</Linha>
+        <Linha op="3 camisas E 2 partes de baixo">3 · 2 = 6</Linha>
         <Linha op="2 sapatos OU 3 chinelos: só um" atraso={0.6}><Caixa>2 + 3 = 5</Caixa></Linha>
       </Eq> },
     { nome: 'Uma casa por escolha', frase: 'Pódio com 7 atletas: quem chega em 1º não pode chegar em 2º.', noVideo: 81002,
@@ -43,7 +43,7 @@ export const contagem: Aula = {
       esquerda: <Casas casas={[{ nome: '1º', opcoes: 4 }, { nome: '2º', opcoes: 3 }, { nome: '3º', opcoes: 2 }, { nome: '4º', opcoes: 1 }]} />,
       direita: <Eq>
         <Linha atraso={2}>4 · 3 · 2 · 1 = 24</Linha>
-        <Linha op="o nome curto: fatorial" atraso={2.5}><Caixa>4! = 24</Caixa></Linha>
+        <Linha op="o ! desce até 1: fatorial" atraso={2.5}><Caixa>4! = 24</Caixa></Linha>
       </Eq> },
     { nome: 'A ordem importa?', frase: 'No pódio, trocar muda o resultado. Numa dupla, não muda.', noVideo: 86281,
       esquerda: <Definicao linhas={[['pódio: Ana 1ª, Bia 2ª', 'outro se trocar'], ['dupla: Ana e Bia', 'a mesma se trocar']]} /> },
@@ -53,18 +53,18 @@ export const contagem: Aula = {
         <Linha op="12 ÷ 2: cada dupla veio 2 vezes" atraso={0.8}><Fr cima="12" baixo={<Lj>2</Lj>} /> = <Caixa>6</Caixa></Linha>
       </Eq>,
       direita: duplas },
-    { nome: 'O trio veio 6 vezes', frase: 'Trios entre 6 pessoas: o mesmo trio cabe em várias ordens.', noVideo: 86850,
+    { nome: 'O trio veio 6 vezes', frase: 'Trios entre 6 pessoas: o mesmo trio cabe em 6 ordens, então foi contado 6 vezes.', noVideo: 86850,
       esquerda: <Eq>
         <Linha op="com ordem">6 · 5 · 4 = 120</Linha>
         <Linha op="ordens de 3 pessoas" atraso={0.8}>3 · 2 · 1 = <Lj>6</Lj></Linha>
         <Linha op="tira as repetições" atraso={1.6}><Fr cima="120" baixo={<Lj>6</Lj>} /> = <Caixa>20</Caixa></Linha>
       </Eq>,
       direita: <Grupos linhas={[['ABC', 'ACB', 'BAC', 'BCA', 'CAB', 'CBA']]} /> },
-    { nome: 'Como a prova escreve', frase: 'Dupla entre 6: a prova escreve tudo com ponto de exclamação.', noVideo: 85830,
+    { nome: 'Como a prova escreve', frase: 'Dupla entre 6 é 6 · 5 dividido por 2. A prova escreve a mesma conta usando o ! (fatorial).', noVideo: 85830,
       esquerda: <Eq>
-        <Linha op="2 no grupo, 6 − 2 = 4 de fora"><Fr cima="6!" baixo="4! · 2!" /></Linha>
-        <Linha op="6! = 6 · 5 · 4!, e 2! = 2 · 1" atraso={0.7}><Fr cima={<span>6 · 5 · <Lj>4!</Lj></span>} baixo={<span><Lj>4!</Lj> · 2!</span>} /></Linha>
-        <Linha op="4! ÷ 4! = 1: sai de cima e de baixo" atraso={1.4}><Fr cima="6 · 5" baixo="2 · 1" /> = <Caixa>15</Caixa></Linha>
+        <Linha op="embaixo: 4! de quem ficou de fora, 2! do grupo"><Fr cima="6!" baixo="4! · 2!" /></Linha>
+        <Linha op="6! é 6 · 5 e depois 4 · 3 · 2 · 1, que é 4!" atraso={0.7}><Fr cima={<span>6 · 5 · <Lj>4!</Lj></span>} baixo={<span><Lj>4!</Lj> · 2!</span>} /></Linha>
+        <Linha op="24 ÷ 24 = 1: o 4! some de cima e de baixo" atraso={1.4}><Fr cima="6 · 5" baixo="2 · 1" /> = <Caixa>15</Caixa></Linha>
       </Eq> },
     { nome: 'Questão do ENEM 2021', frase: 'Uma fantasia leva 2 tecidos (há 6) e 5 pedras (há 15).',
       esquerda: <Definicao linhas={[['a ordem importa?', 'não: é grupo'], ['grupo de tecidos', '2 entre 6'], ['grupo de pedras', '5 entre 15']]} />,

@@ -23,6 +23,7 @@ Texto (ideia adaptada de blader/humanizer, MIT):
 - Varie a situação e o jeito de cobrar, não só os números.
 - Aula em telas (30/11/2026): antes de entregar, reler cada tela sozinha: todo número mostra de onde vem
   (15 − 5 = 10), sinal novo (·, !, %) é dito na mesma tela, e palavra não aparece antes da tela que a explica.
+  "Divide por 6" não basta: escrever 12 ÷ 6 = 2 e 30 ÷ 6 = 5; vale igual para multiplicar fração e para decimal.
 - Fato, lei, número ou citação sem fonte conferida: marque com "?" ou corte.
 
 Ao terminar:
