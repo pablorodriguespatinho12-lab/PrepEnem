@@ -29,3 +29,7 @@ __pycache__/
 
 # cobertura de testes
 /coverage
+
+# transcrição bruta e fotos do canal: só no computador
+docs/universo-narrado/bruto/
+docs/universo-narrado/linha-do-tempo/

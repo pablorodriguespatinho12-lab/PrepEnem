@@ -1,9 +1,13 @@
 """Corta a transcrição dos vídeos novos em pedaços (capítulo, ou janelas de 40 min) e agrupa em lotes de ~30 mil palavras."""
-import json, re, os, unicodedata
+import json, re, os, sys, unicodedata
 
 BASE = "/home/pablo/prepenem-app/docs/universo-narrado"
 VIDEOS = (("KHUAr8Svoik", "fuv"), ("cJkXRwVftAs", "sim"), ("BVS0Rs2nCiY", "tri"), ("8k8Y1cK7724", "cin"),
           ("rXqZ7g0gYqc", "dif"), ("03A-gMP3gqw", "dica"), ("eO_xiGEQ2IY", "rap"))
+# com argumentos "ID=prefixo", corta só esses e grava em outro arquivo de lotes (letra R), sem tocar nos antigos
+ARGS = tuple(tuple(a.split("=")) for a in sys.argv[1:])
+VIDEOS = ARGS or VIDEOS
+LETRA, SAIDA = ("R", "lotes-resolucoes.json") if ARGS else ("N", "lotes-novos.json")
 JANELA = 40 * 60
 LOTE_PALAVRAS = 30000
 
@@ -53,5 +57,5 @@ for nome, p in arquivos:
     soma += p
 lotes.append(atual)
 for i, l in enumerate(lotes):
-    print(f"N{i+1:02d}", len(l), "arquivos:", l[0].split(".")[0], "...", l[-1].split(".")[0])
-json.dump({f"N{i+1:02d}": l for i, l in enumerate(lotes)}, open(f"{BASE}/bruto/lotes-novos.json", "w"))
+    print(f"{LETRA}{i+1:02d}", len(l), "arquivos:", l[0].split(".")[0], "...", l[-1].split(".")[0])
+json.dump({f"{LETRA}{i+1:02d}": l for i, l in enumerate(lotes)}, open(f"{BASE}/bruto/{SAIDA}", "w"))
