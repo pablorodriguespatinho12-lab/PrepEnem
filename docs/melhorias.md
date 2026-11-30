@@ -1,1 +1,3 @@
 - 30/11: aulas de lousa já gravadas cortam o tema da capa em 30 letras (do-antigo corrigido; conferir do-robo e regravar com --refazer).
+- 30/11: aula feita à mão de `d2-escada-mat-ita-fun-01` não recebeu o conserto do passo (trapézio, número 40): ajustar.
+- 30/11: banca ainda aponta 19 questões com palavra difícil solta e 4 "tabela que não existe" (`scripts/banca/varrer.ts`): lote 2.
