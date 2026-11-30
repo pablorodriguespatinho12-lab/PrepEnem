@@ -20,7 +20,6 @@ import { EsqueletoQuestao } from '@/components/esqueletos';
 import { AquecimentoFlashcards } from '@/components/simulado/aquecimento-flashcards';
 import { AulaDoTema } from '@/components/simulado/aula-do-tema';
 import { temaDaQuestao } from '@/lib/aulas-dia-2';
-import { MundoPixel } from '@/components/pixel/mundo-pixel';
 import { CenaFim } from '@/components/pixel/cena-fim';
 import { FiguraPixel } from '@/components/visual/figura-pixel';
 import { cenaDaQuestao } from '@/lib/cenas-das-questoes';
@@ -435,13 +434,10 @@ export default function ProvaDetailPage() {
     window.scrollTo({ top: 0 });
   };
 
-  // Mundo pixel atrás da prova (Pablo, 12/11/2026): o céu aparece em cima do
-  // cartão, a serra embaixo, e o dia e a noite passam enquanto ele estuda.
   return (
     // overflow-x-clip: os anéis do acerto/erro passam da borda no celular e a página rolava para o lado
     <div className="relative min-h-screen overflow-x-clip">
-      <MundoPixel animado={mundo.animado} />
-      <div className="relative z-[1] min-h-screen px-2 pb-6 md:px-10 md:pb-10 pt-[68px] md:pt-[min(20vh,170px)] max-w-4xl mx-auto">
+      <div className="relative z-[1] min-h-screen px-2 pb-6 md:px-10 md:pb-10 pt-[68px] md:pt-[76px] max-w-4xl mx-auto">
       <div className="absolute top-4 right-4 md:right-10 flex gap-3">
         <button type="button" className="px-chip" aria-pressed={telaCheia.ativa} onClick={telaCheia.alternar}>
           {telaCheia.ativa ? 'Sair da tela cheia' : 'Tela cheia'}

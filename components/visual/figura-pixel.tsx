@@ -12,7 +12,7 @@ import { Personagem, type Reacao } from '@/components/pixel/personagem';
    realmente de uma bateria, e a solução do cálculo em imagem, em pixel").
    O desenho parado sai do canvas UMA vez; o que se mexe (cargas no fio, luz
    da lâmpada, contas aparecendo) é CSS com steps(), em globals.css (.fig-*).
-   Animação segue a chave "Mundo pixel animado" do Perfil. */
+   Animação segue a chave "Animações" do Perfil. */
 
 const W = 120;
 const H = 70;
