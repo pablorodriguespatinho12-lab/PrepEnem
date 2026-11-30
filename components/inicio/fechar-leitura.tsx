@@ -42,8 +42,9 @@ export function FecharLeitura({ livros, paginas, historico, meta, fechar }: Prop
   const linhas = livros.map((livro) => {
     const r = rascunhos[livro.id] ?? {};
     const marcada = paginas[livro.id] ?? livro.pagina;
-    // Começa onde o último dia confirmado parou (o histórico vem do mais novo).
-    const de = r.de ?? String(historico.find((h) => h.livro === livro.titulo)?.paginaFim ?? marcada);
+    // Começa onde o último dia confirmado parou (o histórico vem do mais novo);
+    // sem histórico, na página em que o livro entrou, para valer o que já foi marcado.
+    const de = r.de ?? String(historico.find((h) => h.livro === livro.titulo)?.paginaFim ?? Math.min(livro.pagina, marcada));
     const ate = r.ate ?? String(Math.max(Number(de) || 1, marcada));
     return { livro, de, ate, texto: r.texto ?? '', lidas: Number(ate) - Number(de) };
   });
