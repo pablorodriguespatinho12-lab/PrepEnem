@@ -89,6 +89,8 @@ rodam em paralelo, cada uma na sua cópia: `EnterWorktree` nesta sessão, ou
 `isolation: "worktree"` no agente. Sem isso, duas edições no mesmo checkout
 se atropelam.
 
+**Pedido de conserto de explicação** (30/11/2026): incluir "toda letra, sigla ou número novo é dito na mesma frase"; sem isso 5 de 10 tropeços da releitura eram esse.
+
 ## Quando não delegar
 
 Arquivo único que já sei onde fica; decisão de produto; contexto já curto.

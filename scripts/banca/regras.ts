@@ -44,6 +44,26 @@ export function numerosDoNada(q: Questao, c: Conteudo): Achado[] {
   return achados;
 }
 
+// Palavras que o aluno-do-zero não entendeu (30/11/2026). Palavra nova que ele apontar entra aqui.
+const DIFICEIS = ['insumo', 'adensar', 'alburno', 'pressões seletivas', 'estoico', 'elipse', 'semieixo', 'frequência fundamental',
+  'competitividade', 'autoritário', 'exaltava', 'cerceamento', 'prestígio', 'diâmetro', 'emissor', 'finalidade', 'conectivo',
+  'Libras', 'dissacarídeo', 'constante de equilíbrio', 'voltímetro', 'carbonato', 'ácido forte', 'paroquial', 'clerical'];
+// Logo depois da palavra: "(...)", ": ...", ", que é", ", ou seja", " é o/a ...".
+const EXPLICA = /^\p{L}{0,3}\s*(\(|:|, (que|ou seja|isto é)|,? ?(é|são|quer dizer|significa) )/iu;
+
+export function palavrasSemExplicar(q: Questao, c: Conteudo): Achado[] {
+  const naQuestao = [q.enunciado, ...q.alternativas].join(' ').toLowerCase();
+  const nasPecas = (c.pecas ?? []).map((p) => p.termo).join(' ').toLowerCase();
+  const passos = textoDosPassos(c).join('\n');
+  return DIFICEIS.flatMap((palavra) => {
+    if (nasPecas.includes(palavra.toLowerCase())) return [];
+    const m = new RegExp(`(?<!\\p{L})${palavra}`, 'iu').exec(passos);
+    if (!m || EXPLICA.test(passos.slice(m.index + m[0].length))) return [];
+    const onde = naQuestao.includes(palavra.toLowerCase()) ? ' (está na questão)' : '';
+    return [{ familia: 'palavra-sem-explicar', trecho: `${palavra}${onde}: ${corta(passos.slice(Math.max(0, m.index - 40)))}` }];
+  });
+}
+
 export function conferir(q: Questao, c: Conteudo): Achado[] {
   const achados: Achado[] = [];
   const todos = [c.ideia ?? '', ...textoDosPassos(c)];
@@ -61,5 +81,5 @@ export function conferir(q: Questao, c: Conteudo): Achado[] {
     if (t.replace(/(R|US)\$/g, '').split('$').length % 2 === 0) achados.push({ familia: 'cifrao-sem-par', trecho: corta(t) });
   }
   if (q.geradaPorIA && /\n\s*Dados:/.test(q.enunciado)) achados.push({ familia: 'resumo-dados', trecho: corta(q.enunciado.slice(q.enunciado.search(/Dados:/))) });
-  return [...achados, ...numerosDoNada(q, c)];
+  return [...achados, ...numerosDoNada(q, c), ...palavrasSemExplicar(q, c)];
 }
