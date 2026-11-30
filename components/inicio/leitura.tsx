@@ -44,6 +44,12 @@ export function BlocoLeitura() {
         <div className="mt-4">
           <LivrosDaLeitura livros={leitura.livros} paginas={leitura.paginas} mudarPagina={leitura.mudarPagina} tirarLivro={leitura.tirarLivro} />
           <AdicionarLivro adicionar={leitura.adicionarLivro} />
+          {dia && !dia.fechadoHoje && (
+            <button type="button" onClick={() => setAberto('fechar')}
+              className="mt-4 h-11 w-full rounded-full bg-primary px-4 font-semibold text-primary-foreground active:scale-95">
+              Confirmar páginas
+            </button>
+          )}
         </div>
       )}
     </section>
