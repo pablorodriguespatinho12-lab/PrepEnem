@@ -40,7 +40,8 @@ falhou ou quase falhou naquele dia.
 - **Comando comprido com `$(...)` e laço o guarda de segurança não lê**: escrever um script
   em arquivo (Write) e rodar o script.
 - **Horário é `h:mm:ss`**, não `mm:ss`: `2:15:00` = 2 h 15 min. Capítulo de 28 h só se acha assim.
-- **Dado bruto fora do git** (`bruto/` 44 MB+): só texto, resumos e fotos entram no commit.
+- **Material do canal fora do git** (30/11/2026, repo público): `bruto/`, `capitulos/`, `quadros/` e
+  `linha-do-tempo/` ficam só no computador. No commit entram só os nossos resumos e métodos.
 - **Citação literal**: se não está certa, marcar "?". Frase do canal não vira texto do aluno
   sem o Pablo ver (regra `texto-do-aluno-so-com-o-que-ele-sabe`).
 - **Ler foto custa token**: ver folha de contato (12 fotos numa imagem), não foto a foto.
