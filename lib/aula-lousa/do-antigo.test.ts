@@ -31,6 +31,17 @@ describe('latexParaTexto', () => {
 });
 
 describe('lousa a partir da aula antiga', () => {
+  it('capa leva o tema inteiro e não promete conta onde não há (30/11/2026)', () => {
+    const tema = 'Gêneros Textuais e Multimodalidade';
+    const passos = [{ titulo: 'A resposta', texto: 'Pega a forma de um gênero para cumprir a função de outro.' }];
+    const r = lousaDoAntigo({ ...ENTRADA, tema, ideia: 'A roupa é de um lugar, o objetivo é de outro.', passos });
+    if (!r.ok) throw new Error(r.motivo);
+    const [primeira] = r.aula.cenas;
+    if (primeira.tipo !== 'lousa') throw new Error('capa não é lousa');
+    expect(primeira.desenho.flatMap((d) => ('s' in d ? [d.s] : [])).slice(0, -1).join(' ')).toBe(tema);
+    expect(primeira.fala[0][1]).toContain('depois passo a passo');
+  });
+
   it('gera telas que o porteiro aceita sem cortar nenhuma, sem LaTeX cru', () => {
     const r = lousaDoAntigo(ENTRADA);
     expect(r.ok).toBe(true);

@@ -25,7 +25,7 @@ const prisma = new PrismaClient();
 /** A lousa gravada foi feita POR ESTE gerador? A capa tem a frase dele; as feitas à mão (grandezas, geometria, ITA) têm outra. */
 function lousaEDoGerador(lousa: unknown): boolean {
   const capa = (lousa as { cenas?: { fala?: [number, string][] }[] })?.cenas?.[0]?.fala?.[0]?.[1] ?? '';
-  return capa.includes('A aula segue a conta dela') || capa.includes('Vamos pela ideia dela e depois pela conta');
+  return capa.includes('A aula segue a conta dela') || capa.includes('Vamos pela ideia dela e depois');
 }
 
 function idsJaConvertidos(): Set<string> {

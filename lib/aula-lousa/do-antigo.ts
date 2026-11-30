@@ -3,7 +3,7 @@
 // Física (Pablo, 22/11/2026: "vai"). Função pura. Se sobrar LaTeX que não sei escrever em texto
 // simples, recusa a questão em vez de pôr "\dfrac" cru na lousa.
 import type { AulaLousa, Cena, Cor } from './tipos';
-import { pecasDaConta, separarContas, telasDeContas } from './quadro-de-conta';
+import { ehTelaDeConta, pecasDaConta, separarContas, telasDeContas } from './quadro-de-conta';
 import {
   MAX_ALTERNATIVA, MAX_CENAS, MAX_PAPEL, cabem, dividirEnunciado, falas, limpa, linhasDoTexto, quebrar, telas, texto, visualDe,
   type EntradaDoRobo, type Linha, type Resultado,
@@ -42,6 +42,22 @@ export function latexParaTexto(entrada: string): string | null {
 }
 
 const TITULO_PERGUNTA = 'A pergunta';
+const LETRAS_NA_CAPA = 22;
+
+/** Capa com o tema inteiro, em até duas linhas (cortar em 30 letras deixava "Multimodali"). */
+function capa(tema: string, temConta: boolean): Cena {
+  const linhas = quebrar(tema, LETRAS_NA_CAPA);
+  const topo = 120 - (linhas.length - 1) * 38;
+  return {
+    tipo: 'lousa',
+    fala: [[0.3, `Questão de ${limpa(tema)}. Vamos pela ideia dela e depois ${temConta ? 'pela conta' : 'passo a passo'}.`]],
+    desenho: [
+      ...linhas.map((s, n) => ({ k: 'tx' as const, x: 200, y: topo + n * 38, s, cor: 'tinta' as const, tam: tema.length > 20 ? 32 : 40, t: 0.2 })),
+      { k: 'linha', x1: 90, y1: 142, x2: 310, y2: 142, cor: 'verde', t: 1.0, dur: 0.8 },
+      { k: 'tx', x: 200, y: 196, s: 'passo a passo', cor: 'cinza', tam: 28, t: 2.0 },
+    ],
+  };
+}
 
 /** Linha por linha: sem isso "A: ...\nB: ..." virava um parágrafo só no quadro. */
 function textoEmLinhas(s: string): string | null {
@@ -105,17 +121,7 @@ export function lousaDoAntigo(e: EntradaDoRobo & { ideia: string }): Resultado {
   // Alternativa longa vazaria da fileira do papel: nesse caso o papel leva só o enunciado.
   const cabemNoPapel = alts.every((a) => a.length <= MAX_ALTERNATIVA);
 
-  const nome = (e.tema ?? 'Questão').slice(0, 30);
-  const cenas: Cena[] = [
-    {
-      tipo: 'lousa',
-      fala: [[0.3, `Questão de ${nome}. Vamos pela ideia dela e depois pela conta.`]],
-      desenho: [
-        { k: 'tx', x: 200, y: 120, s: nome, cor: 'tinta', tam: nome.length > 20 ? 32 : 40, t: 0.2 },
-        { k: 'linha', x1: 90, y1: 142, x2: 310, y2: 142, cor: 'verde', t: 1.0, dur: 0.8 },
-        { k: 'tx', x: 200, y: 196, s: 'passo a passo', cor: 'cinza', tam: 28, t: 2.0 },
-      ],
-    },
+  const corpo: Cena[] = [
     ...dividirEnunciado(e.enunciado).map((parte, k, partes): Cena => ({
       tipo: 'papel',
       fala: [[0.3, k === 0 ? 'Esta é a questão. Leia com calma o que ela dá e o que ela quer.' : 'Continua a questão.']],
@@ -129,8 +135,8 @@ export function lousaDoAntigo(e: EntradaDoRobo & { ideia: string }): Resultado {
   if (ideia === null) return { ok: false, motivo: 'LaTeX na ideia' };
   if (ideia) {
     const { contas, prosa } = separarContas(ideia);
-    if (contas.length > 0) cenas.push(...telasDeContas('a ideia', contas, falas(prosa || ideia)));
-    else cenas.push(...telas('a ideia', linhasDoTexto(ideia), falas(ideia)));
+    if (contas.length > 0) corpo.push(...telasDeContas('a ideia', contas, falas(prosa || ideia)));
+    else corpo.push(...telas('a ideia', linhasDoTexto(ideia), falas(ideia)));
   }
 
   for (const p of passos) {
@@ -149,20 +155,24 @@ export function lousaDoAntigo(e: EntradaDoRobo & { ideia: string }): Resultado {
       const todas = [...contasDoPasso.contas, ...(desenhado?.contas ?? [])].filter((c): c is NonNullable<typeof c> => c !== null);
       if (todas.length > 0) {
         const fala = [contasDoPasso.prosa, ...(desenhado?.sobras ?? []), nota].filter(Boolean).join(' ');
-        cenas.push(...telasDeContas(tituloTela, todas, falas(fala || tituloTela)));
+        corpo.push(...telasDeContas(tituloTela, todas, falas(fala || tituloTela)));
       } else {
-        cenas.push(...telas(tituloTela, [...linhasDoTexto(t), ...quadro], falas(nota ? `${t} ${nota}` : t)));
+        corpo.push(...telas(tituloTela, [...linhasDoTexto(t), ...quadro], falas(nota ? `${t} ${nota}` : t)));
       }
     } else if (respostaEmQuadro(titulo, t)) {
       const { cena, resto } = respostaEmQuadro(titulo, t)!;
-      cenas.push(cena);
-      if (resto) cenas.push(...telas('por quê', linhasDoTexto(resto), falas(resto)));
+      corpo.push(cena);
+      if (resto) corpo.push(...telas('por quê', linhasDoTexto(resto), falas(resto)));
     } else {
       const { contas, prosa } = separarContas(t);
-      if (contas.length > 0) cenas.push(...telasDeContas(tituloTela, contas, falas(prosa || tituloTela)));
-      else cenas.push(...telas(tituloTela, linhasDoTexto(t), falas(t)));
+      if (contas.length > 0) corpo.push(...telasDeContas(tituloTela, contas, falas(prosa || tituloTela)));
+      else corpo.push(...telas(tituloTela, linhasDoTexto(t), falas(t)));
     }
   }
+
+  // Só promete "conta" quando a aula tem conta (História, Português: não tem).
+  const temConta = corpo.some((c) => c.tipo === 'lousa' && ehTelaDeConta(c));
+  const cenas: Cena[] = [capa(e.tema ?? 'Questão', temConta), ...corpo];
 
   if (cenas.length < 4) return { ok: false, motivo: 'poucas telas' };
   if (cenas.length > MAX_CENAS) return { ok: false, motivo: `telas demais (${cenas.length})` };
