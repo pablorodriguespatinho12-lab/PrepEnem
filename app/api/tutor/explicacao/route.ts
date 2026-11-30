@@ -11,8 +11,18 @@ import { gerarExplicacao } from '@/lib/tutor/gerar';
 import { VERSAO_EXPLICACAO } from '@/lib/tutor/pronta';
 import { lerQuestao } from '@/lib/tutor/entrada';
 import { IA_NO_ESTUDO } from '@/lib/ia-no-estudo';
+import { comEnunciadoAtual } from '@/lib/aula-lousa/quadro-da-questao';
+import type { AulaLousa } from '@/lib/aula-lousa/tipos';
 
 const PRAZO_TOTAL_MS = 55_000;
+
+/** As telas da questão saem com o texto que está no banco hoje, não com a cópia gravada na aula. */
+async function lousaDeHoje(questionId: string, lousa: AulaLousa): Promise<AulaLousa> {
+  const q = await prisma.question.findUnique({ where: { id: questionId } }).catch(() => null);
+  if (!q) return lousa;
+  const alternativas = [q.alternativaA, q.alternativaB, q.alternativaC, q.alternativaD, q.alternativaE].filter((a): a is string => !!a);
+  return comEnunciadoAtual(lousa, q.enunciado, alternativas);
+}
 
 // Explicação visual e em passos de uma questão (components/tutor).
 export async function POST(req: Request) {
@@ -29,7 +39,10 @@ export async function POST(req: Request) {
   if (questionId) {
     const pronta = await prisma.explicacaoPronta.findUnique({ where: { questionId } }).catch(() => null);
     const valida = pronta?.versao === VERSAO_EXPLICACAO ? validarExplicacao(pronta.conteudo, questao.materia) : null;
-    if (valida) return NextResponse.json({ explicacao: { ...valida, seuErro: null }, pronta: true });
+    if (valida) {
+      const lousa = valida.lousa ? await lousaDeHoje(questionId, valida.lousa) : valida.lousa;
+      return NextResponse.json({ explicacao: { ...valida, lousa, seuErro: null }, pronta: true });
+    }
   }
   // A aula antes de responder ("Não sei isso") só usa a pronta: nunca gasta a IA.
   if (!IA_NO_ESTUDO || corpo?.soPronta === true) return NextResponse.json({ error: 'Esta questão ainda não tem aula pronta.' }, { status: 404 });
