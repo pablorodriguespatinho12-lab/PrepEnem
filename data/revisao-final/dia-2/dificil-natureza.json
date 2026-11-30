@@ -1145,7 +1145,7 @@
         },
         {
           "titulo": "Jeito rápido",
-          "texto": "Macete de Soluções: conte os gramas; pondo água, eles não mudam.\nNo balde pronto: 5 litros × 2 g = 10 g de princípio ativo.\nCada litro do concentrado tem 40 g. 10 é um quarto de 40: 1/4 de litro = 250 mL.",
+          "texto": "Macete de Soluções: conte os gramas; pondo água, eles não mudam.\nNo balde pronto: 5 litros × 2 g = 10 g de princípio ativo.\nCada litro do concentrado tem 40 g. 10 é um quarto de 40, então vai um quarto de litro, que são 250 mL.",
           "visual": {
             "tipo": "quadro",
             "titulo": "Diluição",
