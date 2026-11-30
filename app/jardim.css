@@ -16,7 +16,6 @@ html.dark[data-jardim] {
 html[data-jardim] body { --font-pixel: var(--font-display); --font-pixel-texto: var(--font-sans); }
 
 /* Sem mundo pixel atrás: fundo liso, cor da página. */
-html[data-jardim] :is(.mundo-pixel, .mundo-veu) { display: none; }
 
 /* capa: cena viva inteira e o texto num cartão embaixo, à esquerda (prévia "Jardim vivo") */
 html[data-jardim] .m-capa { height: min(62vh, 480px); min-height: 380px; align-items: flex-end; justify-content: flex-start; border-radius: 28px; background: #2b4a63; }
