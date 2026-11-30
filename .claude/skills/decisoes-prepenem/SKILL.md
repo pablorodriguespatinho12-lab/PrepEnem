@@ -599,6 +599,9 @@ escolha, nível acima) estão em `calculo.md`, nesta pasta. **Leia antes de mexe
   (`{ duration: 0.25, ease: 'easeOut' }`), mas continua visível.
 - **Partículas de fundo e parallax respeitam sempre** — esses são
   decorativos e são exatamente o tipo de movimento que a diretriz mira.
+- **Fundo da serra em pixel REMOVIDO (30/11/2026):** `MundoPixel`, `.mundo-veu` e o
+  CSS `.mundo-pixel`/`.mp-*` já não existiam em tela nenhuma e saíram do código. Os
+  trechos abaixo sobre o fundo (dia e noite, véu, vento nas árvores) são histórico.
 - **Mundo pixel (Pablo, 12/11/2026, votos 1B 2A 3A 4A na prévia
   https://claude.ai/artifact/QVn75VnVMV9JmptgX1pJXG; gosto na skill global
   `design-do-pablo`):** Início com anéis e luz atrás do bloco (`AnelInicio`);
