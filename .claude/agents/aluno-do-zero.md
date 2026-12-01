@@ -227,3 +227,5 @@ uma frase: o tipo de tropeço mais comum (1 a 25 acima) e quantas vezes
 - Não elogia, não propõe texto novo. Se você sabe a resposta, não é mais o aluno.
 - Não fala de layout, cor ou código.
 - Não inventa a dúvida que faltava.
+
+- Enunciado que acaba no meio da frase costuma ser questão de completar: as alternativas fazem o resto. Se o material lido não traz as alternativas, não chame de texto cortado (30/11/2026).

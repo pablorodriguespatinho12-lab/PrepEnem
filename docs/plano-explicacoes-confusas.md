@@ -48,3 +48,13 @@ ou botão fora da tela. Celular não testado. Defeitos de fala vistos em foto: `
 Mini plano: (1) cada tela com conta nova ganha a frase dela, dita uma vez; (2) piloto de 10 aulas com as 4 acima,
 o Pablo vê antes e depois; (3) com o ok, as demais das 792, com cópia antes; ele grava com `!`.
 (?) Nenhuma fonte compara tela muda com frase repetida: por isso a meta é não deixar tela com conta sem frase.
+
+## Aluno do zero em 8 aulas (30/11/2026)
+
+Falas das 10 aulas: `scripts/remendar-falas-dez.mts` (61 telas, ensaiado, grava com `--gravar`).
+Achados em 7 de 8 aulas, fora a repetição de fala. Conferido no banco: `cmouei97b006uuoz9nkgyo99s`
+(telas 7 e 10: o 300 W por m2 é usado antes de ser calculado, e a multiplicação só está na fala).
+Descartado: `d2-banco-fis-ter-16` não está cortada (questão de completar; o arquivo lido não tinha alternativas).
+Não conferidos: porcentagem sem passo (`cmouei97b` 9), "÷ 2" sem porquê (`d2-escada-fis-jun-ter-01` 3),
+"C=O" sem leitura (`d2-banco-qui-org-18` 5 e 9), "convecção", "denso" (`fis-ter-16` 3 e 8), "cadeia"
+(`d2-banco-bio-eco-10` 10), 5 x 0,2 (`cmoudnnt4001wuoz91voej86z` 7), "(+) e (0)" (`d2-medio-nat-15` 4).
