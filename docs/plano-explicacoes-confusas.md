@@ -31,3 +31,20 @@ Custo em limite: não medido. Medir com `/usage` antes e depois do passo 1.
 - Causa: `fala.slice(-1)` em `lib/aula-lousa/do-robo.ts` e `quadro-de-conta.ts`, e `falaDaPagina`
   (escolha deliberada: repetir a frase dos números daquela tela).
 - Proposta, aguardando o Pablo: cada frase dita uma vez, na tela que mostra os números dela. (?) sem fonte conferida.
+
+## Base conferida e mini plano (30/11/2026)
+
+| Fonte | O que sustenta | Limite |
+|---|---|---|
+| Mayer, contiguidade temporal ([capítulo](https://www.cambridge.org/core/books/abs/multimedia-learning/temporal-contiguity-principle/2236655CB3759154DF148595FF2EC1FC)) | explicar junto do desenho: melhor em 8 de 8 testes, d = 1,31 (lido no resumo da busca) | narração com som; levar para texto escrito é inferência (?) |
+| Ginns 2006, metanálise (Learning and Instruction 16:511, DOI 10.1016/j.learninstruc.2006.10.001) | aproximar partes relacionadas ajuda, sobretudo em material complexo | só o resumo lido, sem número |
+| Yue, Bjork e Bjork 2013 ([PDF](https://sites.lifesci.ucla.edu/psych-bjorklab/wp-content/uploads/sites/13/2016/07/YueBjorkBjork2013_redundancy.pdf)) | texto na tela igual à voz atrapalha | NÃO se aplica: a aula não tem som |
+| GitHub, [manim-voiceover](https://github.com/ManimCommunity/manim-voiceover) | cada trecho de fala preso à sua animação | prática, não prova |
+
+Medido no navegador (computador, 1366 x 700): 31 aulas, 435 telas, 0 textos sobrepostos, fora do quadro
+ou botão fora da tela. Celular não testado. Defeitos de fala vistos em foto: `mat-p26-02` 10/14,
+`mat-ita-com-00b` 16/30, `qui-ph-14` 7/14, `mat-ita-pla-00d` 31/33.
+
+Mini plano: (1) cada tela com conta nova ganha a frase dela, dita uma vez; (2) piloto de 10 aulas com as 4 acima,
+o Pablo vê antes e depois; (3) com o ok, as demais das 792, com cópia antes; ele grava com `!`.
+(?) Nenhuma fonte compara tela muda com frase repetida: por isso a meta é não deixar tela com conta sem frase.
