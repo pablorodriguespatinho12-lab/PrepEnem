@@ -21,3 +21,13 @@ Aviso: `docs/plano-final-lousa.md` já registrou que a maioria dos "número sem 
 5. Testes, gravar, publicar uma vez por matéria. Informar "conferi X de 392".
 
 Custo em limite: não medido. Medir com `/usage` antes e depois do passo 1.
+
+## Resultado da leitura das falas (30/11/2026, noite)
+
+- Li as 122 telas com aviso (110 com o número na fala, 12 fora). Quase todas a fala explica.
+- Contas novas que a fala não cobre (6): `d2-escada-mat-ita-fun-00a` c13, `d2-escada-mat-ita-pla-00d` c30,
+  `d2-escada-mat-ita-com-00b` c15, `d2-banco-mat-p26-02` c9, `d2-banco-qui-est-06` c6, `d2-escada-fis-ita-ond-00c` c9.
+- Padrão medido: 2381 telas em 792 de 1011 aulas repetem uma frase da tela anterior.
+- Causa: `fala.slice(-1)` em `lib/aula-lousa/do-robo.ts` e `quadro-de-conta.ts`, e `falaDaPagina`
+  (escolha deliberada: repetir a frase dos números daquela tela).
+- Proposta, aguardando o Pablo: cada frase dita uma vez, na tela que mostra os números dela. (?) sem fonte conferida.
