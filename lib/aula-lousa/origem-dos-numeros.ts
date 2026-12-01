@@ -11,6 +11,17 @@ const SINAIS = /^[=+×÷−]$/;
 const normaliza = (n: string): string => n.replace(/ /g, '').replace(/[.,]+$/, '').replace(/\.(?=\d{3}\b)/g, '').replace(',', '.');
 const numerosDe = (s: string): string[] => (s.match(NUMERO) ?? []).map(normaliza).filter(Boolean);
 
+const TROCA_DE_UNIDADE = new Set(['10', '100', '1000']);
+const SO_ESCALA = /^[×÷·]$/;
+// "C₂H₄O₂", "CH_4", "(OH)₂": o número colado no símbolo é o índice da fórmula.
+const INDICE = /(?<=[A-Z][a-z]?_?|\)_?)[\d₀-₉]+/g;
+const SOBRESCRITO_BAIXO = /[₀-₉]/g;
+
+const indicesDe = (s: string): string[] => (s.match(INDICE) ?? []).map((n) => n.replace(SOBRESCRITO_BAIXO, (d) => String(d.charCodeAt(0) - 0x2080)));
+const decimaisDe = (s: string): string[] => (s.match(/\d+(?:,\d+)?(?=\s?%)/g) ?? []).map((n) => String(Number((Number(n.replace(',', '.')) / 100).toFixed(6))));
+/** Tudo o que um texto da tela dá ao aluno: os números, os índices de fórmula e o decimal de cada %. */
+const origensDe = (s: string): string[] => [...numerosDe(s), ...indicesDe(s), ...decimaisDe(s)];
+
 export interface NumeroSemOrigem {
   cena: number;
   numero: string;
@@ -19,9 +30,12 @@ export interface NumeroSemOrigem {
 
 type Texto = Extract<Desenho, { k: 'tx' }>;
 
+/** Título e nota em cinza não são conta, mas o aluno lê. */
+const ehLegenda = (d: Texto): boolean => d.cor === 'cinza' || d.y <= 60;
+
 /** Peças de texto da lousa em ordem de aparição, agrupadas em linhas de conta. */
 function linhasDaLousa(desenho: Desenho[]): Texto[][] {
-  const tx = desenho.filter((d): d is Texto => d.k === 'tx' && d.cor !== 'cinza' && d.y > 60).sort((a, b) => a.t - b.t);
+  const tx = desenho.filter((d): d is Texto => d.k === 'tx' && !ehLegenda(d)).sort((a, b) => a.t - b.t);
   const linhas: Texto[][] = [];
   tx.forEach((d) => {
     const atual = linhas[linhas.length - 1];
@@ -36,24 +50,31 @@ export function numerosSemOrigem(cenas: Cena[]): NumeroSemOrigem[] {
   const faltas: NumeroSemOrigem[] = [];
   cenas.forEach((c, i) => {
     if (c.tipo === 'papel') {
-      [c.texto, ...(c.alternativas ?? [])].forEach((t) => numerosDe(t).forEach((n) => vistos.add(n)));
+      [c.texto, ...(c.alternativas ?? [])].forEach((t) => origensDe(t).forEach((n) => vistos.add(n)));
       return;
     }
     if (c.tipo === 'prova') {
-      [c.pergunta, ...c.opcoes].forEach((t) => numerosDe(t).forEach((n) => vistos.add(n)));
+      [c.pergunta, ...c.opcoes].forEach((t) => origensDe(t).forEach((n) => vistos.add(n)));
       return;
     }
     if (c.tipo === 'figura') return;
+    c.desenho.forEach((d) => {
+      if (d.k === 'tx' && ehLegenda(d)) origensDe(d.s).forEach((n) => vistos.add(n));
+    });
     for (const linha of linhasDaLousa(c.desenho)) {
       const texto = linha.map((d) => d.s).join(' ');
       const ehConta = linha.some((d) => d.s === '=') && linha.some((d) => SINAIS.test(d.s) && d.s !== '=');
       let depoisDoIgual = false;
-      for (const d of linha) {
+      for (const [j, d] of linha.entries()) {
         if (d.s === '=') depoisDoIgual = true;
+        const soEscala = [linha[j - 1]?.s, linha[j + 1]?.s].some((v) => !!v && SO_ESCALA.test(v));
+        const indices = new Set(indicesDe(d.s));
         for (const n of numerosDe(d.s)) {
-          if (ehConta && !depoisDoIgual && !vistos.has(n)) faltas.push({ cena: i, numero: n, linha: texto.slice(0, 80) });
+          const dispensa = indices.has(n) || (soEscala && TROCA_DE_UNIDADE.has(n));
+          if (ehConta && !depoisDoIgual && !dispensa && !vistos.has(n)) faltas.push({ cena: i, numero: n, linha: texto.slice(0, 80) });
           vistos.add(n);
         }
+        origensDe(d.s).forEach((n) => vistos.add(n));
       }
     }
   });
