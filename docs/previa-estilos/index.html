@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PrepEnem: 4 estilos modernos para o site todo</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #eef2e8; color: #11251a; font-family: "DM Sans", system-ui, sans-serif; padding: 26px 16px 70px; }
+  main { max-width: 1180px; margin: 0 auto; }
+  h1 { font-family: Fraunces, serif; font-size: clamp(26px, 5vw, 40px); }
+  .sub { margin-top: 6px; font-size: 17px; color: #3b5a46; max-width: 70ch; }
+  .bloco { margin-top: 40px; }
+  .bloco h2 { font-family: Fraunces, serif; font-size: 24px; display: flex; gap: 10px; align-items: center; }
+  .bloco h2 .letra { background: #f2c14e; border: 2px solid #11251a; border-radius: 10px; padding: 0 12px; }
+  .bloco p.nota { margin: 6px 0 14px; font-size: 15px; color: #3b5a46; max-width: 75ch; }
+  .par { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 860px) { .par { grid-template-columns: 1fr; } }
+  .pergunta { margin-top: 40px; background: #fff7d6; border: 2px solid #11251a; border-radius: 18px; padding: 16px 18px; font-size: 18px; }
+
+  /* ---------- molde da tela (tema muda só as variáveis) ---------- */
+  .tela { position: relative; overflow: hidden; border-radius: var(--r-tela, 20px); background: var(--bg); color: var(--ink); font-family: var(--f-corpo, "DM Sans"); min-height: 430px; padding: 18px; border: var(--borda-tela, none); }
+  .tela * { position: relative; }
+  .topo { display: flex; align-items: center; gap: 14px; font-size: 13px; color: var(--mudo); margin-bottom: 18px; }
+  .topo b { font-family: var(--f-titulo); color: var(--ink); font-size: 16px; margin-right: auto; display: flex; gap: 8px; align-items: center; }
+  .topo b i { width: 20px; height: 20px; border-radius: 7px; background: var(--acc); display: inline-block; }
+  .topo .on { color: var(--ink); font-weight: 700; }
+  .titulo { font-family: var(--f-titulo); font-size: var(--t-titulo, 30px); line-height: 1.08; font-weight: var(--p-titulo, 700); letter-spacing: var(--ls, 0); }
+  .peq { font-size: 13px; color: var(--mudo); }
+  .rotulo { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--mudo); font-weight: 700; }
+  .card { background: var(--card); border: var(--b-card, none); border-radius: var(--r, 18px); padding: 14px 16px; box-shadow: var(--sombra, none); }
+  .card.vidro { backdrop-filter: var(--blur, none); -webkit-backdrop-filter: var(--blur, none); }
+  .botao { display: inline-block; margin-top: 14px; background: var(--acc); color: var(--acc-ink); border: var(--b-botao, none); border-radius: var(--r-botao, 12px); padding: 10px 20px; font-weight: 700; font-size: 14px; box-shadow: var(--sombra-botao, none); }
+  .barra { height: 6px; background: var(--trilho); border-radius: 6px; overflow: hidden; margin-top: 10px; }
+  .barra i { display: block; width: 35%; height: 100%; background: var(--acc2, var(--acc)); }
+  .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 12px; }
+  .tiles .card { padding: 12px; }
+  .tiles b { display: block; font-family: var(--f-titulo); font-size: 24px; margin-top: 4px; }
+  .pontos { display: flex; gap: 6px; margin-top: 12px; align-items: center; }
+  .pontos i { width: 14px; height: 14px; border-radius: 50%; background: var(--trilho); }
+  .pontos i.f { background: var(--acc2, var(--acc)); }
+  .alt { display: flex; gap: 12px; align-items: center; background: var(--card); border: var(--b-card, none); border-radius: var(--r, 14px); padding: 11px 14px; margin-top: 8px; font-size: 14px; box-shadow: var(--sombra, none); }
+  .alt s { text-decoration: none; width: 26px; height: 26px; border-radius: 50%; background: var(--trilho); display: grid; place-items: center; font-weight: 700; font-size: 12px; flex: none; }
+  .alt.sel { outline: 2px solid var(--acc2, var(--acc)); }
+  .alt.sel s { background: var(--acc2, var(--acc)); color: var(--acc-ink); }
+  .enun { margin-top: 10px; font-family: var(--f-enun, var(--f-corpo)); font-size: 16px; line-height: 1.4; }
+
+  /* ---------- 1 vidro ---------- */
+  .t-vidro { --bg: linear-gradient(160deg, #c9ecb9 0%, #9bd8b4 55%, #8fcfd0 100%); --ink: #0f2a1c; --mudo: #3d6350; --card: rgba(255,255,255,.55); --b-card: 1px solid rgba(255,255,255,.8); --r: 22px; --blur: blur(14px); --acc: #1f6b3a; --acc-ink: #fff; --trilho: rgba(255,255,255,.6); --f-titulo: "Sora"; --t-titulo: 28px; --p-titulo: 600; --sombra: 0 8px 30px rgba(20,80,50,.12); --r-botao: 999px; --r-tela: 26px; }
+  .t-vidro::before { content: ""; position: absolute; width: 260px; height: 260px; border-radius: 50%; right: -60px; top: -70px; background: radial-gradient(circle, rgba(255,240,170,.9), transparent 65%); }
+  .t-vidro::after { content: ""; position: absolute; width: 220px; height: 220px; border-radius: 50%; left: -70px; bottom: -80px; background: radial-gradient(circle, rgba(255,255,255,.7), transparent 65%); }
+
+  /* ---------- 2 editorial ---------- */
+  .t-edit { --bg: #faf8f2; --ink: #1b1b17; --mudo: #77756b; --card: transparent; --acc: #1b1b17; --acc-ink: #faf8f2; --acc2: #2e8b4e; --trilho: #e4e0d4; --f-titulo: Fraunces; --t-titulo: 48px; --p-titulo: 400; --ls: -.02em; --r-botao: 999px; --r: 0; --f-enun: Fraunces; --borda-tela: 1px solid #e4e0d4; padding: 26px; }
+  .t-edit .card { padding: 14px 0; border-top: 1px solid #1b1b17; }
+  .t-edit .tiles { gap: 0; }
+  .t-edit .tiles .card { padding-right: 10px; }
+  .t-edit .alt { border: none; border-top: 1px solid #e4e0d4; border-radius: 0; background: transparent; padding: 12px 0; margin: 0; }
+  .t-edit .alt.sel { outline: none; font-weight: 700; }
+  .t-edit .alt.sel s { background: #1b1b17; color: #fff; }
+  .t-edit .topo b i { border-radius: 50%; background: #2e8b4e; }
+
+  /* ---------- 3 escuro ---------- */
+  .t-escuro { --bg: #0b100d; --ink: #e9f1ec; --mudo: #8ea398; --card: #131a16; --b-card: 1px solid #243029; --r: 16px; --acc: #8fd9a8; --acc-ink: #0b100d; --trilho: #26332b; --f-titulo: Sora; --t-titulo: 28px; --p-titulo: 600; --ls: -.02em; --r-botao: 10px; --r-tela: 18px; background-image: radial-gradient(#1c2620 1px, transparent 1px); background-size: 18px 18px; }
+  .t-escuro::before { content: ""; position: absolute; left: 50%; top: -120px; width: 380px; height: 240px; transform: translateX(-50%); background: radial-gradient(ellipse, rgba(143,217,168,.22), transparent 70%); }
+
+  /* ---------- 4 pop ---------- */
+  .t-pop { --bg: #fff1c2; --ink: #11251a; --mudo: #4c5f4f; --card: #fff; --b-card: 3px solid #11251a; --r: 16px; --sombra: 5px 5px 0 #11251a; --acc: #7ccf74; --acc-ink: #11251a; --acc2: #2e8b4e; --b-botao: 3px solid #11251a; --sombra-botao: 4px 4px 0 #11251a; --trilho: #f0dfa0; --f-titulo: Fraunces; --t-titulo: 32px; --p-titulo: 700; --r-botao: 12px; --borda-tela: 3px solid #11251a; }
+  .t-pop .alt { box-shadow: 4px 4px 0 #11251a; }
+  .t-pop .alt.sel { outline: none; background: #7ccf74; }
+  .t-pop .tiles .card:nth-child(1) { background: #ffd9e6; } .t-pop .tiles .card:nth-child(2) { background: #cfe8ff; } .t-pop .tiles .card:nth-child(3) { background: #d9f5c4; }
+</style>
+</head>
+<body>
+<main>
+  <h1>PrepEnem: 4 estilos modernos para o site todo</h1>
+  <p class="sub">Cada estilo mostra duas telas: o Início e a Questão. A cor, o botão e as letras valem para o site inteiro. Diga o número.</p>
+  <div id="blocos"></div>
+  <div class="pergunta"><b>Me diga o número</b> (1, 2, 3 ou 4). Se quiser, mistura: "1 no claro e 3 no escuro".</div>
+</main>
+<script>
+const estilos = [
+  { c: 't-vidro', n: '1', nome: 'Vidro', nota: 'Cartões de vidro fosco sobre um fundo verde-água com luz. Cantos bem redondos, botão em pílula. É o jeito de iOS e dos aplicativos novos.' },
+  { c: 't-edit', n: '2', nome: 'Editorial', nota: 'Quase papel branco, título serifado enorme, filetes finos no lugar de caixas. Bastante respiro. Parece revista. É o tipo de site que você já elogiou (Hallmark e Epic).' },
+  { c: 't-escuro', n: '3', nome: 'Painel escuro', nota: 'Fundo quase preto com luz verde-menta no alto e pontinhos de grade. Cartões finos com borda. Parece Linear e Vercel, bom para estudar à noite.' },
+  { c: 't-pop', n: '4', nome: 'Pop de blocos', nota: 'Bordas grossas, sombra dura, cores chapadas e alegres. Casa com o botão que afunda que você já gosta. É o mais divertido.' },
+];
+const inicio = `
+  <div class="topo"><b><i></i>PrepEnem</b><span class="on">Início</span><span>Estudar</span><span>Cartões</span><span>Redação</span></div>
+  <div class="rotulo">Boa noite, Pablo</div>
+  <div class="titulo" style="margin:6px 0 14px">Hoje: Cinemática</div>
+  <div class="card vidro"><div class="rotulo">Continuar</div><div class="titulo" style="font-size:20px;margin-top:4px">Cinemática · Base</div><div class="peq" style="margin-top:4px">7 de 20 questões</div><div class="barra"><i></i></div><span class="botao">Continuar</span></div>
+  <div class="tiles"><div class="card vidro"><div class="rotulo">Revisão</div><b>12</b></div><div class="card vidro"><div class="rotulo">Leitura</div><b>15</b></div><div class="card vidro"><div class="rotulo">Sequência</div><b>7 dias</b></div></div>
+  <div class="pontos"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i><i></i><span class="peq" style="margin-left:6px">sua semana</span></div>`;
+const questao = `
+  <div class="topo"><b><i></i>PrepEnem</b><span>Sair</span><span class="on">7 de 20</span></div>
+  <div class="barra" style="margin:0 0 14px"><i style="width:35%"></i></div>
+  <div class="rotulo">Física · Cinemática</div>
+  <div class="enun">Um carro vai de 0 a 12 m/s em 8 s. Qual é a aceleração média, em m/s²?</div>
+  <div class="alt"><s>A</s>96 m/s²</div>
+  <div class="alt"><s>B</s>0,67 m/s²</div>
+  <div class="alt"><s>C</s>12 m/s²</div>
+  <div class="alt sel"><s>D</s>1,5 m/s²</div>
+  <div class="alt"><s>E</s>4 m/s²</div>
+  <span class="botao">Confirmar</span>`;
+document.getElementById('blocos').innerHTML = estilos.map(e => `
+  <section class="bloco">
+    <h2><span class="letra">${e.n}</span>${e.nome}</h2>
+    <p class="nota">${e.nota}</p>
+    <div class="par"><div class="tela ${e.c}">${inicio}</div><div class="tela ${e.c}">${questao}</div></div>
+  </section>`).join('');
+</script>
+</body>
+</html>

@@ -4,6 +4,7 @@ import { useSession } from 'next-auth/react';
 import { useRouter, usePathname } from 'next/navigation';
 import { SidebarNav } from './sidebar-nav';
 import { AppThemeProvider } from './app-theme-provider';
+import { AguaFluida } from '@/components/agua-fluida';
 import { LembreteLeitura } from './lembrete-leitura';
 import { EsqueletoApp } from './esqueletos';
 
@@ -48,6 +49,7 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
           {children}
         </main>
         <LembreteLeitura />
+        <AguaFluida />
       </div>
     </AppThemeProvider>
   );

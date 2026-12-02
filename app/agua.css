@@ -1,0 +1,67 @@
+/* Movimento de água (Pablo, 02/12/2026: "muito fluido como se fosse água").
+   Só nos visuais Vidro e Editorial, e só com html[data-agua="sim"], que o componente
+   AguaFluida liga (visual certo + "Animações" ligado em Perfil). Só transform e
+   opacity: tudo roda no compositor. !important porque o Windows do Pablo reduz
+   movimento e a regra geral do globals.css zera animação (mesma razão do mundo pixel). */
+
+:root { --agua: cubic-bezier(.22, 1, .36, 1); --mola: cubic-bezier(.34, 1.56, .64, 1); }
+
+/* 1. Entrada: cada bloco da tela sobe como se emergisse, um depois do outro. */
+@keyframes agua-entra { from { opacity: 0; transform: translate3d(0, 22px, 0) scale(.985); } to { opacity: 1; transform: none; } }
+html[data-agua="sim"] .com-menu > * > * { animation: agua-entra .95s var(--agua) both !important; }
+html[data-agua="sim"] .com-menu > * > *:nth-child(2) { animation-delay: .07s !important; }
+html[data-agua="sim"] .com-menu > * > *:nth-child(3) { animation-delay: .14s !important; }
+html[data-agua="sim"] .com-menu > * > *:nth-child(4) { animation-delay: .21s !important; }
+html[data-agua="sim"] .com-menu > * > *:nth-child(5) { animation-delay: .28s !important; }
+html[data-agua="sim"] .com-menu > * > *:nth-child(n+6) { animation-delay: .35s !important; }
+
+/* 2. Toque: o que se mexe sobe devagar e afunda com mola, como gota. */
+html[data-agua="sim"] :is(.m-cartao, .m-linha, .px-alt, .m-item, .m-vai, .jv-vai-pequeno, .px-chip, .m-abas button) {
+  transition: transform .7s var(--agua), box-shadow .7s var(--agua), background-color .5s var(--agua), border-color .5s var(--agua) !important;
+  will-change: transform;
+}
+html[data-agua="sim"] :is(.m-cartao, .m-linha, .px-alt):hover { transform: translate3d(0, -4px, 0); }
+html[data-agua="sim"] :is(.m-vai, .jv-vai-pequeno, .px-chip, .m-abas button):hover { transform: translate3d(0, -2px, 0) scale(1.03); }
+html[data-agua="sim"] :is(.m-cartao, .m-linha, .px-alt, .m-vai, .jv-vai-pequeno, .px-chip, .m-abas button):active {
+  transform: scale(.96); transition-duration: .18s !important; transition-timing-function: var(--mola) !important;
+}
+
+/* 3. Fundo do Vidro: duas manchas de luz que derivam devagar, como corrente. Pequenas
+   (cada uma ~70vmax) e só em transform: girar uma camada gigante custou 15 quadros/s. */
+@keyframes agua-deriva-a { 0% { transform: translate3d(-12vw, -8vh, 0) scale(1); } 50% { transform: translate3d(22vw, 14vh, 0) scale(1.18); } 100% { transform: translate3d(4vw, 30vh, 0) scale(.92); } }
+@keyframes agua-deriva-b { 0% { transform: translate3d(8vw, 6vh, 0) scale(1.1); } 50% { transform: translate3d(-20vw, -12vh, 0) scale(.9); } 100% { transform: translate3d(-4vw, -26vh, 0) scale(1.15); } }
+html[data-agua="sim"][data-visual="vidro"] .fundo-moderno::before,
+html[data-agua="sim"][data-visual="vidro"] .fundo-moderno::after {
+  content: ""; position: fixed; z-index: 0; pointer-events: none; width: 70vmax; height: 70vmax; border-radius: 50%; will-change: transform;
+}
+html[data-agua="sim"][data-visual="vidro"] .fundo-moderno::before {
+  left: -10vmax; top: -10vmax; background: radial-gradient(circle, rgba(255, 244, 176, .7) 0, rgba(255, 244, 176, 0) 66%);
+  animation: agua-deriva-a 34s ease-in-out infinite alternate !important;
+}
+html[data-agua="sim"][data-visual="vidro"] .fundo-moderno::after {
+  right: -12vmax; bottom: -14vmax; background: radial-gradient(circle, rgba(110, 224, 212, .6) 0, rgba(110, 224, 212, 0) 66%);
+  animation: agua-deriva-b 42s ease-in-out infinite alternate !important;
+}
+html.dark[data-agua="sim"][data-visual="vidro"] .fundo-moderno::before { background: radial-gradient(circle, rgba(143, 224, 178, .3) 0, rgba(143, 224, 178, 0) 66%); }
+html.dark[data-agua="sim"][data-visual="vidro"] .fundo-moderno::after { background: radial-gradient(circle, rgba(80, 190, 200, .28) 0, rgba(80, 190, 200, 0) 66%); }
+
+/* 4. Editorial: o filete de cada cartão se desenha da esquerda para a direita ao entrar. */
+@keyframes agua-filete { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+html[data-agua="sim"][data-visual="editorial"] :is(.m-cartao, .px-cartao, .m-linha) { border-top-color: transparent; position: relative; }
+html[data-agua="sim"][data-visual="editorial"] :is(.m-cartao, .px-cartao, .m-linha)::before {
+  content: ""; position: absolute; left: 0; right: 0; top: -1px; height: 1px; background: var(--m-fg); transform-origin: left;
+  animation: agua-filete 1.3s var(--agua) .15s both !important;
+}
+
+/* 5. Onda no toque (AguaFluida põe um .agua-onda no ponto do clique). */
+@keyframes agua-onda { from { transform: translate(-50%, -50%) scale(.1); opacity: .55; } to { transform: translate(-50%, -50%) scale(1); opacity: 0; } }
+.agua-onda {
+  position: fixed; z-index: 90; pointer-events: none; width: 220px; height: 220px; border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, .85); background: radial-gradient(circle, rgba(255, 255, 255, .25), transparent 70%);
+  animation: agua-onda 1.1s var(--agua) forwards !important; will-change: transform, opacity;
+}
+html[data-visual="editorial"] .agua-onda { border-color: rgba(27, 27, 23, .5); background: none; }
+html.dark[data-visual="editorial"] .agua-onda { border-color: rgba(243, 239, 227, .6); }
+
+/* Aba escondida ou rolagem rápida: o fundo para (economiza bateria). */
+html[data-agua-pausa="sim"] .fundo-moderno::before, html[data-agua-pausa="sim"] .fundo-moderno::after { animation-play-state: paused !important; }
