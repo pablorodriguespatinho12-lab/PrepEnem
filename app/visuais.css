@@ -67,3 +67,47 @@ html[data-visual]:not([data-visual="jardim"]) .jv-vai-pequeno {
 html[data-visual]:not([data-visual="jardim"]) .moderno.moderno.moderno .m-vai:is(:hover, :active) { box-shadow: none; }
 html[data-visual]:not([data-visual="jardim"]) .m-item::before { background: var(--v-ativo); }
 html[data-visual]:not([data-visual="jardim"]) .m-item[aria-current] { color: var(--v-ativo-tinta); }
+
+/* ---------- Vidro (02/12/2026, escolha do Pablo na prévia "4 estilos") ---------- */
+html[data-jardim][data-visual="vidro"] {
+  --m-bg: linear-gradient(160deg, #cdeebd 0%, #a3dbb8 52%, #94d2d4 100%);
+  --m-card: rgba(255, 255, 255, .66); --m-card2: rgba(255, 255, 255, .55); --m-line: rgba(255, 255, 255, .85);
+  --m-fg: #0f2a1c; --m-mut: #35604a; --m-sombra: 0 10px 34px rgba(20, 80, 50, .14);
+  --v-botao: #1d6a3b; --v-botao-tinta: #fff; --v-ativo: #1d6a3b; --v-ativo-tinta: #fff; --v-raio-botao: 999px;
+}
+html.dark[data-jardim][data-visual="vidro"] {
+  --m-bg: linear-gradient(160deg, #0a1a16 0%, #0c2a22 55%, #0d2f33 100%);
+  --m-card: rgba(255, 255, 255, .07); --m-card2: rgba(255, 255, 255, .06); --m-line: rgba(255, 255, 255, .14);
+  --m-fg: #eaf7ef; --m-mut: #9cc2b0; --m-sombra: 0 12px 34px rgba(0, 0, 0, .35);
+  --v-botao: #8fe0b2; --v-botao-tinta: #07201a; --v-ativo: #8fe0b2; --v-ativo-tinta: #07201a;
+}
+html[data-visual="vidro"] body { --font-display: var(--font-sora); --font-sans: var(--font-sora); }
+html[data-visual="vidro"] :is(.m-cartao, .px-cartao, .m-capa, .m-linha, .jv-banner) { border-radius: 26px; }
+/* Sem backdrop-filter (desfoque): medido, derruba 54 para 22 quadros/s e o PC do Pablo não tem placa de vídeo. O vidro é transparência + brilho na borda. */
+html[data-visual="vidro"] :is(.m-cartao, .px-cartao, .m-trilho, .m-doca) { box-shadow: var(--m-sombra), inset 0 1px 0 rgba(255, 255, 255, .55); }
+html[data-visual="vidro"] .m-capa { background: linear-gradient(135deg, rgba(255, 255, 255, .42), rgba(255, 255, 255, .12)); border: 1px solid var(--m-line); }
+html.dark[data-visual="vidro"] .m-capa { background: linear-gradient(135deg, rgba(143, 224, 178, .14), rgba(255, 255, 255, .04)); }
+html[data-visual="vidro"] .px-alt { border-color: var(--m-line); border-radius: 18px; background: var(--m-card2); box-shadow: none; }
+html[data-visual="vidro"] .px-letra { border-radius: 50%; }
+html[data-visual="vidro"] .jv-cena { display: none; }
+
+/* ---------- Editorial (02/12/2026) ---------- */
+html[data-jardim][data-visual="editorial"] {
+  --m-bg: #faf8f2; --m-card: transparent; --m-card2: #f2eee2; --m-line: #e1dccd; --m-fg: #1b1b17; --m-mut: #6a685e;
+  --m-sombra: none;
+  --v-botao: #1b1b17; --v-botao-tinta: #faf8f2; --v-ativo: #1b1b17; --v-ativo-tinta: #faf8f2; --v-raio-botao: 999px;
+}
+html.dark[data-jardim][data-visual="editorial"] {
+  --m-bg: #12120e; --m-card: transparent; --m-card2: #1c1c17; --m-line: #2c2c25; --m-fg: #f3efe3; --m-mut: #aaa698;
+  --v-botao: #f3efe3; --v-botao-tinta: #12120e; --v-ativo: #f3efe3; --v-ativo-tinta: #12120e;
+}
+html[data-visual="editorial"] body :is(h1, h2, h3, .font-display) { font-weight: 400 !important; letter-spacing: -.02em !important; }
+html[data-visual="editorial"] body :is(h1, .jv-titulo-grande) { font-size: clamp(34px, 5vw, 52px); line-height: 1.05; }
+html[data-visual="editorial"] :is(.m-cartao, .px-cartao, .m-linha, .jv-banner) { border-radius: 0; border-width: 1px 0 0; border-color: var(--m-fg); background: transparent; box-shadow: none; }
+html[data-visual="editorial"] .m-capa { border-radius: 4px; }
+html[data-visual="editorial"] .m-capa-texto { background: color-mix(in srgb, var(--m-bg) 92%, transparent); border-color: var(--m-fg); border-radius: 4px; }
+html[data-visual="editorial"] :is(.m-trilho, .m-doca, .m-mais) { border-radius: 14px; }
+html[data-visual="editorial"] .px-alt { border-width: 0 0 1px; border-radius: 0; background: transparent; box-shadow: none; }
+html[data-visual="editorial"] .px-alt:is([data-state="selecionada"], [data-state="correta"], [data-state="errada"]) { border-width: 2px; border-radius: 10px; }
+html[data-visual="editorial"] .px-letra { border-radius: 50%; }
+html[data-visual="editorial"] .jv-cena { filter: grayscale(.85) contrast(.95); opacity: .75; }
