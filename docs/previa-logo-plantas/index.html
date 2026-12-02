@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logo e plantas do PrepEnem: 3 opções</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+  :root { --papel:#f4f8ec; --verde:#b3e0a4; --tinta:#11251a; --folha:#2e8b4e; --amarelo:#f2c14e; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--papel); color: var(--tinta); font-family: "DM Sans", system-ui, sans-serif; padding: 28px 18px 60px; }
+  main { max-width: 980px; margin: 0 auto; }
+  h1 { font-family: Fraunces, serif; font-size: clamp(28px, 5vw, 40px); line-height: 1.1; }
+  .sub { margin-top: 8px; font-size: 17px; color: #3b5a46; }
+  h2 { font-family: Fraunces, serif; font-size: 24px; margin: 38px 0 12px; }
+  .grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; }
+  .cartao { background: #fff; border: 2px solid var(--tinta); border-radius: 20px; padding: 18px; box-shadow: 0 5px 0 var(--tinta); }
+  .letra { display: inline-block; background: var(--amarelo); border: 2px solid var(--tinta); border-radius: 10px; font-family: Fraunces, serif; font-weight: 700; font-size: 22px; padding: 0 12px; }
+  .nome { font-weight: 600; margin-left: 8px; font-size: 18px; }
+  .grande { display: flex; justify-content: center; padding: 18px 0 10px; }
+  .grande svg { width: 168px; height: 168px; }
+  .tamanhos { display: flex; align-items: center; gap: 14px; justify-content: center; padding: 10px; border-radius: 14px; background: var(--papel); }
+  .tamanhos.escuro { background: #12301f; margin-top: 8px; }
+  .marca { display: flex; align-items: center; gap: 10px; font-family: Fraunces, serif; font-weight: 700; font-size: 26px; justify-content: center; margin-top: 12px; }
+  .marca svg { width: 44px; height: 44px; }
+  .marca.escura { background: #12301f; color: #fff; border-radius: 14px; padding: 10px; margin-top: 8px; }
+  p.leg { margin-top: 10px; font-size: 15px; color: #3b5a46; text-align: center; }
+  .plantas { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 14px; }
+  .planta { background: #fff; border: 2px solid var(--tinta); border-radius: 18px; padding: 12px 8px 10px; text-align: center; }
+  .planta svg { width: 100%; max-width: 110px; height: 110px; }
+  .planta b { display: block; margin-top: 6px; font-size: 15px; }
+  .cena { margin-top: 14px; border: 2px solid var(--tinta); border-radius: 22px; overflow: hidden; background: linear-gradient(#e9f6d9, #cfeab8); position: relative; height: 210px; }
+  .cena .chao { position: absolute; left: 0; right: 0; bottom: 0; height: 56px; background: #8bc97a; border-top: 3px solid var(--tinta); }
+  .cena .titulo { position: absolute; top: 18px; left: 22px; font-family: Fraunces, serif; font-size: 26px; font-weight: 700; }
+  .cena .titulo small { display: block; font-family: "DM Sans", sans-serif; font-weight: 400; font-size: 15px; margin-top: 4px; }
+  .cena .linha { position: absolute; bottom: 22px; left: 0; right: 0; display: flex; justify-content: space-around; align-items: flex-end; }
+  .cena .linha svg { height: 150px; width: 110px; }
+  .balanca { transform-origin: 50% 100%; animation: balanca 5s ease-in-out infinite; }
+  @keyframes balanca { 0%,100% { transform: rotate(-2deg); } 50% { transform: rotate(2.5deg); } }
+  .pergunta { margin-top: 36px; background: #fff7d6; border: 2px solid var(--tinta); border-radius: 18px; padding: 16px 18px; font-size: 18px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Logo e plantas do PrepEnem</h1>
+  <p class="sub">3 logos para escolher. Embaixo, as plantas que entram nas telas. Diga só a letra.</p>
+
+  <h2>Logo</h2>
+  <div class="grade">
+
+    <!-- A -->
+    <section class="cartao">
+      <span class="letra">A</span><span class="nome">Livro com broto</span>
+      <div class="grande">
+        <svg viewBox="0 0 64 64" id="la" role="img" aria-label="Logo A">
+          <defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c6ecb8"/><stop offset="1" stop-color="#9fd48e"/></linearGradient></defs>
+          <rect width="64" height="64" rx="19" fill="url(#ga)"/>
+          <path d="M9 40c8-3 16-3 23 1v14c-7-4-15-4-23-1z" fill="#fffdf4" stroke="#11251a" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="M55 40c-8-3-16-3-23 1v14c7-4 15-4 23-1z" fill="#fffdf4" stroke="#11251a" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="M14 45c5-1.500 10-1.200 14 .8M50 45c-5-1.500-10-1.200-14 .8" stroke="#b9c9a8" stroke-width="1.800" fill="none" stroke-linecap="round"/>
+          <path d="M32 42V26" stroke="#1f6b3a" stroke-width="3.200" stroke-linecap="round"/>
+          <path d="M32 33C22 34 16 29 16 20c10 0 16 4 16 13z" fill="#2e8b4e"/>
+          <path d="M32 27c0-10 6-15 16-14 0 9-6 15-16 14z" fill="#49a85f"/>
+          <path d="M32 21c-4-4-4-10 0-14 4 4 4 10 0 14z" fill="#8bdc7e"/>
+        </svg>
+      </div>
+      <div class="tamanhos">
+        <svg width="48" height="48" viewBox="0 0 64 64"><use href="#la"/></svg>
+        <svg width="32" height="32" viewBox="0 0 64 64"><use href="#la"/></svg>
+        <svg width="16" height="16" viewBox="0 0 64 64"><use href="#la"/></svg>
+      </div>
+      <div class="marca"><svg viewBox="0 0 64 64"><use href="#la"/></svg>PrepEnem</div>
+      <p class="leg">O que já é hoje, com 3 folhas de verdes diferentes e livro com contorno.</p>
+    </section>
+
+    <!-- B -->
+    <section class="cartao">
+      <span class="letra">B</span><span class="nome">Folha-caderno</span>
+      <div class="grande">
+        <svg viewBox="0 0 64 64" id="lb" role="img" aria-label="Logo B">
+          <rect width="64" height="64" rx="19" fill="#1c5c34"/>
+          <path d="M32 7c19 7 23 28 0 50C9 35 13 14 32 7z" fill="#b3e0a4" stroke="#fffdf4" stroke-width="2.400" stroke-linejoin="round"/>
+          <g stroke="#1c5c34" stroke-width="2.200" stroke-linecap="round" fill="none">
+            <path d="M32 14v40"/>
+            <path d="M32 24l-9-5M32 32l-11-5M32 40l-9-5M32 24l9-5M32 32l11-5M32 40l9-5"/>
+          </g>
+          <circle cx="32" cy="9" r="3" fill="#f2c14e" stroke="#fffdf4" stroke-width="1.600"/>
+        </svg>
+      </div>
+      <div class="tamanhos">
+        <svg width="48" height="48" viewBox="0 0 64 64"><use href="#lb"/></svg>
+        <svg width="32" height="32" viewBox="0 0 64 64"><use href="#lb"/></svg>
+        <svg width="16" height="16" viewBox="0 0 64 64"><use href="#lb"/></svg>
+      </div>
+      <div class="marca"><svg viewBox="0 0 64 64"><use href="#lb"/></svg>PrepEnem</div>
+      <p class="leg">Uma folha grande com nervuras: parece folha e, de longe, parece pauta de caderno.</p>
+    </section>
+
+    <!-- C -->
+    <section class="cartao">
+      <span class="letra">C</span><span class="nome">Árvore em cima dos livros</span>
+      <div class="grande">
+        <svg viewBox="0 0 64 64" id="lc" role="img" aria-label="Logo C">
+          <circle cx="32" cy="32" r="30" fill="#fff3c9" stroke="#11251a" stroke-width="3"/>
+          <rect x="15" y="47" width="34" height="7" rx="2" fill="#2e8b4e" stroke="#11251a" stroke-width="2"/>
+          <rect x="19" y="41" width="28" height="7" rx="2" fill="#f2c14e" stroke="#11251a" stroke-width="2"/>
+          <rect x="17" y="35" width="30" height="7" rx="2" fill="#e98b6a" stroke="#11251a" stroke-width="2"/>
+          <path d="M31 36V26h3v10z" fill="#7a5230"/>
+          <circle cx="32" cy="17" r="8" fill="#3f9c58" stroke="#11251a" stroke-width="2"/>
+          <circle cx="24" cy="24" r="6" fill="#5fb86a" stroke="#11251a" stroke-width="2"/>
+          <circle cx="41" cy="24" r="6" fill="#7ccf74" stroke="#11251a" stroke-width="2"/>
+        </svg>
+      </div>
+      <div class="tamanhos">
+        <svg width="48" height="48" viewBox="0 0 64 64"><use href="#lc"/></svg>
+        <svg width="32" height="32" viewBox="0 0 64 64"><use href="#lc"/></svg>
+        <svg width="16" height="16" viewBox="0 0 64 64"><use href="#lc"/></svg>
+      </div>
+      <div class="marca"><svg viewBox="0 0 64 64"><use href="#lc"/></svg>PrepEnem</div>
+      <p class="leg">3 livros empilhados e uma árvore: estudar até crescer. É o mais colorido.</p>
+    </section>
+  </div>
+
+  <h2>Plantas para as telas</h2>
+  <p class="sub" style="margin-top:-4px">Entram no Início, na capa do Estudar e nos cartões. Balançam devagar.</p>
+  <div class="plantas">
+    <div class="planta">
+      <svg viewBox="0 0 64 64"><g class="balanca"><path d="M32 58V30" stroke="#1f6b3a" stroke-width="3" stroke-linecap="round"/><path d="M32 52c-8 0-13-4-15-9 8-1 13 2 15 9zM32 52c8 0 13-4 15-9-8-1-13 2-15 9zM32 42c-7-1-11-5-12-10 7 0 11 3 12 10zM32 42c7-1 11-5 12-10-7 0-11 3-12 10zM32 32c-5-2-7-7-6-12 5 2 7 6 6 12zM32 32c5-2 7-7 6-12-5 2-7 6-6 12z" fill="#2e8b4e"/><path d="M32 22c-3-4-2-9 0-13 2 4 3 9 0 13z" fill="#7ccf74"/></g></svg>
+      <b>Samambaia</b>
+    </div>
+    <div class="planta">
+      <svg viewBox="0 0 64 64"><path d="M20 40h24l-3 18H23z" fill="#e98b6a" stroke="#11251a" stroke-width="2.400" stroke-linejoin="round"/><rect x="18" y="35" width="28" height="7" rx="2" fill="#f0a283" stroke="#11251a" stroke-width="2.400"/><g class="balanca"><path d="M32 36V18" stroke="#1f6b3a" stroke-width="3" stroke-linecap="round"/><path d="M32 28c-9 1-13-4-13-11 9 0 13 4 13 11zM32 22c0-9 5-13 13-12 0 8-5 13-13 12z" fill="#49a85f"/></g></svg>
+      <b>Vasinho</b>
+    </div>
+    <div class="planta">
+      <svg viewBox="0 0 64 64"><g class="balanca"><path d="M32 58V30" stroke="#1f6b3a" stroke-width="3" stroke-linecap="round"/><path d="M32 48c-7 0-10-4-10-8 7 0 10 3 10 8zM32 44c7 0 10-4 10-8-7 0-10 3-10 8z" fill="#49a85f"/><g fill="#f7a8c4" stroke="#11251a" stroke-width="2"><circle cx="32" cy="15" r="6"/><circle cx="42" cy="22" r="6"/><circle cx="38" cy="33" r="0"/><circle cx="22" cy="22" r="6"/><circle cx="26" cy="9" r="0"/></g><circle cx="32" cy="22" r="6" fill="#f2c14e" stroke="#11251a" stroke-width="2"/></g></svg>
+      <b>Florzinha</b>
+    </div>
+    <div class="planta">
+      <svg viewBox="0 0 64 64"><path d="M20 44h24l-3 14H23z" fill="#8a6a46" stroke="#11251a" stroke-width="2.400" stroke-linejoin="round"/><g class="balanca"><path d="M32 44c-8 0-12-8-6-16 4 4 6 8 6 16zM32 44c8 0 12-8 6-16-4 4-6 8-6 16zM32 44c-5-6-5-14 0-20 5 6 5 14 0 20z" fill="#5fb86a" stroke="#11251a" stroke-width="2" stroke-linejoin="round"/></g></svg>
+      <b>Suculenta</b>
+    </div>
+    <div class="planta">
+      <svg viewBox="0 0 64 64"><g class="balanca"><path d="M32 58V34" stroke="#7a5230" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="22" r="13" fill="#3f9c58" stroke="#11251a" stroke-width="2.400"/><circle cx="23" cy="30" r="8" fill="#5fb86a" stroke="#11251a" stroke-width="2.400"/><circle cx="42" cy="30" r="8" fill="#7ccf74" stroke="#11251a" stroke-width="2.400"/><circle cx="29" cy="20" r="2.500" fill="#e8584f"/><circle cx="38" cy="26" r="2.500" fill="#e8584f"/></g></svg>
+      <b>Arvorezinha</b>
+    </div>
+  </div>
+
+  <h2>Como fica na capa</h2>
+  <div class="cena" aria-label="Exemplo de capa com plantas">
+    <div class="titulo">Bom estudo<small>Hoje: 10 questões de Física</small></div>
+    <div class="chao"></div>
+    <div class="linha">
+      <svg viewBox="0 0 64 64"><g class="balanca"><path d="M32 58V30" stroke="#1f6b3a" stroke-width="3" stroke-linecap="round"/><path d="M32 52c-8 0-13-4-15-9 8-1 13 2 15 9zM32 52c8 0 13-4 15-9-8-1-13 2-15 9zM32 42c-7-1-11-5-12-10 7 0 11 3 12 10zM32 42c7-1 11-5 12-10-7 0-11 3-12 10zM32 32c-5-2-7-7-6-12 5 2 7 6 6 12zM32 32c5-2 7-7 6-12-5 2-7 6-6 12z" fill="#2e8b4e"/></g></svg>
+      <svg viewBox="0 0 64 64"><path d="M20 40h24l-3 18H23z" fill="#e98b6a" stroke="#11251a" stroke-width="2.400" stroke-linejoin="round"/><g class="balanca"><path d="M32 40V22" stroke="#1f6b3a" stroke-width="3" stroke-linecap="round"/><path d="M32 32c-9 1-13-4-13-11 9 0 13 4 13 11zM32 26c0-9 5-13 13-12 0 8-5 13-13 12z" fill="#49a85f"/></g></svg>
+      <svg viewBox="0 0 64 64"><g class="balanca"><path d="M32 58V34" stroke="#7a5230" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="22" r="13" fill="#3f9c58" stroke="#11251a" stroke-width="2.400"/><circle cx="23" cy="30" r="8" fill="#5fb86a" stroke="#11251a" stroke-width="2.400"/><circle cx="42" cy="30" r="8" fill="#7ccf74" stroke="#11251a" stroke-width="2.400"/></g></svg>
+      <svg viewBox="0 0 64 64"><g class="balanca"><path d="M32 58V30" stroke="#1f6b3a" stroke-width="3" stroke-linecap="round"/><path d="M32 48c-7 0-10-4-10-8 7 0 10 3 10 8zM32 44c7 0 10-4 10-8-7 0-10 3-10 8z" fill="#49a85f"/><g fill="#f7a8c4" stroke="#11251a" stroke-width="2"><circle cx="32" cy="15" r="6"/><circle cx="42" cy="22" r="6"/><circle cx="22" cy="22" r="6"/></g><circle cx="32" cy="22" r="6" fill="#f2c14e" stroke="#11251a" stroke-width="2"/></g></svg>
+    </div>
+  </div>
+
+  <div class="pergunta"><b>Me diga duas letras:</b> o logo (A, B ou C) e se as plantas ficam assim ou com mais plantas na tela.</div>
+</main>
+</body>
+</html>
