@@ -77,7 +77,7 @@ function semPontaSolta(frases: string[]): string[] {
 /** Frases do professor: as frases do passo, até 4 e até ~250 letras na tela toda. */
 export function falas(textoDoPasso: string): Fala[] {
   // "1 : 50 000" é uma escala: cola os dois-pontos entre números.
-  const frases = limpa(textoDoPasso.replace(/\n/g, ' ').replace(/(\d)\s*:\s*(\d)/g, '$1:$2'))
+  const frases = limpa(textoDoPasso.replace(/\n/g, ' ').replace(/(\d)\s+:\s+(\d)/g, '$1:$2'))
     .split(/(?<=[.?!])\s+/)
     .flatMap(pedacosDaFala)
     .filter(Boolean);
