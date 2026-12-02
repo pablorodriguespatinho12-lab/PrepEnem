@@ -1,2 +1,3 @@
 - 30/11: aulas de lousa já gravadas cortam o tema da capa em 30 letras (do-antigo corrigido; conferir do-robo e regravar com --refazer).
 - 30/11: aula de `d2-escada-mat-ita-equ-00a`, passo "Volta na equação" diz "Daqui a pouco confiro..." e entrega a resposta antes da conta (1 aula; regravar com a explicação).
+- 02/12: aluno-do-zero em 8 aulas das levas de falas: 8 de 8 com achado, mas os "bugs" eram 0 de 4 (despejo plano enganou). Restam lacunas de vocabulário e "de onde sai" (tensão, corrente, Ω, côncava, escala, torra; 2 500, 302, 78, 312 sem caminho) e `d2-banco-fis-opt-03` com falas sem sentido nas telas 4 e 6. Pedir de novo ao aluno-do-zero com o despejo das aulas.
