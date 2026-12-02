@@ -4,6 +4,7 @@ import { prisma } from '@/lib/db';
 import { getServerSession } from 'next-auth';
 import { authOptions } from '@/lib/auth';
 import { getSubtemaLevel } from '@/lib/learning-order';
+import { grupoDaQuestao } from '@/lib/banco-grupos';
 
 export async function POST(req: Request) {
   try {
@@ -12,13 +13,16 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: 'Não autenticado' }, { status: 401 });
     }
     const userId = (session.user as any).id;
-    const { materia, subtema, quantidade = 20 } = await req.json();
+    const { materia, subtema, fonte, nivel, quantidade = 20 } = await req.json();
 
     const where: any = {};
     if (materia) where.materia = materia;
     if (subtema) where.subtema = subtema;
+    if (nivel) where.nivel = nivel;
 
-    const allQuestions = await prisma.question.findMany({ where });
+    const doBanco = await prisma.question.findMany({ where });
+    // Fonte é derivada de origem + nível (lib/banco-grupos.ts), por isso filtra aqui e não no SQL.
+    const allQuestions = fonte ? doBanco.filter((q) => grupoDaQuestao(q.origem, q.nivel) === fonte) : doBanco;
     if (allQuestions.length === 0) {
       return NextResponse.json({ error: 'Sem questões para esse filtro' }, { status: 404 });
     }
