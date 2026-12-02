@@ -1,0 +1,61 @@
+{
+ "d2-banco-mat-p26-01": {
+  "9": "A altura é 12 × 1,7 = 20,4, e 20,4 ÷ 2 = 10,2 m."
+ },
+ "d2-banco-mat-p26-17": {
+  "10": "Como 25 × 25 = 625, o fio novo mede N = 25 m."
+ },
+ "d2-banco-fis-ond-16": {
+  "7": "Com ar, o som levaria 680 ÷ 340 = 2 s para chegar."
+ },
+ "d2-banco-fis-opt-03": {
+  "7": "Cortando os zeros: n = 300 000 ÷ 200 000 = 3 ÷ 2 = 1,5."
+ },
+ "d2-banco-fis-opt-06": {
+  "7": "Dividir por 0,5 é o mesmo que multiplicar por 2: k = 50 ÷ 0,5 = 50 × 2.",
+  "8": "Então k = 50 × 2 = 100: a lupa deixa a luz 100 vezes mais forte."
+ },
+ "d2-banco-qui-org-17": {
+  "6": "Pontas: 2 × 3 = 6 H. Meio: 6 × 2 = 12 H. Total: 6 + 12 = 18 H."
+ },
+ "d2-banco-qui-ph-01": {
+  "8": "Dividir por 0,5 é multiplicar por 2: 4,5 × 2 = 9. Então C = 9 g/L."
+ },
+ "d2-banco-qui-ph-02": {
+  "7": "Cabem 1 000 ÷ 250 = 4 copos no litro. Então cada copo tem 1,2 ÷ 4 = 0,3 g.",
+  "8": "Em miligramas: 0,3 × 1 000 = 300 mg."
+ },
+ "d2-escada-fis-jun-ele-01": {
+  "8": "3 × 4 200 = 12 600, e 252 000 ÷ 12 600 = 20 °C de aquecimento."
+ },
+ "d2-banco-fis-ter-04": {
+  "8": "Somando as duas partes: 8 000 + 2 000 = 10 000 cal."
+ },
+ "d2-banco-fis-ter-17": {
+  "6": "Cada grau custa 100 cal, então ΔT = 5 000 ÷ 100 = 50 °C."
+ },
+ "cmpq9tfe5003mwxc828hr3hck": {
+  "8": "Como 4 × 4 = 16, o tempo de queda é t = 4 s."
+ },
+ "d2-banco-qui-amb-01": {
+  "8": "4 × 5 = 20, então V = 20 m³ de gás por dia."
+ },
+ "d2-banco-qui-amb-19": {
+  "6": "4 × 7 = 28, então há G = 28 L de gasolina pura no tanque."
+ },
+ "d2-banco-fis-din-05": {
+  "7": "Os dados: peso máximo de 150 000 N, g = 10 m/s² e caminhão de 8 000 kg.",
+  "8": "150 000 ÷ 10 = 15 000 kg. Tirando o caminhão: 15 000 − 8 000 = 7 000 kg."
+ },
+ "d2-banco-fis-ele-08": {
+  "7": "A corrente também vem no enunciado: i = 10 A.",
+  "8": "E o tempo: t = 2 h.",
+  "10": "Em kWh: 720 ÷ 1 000 = 0,72 kWh."
+ },
+ "d2-banco-fis-ele-07": {
+  "6": "A tensão que o enunciado dá é U = 120 V."
+ },
+ "d2-banco-mat-cob-20": {
+  "8": "Dividindo: 0,36 ÷ 1,44 = 0,25, ou seja, 25%."
+ }
+}
