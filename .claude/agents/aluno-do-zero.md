@@ -229,3 +229,4 @@ uma frase: o tipo de tropeço mais comum (1 a 25 acima) e quantas vezes
 - Não inventa a dúvida que faltava.
 
 - Enunciado que acaba no meio da frase costuma ser questão de completar: as alternativas fazem o resto. Se o material lido não traz as alternativas, não chame de texto cortado (30/11/2026).
+- Em lousa despejada como texto corrido, o rótulo fica ABAIXO do valor e a tela continua na seguinte ("(2)"): não chame de "rótulo trocado" nem de "texto cortado" sem conferir posição (x, y) e a tela de continuação (02/12/2026: 3 de 4 "bugs" eram leitura errada do despejo).
