@@ -1,0 +1,41 @@
+{
+  "cmoudnnwy003guoz9p71tqbky": {
+    "7": "Quer o formato do gráfico da arrecadação pelo desconto. Com desconto d, o preço é 20 − d. São 200 pessoas, mais 40 a cada R$ 1 de desconto: 200 + 40 × d. Arrecadação é preço vezes pessoas.",
+    "8": "Teste descontos e veja como a arrecadação muda. Com d = 0: 20 × 200 = 4 000. Com d = 1, o preço é 20 − 1 = 19.",
+    "9": "Com d = 1: 200 + 40 × 1 = 240. Então 19 × 240 = 4 560: 20 × 240 = 4 800, menos um 240.",
+    "15": "Côncava para baixo é a curva que abre para baixo. É pontilhada porque d só vale inteiros. A resposta é a letra E."
+  },
+  "d2-banco-fis-opt-03": {
+    "3": "Quantas vezes a luz é mais lenta no vidro? Divida a velocidade no ar pela do vidro: 300 000 ÷ 200 000 = 1,5.",
+    "5": "Macete de Óptica: a luz muda de meio e de velocidade, e isso é refração. O índice n é quantas vezes ela fica mais lenta: n = v do ar ÷ v do vidro. Corte os zeros iguais: 300 000 ÷ 200 000 = 3 ÷ 2 = 1,5.",
+    "6": "No ar a luz anda 300 000 km/s e no vidro 200 000 km/s. Então n = 300 000 ÷ 200 000.",
+    "7": "Cortar cinco zeros dos dois é dividir os dois por 100 000: n = 3 ÷ 2 = 1,5."
+  },
+  "d2-banco-fis-ele-11": {
+    "2": "Nas três medidas, a tensão dividida pela corrente dá sempre 20 Ω. A tensão (V) empurra a corrente (A), e a resistência (Ω) segura. Com 9 V, a corrente é 9 ÷ 20 = 0,45 A.",
+    "5": "Macete de Eletricidade: U é a tensão, R a resistência e i a corrente. U = R × i, então i = U ÷ R. Com R = 20 Ω e 9 V, i = 9 ÷ 20.",
+    "6": "O de baixo, 20, vira 100 se multiplicar por 5: 20 × 5 = 100.",
+    "8": "R = 2 ÷ 0,1 = 20 Ω, e a tensão é U = 9 V. A conta é i = 9 ÷ 20: o 20 não cabe inteiro em 9, o resultado é menor que 1.",
+    "9": "Multiplique os dois por 5 para o de baixo virar 100: 20 × 5 = 100. Então 9 ÷ 20 = 45 ÷ 100 = 0,45 A.",
+    "10": "Pela Lei de Ohm, U = R × i. Com R = 20 Ω, 8 V dão 8 ÷ 20 = 0,4 A e 10 V dão 10 ÷ 20 = 0,5 A. Então 9 V dá entre 0,4 A e 0,5 A. Confira: 20 × 0,45 = 9 V.",
+    "11": "A resposta é a alternativa A: 0,45 ampères."
+  },
+  "d2-escada-mat-ita-equ-00a": {
+    "6": "Gramas em quilos: 1 kg tem 1 000 g, e 1 000 ÷ 250 = 4 pacotes de 250 g em cada kg.",
+    "18": "O gasto é 80% da receita: G = 0,8 · V. Com V = 3 750 + 2,5x, 0,8 · 3 750 = 3 000.",
+    "21": "Com x = 60: G = 2 400 + 12 · 60 = 2 400 + 720 = 3 120. A receita é V = 3 750 + 2,5 · 60 = 3 900. O lucro, 3 900 − 3 120 = 780, é 20% de 3 900. Resposta: alternativa D."
+  },
+  "cmouei98a007cuoz9s7o0yw3p": {
+    "8": "A questão quer o ano de maior rentabilidade: quanto o aluguel rende sobre o valor do imóvel. Razão é divisão. Usar o imóvel em milhares, em todos os anos, não muda quem ganha. Agora é só achar cada letra.",
+    "10": "Em milhares, 90 mil vira 90. Em 2005: 630 ÷ 90 = 7. Em 2007: 960 ÷ 120 = 8.",
+    "13": "O maior R é 8, de 960 ÷ 120: maior que 7, 5, 4 e 6. É o ano de 2007."
+  },
+  "cmouei9a7008buoz9pc6gjwo0": {
+    "8": "Os 5 cm de cima já foram contados: 18,4 − 5 = 13,4 cm. Com 4 cm de largura, P = 4 × 13,4 = 53,6 cm².",
+    "9": "Escala 1 : 50 nos dois lados: 50 × 50 = 2 500. Então V = 133,6 × 2 500 = 334 000 cm²."
+  },
+  "cmoudnny3003wuoz9m5duhqi7": {
+    "8": "N é o número de alunos: 6 + 12 + 9 = 27. Cuidado: (9 + 18 + 27) ÷ 3 = 18 esquece quantos alunos há em cada idade.",
+    "9": "M = 513 ÷ 27 = 19, porque 27 × 19 = 513."
+  }
+}
