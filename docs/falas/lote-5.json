@@ -1,0 +1,72 @@
+{
+  "d2-escada-mat-gra-b05": {
+    "7": "As horas de antes são h = 6.",
+    "8": "Os pintores de agora são p = 3."
+  },
+  "cmouei97g006wuoz9y3g2z37b": {
+    "11": "A folga de 25% é um quarto, então multiplica por 1,25. Com o peso de 240 N: T = (3 × 240) ÷ 2 × 1,25.",
+    "12": "3 × 240 = 720, e 720 ÷ 2 = 360. Então T = 360 × 1,25.",
+    "13": "360 × 1,25 = 360 + 90 = 450 N, porque 25% de 360 é 90."
+  },
+  "d2-escada-mat-gra-b06": {
+    "7": "Como 200 ÷ 100 = 2, o comprimento real é c = 2 m."
+  },
+  "d2-banco-mat-cob-05": {
+    "9": "Mesa com sobra: 2,00 × 1,60 = 3,20 m². Redonda: 3 × 1,20² = 3 × 1,44 = 4,32 m²."
+  },
+  "d2-medio-nat-08": {
+    "6": "A massa é 4 × 12 + 10 × 1 = 48 + 10 = 58 g/mol."
+  },
+  "d2-banco-mat-cob-08": {
+    "6": "Os cantinhos são 400 − 300 = 100. A chance é 100 ÷ 400 = 0,25, ou 25%."
+  },
+  "d2-banco-mat-cob-09": {
+    "7": "Os raios são R = 4 dm e r = 3 dm. A faixa é 16 − 9 = 7.",
+    "8": "A chance é a faixa dividida pelo círculo grande: 7 ÷ 16 = 0,4375."
+  },
+  "d2-escada-mat-esp-b02": {
+    "10": "A altura é a = 5 m."
+  },
+  "d2-escada-mat-esp-b03": {
+    "7": "Cada 1 m³ tem 1000 litros, então k = 1000."
+  },
+  "d2-escada-fis-ita-ond-00a": {
+    "18": "O som foi e voltou, então a ida é metade: 1 200 ÷ 2 = 600 m."
+  },
+  "d2-escada-mat-esp-b04": {
+    "12": "A pirâmide é uma de 3 partes iguais: 360 ÷ 3 = 120 cm³."
+  },
+  "d2-escada-mat-pla-b02": {
+    "7": "A largura é l = 4 m."
+  },
+  "d2-escada-mat-pla-b03": {
+    "7": "A altura é h = 4 m."
+  },
+  "d2-escada-mat-pla-b01": {
+    "7": "A largura é l = 5 m.",
+    "9": "Somando os dois pedaços: 16 + 10 = 26 m."
+  },
+  "d2-banco-mat-cob-17": {
+    "9": "Conferindo com d² = a² + b²: 5,76 + 1 = 6,76, então d = 2,60. O raio é 1,30 + 0,10 = 1,40."
+  },
+  "d2-escada-fis-ita-ond-00b": {
+    "21": "Então 38 · 34 · 100 = 1 292 · 100 = 129 200.",
+    "24": "13 600 ÷ 800 = 136 ÷ 8 = 17. Então vf = 17 m/s.",
+    "27": "Somando as partes: 100 + 30 + 6 = 136 N.",
+    "30": "Dividindo, 135 660 ÷ 340 = 399 Hz."
+  },
+  "d2-escada-mat-esp-b01": {
+    "9": "A largura é l = 3 m.",
+    "10": "A altura é a = 2 m."
+  },
+  "d2-escada-mat-pla-b05": {
+    "7": "A parede mede b = 4 m."
+  },
+  "d2-escada-mat-pla-b06": {
+    "7": "O canteiro: comprimento × largura = 4 × 3 = 12."
+  },
+  "d2-escada-mat-fun-b02": {
+    "7": "O preço da hora é p = 4.",
+    "8": "As horas são h = 3."
+  }
+}

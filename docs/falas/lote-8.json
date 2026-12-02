@@ -1,0 +1,38 @@
+{
+  "d2-medio-nat-10": {"8": "Gasolina: 900 ÷ 45 = 20 g, porque 45 × 20 = 900."},
+  "d2-medio-nat-11": {"7": "Os 20 g de açúcar divididos pelo 1 L final: 20 ÷ 1 = 20."},
+  "d2-banco-fis-ond-11": {
+    "6": "A frequência é 1 ÷ 10 = 0,1 Hz. Agora multiplique: 50 × 0,1.",
+    "7": "50 × 0,1 = 5, então a velocidade é 5 m/s."
+  },
+  "d2-banco-qui-ph-16": {"8": "Glicose: 90 ÷ 180 = 0,5 mol. Sacarose: 171 ÷ 342 = 0,5 mol."},
+  "d2-banco-qui-ph-18": {"6": "Quantos 50 mg cabem em 300 mg? 300 ÷ 50 = 6 mL."},
+  "d2-reforco-mat-pla-01": {"6": "A raiz de 100 é 10, porque 10 × 10 = 100. A mangueira tem 10 m."},
+  "d2-reforco-fis-ond-03": {"5": "Com f = 4 Hz, 0,5 × 4 = 2, então v = 2 m/s."},
+  "d2-reforco-qui-amb-02": {"6": "300 ÷ 12 = 25 litros, e 25 × 2,3 = 57,5 kg de CO₂."},
+  "d2-banco-fis-ond-17": {"6": "17 000 ÷ 34 = 500: a onda aguda vibra 500 vezes mais que a grave."},
+  "d2-banco-mat-cob-19": {
+    "6": "Com R = 12 cm, 9² = 81, que passa de 72. Então 12 − r = 9 e r = 3.",
+    "7": "12 − 9 = 3, então r = 3 cm."
+  },
+  "d2-banco-fis-ond-05": {"8": "No trilho, 1 700 ÷ 5 000 = 0,34 s. A diferença é 5 − 0,34 = 4,66 s."},
+  "d2-dificil-nat-03": {"7": "60 ÷ 20 = 3, e depois 6 ÷ 3 = 2."},
+  "d2-banco-fis-ond-18": {"9": "340 ÷ 85 = 4, então λ = 4 m."},
+  "d2-banco-fis-ele-05": {
+    "8": "Com U = 220 V, a resistência é R = U ÷ i.",
+    "9": "Com i = 20 A, fica R = 220 ÷ 20."
+  },
+  "d2-acima-mat-01": {"10": "PV = 240 ÷ 0,80 = 300, porque 300 × 0,80 = 240."},
+  "d2-banco-mat-cob-16": {
+    "6": "Os dados são R = 10, L = 20 e r = 1.",
+    "7": "9 ÷ 10 = 0,9 e 0,9 × 0,9 = 0,81. Também 18 ÷ 20 = 0,9 e 0,9 × 0,9 = 0,81."
+  },
+  "d2-banco-mat-cob-06": {"7": "A altura é 1,80 × 1,7 ÷ 2 = 1,53. Dois terços de 1,53 dão 1,02."},
+  "d2-banco-fis-ele-13": {
+    "7": "No fio, 2 × 10 = 20 V. A resistência total é 20 + 2 = 22 Ω.",
+    "8": "Com U = 220 V, a corrente é i = 220 ÷ 22 = 10 A.",
+    "9": "No refletor, 20 × 10 = 200 V."
+  },
+  "d2-banco-fis-ele-20": {"9": "120 × 3 = 360, então P = 360 W."},
+  "d2-acima-mat-10": {"9": "180 ÷ 24 = 7,5, então X = 7,5 cm."}
+}
