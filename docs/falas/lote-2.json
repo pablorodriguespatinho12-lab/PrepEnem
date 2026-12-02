@@ -1,0 +1,71 @@
+{
+  "cmoudnnx0003huoz9nqylm3oe": {
+    "12": "Seguindo a coluna 5, a quarta linha dá d = 4 e a quinta dá e = 0."
+  },
+  "d2-escada-fis-cin-06": {
+    "7": "O tempo também está no enunciado, t = 15 s."
+  },
+  "cmouei97l006zuoz9r06gmpfl": {
+    "11": "Do concreto, a tabela dá d2 = 2 500 e c2 = 0,8."
+  },
+  "d2-escada-fis-cin-08": {
+    "7": "O tempo de queda também vem direto, t = 3 s."
+  },
+  "d2-escada-fis-cin-04": {
+    "8": "Embaixo, 3,6 × 10 = 36. Então v = 720 ÷ 36 = 20 m/s."
+  },
+  "d2-escada-fis-ond-04": {
+    "7": "O tempo também vem direto, t = 4 s."
+  },
+  "d2-escada-mat-ita-com-00d": {
+    "13": "A última linha soma 75 + 3 = 78. Faltam 84 − 78 = 6 empates, e 28 − 6 = 22 jogos com vencedor.",
+    "22": "Conferindo, 124 · 0,8 = 99,2, perto de 99. Então 99/124 é cerca de 0,8."
+  },
+  "cume-mat-02": {
+    "3": "As duas raízes saem de y = (s ± √Δ) ÷ 2, uma com o sinal de mais e outra com o de menos.",
+    "9": "9a² − 8a² = a², 24a − 36a = −12a e 16 + 20 = 36. Então Δ = a² − 12a + 36 = (a − 6)².",
+    "11": "Com o sinal de menos, 3a − a = 2a e 4 + 6 = 10. Então (2a + 10) ÷ 2 = a + 5."
+  },
+  "cume-mat-03": {
+    "14": "Soma dos lados: 14 + 15 + 13 = 42. A metade é 42 ÷ 2 = 21, então s = 21."
+  },
+  "cume-mat-04": {
+    "3": "A excentricidade é e = f ÷ m, o foco f dividido pela metade m da diferença.",
+    "12": "Em doze avos, 1/4 = 3/12, então x²/4 vira 3x²/12. Somando 3x²/12 + x²/12 = 4x²/12, que é igual a 1.",
+    "17": "12 = 48/4, porque 48 ÷ 4 = 12. Então 12 + 1/4 = 48/4 + 1/4 = 49/4.",
+    "18": "d² = 49/4. Como 7 · 7 = 49 e 2 · 2 = 4, esse número é 7/2 vezes 7/2."
+  },
+  "d2-escada-mat-ita-esp-00a": {
+    "17": "25 · 18 = 25 · 10 + 25 · 8 = 250 + 200 = 450. Então G = 450π cm³."
+  },
+  "d2-escada-mat-ita-com-00a": {
+    "18": "100 ÷ 4 = 25, então Pz = 4/25.",
+    "26": "2 · 36 = 72, então 2 · 36/625 = 72/625."
+  },
+  "cmpq9tfaq0025wxc8alzf4tk4": {
+    "6": "12/12 − 9/12 = 3/12. Dividindo em cima e embaixo por 3, 3 ÷ 3 = 1 e 12 ÷ 3 = 4, então sobra 1/4."
+  },
+  "d2-escada-fis-ond-07": {
+    "9": "340 ÷ 170 = 2, porque 170 × 2 = 340. Então c = 2 m."
+  },
+  "cmpq9tfao0024wxc8i5vxtdqj": {
+    "7": "3,14 · 9 = 28,26, e 28,26 · 10 = 282,6. Então V = 282,6 cm³."
+  },
+  "d2-banco-qui-ele-15": {
+    "6": "30 000 ÷ 100 = 300 é 1%. Então 5% = 5 × 300 = 1 500 kWh.",
+    "7": "30 000 − 1 500 = 28 500 kWh de economia."
+  },
+  "cmoudnnwr003euoz97ey9qlgw": {
+    "10": "84 000 ÷ 1 000 = 84, então V = 84 m³."
+  },
+  "cmoudnnwo003duoz9gn1ouuu0": {
+    "13": "96 ÷ 48 = 2, então Q = 2: as paredes dobram."
+  },
+  "d2-escada-fis-opt-07": {
+    "9": "30 ÷ 15 = 2, e com os cinco zeros de volta fica 200 000. Então v = 200 000 km por segundo."
+  },
+  "cmouei95t0065uoz98o4upi0n": {
+    "7": "A rota 3 passa i_3 = 3 carros. Na rota 1, R_1 = 510 ÷ 4 = 127,5.",
+    "8": "Na rota 2, R_2 = 608 ÷ 4 = 152. Na rota 3, R_3 = 575 ÷ 3, cerca de 191,7."
+  }
+}

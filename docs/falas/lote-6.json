@@ -1,0 +1,66 @@
+{
+ "d2-escada-fis-ita-ond-00d": {
+  "20": "Com kk = 3: 700 · 3 ÷ 140 = 2 100 ÷ 140 = 15, outro inteiro. Agora o piso: 140 ÷ 20 = 7.",
+  "22": "O menor kk é 1: f1 = 140 ÷ 1 = 140, que passa de 20. Então kk vai de 1 até 7."
+ },
+ "d2-escada-fis-ita-ele-00a": {
+  "26": "Superquente: 210 · 24 = 5 040 W de calor, pois 210 · 20 = 4 200, 210 · 4 = 840 e 4 200 + 840 = 5 040.",
+  "27": "Superquente puxa 5 040 ÷ 0,8 = 50 400 ÷ 8 = 6 300 W (pois 8 · 6 300 = 50 400)."
+ },
+ "d2-escada-mat-fun-b06": {
+  "8": "p = 20 ÷ 4 = 5 reais por gigabyte."
+ },
+ "d2-escada-mat-ari-b02": {
+  "9": "Um décimo de 200 é 200 ÷ 10 = 20. Então n = 200 + 20 = 220."
+ },
+ "d2-escada-fis-ita-ele-00c": {
+  "25": "Somando: 60 + 30 = 90 mA, a mesma corrente total de antes."
+ },
+ "d2-banco-fis-din-11": {
+  "6": "A massa do aluno é 500 ÷ 10 = 50 kg, os mesmos 50 kg do começo."
+ },
+ "d2-dificil-nat-01": {
+  "11": "Os 6 A que sobram valem 6 × 220 = 1 320 W (6 × 200 = 1 200 e 6 × 20 = 120)."
+ },
+ "d2-dificil-nat-06": {
+  "7": "Juntando: F = m × (quanto a velocidade muda ÷ tempo) = 60 × (20 ÷ 0,5) = 60 × 40 = 2 400 N."
+ },
+ "d2-banco-qui-ph-08": {
+  "5": "Agora 0,2 × 0,01: 2 × 1 = 2, e a vírgula anda 1 + 2 = 3 casas. Dá 0,002.",
+  "6": "Dividindo por 2: 0,002 ÷ 2 = 0,001 mol.",
+  "9": "O ácido tem 50 mL = 0,05 L. Como 50 ÷ 10 = 5, ele tem 5 vezes o volume da base."
+ },
+ "d2-banco-bio-eco-09": {
+  "8": "50 × 0,1 = 5: sobram 5 pessoas."
+ },
+ "d2-escada-mat-ita-est-00a": {
+  "20": "24 · 0,7 = 16,8, então M = 6 + 0,7 = 6,7."
+ },
+ "d2-banco-qui-ph-20": {
+  "7": "Como 30 ÷ 10 = 3, o volume é 3 vezes o do produto. A massa molar é 40 g/mol."
+ },
+ "d2-dificil-mat-02": {
+  "12": "Com as frações certas: 90 × 4 ÷ 3 = 120, e 120 × 5 ÷ 2 = 300."
+ },
+ "d2-banco-bio-eco-15": {
+  "8": "6 × 15 = 90 (6 × 10 = 60 e 6 × 5 = 30): 90 kcal nos peixes."
+ },
+ "cmoudnnuu002nuoz9m6m2tszm": {
+  "11": "Mista: 20 ÷ 40 = 0,5 e 20 ÷ 5 = 4. Somando, 0,5 + 4 = 4,5."
+ },
+ "cmouei9a10088uoz90w2bqvc6": {
+  "10": "t = 6: −36 + 60 + 24 = 48. t = 7: −49 + 70 + 24 = 45. O maior ficou em t = 5, com 49."
+ },
+ "d2-banco-fis-ter-10": {
+  "5": "Com c = 0,03: cada grau custa 100 × 0,03 = 3 cal.",
+  "8": "Óleo: 1 000 ÷ 50 = 20 °C, o dobro dos 10 °C da água."
+ },
+ "cmouei97t0073uoz9docgkvnz": {
+  "12": "R vale 4,5 Ω, e r = 3 × 0,5 = 1,5 Ω.",
+  "13": "Com os valores: i = 1,5 ÷ (4,5 + 1,5) = 1,5 ÷ 6.",
+  "14": "1,5 ÷ 6 = 0,25 A, pois 6 × 0,25 = 1,5."
+ },
+ "d2-escada-fis-ita-din-00d": {
+  "20": "Com 0,2 na conta: 2 · 12 ÷ 0,2 − 20 = 24 ÷ 0,2 − 20 = 120 − 20 = 100 N."
+ }
+}

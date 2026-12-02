@@ -1,0 +1,16 @@
+{
+  "d2-banco-fis-ele-15": {
+    "6": "Com a pele seca: 127 ÷ 100 000 = 0,00127 A. Corrente bem pequena.",
+    "7": "Molhada: 127 ÷ 1 000 = 0,127 A. E 100 × 0,00127 = 0,127 A: é 100 vezes a corrente da pele seca."
+  },
+  "d2-banco-fis-ele-12": {
+    "7": "Com os 0,02 A: 7 ÷ 0,02 = 7 × 50, porque em 1 cabem 50 vezes 0,02."
+  },
+  "d2-banco-fis-ele-18": {
+    "5": "Verão: 2 750 ÷ 220 = 12,5 A, porque 220 × 12,5 = 2 750.",
+    "8": "Verão: 220 ÷ 12,5. Dobrando os dois números, 440 ÷ 25 = 17,6 Ω."
+  },
+  "d2-banco-fis-ele-11": {
+    "7": "Multiplicando em cima e embaixo por 5: 9 × 5 = 45 e 20 × 5 = 100. Então 9 ÷ 20 = 45 ÷ 100 = 0,45 A."
+  }
+}

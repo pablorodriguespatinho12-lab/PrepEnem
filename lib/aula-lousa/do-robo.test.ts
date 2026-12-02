@@ -88,6 +88,12 @@ describe('lousa a partir da aula do robô', () => {
     expect(falasDaTela(r).some((f) => /Escala 1 ?:?$/.test(f))).toBe(false);
   });
 
+  it('"d = 1: 200" não perde o espaço depois dos dois-pontos', () => {
+    const r = lousaDoRobo({ ...ENTRADA, passos: [PASSOS[0], { ...PASSOS[1], texto: 'Com d = 1: 200 + 40 = 240.' }, PASSOS[2], PASSOS[3], PASSOS[4]] });
+    const ditas = r.ok ? r.aula.cenas.flatMap((c) => c.fala.map((f) => f[1])) : [];
+    expect(ditas.some((f) => /d = 1: 200/.test(f))).toBe(true);
+  });
+
   it('recusa o que não é o molde do robô', () => {
     const r = lousaDoRobo({ ...ENTRADA, passos: [{ titulo: 'A pergunta', texto: 'x' }] });
     expect(r.ok).toBe(false);

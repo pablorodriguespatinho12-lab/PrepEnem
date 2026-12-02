@@ -67,5 +67,3 @@ html[data-visual]:not([data-visual="jardim"]) .jv-vai-pequeno {
 html[data-visual]:not([data-visual="jardim"]) .moderno.moderno.moderno .m-vai:is(:hover, :active) { box-shadow: none; }
 html[data-visual]:not([data-visual="jardim"]) .m-item::before { background: var(--v-ativo); }
 html[data-visual]:not([data-visual="jardim"]) .m-item[aria-current] { color: var(--v-ativo-tinta); }
-html[data-visual]:not([data-visual="jardim"]) .m-logo rect { fill: var(--v-ativo); }
-html[data-visual]:not([data-visual="jardim"]) .m-logo g { fill: var(--v-ativo-tinta); }
