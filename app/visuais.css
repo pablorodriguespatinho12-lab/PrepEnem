@@ -110,4 +110,7 @@ html[data-visual="editorial"] :is(.m-trilho, .m-doca, .m-mais) { border-radius: 
 html[data-visual="editorial"] .px-alt { border-width: 0 0 1px; border-radius: 0; background: transparent; box-shadow: none; }
 html[data-visual="editorial"] .px-alt:is([data-state="selecionada"], [data-state="correta"], [data-state="errada"]) { border-width: 2px; border-radius: 10px; }
 html[data-visual="editorial"] .px-letra { border-radius: 50%; }
-html[data-visual="editorial"] .jv-cena { filter: grayscale(.85) contrast(.95); opacity: .75; }
+/* Véu liso por cima da pintura, nunca filter: filter em camada que se mexe derrubou os quadros (medido: 60 para 45). */
+html[data-visual="editorial"] .jv-cena::after { content: ""; position: absolute; inset: 0; z-index: 5; background: rgba(250, 248, 242, .62); pointer-events: none; }
+html.dark[data-visual="editorial"] .jv-cena::after { background: rgba(18, 18, 14, .6); }
+html[data-visual="editorial"] .m-capa-texto { position: relative; z-index: 6; }
