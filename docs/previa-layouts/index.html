@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Início do PrepEnem: 3 jeitos modernos</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+  :root { --papel:#f4f8ec; --tinta:#11251a; --mudo:#5b7366; --verde:#2e8b4e; --claro:#b3e0a4; --amarelo:#f2c14e; --linha:#d9e5cf; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #e9efe0; color: var(--tinta); font-family: "DM Sans", system-ui, sans-serif; padding: 26px 16px 60px; }
+  main { max-width: 1100px; margin: 0 auto; }
+  h1 { font-family: Fraunces, serif; font-size: clamp(26px, 5vw, 38px); }
+  .sub { margin-top: 6px; font-size: 17px; color: #3b5a46; }
+  h2 { font-family: Fraunces, serif; font-size: 22px; margin: 34px 0 10px; display: flex; align-items: center; gap: 10px; }
+  .letra { background: var(--amarelo); border: 2px solid var(--tinta); border-radius: 10px; padding: 0 12px; font-size: 22px; }
+  .nota { font-size: 15px; color: #3b5a46; margin-bottom: 12px; max-width: 70ch; }
+
+  /* traços minimalistas */
+  .tr { stroke: var(--verde); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .icones { display: flex; gap: 22px; align-items: center; background: #fff; border: 1.5px solid var(--linha); border-radius: 18px; padding: 18px 22px; flex-wrap: wrap; }
+  .icones figure { text-align: center; font-size: 13px; color: var(--mudo); }
+  .icones svg { width: 44px; height: 44px; display: block; margin: 0 auto 4px; }
+
+  /* tela */
+  .tela { background: var(--papel); border: 2px solid var(--tinta); border-radius: 18px; overflow: hidden; min-height: 470px; position: relative; }
+  .barra { display: flex; align-items: center; gap: 14px; padding: 12px 18px; border-bottom: 1.5px solid var(--linha); font-size: 14px; color: var(--mudo); }
+  .barra b { font-family: Fraunces, serif; color: var(--tinta); font-size: 17px; margin-right: auto; display: flex; align-items: center; gap: 8px; }
+  .barra b svg { width: 22px; height: 22px; }
+  .barra span.on { color: var(--tinta); font-weight: 600; border-bottom: 2px solid var(--verde); padding-bottom: 2px; }
+  .corpo { padding: 22px; }
+  .oi { font-family: Fraunces, serif; font-size: 26px; line-height: 1.15; }
+  .peq { font-size: 14px; color: var(--mudo); }
+  .btn { display: inline-block; background: var(--amarelo); border: 2px solid var(--tinta); border-radius: 12px; padding: 10px 18px; font-weight: 600; box-shadow: 0 3px 0 var(--tinta); }
+  .tag { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--mudo); font-weight: 600; }
+  .num { font-family: Fraunces, serif; font-size: 30px; line-height: 1; }
+  .cartao { background: #fff; border: 1.5px solid var(--linha); border-radius: 16px; padding: 14px 16px; }
+  .barrinha { height: 6px; background: var(--linha); border-radius: 6px; overflow: hidden; margin-top: 8px; }
+  .barrinha i { display: block; height: 100%; background: var(--verde); }
+  .pontos { display: flex; gap: 6px; margin-top: 8px; }
+  .pontos i { width: 14px; height: 14px; border-radius: 50%; background: var(--linha); }
+  .pontos i.f { background: var(--verde); }
+
+  /* A: foco único */
+  .a .corpo { display: grid; grid-template-columns: 1.6fr 1fr; gap: 22px; align-items: start; }
+  .a .heroi { padding: 26px 8px 8px; }
+  .a .heroi .oi { font-size: 34px; margin: 10px 0 8px; }
+  .a .heroi .btn { margin-top: 18px; }
+  .a .lado { display: grid; gap: 10px; }
+  .a .lado .linha { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid var(--linha); font-size: 15px; }
+  .a .lado .linha b { font-weight: 600; }
+
+  /* B: bento */
+  .b .grade { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 104px; gap: 10px; }
+  .b .t { background: #fff; border: 1.5px solid var(--linha); border-radius: 18px; padding: 14px; display: flex; flex-direction: column; justify-content: space-between; }
+  .b .t.g { grid-column: span 2; grid-row: span 2; background: var(--claro); border-color: var(--claro); }
+  .b .t.l { grid-column: span 2; }
+  .b .t.g .oi { font-size: 28px; }
+
+  /* C: linha do dia */
+  .c .corpo { max-width: 640px; margin: 0 auto; }
+  .c .passos { margin-top: 14px; position: relative; padding-left: 30px; }
+  .c .passos::before { content: ""; position: absolute; left: 9px; top: 6px; bottom: 6px; width: 2px; background: var(--linha); }
+  .c .passo { position: relative; background: #fff; border: 1.5px solid var(--linha); border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .c .passo::before { content: ""; position: absolute; left: -28px; top: 50%; width: 14px; height: 14px; margin-top: -7px; border-radius: 50%; background: var(--papel); border: 2px solid var(--verde); }
+  .c .passo.feito::before { background: var(--verde); }
+  .c .passo.agora { border: 2px solid var(--tinta); box-shadow: 0 3px 0 var(--tinta); }
+  .c .passo.agora::before { background: var(--amarelo); border-color: var(--tinta); }
+  .c .passo small { color: var(--mudo); display: block; font-size: 13px; }
+
+  .pergunta { margin-top: 34px; background: #fff7d6; border: 2px solid var(--tinta); border-radius: 18px; padding: 16px 18px; font-size: 18px; }
+  @media (max-width: 720px) { .a .corpo { grid-template-columns: 1fr; } .b .grade { grid-template-columns: repeat(2, 1fr); } }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="ramo" viewBox="0 0 48 48"><path class="tr" d="M24 44V12M24 34c-7 0-10-4-10-9 6 0 10 3 10 9zM24 26c6 0 9-3 9-8-6 0-9 3-9 8zM24 16c-3-3-3-7 0-10 3 3 3 7 0 10z"/></symbol>
+    <symbol id="folha" viewBox="0 0 48 48"><path class="tr" d="M10 38C8 20 20 9 38 9c1 18-9 30-26 29zM10 38 28 20"/></symbol>
+    <symbol id="broto" viewBox="0 0 48 48"><path class="tr" d="M24 42V24M24 28c-8 0-12-5-12-11 8 0 12 4 12 11zM24 24c0-7 4-11 11-11 0 7-4 11-11 11zM14 42h20"/></symbol>
+    <symbol id="ponto" viewBox="0 0 48 48"><circle class="tr" cx="24" cy="24" r="6"/><path class="tr" d="M24 10v4M24 34v4M10 24h4M34 24h4"/></symbol>
+  </defs>
+</svg>
+<main>
+  <h1>Início do PrepEnem: 3 jeitos modernos</h1>
+  <p class="sub">As plantas viram traço fino de uma linha só. Embaixo, 3 jeitos de organizar a tela. Diga a letra.</p>
+
+  <h2>Plantas minimalistas</h2>
+  <p class="nota">Uma cor, uma linha. Entram pequenas ao lado de títulos, no menu e nas capas vazias.</p>
+  <div class="icones">
+    <figure><svg><use href="#ramo"/></svg>ramo</figure>
+    <figure><svg><use href="#folha"/></svg>folha</figure>
+    <figure><svg><use href="#broto"/></svg>broto</figure>
+    <figure><svg><use href="#ponto"/></svg>sol</figure>
+  </div>
+
+  <h2><span class="letra">A</span> Foco único</h2>
+  <p class="nota">Uma coisa grande no meio: o que fazer agora. O resto vira lista fina ao lado. Menos coisa na cabeça.</p>
+  <div class="tela a">
+    <div class="barra"><b><svg><use href="#broto"/></svg>PrepEnem</b><span class="on">Início</span><span>Estudar</span><span>Cartões</span><span>Redação</span></div>
+    <div class="corpo">
+      <div class="heroi">
+        <span class="tag">Hoje</span>
+        <div class="oi">Cinemática · Base</div>
+        <div class="peq">7 de 20 questões. Faltam uns 18 minutos.</div>
+        <div class="barrinha" style="max-width:340px"><i style="width:35%"></i></div>
+        <span class="btn">Continuar</span>
+      </div>
+      <div class="lado">
+        <div class="linha"><span>Revisão de hoje</span><b>12 cartões</b></div>
+        <div class="linha"><span>Leitura</span><b>15 páginas</b></div>
+        <div class="linha"><span>Redação</span><b>1 parágrafo</b></div>
+        <div class="linha"><span>Sequência</span><b>7 dias</b></div>
+      </div>
+    </div>
+  </div>
+
+  <h2><span class="letra">B</span> Blocos (bento)</h2>
+  <p class="nota">Tudo à vista, em blocos de tamanhos diferentes, como painel de aplicativo. Um bloco grande destaca o principal.</p>
+  <div class="tela b">
+    <div class="barra"><b><svg><use href="#broto"/></svg>PrepEnem</b><span class="on">Início</span><span>Estudar</span><span>Cartões</span><span>Redação</span></div>
+    <div class="corpo">
+      <div class="grade">
+        <div class="t g"><div><span class="tag">Continuar</span><div class="oi" style="margin-top:6px">Cinemática · Base</div></div><div><div class="peq">7 de 20</div><div class="barrinha" style="background:#fff"><i style="width:35%"></i></div><span class="btn" style="margin-top:12px">Continuar</span></div></div>
+        <div class="t"><span class="tag">Revisão</span><div class="num">12</div></div>
+        <div class="t"><span class="tag">Sequência</span><div class="num">7 dias</div></div>
+        <div class="t l"><span class="tag">Meta de leitura</span><div><div class="peq">15 páginas hoje</div><div class="barrinha"><i style="width:60%"></i></div></div></div>
+        <div class="t l"><span class="tag">Semana</span><div class="pontos"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i><i></i></div></div>
+        <div class="t"><span class="tag">Acertos</span><div class="num">74%</div></div>
+        <div class="t"><span class="tag">Redação</span><div class="peq">1 parágrafo</div></div>
+      </div>
+    </div>
+  </div>
+
+  <h2><span class="letra">C</span> Linha do dia</h2>
+  <p class="nota">O dia vira uma fila de passos, de cima para baixo. O passo da vez tem sombra e botão. Bom para quem se perde.</p>
+  <div class="tela c">
+    <div class="barra"><b><svg><use href="#broto"/></svg>PrepEnem</b><span class="on">Início</span><span>Estudar</span><span>Cartões</span><span>Redação</span></div>
+    <div class="corpo">
+      <div class="oi">Seu dia</div>
+      <div class="peq">3 de 5 passos feitos</div>
+      <div class="passos">
+        <div class="passo feito"><div>Revisão de hoje<small>12 cartões</small></div><span class="peq">feito</span></div>
+        <div class="passo feito"><div>Leitura<small>15 páginas</small></div><span class="peq">feito</span></div>
+        <div class="passo agora"><div>Cinemática · Base<small>7 de 20 questões</small></div><span class="btn" style="padding:6px 14px">Continuar</span></div>
+        <div class="passo"><div>Redação<small>1 parágrafo</small></div><span class="peq">depois</span></div>
+        <div class="passo"><div>Fechar o dia<small>1 minuto</small></div><span class="peq">depois</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pergunta"><b>Me diga a letra</b> do Início (A, B ou C). Se gostar do traço fino, eu troco as plantas do site por ele.</div>
+</main>
+</body>
+</html>
