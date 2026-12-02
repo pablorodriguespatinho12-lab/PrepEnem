@@ -9,6 +9,7 @@ import { rotuloDaQuestao } from '@/lib/treino-etapas';
 import { toast } from 'sonner';
 import dynamic from 'next/dynamic';
 import { IA_NO_ESTUDO } from '@/lib/ia-no-estudo';
+import { GRUPOS_DE_FONTE, NIVEIS, contarPor, grupoDaQuestao } from '@/lib/banco-grupos';
 
 // O enunciado tem fórmula em $...$: em <p> cru aparecia "$\\log_2$" (passeio do iniciante, 02/11/2026).
 const MathText = dynamic(() => import('@/components/math-text'), { ssr: false });
@@ -22,29 +23,16 @@ export default function BancoQuestoesPage() {
   const router = useRouter();
   const [materia, setMateria] = useState('');
   const [subtema, setSubtema] = useState('');
-  const [subtemasData, setSubtemasData] = useState<Record<string, string[]>>({});
-  const [counts, setCounts] = useState<Record<string, Record<string, number>>>({});
+  const [fonte, setFonte] = useState('');
+  const [nivel, setNivel] = useState('');
   const [search, setSearch] = useState('');
   const [questions, setQuestions] = useState<any[]>([]);
   const [loading, setLoading] = useState(true);
 
-  const fetchSubtemas = useCallback(async () => {
-    try {
-      const res = await fetch('/api/questions/subtemas');
-      const data = await res.json();
-      setSubtemasData(data.subtemas ?? {});
-      setCounts(data.counts ?? {});
-    } catch (e) {
-      console.error(e);
-    }
-  }, []);
-
   const fetchQuestions = useCallback(async () => {
     setLoading(true);
     try {
-      const params = new URLSearchParams();
-      if (materia) params.set('materia', materia);
-      const res = await fetch(`/api/questions?${params.toString()}`);
+      const res = await fetch('/api/questions');
       const data = await res.json();
       setQuestions(data.questions ?? data ?? []);
     } catch (e) {
@@ -52,31 +40,35 @@ export default function BancoQuestoesPage() {
     } finally {
       setLoading(false);
     }
-  }, [materia]);
-
-  useEffect(() => {
-    fetchSubtemas();
-  }, [fetchSubtemas]);
+  }, []);
 
   useEffect(() => {
     fetchQuestions();
   }, [fetchQuestions]);
 
-  // Filter questions
+  // Cada linha de botões conta o que sobra com os OUTROS filtros ligados (Pablo, 02/12/2026: banco bem organizado).
+  const passa = (q: any, ignorar: 'fonte' | 'nivel' | 'materia' | 'subtema' | '') => {
+    if (ignorar !== 'fonte' && fonte && grupoDaQuestao(q.origem, q.nivel) !== fonte) return false;
+    if (ignorar !== 'nivel' && nivel && q.nivel !== nivel) return false;
+    if (ignorar !== 'materia' && materia && q.materia !== materia) return false;
+    if (ignorar !== 'subtema' && subtema && q.subtema !== subtema) return false;
+    return true;
+  };
+  const contaFonte = contarPor(questions.filter((q) => passa(q, 'fonte')), (q) => grupoDaQuestao(q.origem, q.nivel));
+  const contaNivel = contarPor(questions.filter((q) => passa(q, 'nivel')), (q) => q.nivel ?? '');
+  const materiaTotals = contarPor(questions.filter((q) => passa(q, 'materia')), (q) => q.materia);
+  const doRecorte = questions.filter((q) => passa(q, 'subtema'));
+  const subtemasDaMateria = materia ? contarPor(doRecorte, (q) => q.subtema ?? '') : {};
+  const totalNoRecorte = questions.filter((q) => passa(q, 'materia')).length;
+
   const filtered = questions.filter((q) => {
-    if (subtema && q.subtema !== subtema) return false;
+    if (!passa(q, '')) return false;
     if (search) {
       const s = search.toLowerCase();
       return q.enunciado?.toLowerCase().includes(s) || q.subtema?.toLowerCase().includes(s);
     }
     return true;
   });
-
-  // Compute total per materia from subtemasData counts
-  const materiaTotals: Record<string, number> = {};
-  for (const m of MATERIAS) {
-    materiaTotals[m] = Object.values(counts[m] ?? {}).reduce((a, b) => a + b, 0);
-  }
 
   const [generating, setGenerating] = useState(false);
 
@@ -85,6 +77,8 @@ export default function BancoQuestoesPage() {
     params.set('mode', 'filtered');
     if (materia) params.set('materia', materia);
     if (subtema) params.set('subtema', subtema);
+    if (fonte) params.set('fonte', fonte);
+    if (nivel) params.set('nivel', nivel);
     router.push(`/treino?${params.toString()}`);
   };
 
@@ -103,7 +97,6 @@ export default function BancoQuestoesPage() {
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || 'Erro');
       toast.success(`${data.total} questões geradas pela IA!`);
-      await fetchSubtemas();
       await fetchQuestions();
     } catch (e: any) {
       toast.error(e.message || 'Erro ao gerar questões');
@@ -122,9 +115,44 @@ export default function BancoQuestoesPage() {
           </h1>
         </div>
         <p className="type-body text-muted-foreground mb-6">
-          Filtre por matéria e subtema, depois inicie um treino personalizado.
+          Escolha a fonte, o nível e a matéria. Cada botão mostra quantas questões sobram.
         </p>
       </motion.div>
+
+      {/* Fonte e nível */}
+      <div className="mb-5 space-y-3">
+        {[
+          { titulo: 'Fonte', valor: fonte, set: setFonte, conta: contaFonte, itens: GRUPOS_DE_FONTE.map((g) => ({ id: g.id, rotulo: g.rotulo, dica: g.dica })) },
+          { titulo: 'Nível', valor: nivel, set: setNivel, conta: contaNivel, itens: NIVEIS.map((n) => ({ id: n.id, rotulo: n.rotulo, dica: '' })) },
+        ].map((linha) => (
+          <div key={linha.titulo}>
+            <p className="type-meta font-semibold text-foreground mb-2">{linha.titulo}</p>
+            <div className="flex flex-wrap gap-2">
+              <button
+                onClick={() => linha.set('')}
+                className={`px-3 py-1.5 rounded-[var(--radius-control)] type-meta font-medium t-colors ${
+                  !linha.valor ? 'bg-primary text-primary-foreground' : 'bg-muted text-muted-foreground hover:bg-muted/80 hover:text-foreground'
+                }`}
+              >
+                Todas
+              </button>
+              {linha.itens.filter((it) => (linha.conta[it.id] ?? 0) > 0 || linha.valor === it.id).map((it) => (
+                <button
+                  key={it.id}
+                  title={it.dica}
+                  onClick={() => linha.set(it.id)}
+                  className={`px-3 py-1.5 rounded-[var(--radius-control)] type-meta font-medium t-colors ${
+                    linha.valor === it.id ? 'bg-primary text-primary-foreground' : 'bg-muted text-muted-foreground hover:bg-muted/80 hover:text-foreground'
+                  }`}
+                >
+                  {it.rotulo}
+                  <span data-numeric className="ml-1 opacity-60">({linha.conta[it.id] ?? 0})</span>
+                </button>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
 
       {/* Materia Grid */}
       <motion.div
@@ -141,7 +169,7 @@ export default function BancoQuestoesPage() {
         >
           <p className="type-meta font-medium">Todas</p>
           <p data-numeric className="type-caption text-muted-foreground mt-0.5">
-            {Object.values(materiaTotals).reduce((a, b) => a + b, 0)} q
+            {totalNoRecorte} q
           </p>
         </button>
         {MATERIAS.map((m) => (
@@ -163,7 +191,7 @@ export default function BancoQuestoesPage() {
       </motion.div>
 
       {/* Subtema Filter */}
-      {materia && (subtemasData[materia]?.length ?? 0) > 0 && (
+      {materia && Object.keys(subtemasDaMateria).length > 0 && (
         <motion.div
           initial={{ opacity: 0, height: 0 }}
           animate={{ opacity: 1, height: 'auto' }}
@@ -181,7 +209,7 @@ export default function BancoQuestoesPage() {
             >
               Todos
             </button>
-            {(subtemasData[materia] ?? []).map((st) => (
+            {Object.keys(subtemasDaMateria).sort().map((st) => (
               <button
                 key={st}
                 onClick={() => setSubtema(st)}
@@ -190,7 +218,7 @@ export default function BancoQuestoesPage() {
                 }`}
               >
                 {st}
-                <span data-numeric className="ml-1 opacity-60">({counts[materia]?.[st] ?? 0})</span>
+                <span data-numeric className="ml-1 opacity-60">({subtemasDaMateria[st] ?? 0})</span>
               </button>
             ))}
           </div>

@@ -46,6 +46,8 @@ export default function TreinoPage() {
   const isErrosReview = mode === 'erros';
   const filterMateria = searchParams?.get('materia') ?? '';
   const filterSubtema = searchParams?.get('subtema') ?? '';
+  const filterFonte = searchParams?.get('fonte') ?? '';
+  const filterNivel = searchParams?.get('nivel') ?? '';
   const errosQuestionIds = searchParams?.get('questionIds') ?? '';
   const planWeekNumberParam = searchParams?.get('weekNumber');
   const planDayIndexParam = searchParams?.get('dayIndex');
@@ -176,7 +178,7 @@ export default function TreinoPage() {
         const res = await fetch('/api/treino/filtered', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ materia: filterMateria, subtema: filterSubtema, quantidade: 20 }),
+          body: JSON.stringify({ materia: filterMateria, subtema: filterSubtema, fonte: filterFonte, nivel: filterNivel, quantidade: 20 }),
         });
         const resData = await res.json();
         loadedQs = resData?.questions ?? [];
@@ -306,7 +308,7 @@ export default function TreinoPage() {
       setLoading(false);
     }
     // eslint-disable-next-line
-  }, [isReview, isFiltered, filterMateria, filterSubtema]);
+  }, [isReview, isFiltered, filterMateria, filterSubtema, filterFonte, filterNivel]);
 
   // /treino sem nada na URL é o endereço antigo (o navegador ainda lembra):
   // abria a sessão do plano em vez das provas (Pablo, 11/11/2026).
