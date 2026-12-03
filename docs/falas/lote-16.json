@@ -1,0 +1,310 @@
+{
+  "d2-banco-qui-ph-20": {
+    "6": "Com C_a = 0,5 mol/L, V_a = 30 ÷ 1 000 = 0,03 L e V_b = 10 ÷ 1 000 = 0,01 L. Quantos 10 mL cabem em 30 mL? São 30 ÷ 10 = 3."
+  },
+  "d2-dificil-nat-17": {
+    "4": "Filhos: IᴬIᴮ, Iᴬi, Iᴮi, ii. Dos 4, só 1 é ii: 1 de 4 = 25%."
+  },
+  "d2-dificil-mat-02": {
+    "8": "Parece certo somar 60% + 25% = 85% vendidos e achar que sobrou 15%. Mas o 25% é só do que sobrou do sábado, não do estoque todo. No domingo ficou 75% dos 40%: F = 0,40 × 0,75 = 0,30."
+  },
+  "d2-escada-mat-est-b04": {
+    "7": "Os dois pesos juntos: p = 1 + 3 = 4."
+  },
+  "d2-banco-fis-ter-01": {
+    "7": "Parece certo usar 50. Mas o c está em cal por GRAMA. Passe para gramas: m = 50 × 1 000 = 50 000 g."
+  },
+  "d2-dificil-mat-05": {
+    "8": "Parece certo dividir igual: 36 000 ÷ 3 = 12 000 para cada uma. Mas elas combinaram dividir pelo que cada uma investiu. A Carla pôs 30 000 dos 100 000: F = 30 000 ÷ 100 000 = 0,30."
+  },
+  "d2-dificil-mat-15": {
+    "6": "O quintal é um retângulo: base × altura. AQ = 20 × 15 = 300 m²."
+  },
+  "d2-dificil-mat-13": {
+    "6": "A área é 0 quando x = 0 (sem lado). Também é 0 quando 80 − 2x = 0, ou seja, x = 80 ÷ 2 = 40. O topo fica no meio dos dois zeros."
+  },
+  "d2-dificil-mat-14": {
+    "7": "Parece certo multiplicar por 4, o número de dobras: 500 × 4 = 2 000. Mas cada dobra multiplica por 2, uma depois da outra: Q = 2 × 2 × 2 × 2 = 16."
+  },
+  "d2-medio-nat-06": {
+    "6": "Parece certo usar os 200 N inteiros: 200 ÷ 40 = 5. Mas o atrito come 80 N: F = 200 − 80 = 120 N."
+  },
+  "d2-dificil-mat-19": {
+    "12": "1 litro tem 1 000 cm³. Então 5,4 litros dão L = 5,4 × 1 000 = 5 400 cm³."
+  },
+  "d2-dificil-mat-17": {
+    "8": "Parece certo somar os dois lados: 15 + 8 = 23. Mas o cabo corta o canto em linha reta, então é mais curto. O cabo vezes ele mesmo tem que dar 289. Como 17 × 17 = 289, C = 17 m."
+  },
+  "cmoudnnsx001tuoz9obomxs7x": {
+    "9": "Cada 5 km gasta 1 kWh. Quantos 5 cabem em 110? E = 110 ÷ 5 = 22 kWh."
+  },
+  "cmoudnnso001puoz93jgvg2as": {
+    "9": "Três vezes 3,59 V: U = 3 × 3,59 = 10,77 V. Cai na faixa de 10,5 a 10,9 V: carrinho de controle remoto. Letra D."
+  },
+  "d2-banco-fis-ter-13": {
+    "5": "Quantidade: 100 g. Cada grama pede 540 cal: Q = 100 × 540 = 54 000 cal."
+  },
+  "cmouei99m0080uoz9m46w0uba": {
+    "13": "III: 6 × 15 + 2 × 1 × 6 + 2 × 1 × 15 = 90 + 12 + 30 = 132. IV: 15 × 4 + 2 × 1,5 × 15 + 2 × 1,5 × 4 = 60 + 45 + 12 = 117. V: 3 × 12 + 2 × 2,5 × 3 + 2 × 2,5 × 12 = 36 + 15 + 60 = 111."
+  },
+  "d2-banco-fis-ter-10": {
+    "4": "Óleo: cada grau custa 100 × 0,5 = 50 cal. Com 1 000 cal, sobe 1 000 ÷ 50 = 20 °C."
+  },
+  "cmouei997007tuoz9525ttsvy": {
+    "12": "Cada cm do papel vale 50 cm de verdade. A altura do espaço é E = 3,8 × 50 = 190 cm."
+  },
+  "cmoudnnye0041uoz9ryp2dxoj": {
+    "11": "Exemplo: d = 100, n = 3, L = 50 e s = 10%. As diárias dão 100 × 3 = 300. O serviço é 10% de 300, que é 30. Total: 300 + 50 + 30 = 380."
+  },
+  "cmouei97t0073uoz9docgkvnz": {
+    "6": "Resistência total: 4,5 + 3 × 0,5 = 6 Ω. A tensão que sobra é 1,5 V: a corrente é 1,5 ÷ 6 = 0,25 A."
+  },
+  "d2-escada-fis-ita-opt-00d": {
+    "17": "j = 2 dá 14 (fora). Ficam dentro j = −2, −1, 0 e 1: são 4 imagens, par = 4.",
+    "20": "j = −2 dá −14 (fora), j = 2 dá 10 (dentro) e j = 3 dá 16 (fora). Ficam dentro j = −1, 0, 1 e 2: são 4 imagens, imp = 4."
+  },
+  "d2-escada-fis-ita-opt-00b": {
+    "13": "A frequência não muda e o comprimento de onda cai: n = λ no vácuo ÷ λ no vidro. nv = 600 ÷ 400 = 1,5."
+  },
+  "d2-dificil-mat-08": {
+    "8": "Cada cm da planta vale 50 cm no chão. O lado de 12 cm vira 12 × 50 = 600 cm. Em metros, 600 ÷ 100 = 6: LA = 6 m.",
+    "9": "Parece certo fazer 12 × 8 = 96 e 96 × 50 = 4 800. Mas a escala vale para o COMPRIMENTO, e cada lado cresce 50 vezes, antes de multiplicar. O lado de 8 cm vira 8 × 50 = 400 cm.",
+    "10": "A escala tem que entrar nos dois lados, antes de multiplicar. Passe 400 cm para metros: 400 ÷ 100 = 4, então LB = 4 m."
+  },
+  "d2-banco-qui-amb-15": {
+    "4": "Macete de Química Ambiental: siga as unidades, de bois até CO₂. Rebanho: 200 × 60 = 12 000 kg, ou 12 t de metano. Cada tonelada vale 28 de CO₂. Separe 12 em 10 e 2: 10 × 28 = 280 e 2 × 28 = 56.",
+    "7": "As 12 t de metano foram trocadas por CO₂ em dois pedaços. Some os dois: 280 + 56 = 336, então C = 336 t."
+  },
+  "d2-reforco-mat-esp-02": {
+    "6": "Multiplique as três medidas: V = 2 × 1,5 × 1 = 3 m³. Depois multiplique por 1 000, porque 1 m³ = 1 000 L."
+  },
+  "cmouei967006buoz9sn75cdpe": {
+    "7": "Em t segundos a água cai 5 × t × t. Em 1 s cairia 5 m, mas ela só cai 1 m, então o tempo é menor que 1 s. Queremos 5 × t × t = 1, ou seja, t × t = 1 ÷ 5 = 0,2.",
+    "12": "Andar 3 m em 1 s é 3 m/s. Andar 3 m em meio segundo é 3 ÷ 0,5 = 6 m/s. A velocidade vezes ela mesma dá 6 × 6 = 36.",
+    "13": "Aqui v = 3 ÷ t. Teste com meio segundo, t = 0,5: t × t = 0,5 × 0,5 = 0,25. Então v × v = 9 ÷ 0,25 = 36."
+  },
+  "d2-facil-mat-05": {
+    "6": "Parece certo fazer 60 ÷ 15 = 4 (total ÷ parte). Mas a fração é a PARTE dividida pelo TOTAL: F = 15 ÷ 60 = 0,25."
+  },
+  "d2-dificil-nat-02": {
+    "10": "O aquecedor tem resistência menor e deixa passar mais corrente: 6 A contra 2 A. Em série (um depois do outro no mesmo fio), as resistências somariam: 20 + 60 = 80. Aí a corrente seria só 120 ÷ 80 = 1,5 A."
+  },
+  "d2-dificil-mat-20": {
+    "11": "Parece certo achar que o volume cai à metade: 120 ÷ 2 = 60. Mas a metade vale para as TRÊS medidas. O volume fica 2 × 2 × 2 = 8 vezes menor. Lados do frasco de viagem: 2, 1,5 e 5."
+  },
+  "cmouei99v0085uoz9r71wzkgb": {
+    "8": "Parece certo fazer 2 × 4 = 8, ou achar que metade e dobro se anulam. Mas T⁴ é 2 × 2 × 2 × 2 = 16. Metade e dobro não se anulam: um é ao quadrado, o outro à quarta."
+  },
+  "cmouei9850079uoz9am4gd7bz": {
+    "9": "Parece certo tirar 10% − 2% = 8% e achar que o cartão sai por 1 080. Mas o desconto de 2% é sobre o preço NORMAL, 1 100, e não sobre 1 000. Fica V = 1 100 × 0,98 = 1 078."
+  },
+  "d2-facil-mat-13": {
+    "6": "Cada km custa 2. São 10 km: K = 2 × 10 = 20."
+  },
+  "d2-banco-qui-amb-06": {
+    "6": "Macete de Química Ambiental: renovável é o que volta sozinho rápido (sol, vento, água, planta). Some água, vento, biomassa e Sol: 60 + 12 = 72, 72 + 8 = 80 e 80 + 5 = 85%. Os outros 15% são gás e carvão, que vêm de baixo da terra.",
+    "8": "Ficam: água 60, vento 12, biomassa 8, Sol 5. Some aos poucos: 60 + 12 = 72 e 72 + 8 = 80. Falta o Sol: 80 + 5 = 85%."
+  },
+  "d2-dificil-nat-09": {
+    "5": "CO₂: 60 × 2,3, em dois pedaços: 60 × 2 = 120 e 60 × 0,3 = 18. Juntando: 120 + 18 = 138 kg.",
+    "7": "Litros: cada litro faz 10 km, então 600 ÷ 10 = 60 L. CO₂: 60 × 2,3 = 138 kg."
+  },
+  "d2-banco-qui-ph-04": {
+    "6": "Macete de Soluções: cada ácido gasta 1 NaOH. Quantos 4 mL cabem em 20 mL? São 5, então o ácido tem 0,1 ÷ 5 = 0,02 mol/L. Em gramas: 0,02 × 90 = 1,8 g/L.",
+    "10": "São 0,02 mol em cada litro, e cada mol do ácido pesa 90 g. Então 0,02 × 90 = 1,8 g em cada litro."
+  },
+  "d2-medio-mat-04": {
+    "7": "Parece certo fazer 20% de 800 = 160. Mas os 20% só valem para as meninas, não para a escola toda. Primeiro conte as meninas, 55% de 800: ME = 55 ÷ 100 × 800 = 440."
+  },
+  "d2-banco-qui-ph-11": {
+    "5": "Quantas caixinhas de 200 mL cabem em 1 L? São 5: suco 22 × 5 = 110 e achocolatado 18 × 5 = 90. A lata de 250 mL cabe 4 vezes: energético 27 × 4 = 108. Macete de Soluções: compare gramas em 1 L."
+  },
+  "d2-banco-qui-ph-12": {
+    "8": "São 980 000 ÷ 98 = 10 000 mol de ácido e de calcário. Cada mol de calcário pesa 100 g: 10 000 × 100 = 1 000 000 g. Isso é 1 000 000 ÷ 1 000 = 1 000 kg."
+  },
+  "d2-banco-qui-ph-15": {
+    "10": "Cada NaOH gasta 1 vitamina C: quando ela acaba, a conta da base é a conta do ácido. Se 1 mol pesa 176 g, 0,0025 mol pesa 0,44 g, ou 440 mg. A diferença para 500 mg é 500 − 440 = 60 mg."
+  },
+  "d2-medio-mat-08": {
+    "7": "Todo dia perde 1 200 mL. Em 30 dias: ML = 1 200 × 30 = 36 000 mL."
+  },
+  "d2-medio-mat-09": {
+    "6": "Parece certo tirar 7 de novo, para a média continuar 7. Mas as notas anteriores foram 6, 8 e 5, e elas pesam. Média 7 em 4 provas quer dizer: S = 7 × 4 = 28.",
+    "7": "Some as três notas: J = 6 + 8 + 5 = 19."
+  },
+  "d2-medio-mat-11": {
+    "8": "Junte os dois grupos: N = 10 + 30 = 40 camisetas."
+  },
+  "d2-medio-mat-18": {
+    "8": "Parece certo parar em 600. Mas 600 é só o fundo, e a massa tem altura. Volume = fundo × altura: V = 600 × 5 = 3 000 cm³."
+  },
+  "d2-medio-mat-20": {
+    "9": "Parece certo fazer 6 × 10 = 60 (lado × altura). Mas a base é um quadrado inteiro, lado × lado: AB = 6 × 6 = 36 cm².",
+    "10": "Agora use a altura: T = 36 × 10 = 360."
+  },
+  "d2-banco-fis-ond-05": {
+    "5": "Macete de Ondas: tempo = distância ÷ velocidade, em cada meio. Ar: quantos 340 m cabem em 1 700 m? São 5 s, porque 340 × 5 = 1 700. Tirando o tempo menor, 0,34 s: 5 − 0,34 = 4,66 s."
+  },
+  "q-fis-001": {
+    "6": "Parece certo fazer 72 ÷ 10 = 7,2. Mas o tempo está em segundos e a velocidade em km/h: misturou unidades. Passe para m/s: 72 ÷ 3,6 = 20 m/s.",
+    "7": "Agora com a unidade certa, a velocidade vai de 0 até 20 m/s. A mudança é Δv = 20 − 0 = 20 m/s."
+  },
+  "d2-banco-fis-ele-06": {
+    "6": "Energia: 10 × 600 = 6 000 Wh, que são 6 kWh. Cada kWh custa R$ 0,90: 6 × 0,90 = 5,40 reais."
+  },
+  "d2-banco-fis-ele-09": {
+    "10": "Com metade do empurrão, a corrente também cai à metade: 22 A viram 11 A. Números pequenos: 4 × 4 = 16. Com a metade, 4 ÷ 2 = 2 e 2 × 2 = 4. Metade vezes metade dá um quarto: 4 é um quarto de 16."
+  },
+  "d2-acima-mat-01": {
+    "11": "O desconto de 10% é sobre o preço de venda, 300. Sobram 90% dele: PP = 300 × 0,90 = 270."
+  },
+  "d2-dificil-mat-04": {
+    "7": "O 2º mês cobra 10% sobre 2 200, não sobre 2 000: D2 = 2 200 × 1,10 = 2 420."
+  },
+  "d2-dificil-mat-07": {
+    "6": "Tempo = distância ÷ velocidade. Na ida: TI = 18 ÷ 24 = 0,75 hora."
+  },
+  "d2-dificil-mat-11": {
+    "7": "Parece certo achar que a média fica 30, pois sai 1 pessoa e entra 1. Mas quem saiu tem 54 e quem entrou tem 18: a soma caiu 54 − 18 = 36. A soma nova é S = 720 − 54 + 18 = 684."
+  },
+  "d2-dificil-mat-12": {
+    "8": "Parece certo cobrar R$ 6 em todos os 17 m³: 17 × 6 = 102. Mas os 10 primeiros m³ já estão nos R$ 40. Os R$ 6 valem só para o que passou: X = 7 × 6 = 42."
+  },
+  "d2-banco-mat-cob-06": {
+    "4": "Macete de cobrir: no triângulo de lados iguais, a altura é 1,80 × 1,7 ÷ 2 = 1,53. Do centro até a ponta são 2/3 dela: um terço é 0,51 e dois terços são 1,02. A sobra vai para metros: 10 ÷ 100 = 0,10 m.",
+    "8": "Dois terços: 1,02. Some a sobra: 1,02 + 0,10 = 1,12. O dobro disso é 2 × 1,12 = 2,24."
+  },
+  "d2-banco-fis-ele-13": {
+    "6": "Corrente: 220 ÷ 22 = 10 A. No refletor, de 20 Ω: U = 20 × 10 = 200 V."
+  },
+  "d2-banco-fis-ele-16": {
+    "6": "No mês: 0,4 × 5 × 30 = 60 kWh. Quantos 60 cabem em 240? São 240 ÷ 60 = 4 placas."
+  },
+  "d2-banco-fis-ele-20": {
+    "6": "A corrente é 120 ÷ 40 = 3 A. A potência é 120 × 3 = 360 W."
+  },
+  "d2-medio-nat-01": {
+    "6": "Parece certo usar só o micro-ondas. Mas os dois estão ligados juntos: P = 1 320 + 880 = 2 200 W."
+  },
+  "d2-banco-qui-est-01": {
+    "5": "Macete de Estequiometria: veja quantas vezes a sua quantidade cabe na receita. Receita: 2 mol de azida dão 3 mol de N₂. Os 4 mol são 4 ÷ 2 = 2 vezes a receita. Então saem 2 × 3 = 6 mol de N₂."
+  },
+  "cmouei98h007guoz91txuz97g": {
+    "12": "São 150 docinhos grandes, cada um com a massa de 8 pequenos: D = 150 × 8 = 1 200."
+  },
+  "d2-acima-mat-07": {
+    "10": "Letra B. O curral é de 25 m por 50 m, com área A = 25 × 50 = 1 250 m²."
+  },
+  "d2-acima-mat-08": {
+    "7": "Com log: 800 = 8 × 100, então 3 × 0,3 + 2 = 2,9, e N × 0,3 > 2,9 dá N > 9,67. N é inteiro: 2 elevado a 9 = 512 e 500 × 512 = 256 000, pouco. Mais uma dobra: 512 × 2 = 1 024.",
+    "8": "N é inteiro e maior que 9,67, então N = 10. Confira: 500 × 1 024 = 512 000, que passa de 400 000."
+  },
+  "d2-acima-mat-09": {
+    "8": "Parece certo fazer base × altura ÷ 2 com 14 e 13, mas 13 não é a altura. Use a fórmula dos 3 lados: dentro da raiz, 21 × 8 × 7 × 6 = 7 056. Como 84 × 84 = 7 056, a raiz é 84: S = 84 m²."
+  },
+  "d2-acima-mat-05": {
+    "7": "Média = soma ÷ quantidade, então soma = média × quantidade: S = 7 × 5 = 35.",
+    "8": "A moda 4 tem que aparecer mais de uma vez, e a mediana 6 é o 3º número. Os dois 4 só cabem nas 2 primeiras posições. A lista começa com 4, 4, 6: P = 4 + 4 + 6 = 14."
+  },
+  "d2-acima-mat-06": {
+    "8": "Parece certo fazer a mesma conta no desvio: 3 × 2 + 5 = 11. Mas somar 5 move todos juntos e não muda a distância entre eles. Só multiplicar por 2 abre as distâncias ao dobro: S = 3 × 2 = 6."
+  },
+  "d2-banco-mat-p26-06": {
+    "6": "É a área do círculo: π × raio × raio. T = 3 × 10 × 10 = 300 cm².",
+    "7": "O centro precisa ficar a 3 cm da linha para a ficha não tocar nela. O raio da região boa é 10 − 3 = 7 cm. A área boa é B = 3 × 7 × 7 = 147 cm²."
+  },
+  "d2-banco-mat-p26-05": {
+    "6": "É a área do círculo: π × raio × raio. T = 3 × 5 × 5 = 75 cm².",
+    "8": "O raio da região boa é 5 − 1 = 4 cm. A área boa é B = 3 × 4 × 4 = 48 cm²."
+  },
+  "d2-acima-mat-03": {
+    "6": "A escala 1:50 000 diz: 1 cm no mapa = 50 000 cm no chão. 1 metro tem 100 centímetros: 50 000 ÷ 100 = 500 m. 1 quilômetro tem 1 000 metros: para virar km, divida por 1 000.",
+    "8": "Parece certo usar o mesmo 0,5: 12 × 0,5 = 6 km². Mas 1 cm² é um quadrado de 1 cm por 1 cm, e CADA lado vale 0,5 km. Área é lado × lado: K = 0,5 × 0,5 = 0,25 km²."
+  },
+  "d2-banco-mat-p26-16": {
+    "6": "A volta toda do círculo mede 2 × π × raio. C = 2 × 3 × 30 = 180 m."
+  },
+  "d2-banco-mat-p26-01": {
+    "7": "A altura vai da ponta até o meio do lado de baixo e forma um canto reto. Embaixo fica meio lado, 12 ÷ 2 = 6, e o lado inclinado mede 12. Multiplique cada um por ele mesmo: 12 × 12 = 144 e 6 × 6 = 36.",
+    "8": "A altura vezes ela mesma é o que sobra: 144 − 36 = 108. E 108 é 36 × 3, sendo que 36 é 6 × 6.",
+    "13": "Some a sobra de 1 m: R = 6,8 + 1 = 7,8 m. Com 6,8 m, sem a sobra, a luz só encosta na ponta. Alternativa C."
+  },
+  "d2-acima-mat-04": {
+    "8": "A enche 1 piscina em 6 h, então em 1 h enche 1/6. Multiplique em cima e embaixo por 2: 1 × 2 = 2 e 6 × 2 = 12. Então PA = 1/6 = 2/12.",
+    "9": "B enche 1 piscina em 4 h, então em 1 h enche 1/4. Multiplique em cima e embaixo por 3: 1 × 3 = 3 e 4 × 3 = 12. Então PB = 1/4 = 3/12.",
+    "11": "Parece certo tirar a média dos tempos, (6 + 4) ÷ 2 = 5 h, mas tempos não se somam. Some as partes por hora das torneiras e tire a do ralo: 2/12 + 3/12 − 1/12 = 4/12. Como 4 ÷ 4 = 1 e 12 ÷ 4 = 3, P = 1/3."
+  },
+  "d2-banco-mat-p26-18": {
+    "6": "O poste, o chão e o cabo formam um triângulo com um canto reto, e o cabo é o lado inclinado. Pitágoras: cabo × cabo = 12 × 12 + 5 × 5. Isso dá 144 + 25 = 169, e 13 × 13 = 169.",
+    "7": "Pitágoras: cabo × cabo = poste × poste + chão × chão, que deu 169. Como 13 × 13 = 169, o cabo antigo é V = 13 m.",
+    "8": "Parece certo dizer que o cabo cresceu 16 − 5 = 11 m, como o ponto no chão. Mas o cabo é inclinado e não cresce igual. Refaça com 16: 12 × 12 = 144 e 16 × 16 = 256. Somando: 144 + 256 = 400.",
+    "9": "Refeita a conta com 16, o cabo vezes ele mesmo dá 400. Como 20 × 20 = 400, o cabo novo é N = 20 m."
+  },
+  "d2-escada-fis-ele-01": {
+    "7": "Parece certo pensar: metade da tensão, metade da potência, 2 200 W. Mas com metade da tensão a corrente TAMBÉM cai à metade. A resistência vem da etiqueta: 220 × 220 = 48 400 e 48 400 ÷ 4 400 = 11 ohms.",
+    "8": "Com 110 V: 110 × 110 = 12 100 e 12 100 ÷ 11 = 1 100 W. É um quarto da potência da etiqueta. Letra A."
+  },
+  "d2-escada-fis-ond-02": {
+    "6": "Use a corda solta. Uma onda inteira é o dobro da corda: λ = 2 × 0,65 = 1,3 m. A velocidade é v = 1,3 × 220 = 286 m/s."
+  },
+  "d2-banco-fis-ond-12": {
+    "8": "Corte dois zeros: 3 600 ÷ 2 = 1 800 s. Cada minuto tem 60 s: t = 1 800 ÷ 60 = 30 min."
+  },
+  "d2-banco-fis-opt-06": {
+    "5": "Macete de Óptica: aqui é refração, lente que junta a luz é convergente e a que espalha é divergente. A lupa junta a luz: convergente. Quantas vezes mais forte = 50 ÷ 0,5. Dividir por 0,5 é fazer 50 × 2 = 100."
+  },
+  "d2-escada-fis-cin-01": {
+    "7": "Parece certo somar só o tempo pedalando: 30 + 20 = 50 min. Isso dá 24 km/h, a letra A. Mas a parada também faz parte do passeio: t = 30 + 10 + 20 = 60 min."
+  },
+  "d2-banco-qui-org-15": {
+    "6": "CH₂=CH₂: 2 + 2 = 4. Já em CH₃=CH₂, o carbono do CH₃ ficaria com 3 + 2 = 5 ligações."
+  },
+  "d2-banco-mat-p26-22": {
+    "7": "Some os dias dos 3 meses: agosto 31, setembro 30 e outubro 31. T = 31 + 30 + 31 = 92."
+  },
+  "d2-banco-qui-ph-02": {
+    "5": "Macete de Soluções: compare em vezes. Quantos copos de 250 mL cabem em 1 000 mL? São 4, então o copo tem 1,2 ÷ 4 = 0,3 g, que são 0,3 × 1 000 = 300 mg."
+  },
+  "d2-escada-fis-jun-din-01": {
+    "8": "Parece certo fazer 72 ÷ 10 = 7,2. Mas 72 está em km/h e o tempo em segundos. Passe para m/s: 72 ÷ 3,6 = 20 m/s."
+  },
+  "d2-escada-fis-jun-ele-01": {
+    "6": "Parece certo usar 1 segundo: 4 200 J. Mas a vazão é por MINUTO, que tem 60 segundos: E = 4 200 × 60 = 252 000 J."
+  },
+  "d2-banco-qui-ph-17": {
+    "6": "Quantas vezes 0,2 cabe em 0,4? São 0,4 ÷ 0,2 = 2 vezes. Então basta metade do volume: V_b = 100 ÷ 2 = 50 mL.",
+    "8": "50 mL são 50 ÷ 1 000 = 0,05 L. Se a base tivesse a concentração do ácido, bastariam 100 mL. Ela tem o dobro, então basta 100 ÷ 2 = 50 mL. Os mols da base são 0,4 × 0,05 = 0,02 mol."
+  },
+  "d2-banco-fis-ter-04": {
+    "5": "Macete de Termodinâmica: mudando de estado, calor = quantidade × L (o preço de cada grama). Derreter: 100 × 80 = 8 000 cal. Esquentar de 0 a 20 °C: 100 × 1 × 20 = 2 000 cal. Total: 8 000 + 2 000 = 10 000 cal."
+  },
+  "d2-banco-fis-ter-11": {
+    "4": "Macete de Termodinâmica: calor = quantidade × c × quanto muda. As duas estão a 80 °C e caem 80 − 20 = 60 °C. Xícara: 100 × 1 × 60 = 6 000 cal. A panela tem 10 vezes mais água: 10 × 6 000 = 60 000 cal.",
+    "6": "Xícara: 100 × 1 × 60 = 6 000 cal. A panela tem 1 000 g, que é 10 vezes mais: 10 × 6 000 = 60 000 cal."
+  },
+  "d2-banco-fis-ter-20": {
+    "4": "Macete de Termodinâmica: calor = quantidade × c × quanto muda. Calor: 100 kcal = 100 000 cal. Cada grama sobe 70 − 20 = 50 °C e pede 1 × 50 = 50 cal. Cabem 100 000 ÷ 50 = 2 000 g, ou 2 kg."
+  },
+  "d2-banco-fis-din-02": {
+    "7": "Parece certo fazer 39 ÷ 3 = 13. Mas o peso puxa para baixo: Peso = 3 × 10 = 30 N."
+  },
+  "d2-acima-mat-12": {
+    "10": "Escolha 2 das 3 arestas do canto como base: um triângulo com canto reto e lados de 3 cm. A área é B = 3 × 3 ÷ 2 = 4,5 cm². A 3ª aresta, de 3 cm, é a altura da pirâmide."
+  },
+  "d2-acima-mat-11": {
+    "9": "A base é um círculo: π × raio × raio. B = 3 × 4 × 4 = 48 cm²."
+  },
+  "d2-banco-mat-cob-20": {
+    "5": "Quadrada, lado = diâmetro: 2 × 0,60 = 1,20 e 1,20 × 1,20 = 1,44. Redonda: 3 × 0,36 = 1,08. A diferença é 1,44 − 1,08 = 0,36.",
+    "7": "Quadrada, lado = diâmetro: 2 × 0,60 = 1,20 e 1,20 × 1,20 = 1,44. Redonda: raio vezes raio é 0,60 × 0,60 = 0,36. Com π = 3, fica 3 × 0,36 = 1,08."
+  },
+  "d2-banco-fis-ele-12": {
+    "5": "R = U ÷ i: quantos 0,02 cabem em 7? Comece por 1: em 1 cabem 1 ÷ 0,02 = 50."
+  },
+  "d2-banco-fis-ele-15": {
+    "5": "100 000 ÷ 1 000 = 100: a pele molhada atrapalha 100 vezes menos. Com a pele molhada: i = 127 ÷ 1 000 = 0,127 A."
+  },
+  "d2-banco-fis-ele-18": {
+    "10": "No inverno, 220 ÷ 25 = 8,8 Ω, porque 25 × 8,8 = 220. No verão, 220 ÷ 12,5 = 17,6 Ω."
+  }
+}
