@@ -1,0 +1,310 @@
+{
+  "cmoudnny0003vuoz93hg9s6je": {
+    "8": "Marcar a barra mais alta dá V, alternativa E. O V só tem 40 × 60 ÷ 100 = 24. Já o I tem 105 × 20 ÷ 100 = 21."
+  },
+  "d2-escada-mat-ita-gra-00c": {
+    "21": "Em 5 dias comeram 12 · 5 = 60 kg. A ração que ainda há é F = 270 − 60 = 210 kg."
+  },
+  "cmoudnnwt003fuoz92knaxjy4": {
+    "8": "Em 10 000, o imposto é 10 × 5 000 ÷ 100 = 500. O imposto sobe aos poucos, sem salto. Sai D, que é em degraus."
+  },
+  "d2-escada-mat-ita-gra-00a": {
+    "17": "Conferindo o 5 · 1,5: 5 · 1 = 5 e 5 · 0,5 = 2,5. Somando, 5 + 2,5 = 7,5."
+  },
+  "cmpq9tfav0027wxc8wkuptq68": {
+    "7": "Parece certo de novo 4 em cada lugar (4 × 4 × 4 × 4 = 256). Mas um livro já está no 1º lugar e não repete, então L2 = 4 − 1 = 3."
+  },
+  "cmouei999007uuoz98vw6np0g": {
+    "9": "No grupo, cada equipe joga 3 vezes: 3 rodadas. Mais oitavas, quartas, semifinal e final: 4 rodadas. No total, R = 3 + 4 = 7."
+  },
+  "cmouei99o0081uoz9soovpnfj": {
+    "11": "T = 180 + 240 + 350 + 240 + 100 + 125 = 1 235. Letra D."
+  },
+  "d2-escada-fis-cin-03": {
+    "8": "O tempo está em segundos e o freio em m/s. Passe a velocidade para m/s: v = 72 ÷ 3,6 = 20 m/s. Sem converter, a conta dá 554,4 m, a letra E."
+  },
+  "cmoudnnyj0043uoz9b6fxv5oq": {
+    "7": "Coluna de número 6 no quadro: U = 8φ + 5."
+  },
+  "cmoudnnxw003tuoz9b423le8g": {
+    "9": "Parar em A, E, O, S é a alternativa A: são as letras antes do código. Lugares no alfabeto: A = 1, E = 5 e O = 15.",
+    "10": "No alfabeto, o lugar do S é 19: S = 19."
+  },
+  "cmoudnnxm003puoz9nknkrfq9": {
+    "9": "1990 a 2000: 292 000 − 219 000 = 73 000. 2000 a 2010: 365 000 − 292 000 = 73 000. Média: (73 000 + 73 000) ÷ 2 = 73 000. Em 2020: M = 365 000 + 73 000 = 438 000.",
+    "10": "1990 a 2000: 170 000 − 147 000 = 23 000. 2000 a 2010: 191 000 − 170 000 = 21 000. Média: (23 000 + 21 000) ÷ 2 = 22 000. Em 2020: P = 191 000 + 22 000 = 213 000.",
+    "11": "R = 438 000 ÷ 213 000 dá cerca de 2,056. Com duas casas: 2,06. Letra D."
+  },
+  "cmoudnnxt003suoz9zpriwdpc": {
+    "13": "A metade do total é M = 105 ÷ 2 = 52,5. Abaixo de 700: 35, falta. Abaixo de 800: 55, basta. Letra C."
+  },
+  "d2-escada-mat-ita-est-00c": {
+    "18": "O CV novo é 330 ÷ (2 750 + G) e tem de ser menor que 0,10. Então “algo” embaixo tem de ser maior que 330 ÷ 0,10 = 3 300. Exemplo: 330 ÷ 4 000 = 0,0825, menor que 0,10.",
+    "19": "330 ÷ (algo) < 0,10 quer dizer que “algo” tem de ser maior que 330 ÷ 0,10 = 3 300. Com 3 000 não serve: 330 ÷ 3 000 = 0,11, maior que 0,10."
+  },
+  "cmouei99j007zuoz9zlg5ktxb": {
+    "10": "I: 12 + 25 + 20 + 20 = 77. II: 71 e III: 71. IV: 75 e V: 75."
+  },
+  "cmouei99z0087uoz9xs9ndrrt": {
+    "14": "A = 20,17 + 1,5 = 21,67 m. Os tetos de 17, 18, 19 e 21 m são mais baixos: a bola bate. O de 40 m não é atingido. Letra D."
+  },
+  "cmoudnnxa003luoz9nsyu6s9y": {
+    "10": "O total continua R$ 10,00. Tire a batata e a hortaliça: 10 − 4,50 − 2 = R$ 3,50."
+  },
+  "cmoudnnwb0038uoz9voie5aoz": {
+    "10": "Parece certo usar 10 direto. Mas 10 é o diâmetro e a fórmula pede o raio, a metade: R = 10 ÷ 2 = 5 cm."
+  },
+  "cmoudnnya003zuoz9in8e3mcq": {
+    "9": "IV: 430 + 370 + 433 = 1 233. V: 435 + 425 + 420 = 1 280. A maior soma é a do lanche V."
+  },
+  "cmouei990007puoz9sd92lexr": {
+    "13": "10% é 10 em cada 100. A: 10% de 3 000 = 300 cliques e 3% de 300 = 9. B: 30% de 1 000 = 300 cliques e 2% de 300 = 6. Juntas: P = 9 + 6 = 15.",
+    "14": "Compradores crescem junto com o dinheiro. A: 300 é 3 vezes 100, então 3 × 9 = 27. B: 300 é 1,5 vez 200, então 1,5 × 6 = 9. Juntas: S = 27 + 9 = 36.",
+    "15": "Cresceu 36 − 15 = 21, e 21 ÷ 15 = 1,4. Depois 1,4 × 100 = 140, entre 100 e 150: bom. Letra C."
+  },
+  "cmoudnnub002euoz9u8date5a": {
+    "11": "R1 = 312 ÷ 9, perto de 34,7. R2 = 47 ÷ 4 = 11,75. R2 < R3 < R1 < R4 (< é “menor que”). Letra C.",
+    "12": "R3 = 54 ÷ 2 = 27. R4 = 106 ÷ 1 = 106. R2 < R3 < R1 < R4 (< é “menor que”)."
+  },
+  "cmouei95l0061uoz98gb4op68": {
+    "8": "O 1º pico alto está na linha entre 208 e 220 em A (214 s) e entre 220 e 232 em B (226 s). O atraso é t = 226 − 214 = 12 s."
+  },
+  "cmouei96k006huoz9z72894gk": {
+    "8": "Vazão de 3 L/min: 3 L são 3 000 g em 60 segundos. Em 1 segundo: m = 3 000 ÷ 60 = 50 g."
+  },
+  "cmouei97n0070uoz91wjogd7p": {
+    "9": "m = 12 ÷ 32 = 0,375 µg. O mais perto é 0,4 µg. Letra D."
+  },
+  "cmoudnnwm003cuoz9xjtillvd": {
+    "7": "Motor antigo em 20 km: 20 ÷ 16 = 1,25 L. O novo gasta 0,1 L a menos: L = 1,25 − 0,1 = 1,15 L.",
+    "8": "D = 20 ÷ 1,15 dá cerca de 17,39. Com uma casa depois da vírgula: 17,4 km/L. Alternativa D."
+  },
+  "cmouei98e007euoz9q8aszqui": {
+    "13": "30 × 40 = 1 200 e 40 + 20 = 60, então 1 200 ÷ 60 = 20. p = 20 + 20 = 40, que é o local IV. Letra D."
+  },
+  "d2-escada-fis-cin-07": {
+    "7": "O começo lento compensa o fim rápido, em pares: 0 + 20 = 20. Depois sobe 5 no começo, 0 + 5 = 5, e desce 5 no fim, 20 − 5 = 15. Cada par vale o mesmo que 10 + 10.",
+    "8": "Depois de subir 5 no começo e descer 5 no fim, o par soma 5 + 15 = 20. Cada par vale o mesmo que 10 + 10."
+  },
+  "d2-escada-fis-cin-09": {
+    "7": "O começo lento compensa o fim rápido, em pares: 0 + 20 = 20. Depois sobe 5 no começo, 0 + 5 = 5, e desce 5 no fim, 20 − 5 = 15. Cada par vale o mesmo que 10 + 10.",
+    "8": "Depois de subir 5 no começo e descer 5 no fim, o par soma 5 + 15 = 20. Cada par vale o mesmo que 10 + 10."
+  },
+  "d2-escada-mat-ita-fun-00a": {
+    "15": "Sem o gasto fixo, (p − 10) · (200 − 4p) vale: p = 10 dá 0, p = 20 dá 10 · 120 = 1 200 e p = 30 dá 20 · 80 = 1 600. Sobe até 30 e desce igual do outro lado, como um morro: isso é uma parábola aberta para baixo."
+  },
+  "d2-escada-mat-ita-esp-00c": {
+    "16": "0,0376 m² = 376 cm², pois 1 m² = 10 000 cm² (vírgula 4 casas à direita). As 6 faces são 3 pares iguais, então 2 · x · y + 2 · y · z + 2 · z · x = 2 · pr = 376. Logo pr = 376 ÷ 2 = 188 cm²."
+  },
+  "cume-mat-03": {
+    "12": "A altura vale 12. Em A, o formato 3, 4, 5 aumenta 3 vezes: o lado é 3 · 5 = 15. Em B, o formato 5, 12, 13 fica do mesmo tamanho: o lado é 13.",
+    "15": "Divida a área pela metade da soma: r = 84 ÷ 21 = 4. Resposta: alternativa D."
+  },
+  "cume-mat-05": {
+    "6": "Entregue 3 em cada uma das 4 tigelas: 3 · 4 = 12 balas. Sobram 48 − 12 = 36.",
+    "8": "Com b valendo 0, sobram 36 para A e C. São t + 1 jeitos: p = 36 + 1 = 37."
+  },
+  "d2-escada-mat-ita-esp-00b": {
+    "22": "V = 240 − 92,88 = 147,12 cm³. Fração do copo: 147,12 ÷ 240, ou, cortando um zero dos dois, 14,712 ÷ 24. 24 · 0,6 = 14,4 e sobram 0,312. Nessa sobra cabe 24 · 0,01 = 0,24."
+  },
+  "cume-mat-06": {
+    "9": "O 16 = 2 × 2 × 2 × 2 já traz o 2 quatro vezes, então e é 4 ou mais e o fator e + 1 é 5 ou mais. O fator 3 daria só 2 vezes, pouco. O menor fator que serve é 7: e = 7 − 1 = 6."
+  },
+  "cume-mat-01": {
+    "7": "Troque cos(2x): B = 8 · (2c² − 1 + 1). O −1 e o +1 se cancelam e fica B = 8 · 2c² = 16c². Um quadrado nunca é negativo. Só não pode ser zero, então c não pode ser 0.",
+    "11": "Agora x valendo 0: no ciclo, o seno de 0 é 0 e o cosseno é 1. Então T = (0 − 1) · (2 + 1) = −3. Negativo: não vale."
+  },
+  "cmpq9tf6q000bwxc81vzli5vs": {
+    "4": "Glicólise: 2 ATP. Ciclo de Krebs: 2 ATP. Fosforilação oxidativa: 34 ATP. No total, 2 + 2 + 34 = 38, e a maior parte vem da etapa final, a fosforilação oxidativa."
+  },
+  "d2-escada-mat-ita-pla-00b": {
+    "11": "Pitágoras ao contrário: XZ · XZ = 17 · 17 − 8 · 8 = 289 − 64 = 225, então XZ = 15. A área é T = 8 · 15 ÷ 2 = 120 ÷ 2 = 60 cm²."
+  },
+  "d2-escada-fis-cin-05": {
+    "6": "Velocidade do fim menos a do começo: m = 12 − 0 = 12 m/s."
+  },
+  "cume-mat-02": {
+    "7": "Compare com a equação do enunciado: s = 3a + 4 e p = 2a² + 9a − 5.",
+    "10": "A raiz de um quadrado devolve o a − 6, com os dois sinais. Com o sinal de mais, 3a + a = 4a e 4 − 6 = −2. Então y = (4a − 2) ÷ 2 = 2a − 1."
+  },
+  "d2-escada-mat-ita-esp-00a": {
+    "15": "Raio = 10 ÷ 2 = 5 cm. Na conta do volume entra raio · raio: 5 · 5 = 25.",
+    "29": "384 · 15 = 5 760 (10x: 3 840 e 5x: 1 920). Sobram 6 075 − 5 760 = 315, menos que 384: dá 15 e pouco. Antes de tirar a vírgula, é 15 · 38,4 = 576.",
+    "30": "Fica 607,5 ÷ 38,4 = 6 075 ÷ 384 (vezes 10 nos dois). Já 16 · 38,4 = 614,4 passa de 607,5. Então o resultado fica entre 15 e 16."
+  },
+  "d2-escada-mat-ita-com-00d": {
+    "11": "A tabela soma 17 + 15 = 32, + 13 = 45, + 11 = 56 e, com 9 + 6 + 4 + 3, chega a 78. Faltam 84 − 78 = 6 empates, e 28 − 6 = 22 jogos com vencedor. Nem precisa saber quais empataram.",
+    "19": "Nenhum empate: os 3 jogos saem dos 22 com vencedor: 22 · 21 · 20 = 9 240, e 9 240 ÷ 6 = 1 540. Pelo menos 1 empate: Mu = 3 276 − 1 540 = 1 736."
+  },
+  "d2-banco-qui-ele-17": {
+    "10": "C (50 g): faz 64 − 14, subtração sem sentido aqui. E (4 g): para no 56 ÷ 14 = 4, que é quantas vezes, não gramas."
+  },
+  "d2-escada-fis-ond-09": {
+    "6": "A espessura é 300 m: o som desce e sobe, então d = 300 × 2 = 600 m.",
+    "9": "Em 1 décimo: 600 ÷ 4 = 150 m. 1 s tem 10 décimos: v = 150 × 10 = 1 500 m/s. Letra B."
+  },
+  "cmoudnnx7003kuoz9aifv2qcp": {
+    "8": "O maior número de sachês é 2. Multiplique pelo preço: 2 × 3 = 6, ou seja, R$ 6,00."
+  },
+  "d2-escada-fis-opt-04": {
+    "9": "O 1 que sobrou são 10 décimos: 10 ÷ 2 = 5 décimos, ou 0,5. Então n = 1 + 0,5 = 1,5. Letra E."
+  },
+  "cmouei988007buoz96y6ivukp": {
+    "14": "III = 1 ÷ 2 = 0,5 e IV = 1. O maior é 2."
+  },
+  "d2-acima-mat-02": {
+    "10": "Inverso de cada número de faltas: 1, 1/2 e 1/3. Vezes 6 eles viram 6, 3 e 2, pois 6 ÷ 2 = 3 e 6 ÷ 3 = 2. A soma das partes é S = 6 + 3 + 2 = 11."
+  },
+  "d2-banco-fis-ond-06": {
+    "8": "Corte os milhares: 340 ÷ 50 = 34 ÷ 5 = 6,8. Então λ = 6,8 mm, perto de 7 mm."
+  },
+  "cmouei9810077uoz94kqj3d7a": {
+    "7": "Um acionamento a cada 48 minutos: quantos 48 cabem em 86 400? A = 86 400 ÷ 48 = 1 800."
+  },
+  "cmouei99p0082uoz9p61sg5mn": {
+    "12": "Parece certo fazer só π × 0,5 × 0,5 × 0,5 = 0,125π, mas falta o 4/3. Com ele, 4 × 0,125 = 0,5 e 0,5 ÷ 3 = 1/6. Então E = 4/3 × π × 0,125 = π/6 cm³."
+  },
+  "d2-escada-fis-ter-08": {
+    "6": "Massa × calor específico × graus. 2 × 4 000 = 8 000 e 8 000 × 5 = 40 000, então Q = 40 000 J."
+  },
+  "d2-escada-fis-ele-02": {
+    "8": "O par em paralelo vale 12 ÷ 2 = 6 ohms. Ele está em série com a 3ª lâmpada: Req = 6 + 12 = 18 ohms.",
+    "10": "Parece certo dar os 18 V a cada lâmpada: 18 × 18 ÷ 12 = 27 W, a letra B. Mas a bateria é dividida entre a lâmpada em série e o par. No par, a corrente de 1 A se divide em duas partes iguais: i = 1 ÷ 2 = 0,5 A.",
+    "11": "P = 0,5 × 0,5 × 12 = 0,25 × 12 = 3 W. A lâmpada em série gasta 12 W, 4 vezes mais. Letra C."
+  },
+  "d2-escada-mat-ita-ari-00b": {
+    "17": "Na 1ª operação, 80 ÷ 4 = 20 e 20 · 3 = 60. Olhando à frente: cada operação deixa 3/4, então 33,75 vai a uns 25, uns 19, uns 14 e uns 10. Faltam umas 4 operações, e só a 7ª e a 8ª pedem cuidado.",
+    "20": "4ª: 33,75 ÷ 4 = 8,4375 e · 3 = 25,3125, uns 25,31. 5ª: 25,31 ÷ 4 = 6,3275 e · 3 = 18,9825, uns 18,98. 6ª: 18,98 ÷ 4 = 4,745 e · 3 = 14,235, uns 14,24. 7ª: 14,24 ÷ 4 = 3,56 e · 3 = 10,68."
+  },
+  "d2-escada-mat-jun-equ-01": {
+    "6": "Parece certo somar 20% de 96: dá 115,20. Mas os 20% eram do preço ANTIGO, não dos 96. Ela pagou só F = 100% − 20% = 80% = 0,8 dele."
+  },
+  "d2-escada-fis-din-b01": {
+    "6": "As duas para o mesmo lado se somam: d = 30 + 20 = 50 N.",
+    "8": "r = 50 − 15 = 35 N. Sobra para a direita, o lado maior. Letra B."
+  },
+  "d2-escada-mat-equ-03": {
+    "6": "Parece certo dividir 48 por 3, por causa do “triplo”. Mas a soma tem o pai (3) E o filho (1): N = 3 + 1 = 4 partes.",
+    "7": "O filho tem f = 48 ÷ 4 = 12. O pai tem 36. Letra C."
+  },
+  "d2-escada-fis-din-b06": {
+    "6": "O empurrão menos o atrito: r = 200 − 50 = 150 N."
+  },
+  "d2-escada-mat-com-04": {
+    "7": "Um já foi usado: b = 5 − 1 = 4."
+  },
+  "d2-escada-fis-ita-cin-00a": {
+    "10": "O pórtico 2 está no km 124 e o 3 no km 130: kf = 130 − 124 = 6 km. Os 30 km da rodovia e o km 100 ficam fora: só vale o trecho entre os pórticos. O limite de caminhões (80 km/h) não vale para carro."
+  },
+  "d2-escada-mat-com-05": {
+    "6": "6 opções para o primeiro, 5 para o segundo: c = 6 × 5 = 30."
+  },
+  "d2-escada-fis-ita-cin-00d": {
+    "27": "Com seg = 5: 26 + 25 + 24 + 23 + 22 = 120. Também fecha os 120 m. Com seg = 15, a soma 15 + 14 + ... + 1 = 120 fecha também."
+  },
+  "d2-escada-mat-com-08": {
+    "7": "Cada letra combina com cada número: t = 3 × 4 = 12."
+  },
+  "d2-escada-fis-ita-din-00b": {
+    "16": "dis = 144 ÷ 19,2. Multiplicando os dois por 10, fica 1 440 ÷ 192. Teste com 7: 192 · 7 = 1 344.",
+    "17": "Em 1 440 ÷ 192 cabem 7, e sobram 1 440 − 1 344 = 96. Como 96 é metade de 192, dis = 7,5 m.",
+    "20": "O tempo é 6 ÷ 2,4. Multiplicando os dois por 10, fica 60 ÷ 24 = 2,5 s, pois 24 · 2,5 = 60.",
+    "21": "vol = √36 = 6 m/s. Conferindo a distância: a velocidade média é 6 ÷ 2 = 3, e 3 · 2,5 = 7,5 m."
+  },
+  "d2-banco-qui-est-07": {
+    "3": "A receita pesa em gramas, e o dado veio em mL. Primeiro, a massa, com números pequenos: 10 mL × 0,8 = 8 g. Aqui, 115 × 8 = 920, então 115 × 0,8 = 92 g."
+  },
+  "d2-banco-qui-org-12": {
+    "5": "C: 2 + 2 = 4 (a água não leva C). H: 4 + 6 − 2 = 8, porque a água leva 2 H."
+  },
+  "d2-dificil-mat-03": {
+    "9": "Na loja B, cada pote sai por 40 × 0,80 = 32. Os 4 potes: PB = 4 × 32 = 128."
+  },
+  "d2-escada-fis-ita-ter-00a": {
+    "21": "Perde 20%: 100% − 20% = 80% = 0,8. O útil (4,2) é menor que o total do gás, então divide: 4,2 ÷ 0,8. Multiplico os dois por 10: 42 ÷ 8. Cabem 5, pois 8 · 5 = 40.",
+    "22": "Em 42 ÷ 8 sobram 42 − 40 = 2, e 2 ÷ 8 = 0,25. Então 42 ÷ 8 = 5,25."
+  },
+  "d2-banco-mat-p26-12": {
+    "7": "Parece certo repetir os 30°, mas a regra de chegada igual à saída vale numa batida só, e aqui são duas tabelas. O triângulo tem o canto de 90° e o ângulo de 30° da primeira batida: D = 90 + 30 = 120°."
+  },
+  "d2-escada-fis-ita-ter-00b": {
+    "14": "De B a C, ΔV = 0: não há trabalho. De A a B, a área é um trapézio: a pressão média é (3 + 1) ÷ 2 = 2 (×10⁵ Pa) e a largura é 2 × 10⁻³ m³. Em trab = 2 × 10⁵ · 2 × 10⁻³, junte 2 · 2 = 4 e 100 000 · 0,001 = 100.",
+    "15": "trab = 2 × 10⁵ · 2 × 10⁻³ = 4 · 100 = 400 J.",
+    "16": "Gás monoatômico: U = (3/2) · n · R · T e n · R · T = p · V, então U = (3/2) · p · V. Em A: p · V = 3 · 100 = 300 J e U = 300 ÷ 2 · 3 = 450 J. Em C: p · V = 9 · 100 = 900 J."
+  },
+  "d2-banco-mat-p26-23": {
+    "8": "Parece certo ligar os 2 dias com uma reta, de 8 para 14. Mas pela curva, A + B = 8 e 4 × A + 2 × B = 14. Dividindo a segunda por 2: 4 ÷ 2 = 2, 2 ÷ 2 = 1 e 14 ÷ 2 = 7, então 2 × A + B = 7."
+  },
+  "cmouei97g006wuoz9y3g2z37b": {
+    "6": "A curva pede um puxão para o centro, em cima: massa × v × v ÷ tamanho da corda. Corda de 2 m: 24 × 40 ÷ 2 = 480 N. Com corda de 5 m, v × v = 20 × 5 = 100.",
+    "9": "Macete de Dinâmica: caindo da corda deitada, v × v = 20 × raio. Puxão da curva: 24 × v × v ÷ raio = 24 × 20 = 480 N. Cordas: peso 240 + 480 = 720 N, 360 N em cada. Folga de 25%: 360 ÷ 4 = 90, e 360 + 90 = 450 N."
+  },
+  "d2-escada-mat-gra-b06": {
+    "8": "3 × 50 = 150 cm. Como 100 cm são 1 m e 50 cm são meio metro, l = 1,5 m."
+  },
+  "d2-banco-qui-est-17": {
+    "3": "Mol é pacote de contar, como a dúzia. Pese os pacotes: O₂ = 16 + 16 = 32 e O₃ = 3 × 16 = 48. 96 g de O₂ são 96 ÷ 32 = 3 pacotes. A receita diz: 3 pacotes de O₂ dão 2 pacotes de O₃."
+  },
+  "d2-dificil-mat-10": {
+    "8": "Parece certo pegar só o 8, mas são 10 tempos, número par: o meio são dois. Em ordem: 5, 6, 7, 8, 8, 9, 10, 12, 30, 40. Os do meio são 8 e 9: MD = (8 + 9) ÷ 2 = 8,5."
+  },
+  "d2-escada-mat-esp-b04": {
+    "8": "Base quadrada: lado × lado, então b = 6 × 6 = 36."
+  },
+  "d2-banco-mat-cob-08": {
+    "8": "Quadrado: 20 × 20 = 400. Fora do círculo: 400 − 300 = 100. A parte de fora é 100 ÷ 400 = 0,25."
+  },
+  "d2-escada-fis-ita-ond-00a": {
+    "27": "dis = 600 − 360 = 240 m. Conferindo: 270 · 270 + 360 · 360 = 72 900 + 129 600 = 202 500 = 450 · 450. Resposta: alternativa D."
+  },
+  "d2-escada-mat-pla-b06": {
+    "6": "Comprimento × largura: j = 10 × 6 = 60."
+  },
+  "d2-escada-fis-ita-ond-00b": {
+    "28": "231,2 ÷ 1,7: multiplico os dois por 10 e fica 2 312 ÷ 17. Em partes: 17 · 100 = 1 700, 17 · 30 = 510 e 17 · 6 = 102."
+  },
+  "d2-escada-fis-ita-opt-00a": {
+    "19": "A imagem final deve ter 72 cm e o objeto da lente 2 tem 18 cm. O aumento é g2 = 72 ÷ 18 = 4."
+  },
+  "d2-escada-fis-ita-ond-00d": {
+    "21": "Piso: 140 ÷ kk tem de ser pelo menos 20. Com kk = 7, 140 ÷ 7 = 20: serve. Com kk = 8, 140 ÷ 8 = 17,5: não serve. Então kk é no máximo 7."
+  },
+  "d2-escada-mat-fun-b03": {
+    "6": "Altura depois menos altura antes: c = 26 − 14 = 12.",
+    "7": "Dia depois menos dia antes: p = 6 − 2 = 4."
+  },
+  "d2-escada-fis-ita-ele-00a": {
+    "25": "Morno (8 °C): 210 · 8 = 1 680 W de calor. Ele puxa 1 680 ÷ 0,8 = 16 800 ÷ 8 = 2 100 W. Superquente (24 °C): 210 · 24 = 5 040 W de calor.",
+    "29": "Em julho: 38 − 18 = 20 °C. O quente sobe só 16 (16 < 20, menor que): não basta. O superquente sobe 24 (24 ≥ 20): só ele serve. Pjul = 6 300 W = 6,3 kW."
+  },
+  "d2-escada-mat-est-b02": {
+    "9": "Conte as idades 12, 13, 14, 18 e 19: n = 5."
+  },
+  "d2-escada-fis-ita-opt-00c": {
+    "22": "atr = tle − tax = 15,517 − 15 = 0,517, perto de 0,52 µs. Conferindo: o raio lento anda 3 103,4 − 3 000 = 103,4 m a mais. Faça 103,4 ÷ 2 = 51,7 e depois ÷ 10⁸, o que dá 0,517 µs. Resposta: alternativa D."
+  },
+  "d2-medio-mat-17": {
+    "7": "Cada volta anda 180 cm. Em 100 voltas: CM = 180 × 100 = 18 000 cm."
+  },
+  "d2-escada-fis-ita-ele-00d": {
+    "12": "Escolho 6 A saindo de P, que divide certo por 3 e por 6 (com outro valor, a fração é a mesma). Nas 3 primeiras arestas, 6 ÷ 3 = 2 A em cada uma.",
+    "18": "Última: 12 · 2 = 24 V. Somando as quedas: 24 + 12 + 24 = 60 V. Então Req = 60 ÷ 6 = 10 Ω."
+  },
+  "d2-banco-fis-din-11": {
+    "5": "Mochila cheia: 50 ÷ 10 = 5 kg (cada 10 N é 1 kg). Tirando o 1 kg da mochila vazia: 5 − 1 = 4 kg de material.",
+    "8": "Mochila cheia: 50 ÷ 10 = 5 kg (cada 10 N é 1 kg). Tirando o 1 kg da mochila vazia: 5 − 1 = 4 kg de material."
+  },
+  "d2-escada-fis-ita-ele-00b": {
+    "21": "Exemplo com R = 5: corrente 12 ÷ 6 = 2 A. A potência é (5 · 2) · 2 = 20 W.",
+    "24": "R = 1: corrente 6 A e (1 · 6) · 6 = 36 W. R = 1,25: corrente 12 ÷ 2,25 ≈ 5,33 A e potência ≈ 35,6 W (com a corrente sem arredondar)."
+  },
+  "d2-banco-qui-ph-08": {
+    "12": "No ponto neutro, todo o ácido foi gasto pela base. Ácido: 0,02 × 0,05 = 0,001 mol, que gasta 2 × 0,001 = 0,002 mol de NaOH. Sem o 2 da equação, a conta daria o dobro (0,04), como contar 10 rodas como 10 bicicletas."
+  },
+  "d2-escada-mat-ari-b03": {
+    "7": "A quarta parte de 80: d = 80 ÷ 4 = 20."
+  },
+  "d2-banco-qui-ph-20": {
+    "4": "Faça 5 × 3 = 15 e ande a vírgula 1 + 2 = 3 casas, pois cada casa depois da vírgula divide por 10 (como 0,2 × 0,1 = 0,02): 0,015 mol. Gastou o triplo de volume de ácido, então o produto é 3 vezes mais concentrado: 3 × 0,5 = 1,5 mol/L."
+  }
+}

@@ -6,6 +6,7 @@ import { ALTURA, LARGURA, type AulaLousa as Aula, type Cena, type Cor, type Dese
 import { temFracao } from '@/lib/aula-lousa/fracoes';
 import { acomodarFracoes } from '@/lib/aula-lousa/espaco';
 import { TextoComFracoes } from './texto-com-fracoes';
+import { NaoEntendi } from './nao-entendi';
 import { Diagrama } from '@/components/visual/diagramas';
 import type { NomeDiagrama } from '@/lib/visual/especificacao';
 
@@ -105,7 +106,7 @@ function Balao({ falas }: { falas: Fala[] }) {
   );
 }
 
-export function AulaLousa({ aula, onFechar }: { aula: Aula; onFechar?: () => void }) {
+export function AulaLousa({ aula, questionId, onFechar }: { aula: Aula; questionId?: string; onFechar?: () => void }) {
   const total = aula.cenas.length;
   const [i, setI] = useState(0);
   const [rodada, setRodada] = useState(0); // "ver de novo" remonta a cena e o traço recomeça
@@ -153,6 +154,7 @@ export function AulaLousa({ aula, onFechar }: { aula: Aula; onFechar?: () => voi
       <div className="lousa-topo">
         <span>{i + 1}/{total}</span>
         <div className="lousa-barra"><i style={{ width: `${((i + 1) / total) * 100}%` }} /></div>
+        {questionId && <NaoEntendi key={i} questionId={questionId} tela={i + 1} fala={falas.map(([, f]) => f).join(' ')} />}
       </div>
 
       <div className="lousa-quadro" key={`${i}-${rodada}`}>

@@ -34,6 +34,7 @@ model User {
   leituras          RegistroLeitura[]
 
   @@index([username])
+  relatosAula RelatoAula[]
 }
 
 model Question {
@@ -78,6 +79,7 @@ model Question {
   @@index([materia, dificuldade])
   @@index([anoProva, diaProva, numeroQuestao])
   @@index([ancoraId])
+  relatosAula RelatoAula[]
 }
 
 model TrainingSession {
@@ -384,6 +386,24 @@ model TentativaLogin {
 }
 
 // Leitura: um registro por livro em cada dia fechado (30/11/2026).
+// "Não entendi" tocado numa tela da aula de lousa (03/12/2026): a lista do que consertar.
+// Guarda a frase do balão, não só o número: o tocador pode numerar diferente do banco.
+model RelatoAula {
+  id         String   @id @default(cuid())
+  userId     String
+  questionId String
+  tela       Int
+  fala       String
+  resolvido  Boolean  @default(false)
+  createdAt  DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  question Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, questionId, tela])
+  @@index([resolvido, createdAt])
+}
+
 model RegistroLeitura {
   id           String   @id @default(cuid())
   userId       String

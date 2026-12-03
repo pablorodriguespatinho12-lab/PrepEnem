@@ -1,0 +1,32 @@
+{
+  "cume-mat-04": {
+    "8": "O 1 é a altura da elipse, no ponto de cima. Do quadrado, 2 · 2 = 4 e 1 · 1 = 1. Então f² = 4 − 1 = 3, e f = √3, o número que vezes ele mesmo dá 3.",
+    "11": "Então y² é x² dividido por 12. Ponho esse y² na equação da elipse: x² dividido por 4, mais x² dividido por 12, dá 1.",
+    "13": "x² dividido por 4 é o mesmo que 3x² dividido por 12. Somando mais um x² dividido por 12, ficam 4x² dividido por 12, que é x² dividido por 3. Como isso dá 1, x² = 3.",
+    "14": "Agora y² = x² dividido por 12, ou seja, 3 dividido por 12, que é 1/4. Como 1/2 vezes 1/2 dá 1/4, y = 1/2. E x é √3: P está bem em cima do foco da direita.",
+    "16": "Pitágoras: d² = 12 + 1/4. Em quartos, 12 é o mesmo que 48/4.",
+    "19": "Então a distância longa é d = 7/2.",
+    "20": "A distância longa, 7/2, menos a curta, 1/2, dá 6/2, que é 3. Esse 3 é 2m.",
+    "21": "Se 2m = 3, a metade é m = 3/2."
+  },
+  "d2-banco-fis-ele-08": {
+    "10": "A palavra quilo quer dizer 1 000: 1 kWh são 1 000 Wh. Então 720 ÷ 1 000 = 0,72 kWh."
+  },
+  "d2-banco-fis-ele-11": {
+    "3": "A cada 2 V a mais, a corrente sobe 0,1 A: as duas crescem juntas. Divida a tensão pela corrente: 2 ÷ 0,1 = 20, porque 0,1 cabe 20 vezes em 2. E 4 ÷ 0,2 = 20. Dá sempre 20: a resistência é 20 Ω."
+  },
+  "d2-banco-fis-ele-13": {
+    "2": "Em série quer dizer um depois do outro, no mesmo caminho. Fio e refletor juntos somam 22 Ω, e passam 220 ÷ 22 = 10 A. No refletor ficam 20 × 10 = 200 V. Os outros 20 V se perdem no fio.",
+    "7": "No fio, 2 × 10 = 20 V. U ref é a tensão no refletor e R ref é a resistência dele. A resistência total é 20 + 2 = 22 Ω."
+  },
+  "d2-banco-qui-ph-08": {
+    "7": "Quantos 10 mL cabem em 50 mL? 5. O efluente tem um volume 5 vezes maior que o da base: 0,2 ÷ 5 = 0,04. Cada ácido gasta 2 NaOH, então divido por 2: 0,04 ÷ 2 = 0,02 mol/L.",
+    "8": "Os mols de ácido são a metade dos mols de base. A base tem 0,2 mol em cada litro, e foram usados 10 mL, que são 0,01 L.",
+    "10": "De novo: 0,2 ÷ 5 = 0,04. Divido por 2, porque cada ácido gasta 2 NaOH: 0,04 ÷ 2 = 0,02 mol/L.",
+    "11": "A concentração do ácido é 0,02 mol/L."
+  },
+  "d2-escada-mat-ita-equ-00b": {
+    "25": "z = 2: 0 + m · 1 + n · 2 = 11. Com n = 4, fica m + 8 = 11. A conta só tem t, sem t ao quadrado. Uma conta assim, que vale em t = 0 e em t = 1, vale em todo t.",
+    "30": "−1 + 7/3 = −3/3 + 7/3 = 4/3, então 5k/3 = 4/3. Multiplico os dois lados por 3: 5k = 4. Divido os dois lados por 5: k = 4/5."
+  }
+}

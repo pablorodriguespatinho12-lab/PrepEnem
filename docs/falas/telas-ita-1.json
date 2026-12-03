@@ -1,0 +1,30 @@
+{
+  "d2-escada-fis-ita-cin-00d": [
+    {
+      "depois": 5,
+      "titulo": "soma em degraus",
+      "linhas": ["4 + 3 + 2 + 1 = 10", "1 + 2 + 3 + 4 = 10", "5 + 5 + 5 + 5 = 20", "20 ÷ 2 = 10"],
+      "fala": "Escreva a soma e, embaixo, ela ao contrário. Cada coluna dá primeira mais última: 5. São 4 colunas: 20. Contei tudo duas vezes, então divido por 2: 10."
+    },
+    {
+      "depois": 13,
+      "titulo": "quebrando o 240",
+      "linhas": ["240 = 2 × 120", "240 = 4 × 60", "240 = 8 × 30", "240 = 16 × 15"],
+      "fala": "Vou tirando 2 de dentro do 240 até sobrar um ímpar: 15. Divisor de 15 é número que cabe nele sem sobrar: 1, 3, 5 e 15."
+    }
+  ],
+  "d2-escada-fis-ita-ond-00b": [
+    {
+      "depois": 4,
+      "titulo": "sirene chegando",
+      "linhas": ["exemplo: 10 ondas em 1 s", "340 − 170 = 170 m", "170 ÷ 10 = 17 m cada", "340 ÷ 17 = 20 por s"],
+      "fala": "Em 1 s o som anda 340 m e a sirene, no exemplo, 170 m atrás dele. As 10 ondas se apertam nos 170 m que sobram. Você ouve 20 por segundo: som mais agudo. É o efeito Doppler."
+    },
+    {
+      "depois": 9,
+      "titulo": "a parte que conta",
+      "linhas": ["indo reto até você:", "conta a velocidade toda", "passando de lado:", "não conta nada", "no meio: conta um pedaço"],
+      "fala": "O que muda o som é quanto a sirene encurta a distância até o microfone. Reto até ele, encurta o máximo. De lado, a distância quase não muda."
+    }
+  ]
+}
