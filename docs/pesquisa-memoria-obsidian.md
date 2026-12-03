@@ -29,3 +29,13 @@ A economia de tokens é afirmada no vídeo, sem medição.
 ## Conclusão
 Não instalar plugin nem trocar o sistema: ele já é o mesmo do vídeo. O ganho provável (?) está na faxina:
 um só "começar aqui" e notas vencidas no `arquivo/`. Obsidian serve para o Pablo enxergar a pasta.
+
+## Segunda rodada: vale para todas as sessões?
+- Documentação oficial: a memória automática é por repositório; `~/.claude/CLAUDE.md` e `~/.claude/rules/` valem em todos.
+- [Pedido de memória global, issue 83831](https://github.com/anthropics/claude-code/issues/83831) (fechado por inatividade):
+  o contorno `autoMemoryDirectory` junta todos os projetos num índice só, com limite de 200 linhas / 25 KB.
+- [gethrbr](https://gethrbr.com/blog/claude-code-second-brain): nota do cofre só é lida se o Claude decidir abrir.
+- Medido (contagem recursiva): PrepEnem 117 notas (62 de correção), logica-app 42, pasta pessoal 12.
+  Quantas das 62 valem em todo projeto: não conferido (?).
+- `CLAUDE.md` global 78 linhas + `licoes.md` 27 = 105.
+- Julgamento: Obsidian não muda o que o Claude carrega. O que falta é subir correção geral do projeto para o global.
