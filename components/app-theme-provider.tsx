@@ -2,6 +2,8 @@
 import React, { createContext, useContext, useEffect, useState } from 'react';
 import { useSession } from 'next-auth/react';
 import { useTheme } from 'next-themes';
+import { usePathname } from 'next/navigation';
+import { enderecoDaLogo } from '@/lib/logo';
 import { themeColors, DEFAULT_THEME_COLOR, surfaceScale, primaryStates } from '@/lib/theme-colors';
 
 interface ThemeContextType {
@@ -67,6 +69,14 @@ export function AppThemeProvider({ children }: { children: React.ReactNode }) {
     root.style.setProperty('--border', mode.border);
     root.style.setProperty('--input', mode.border);
   }, [color, resolvedTheme]);
+
+  // O ícone da aba segue o visual; o Next repõe o <head> ao trocar de tela.
+  const caminho = usePathname();
+  useEffect(() => {
+    document.querySelectorAll<HTMLLinkElement>('link[rel~="icon"]').forEach((icone) => {
+      icone.href = enderecoDaLogo(color);
+    });
+  }, [color, caminho]);
 
   // "Paisagem escura" é escura também com o sistema claro: segura a classe .dark
   // que o next-themes tira, e devolve quando o aluno troca de visual.
