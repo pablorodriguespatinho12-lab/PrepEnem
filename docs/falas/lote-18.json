@@ -1,0 +1,9 @@
+{
+  "d2-escada-mat-ita-com-00b": {
+    "10": "Cada lâmpada tem 2 jeitos, e são 12 lâmpadas. Multiplique aos poucos: 2 · 2 = 4, depois 4 · 4 = 16 e 16 · 16 = 256. Por fim, 256 · 16 = 4 096 painéis, cada um com chance 1/4 096."
+  },
+  "d2-escada-fis-ita-ond-00d": {
+    "18": "Exemplo com kk = 3 e f1 = 140 ÷ 3: então 420 ÷ f1 = 420 · 3 ÷ 140 = 1 260 ÷ 140, que é 9. E 700 · 3 ÷ 140 = 15: os dois são inteiros, serve. Piso: 140 ÷ kk pelo menos 20, então kk é no máximo 140 ÷ 20 = 7.",
+    "19": "Exemplo com kk = 3: 420 · 3 ÷ 140 = 1 260 ÷ 140, que é 9. E 700 · 3 ÷ 140 = 15."
+  }
+}

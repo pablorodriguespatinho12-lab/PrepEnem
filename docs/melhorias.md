@@ -4,3 +4,9 @@
 - 02/12 (2ª rodada do aluno-do-zero, 7 aulas): 7 de 7 com achado, 45 no total, quase todos "de onde sai"/vocabulário e desenho (não fala). Padrões para uma frente própria: 4 telas "questão parecida?" que repetem a conta da própria questão (Funções, café, geometria, estatística); `÷` e `/` em linha no desenho das fórmulas (6); contas com vírgula sem passo (6). Único "bug": `d2-escada-mat-ita-equ-00a` tela 19, título "P e V com x = 60" ao lado de `0,8 · 3 750 = 3 000` (a conta é certa, o 3 750 é o V sem x; o título confunde). Resolver mexendo no desenho, não na fala.
 
 - 03/12/2026: `scripts/cacar-balao-trocado.py` acha 1.187 telas em 525 aulas com balão sem nenhum número do resultado (amostra de 12: uns 8 reais). Pedem TELA nova, não só fala: `d2-escada-fis-ita-cin-00d` (soma em degraus, divisores), `d2-escada-fis-ita-ond-00b` (Doppler sem construção).
+
+## Outras formas de conferir aula, sem o aluno-do-zero (03/12/2026)
+- Refazer por programa toda conta dita: `scripts/conferir-contas-faladas.py` (1901 contas; achou 3 balões com número grudado; zero token de agente).
+- Botão "não entendi" no balão: o aluno marca e a lista vem para o conserto. Base: [Worden e outros, ACM 2025](https://dl.acm.org/doi/pdf/10.1145/3698205.3729546), botão de relatar explicação (WPI/ASSISTments, não Stanford).
+- Segundo modelo conferindo a própria explicação: no mesmo estudo marcou 13,98% e tirou quase todos os erros; custa token.
+- Aberto: na amostra de 15 telas descartadas por vizinho (345), várias têm balão defasado (fala a conta da tela ao lado).
