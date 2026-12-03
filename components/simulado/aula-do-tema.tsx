@@ -113,7 +113,7 @@ export function AulaDoTema({ tema, questao, className }: { tema: string | null |
           >
             <DialogTitle className="sr-only">{tema ?? 'Aula da questão'}</DialogTitle>
             <DialogDescription className="sr-only">Aula desta questão: o professor desenha na lousa e explica passo a passo.</DialogDescription>
-            <AulaLousa aula={semTelaVelha(questao?.id, lousa)} onFechar={() => setAberta(false)} />
+            <AulaLousa aula={semTelaVelha(questao?.id, lousa)} questionId={questao?.id} onFechar={() => setAberta(false)} />
           </DialogContent>
         </Dialog>
       </>
