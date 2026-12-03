@@ -8,11 +8,13 @@ import re
 import sys
 
 NUMERO = re.compile(r"\d+(?:,\d+)?")
-SEM_CONTA = ("a equação", "o que é", "o que eu tenho", "as fórmulas")
+SEM_CONTA = ("a equação", "o que é", "o que eu tenho", "as fórmulas", "questão parecida")
+DADO_DIRETO = "o enunciado dá"  # a tela só copia um dado: alarme falso
 
 
 def numeros(texto):
     junto = re.sub(r"(?<=\d)[  ](?=\d{3}\b)", "", texto)
+    junto = re.sub(r",00\b", "", junto)  # "R$ 33,00" diz o 33
     return NUMERO.findall(junto)
 
 
@@ -38,7 +40,7 @@ def achar(aulas):
             alvo = resultado(cena)
             fala = " ".join(f for _, f in cena.get("fala", []))
             falta = [n for n in alvo if n not in numeros(fala)]
-            if falta:
+            if falta and not fala.lower().startswith(DADO_DIRETO):
                 nenhum = len(falta) == len(alvo)
                 yield {"id": aula["id"], "tela": i + 1, "falta": falta, "nenhum": nenhum, "fala": fala}
 
