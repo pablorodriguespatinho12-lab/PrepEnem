@@ -23,7 +23,8 @@
 9. **Toda correção e toda dúvida do Pablo vira registro na mesma resposta** (04/12/2026, "essa é a última vez que
    falo"): causa, conserto em toda a família, trava por programa se der, tipo novo no `aluno-do-zero` e "aprendi: X,
    gravei em Y". Amostra em blocos só vai para ele depois de `node docs/nivel-acima/conferir-amostra.cjs <html>`
-   dar 0 achados.
+   dar 0 achados. Vale para TODA questão seguinte (04/12/2026, "aprenda com tudo o que eu falar, perguntar, duvidar e
+   você errar, memoriza para sempre"): antes de escrever a próxima amostra, ler `docs/nivel-acima/padrao-aprovado.md`.
 
 ## Ferramentas em `.claude/`
 

@@ -49,6 +49,15 @@ Amostra aprovada em papel: https://claude.ai/artifact/9sjAmt9U8tM8zqb4cFreSw
 
 Palavras dele: "o legal da matemática é pensar... fazer conta é calculadora"; "legal você montar, passo a montar".
 
+## Pilotos
+| # | Questão | Travas dele | Estado |
+|---|---|---|---|
+| 1 | mistura com álcool | 9 | aprovado até a conta montada |
+| 2 | lago no mapa | 4 (por que um quadradinho e a metade; de quem é o lado; quadrado ou não; simplificar) | aprovado: "entendi tudo, pode ir pro próximo" |
+| 3 | geometria com desenho | | em andamento |
+
+Passa para o lote quando 2 seguidas tiverem no máximo 1 trava.
+
 ## Como levar às outras
 Levas pequenas: escrever pela receita, aluno-do-zero (Haiku) lê, conferir cada reclamação, dúvida grave vira quadro,
 revisor-de-fatos, amostra, gravar. **Aberto:** o tocador do site não tem blocos nem alternativa em fração desenhada;
