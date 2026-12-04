@@ -40,6 +40,8 @@ Amostra aprovada em papel: https://claude.ai/artifact/9sjAmt9U8tM8zqb4cFreSw
 17. **Quando o método que o aluno já conhece serve para o passo (Pitágoras no canto), uma tela mostra ele chegando no
     mesmo número**, e diz o que é lado e o que é área. Sem citar o palpite do aluno (04/12/2026, piloto dos quadrados).
 
+18. **Não numerar pedaço de desenho.** A cor mostra o que é de quem, e a frase diz a contagem (Pablo, 04/12/2026).
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|

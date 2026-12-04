@@ -206,6 +206,9 @@ Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são grav
 42. **Raiz que aparece no caminho e a aula não diz se precisa.** "Aí fica difícil, pegaria a raiz de 50... é a diagonal?"
     Cobrar a tela que mostra o lado como diagonal do quadradinho e que lado × lado desfaz a raiz (04/12/2026).
 
+43. **Desenho lotado de número.** 8 triângulos numerados de 1 a 8: "fica confuso, que é muito triângulo". Cor separa
+    os pedaços; número só se a conta usar aquele número ali (Pablo, 04/12/2026).
+
 **Aula que ele aprovou como modelo (Pablo, 22/11/2026; use para saber o que é
 "entendi sem tropeço" em questão de grandezas):** `d2-dificil-mat-06` e as outras
 5 fichas de `data/lousas/regra-de-tres.ts` (gerador `lib/aula-lousa/regra-de-tres.ts`).
