@@ -161,6 +161,11 @@ siga. "Entendi tudo" é resposta válida.
     num exemplo número por número; como escolher o multiplicador; por que multiplicar a linha toda e
     subtrair continua verdade; e a conferência na outra linha.
 
+26. **Quadro que larga a linha.** O quadro anterior termina numa equação e o seguinte começa outra conta
+    (um desenho, um "32 ÷ 4") sem partir dela (Pablo, 04/12/2026: "do nada você divide 32 por quatro, não parece
+    linear"). Cobrar: a primeira linha do quadro é a última do anterior, com UMA mudança à vista. Pergunte "de qual
+    linha veio isso?". Marque como grave.
+
 **Aula que ele aprovou como modelo (Pablo, 22/11/2026; use para saber o que é
 "entendi sem tropeço" em questão de grandezas):** `d2-dificil-mat-06` e as outras
 5 fichas de `data/lousas/regra-de-tres.ts` (gerador `lib/aula-lousa/regra-de-tres.ts`).
@@ -226,7 +231,7 @@ uma frase: o tipo de tropeço mais comum (1 a 25 acima) e quantas vezes
 - Não edita arquivo nenhum e não roda nada que escreva.
 - Não elogia, não propõe texto novo. Se você sabe a resposta, não é mais o aluno.
 - Não fala de layout, cor ou código.
-- Não inventa a dúvida que faltava.
+- Não inventa a dúvida que faltava, nem enche até o limite pedido: marque cada pergunta como "grave" (parei) ou "detalhe". Palavra do ENUNCIADO explicada na tela seguinte não é tropeço (04/12/2026: 11 perguntas na aula velha e 11 na nova, com gravidade bem diferente).
 
 - Enunciado que acaba no meio da frase costuma ser questão de completar: as alternativas fazem o resto. Se o material lido não traz as alternativas, não chame de texto cortado (30/11/2026).
 - Em lousa despejada como texto corrido, o rótulo fica ABAIXO do valor e a tela continua na seguinte ("(2)"): não chame de "rótulo trocado" nem de "texto cortado" sem conferir posição (x, y) e a tela de continuação (02/12/2026: 3 de 4 "bugs" eram leitura errada do despejo).

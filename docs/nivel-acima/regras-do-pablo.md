@@ -41,6 +41,9 @@ Regra só escrita em memória não me obriga a olhar. Por isso: (1) ritual de ab
 | 25 | Divisão sempre em FRAÇÃO desenhada (em pé) nas lousas de exatas, nunca "a ÷ b" em linha; "72 km/h" é unidade e não vira fração | Pablo 24/11 ("coloca por fração, é mais fácil") | teste `quadro-de-conta.test.ts` + foto |
 | 26 | Enunciado SEM resumo "Dados:" no fim: o aluno acha os números no texto; quem cita tabela traz a tabela | Pablo 29/11 ("deixa eu tentar encontrar nos textos") | teste `nivel-acima-regras.test.ts` |
 
+| 27 | Explicação do nível acima segue `padrao-aprovado.md` (dados, equação com palavras, números, blocos, linha reta, dúvida grave vira quadro) | Pablo 04/12 | aluno-do-zero + voto dele |
+| 28 | Nível acima cobra MONTAR: resposta e alternativas em equação ou inequação, sem conta pesada | Pablo 04/12 ("o legal é pensar, conta é calculadora") | processo; teste a criar |
+
 ## Lacunas abertas (23/11/2026)
 - **Regra 4:** Física tem 1 desenho (cubo) em 24; Matemática tem 9 desenhos em 28. Faltam ~9 desenhos de Física (plano inclinado, circuito série/paralelo, lente com raios, espelho, tubo, corda, projétil, encontro, escada rolante).
 - **Regra 2:** 9 de 28 sem real no repositório (Doppler, gás ideal, gelo, mistura, espelho, cubo...). Baixar ENEM 2019 a 2023 de Física (INEP) para ancorar de verdade.

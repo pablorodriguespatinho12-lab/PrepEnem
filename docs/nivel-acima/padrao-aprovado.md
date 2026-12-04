@@ -1,0 +1,38 @@
+# Padrão aprovado pelo Pablo para explicar o nível acima (04/12/2026)
+
+Nasceu de um piloto numa questão só (`d2-escada-mat-ita-ari-00b`, mistura com álcool), quadro a quadro, com o voto
+dele em cada um. Ordem dele: acertou, anotar o erro e o acerto, para repetir nas outras 111.
+Amostra aprovada em papel: https://claude.ai/artifact/9sjAmt9U8tM8zqb4cFreSw
+
+## Receita (nesta ordem)
+1. **O que o enunciado dá** e o que quer, uma linha por dado, número em negrito. Nunca tela de "fórmulas".
+2. **Equação com palavras abreviadas** (AL álcool, AG água, TQ tanque), legenda embaixo de cada uma, sozinha na tela.
+3. **A mesma equação com números**, com a conta do meio à mostra. No máximo poucas linhas por quadro.
+4. **Blocos com nome**, 2 ou 3 quadros cada (o bloco de isolar teve 3), com botões para pular de bloco.
+5. **Número ou fração nova nasce desenhada** (4 quadrados, 1 sai) antes de entrar em equação.
+6. **Linha reta:** cada quadro começa pela última linha do anterior e muda UMA coisa à vista (dividir os dois lados
+   desenhado, número riscado).
+7. Linha das letras usa a palavra (PARTE); linha dos números já mostra o número, (3/4)^N.
+8. "Ou menos" se escreve com ≤ e se lê na tela.
+9. **A resposta é a conta montada**, sem conta pesada. Alternativas em forma de equação ou inequação, cada errada
+   vinda de um erro real de montagem. O número final, se aparecer, é uma linha pequena ("calculadora").
+
+## O que ele reprovou, e o conserto
+| Reprovado (fala dele) | Erro meu | Conserto |
+|---|---|---|
+| "a 1 travou, como assim fórmulas" | fórmulas antes dos dados | receita 1 e 2 |
+| "a sete ficou meio confuso" | palavra NOVO + conta + frase juntas | uma coisa por quadro |
+| nada de uma equação embaixo da outra até o fim | cadeia de 8 contas iguais | caminho direto |
+| "como você tirou do nada 3/4" | consertei dúvida grave com uma frase | quadro com desenho |
+| bloco 7: "ficou confusa" | exemplo de fora (6 = 2 × 3) e "passa dividindo" | números da própria questão |
+| "para isolar o N não precisa da mesma base?" | escrevi = onde era ≤ e testei sem dizer por quê | ≤ lido na tela |
+| "do nada você divide 32 por quatro" | quadro abriu conta nova | receita 6 |
+| "não coloca minha ideia, foi um palpite" | escrevi "sua ideia vale quando..." | a aula só explica, nunca cita o palpite do aluno |
+| 81/256 "muito difícil e demorado" | terminei em conta de calculadora | receita 9 |
+
+Palavras dele: "o legal da matemática é pensar... fazer conta é calculadora"; "legal você montar, passo a montar".
+
+## Como levar às outras
+Levas pequenas: escrever pela receita, aluno-do-zero (Haiku) lê, conferir cada reclamação, dúvida grave vira quadro,
+revisor-de-fatos, amostra, gravar. **Aberto:** o tocador do site não tem blocos nem alternativa em fração desenhada;
+trocar alternativas de questão já respondida precisa ser decidido antes de gravar.
