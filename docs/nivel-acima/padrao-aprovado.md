@@ -66,6 +66,9 @@ Amostra aprovada em papel: https://claude.ai/artifact/9sjAmt9U8tM8zqb4cFreSw
 bloco próprio e forma curta; raiz desenhada e riscada; mini figura com o valor achado; proporção com ÷; equação da
 questão no fim; cerca de 18 quadros.
 
+25. **Símbolo novo se explica na 1ª vez que aparece** (o ² no primeiro quadro com ², não dois depois), e potência de
+    raiz mostra o corte antes do número: (5√2)² = 5² × (√2 riscada)² = 25 × 2 (aluno cego, 04/12/2026).
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
