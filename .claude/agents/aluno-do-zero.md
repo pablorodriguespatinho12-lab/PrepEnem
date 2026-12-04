@@ -203,6 +203,9 @@ Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são grav
     lado é sempre metade." Cobrar a tela com o triângulo do canto medido (5, 5, lado novo maior) e dizendo que a metade
     é da área. Cobrar também "quantas vezes": contar os cortes, não o número do quadrado (4º = 3 metades) (04/12/2026).
 
+42. **Raiz que aparece no caminho e a aula não diz se precisa.** "Aí fica difícil, pegaria a raiz de 50... é a diagonal?"
+    Cobrar a tela que mostra o lado como diagonal do quadradinho e que lado × lado desfaz a raiz (04/12/2026).
+
 **Aula que ele aprovou como modelo (Pablo, 22/11/2026; use para saber o que é
 "entendi sem tropeço" em questão de grandezas):** `d2-dificil-mat-06` e as outras
 5 fichas de `data/lousas/regra-de-tres.ts` (gerador `lib/aula-lousa/regra-de-tres.ts`).
