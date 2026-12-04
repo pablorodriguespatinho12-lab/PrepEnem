@@ -30,6 +30,10 @@ Amostra aprovada em papel: https://claude.ai/artifact/9sjAmt9U8tM8zqb4cFreSw
 14. **Conta de um pedaço: pintar o pedaço dentro do todo** antes da equação, e a palavra diz de quem é
     ("LADO do quadradinho"). Reprovado: "você disse que o lago não é um quadrado, então por que calculou como quadrado?"
 
+15. **Antes de parar na equação, simplifique.** Se a conta fica pequena (50 000/100 000 = 1/2; ao quadrado 1/4;
+    12 × 1/4 = 3), vá até o resultado. A regra 9 e a 10 valem só para conta pesada (Pablo, 04/12/2026: "tem como
+    simplificar para 1/2... fica mais fácil e nesse caso dá para calcular").
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
