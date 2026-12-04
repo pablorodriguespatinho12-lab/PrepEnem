@@ -51,6 +51,10 @@ Amostra aprovada em papel: https://claude.ai/artifact/9sjAmt9U8tM8zqb4cFreSw
 21. **Fórmula na forma curta:** HIP² = CAT² + CAT², raiz com √, e a mesma tela diz o que o ² quer dizer
     (Pablo, 04/12/2026: "coloca hipotenusa ao quadrado, cateto ao quadrado, simplifica").
 
+22. **Operação se VÊ, não se narra:** raiz com o símbolo desenhado nos dois lados, corte com o ² em vermelho riscado,
+    raiz simplificada (√50 = √(25 × 2) = 5√2) com os grupos desenhados. Quem confere raiz sem desenho:
+    `conferir-amostra.cjs` (Pablo, 04/12/2026).
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|

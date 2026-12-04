@@ -34,6 +34,7 @@ const FOLGA = 14;
         const reduziu = nums.some(([a, b]) => nums.some(([c, d]) => a !== c && a * d === b * c));
         if (reduziu && !fracs.some(([a, b]) => a.includes('÷') && b.includes('÷'))) out.push('simplificou sem mostrar ÷ em cima e embaixo');
       }
+      if (!s.querySelector('.al') && /raiz de \d|√\s?\d/.test(s.textContent) && !s.querySelector('.rz')) out.push('raiz escrita sem o desenho (.rz)');
       return out;
     }, FOLGA);
     r.forEach((x) => achados.push(`quadro ${i + 1}: ${x}`));
