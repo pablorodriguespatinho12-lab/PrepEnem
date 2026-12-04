@@ -16,6 +16,8 @@ Amostra aprovada em papel: https://claude.ai/artifact/9sjAmt9U8tM8zqb4cFreSw
 8. "Ou menos" se escreve com ≤ e se lê na tela.
 9. **A resposta é a conta montada**, sem conta pesada. Alternativas em forma de equação ou inequação, cada errada
    vinda de um erro real de montagem. O número final, se aparecer, é uma linha pequena ("calculadora").
+10. **Todo final que vira conta sem fim para na equação.** As 5 alternativas têm a MESMA forma e mudam UMA peça
+    (3/4, 1/4, 5/4; 1/8, 1/10; ≤, ≥): têm que confundir quem não entendeu (Pablo, 04/12/2026).
 
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
