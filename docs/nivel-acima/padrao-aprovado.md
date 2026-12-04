@@ -55,6 +55,9 @@ Amostra aprovada em papel: https://claude.ai/artifact/9sjAmt9U8tM8zqb4cFreSw
     raiz simplificada (√50 = √(25 × 2) = 5√2) com os grupos desenhados. Quem confere raiz sem desenho:
     `conferir-amostra.cjs` (Pablo, 04/12/2026).
 
+23. **Valor descoberto volta para o desenho:** mini figura com o número nos lados, na tela que usa esse número
+    (Pablo, 04/12/2026).
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|

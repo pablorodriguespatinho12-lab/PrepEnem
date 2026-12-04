@@ -223,6 +223,9 @@ Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são grav
     o corte com o ² riscado e a simplificação √50 = √(25 × 2) = 5√2 com desenho dos dois grupos de 25
     (Pablo, 04/12/2026: "mostra melhor, coisas visuais").
 
+48. **Valor achado que não volta para o desenho.** Achou o lado 5√2 e a tela da área é só conta: cobrar o mini desenho
+    da figura com o valor escrito nos lados (Pablo, 04/12/2026).
+
 **Aula que ele aprovou como modelo (Pablo, 22/11/2026; use para saber o que é
 "entendi sem tropeço" em questão de grandezas):** `d2-dificil-mat-06` e as outras
 5 fichas de `data/lousas/regra-de-tres.ts` (gerador `lib/aula-lousa/regra-de-tres.ts`).
