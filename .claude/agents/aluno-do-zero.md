@@ -188,6 +188,11 @@ Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são grav
     descobriu o lado?" Cobrar a equação "LADO = 50 000 cm, a escala dá" e o inteiro cortado em duas partes iguais, as
     duas escritas (Pablo, 04/12/2026, piloto do lago).
 
+37. **"Você disse que não é quadrado, por que elevou ao quadrado?"** Conta de um pedaço sem mostrar o pedaço DENTRO
+    do todo. Cobrar o desenho do todo com um pedaço pintado, e legenda dizendo de quem é cada parte da conta.
+38. **Palavra solta na equação sem dizer de quem é** ("LADO" de quê? do quadradinho). A letra grande diz de quem
+    (Pablo, 04/12/2026, piloto do lago).
+
 **Aula que ele aprovou como modelo (Pablo, 22/11/2026; use para saber o que é
 "entendi sem tropeço" em questão de grandezas):** `d2-dificil-mat-06` e as outras
 5 fichas de `data/lousas/regra-de-tres.ts` (gerador `lib/aula-lousa/regra-de-tres.ts`).

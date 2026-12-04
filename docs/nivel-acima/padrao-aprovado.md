@@ -27,6 +27,9 @@ Amostra aprovada em papel: https://claude.ai/artifact/9sjAmt9U8tM8zqb4cFreSw
     "o enunciado dá", em equação. "Metade" mostra os dois pedaços. A letra usa a palavra da pergunta (ÁREA).
     Reprovado no piloto do lago: "pq pegar a área do quadro... como você descobriu o lado", "muda o REAL por ÁREA".
 
+14. **Conta de um pedaço: pintar o pedaço dentro do todo** antes da equação, e a palavra diz de quem é
+    ("LADO do quadradinho"). Reprovado: "você disse que o lago não é um quadrado, então por que calculou como quadrado?"
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
