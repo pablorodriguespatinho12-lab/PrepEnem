@@ -23,6 +23,10 @@ Amostra aprovada em papel: https://claude.ai/artifact/9sjAmt9U8tM8zqb4cFreSw
 12. **Nada colado:** pelo menos 14 px entre equações e desenhos, linha tracejada entre duas equações ("uma literalmente
     colada na outra"). Quem confere: `node docs/nivel-acima/conferir-amostra.cjs <html>`.
 
+13. **Desenhe o todo antes do pedaço** (o lago de 12 quadradinhos) e marque o número que o enunciado já dá como
+    "o enunciado dá", em equação. "Metade" mostra os dois pedaços. A letra usa a palavra da pergunta (ÁREA).
+    Reprovado no piloto do lago: "pq pegar a área do quadro... como você descobriu o lado", "muda o REAL por ÁREA".
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|

@@ -180,6 +180,14 @@ Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são grav
 34. **Partes coladas:** duas equações, desenhos ou tabelas sem espaço entre si ("uma literalmente colada na outra").
     Em texto, cobrar quando duas tabelas ou contas vêm emendadas sem separação.
 
+35. **Trabalhar com um pedaço sem mostrar por que não com o todo.** "Área é lado vezes lado, então o lado ao quadrado é
+    12?" Cobrar o desenho do todo (o lago de 12 quadradinhos, que não é quadrado) antes de falar de 1 pedaço, e dizer
+    em que unidade e onde está cada número (12 cm² é no mapa). Cobrar também o nome da letra pelo que a questão pede
+    (ÁREA, não REAL).
+36. **Número que o enunciado dá aparecendo como se fosse descoberto, ou "metade" sem os dois pedaços.** "Como você
+    descobriu o lado?" Cobrar a equação "LADO = 50 000 cm, a escala dá" e o inteiro cortado em duas partes iguais, as
+    duas escritas (Pablo, 04/12/2026, piloto do lago).
+
 **Aula que ele aprovou como modelo (Pablo, 22/11/2026; use para saber o que é
 "entendi sem tropeço" em questão de grandezas):** `d2-dificil-mat-06` e as outras
 5 fichas de `data/lousas/regra-de-tres.ts` (gerador `lib/aula-lousa/regra-de-tres.ts`).
