@@ -62,6 +62,10 @@ Amostra aprovada em papel: https://claude.ai/artifact/9sjAmt9U8tM8zqb4cFreSw
     SAI. Depois de achar o passo, voltar à pergunta: proporção (50/100 = 1/2) e a equação da questão
     (Pablo, 04/12/2026: "cuidado para não ter quadros demais").
 
+**Acerto do piloto 3, para repetir (já na 1ª versão de toda geometria):** desenho logo após a questão; teorema em
+bloco próprio e forma curta; raiz desenhada e riscada; mini figura com o valor achado; proporção com ÷; equação da
+questão no fim; cerca de 18 quadros.
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
@@ -82,7 +86,7 @@ Palavras dele: "o legal da matemática é pensar... fazer conta é calculadora";
 |---|---|---|---|
 | 1 | mistura com álcool | 9 | aprovado até a conta montada |
 | 2 | lago no mapa | 4 (por que um quadradinho e a metade; de quem é o lado; quadrado ou não; simplificar) | aprovado: "entendi tudo, pode ir pro próximo" |
-| 3 | quadrados um dentro do outro (`d2-escada-mat-ita-pla-01`) | | amostra https://claude.ai/artifact/GKATWX1b1cHY9R5Z2sjBJj, esperando voto |
+| 3 | quadrados um dentro do outro (`d2-escada-mat-ita-pla-01`) | 8 (desenho no começo; número nos triângulos; ÷ à vista; Pitágoras espremido; forma com ²; raiz visual; valor no desenho; voltar à equação sem excesso) | aprovado: "legal boa entendi esse" (18 quadros, `amostra-quadrados.html`) |
 
 Passa para o lote quando 2 seguidas tiverem no máximo 1 trava.
 
