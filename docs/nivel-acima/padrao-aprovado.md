@@ -58,6 +58,10 @@ Amostra aprovada em papel: https://claude.ai/artifact/9sjAmt9U8tM8zqb4cFreSw
 23. **Valor descoberto volta para o desenho:** mini figura com o número nos lados, na tela que usa esse número
     (Pablo, 04/12/2026).
 
+24. **Um caminho só, cerca de 18 quadros no máximo:** ao trocar de método (Pitágoras no lugar dos triângulos), o antigo
+    SAI. Depois de achar o passo, voltar à pergunta: proporção (50/100 = 1/2) e a equação da questão
+    (Pablo, 04/12/2026: "cuidado para não ter quadros demais").
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|

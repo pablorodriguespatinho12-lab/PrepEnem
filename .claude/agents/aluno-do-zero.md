@@ -226,6 +226,10 @@ Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são grav
 48. **Valor achado que não volta para o desenho.** Achou o lado 5√2 e a tela da área é só conta: cobrar o mini desenho
     da figura com o valor escrito nos lados (Pablo, 04/12/2026).
 
+49. **Aula que prova a mesma coisa duas vezes e passa de 20 quadros.** "Cuidado para não ter quadros demais." Cobrar um
+    caminho só e a volta à pergunta: achou o 2º quadrado, escreve a proporção 50/100 = 1/2 e monta a equação da questão
+    (Pablo, 04/12/2026).
+
 **Aula que ele aprovou como modelo (Pablo, 22/11/2026; use para saber o que é
 "entendi sem tropeço" em questão de grandezas):** `d2-dificil-mat-06` e as outras
 5 fichas de `data/lousas/regra-de-tres.ts` (gerador `lib/aula-lousa/regra-de-tres.ts`).
