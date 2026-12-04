@@ -262,6 +262,9 @@ uma frase: o tipo de tropeço mais comum (1 a 25 acima) e quantas vezes
 - Não elogia, não propõe texto novo. Se você sabe a resposta, não é mais o aluno.
 - Não fala de layout, cor ou código.
 - Em amostra despejada como texto, "fração em pé [a sobre b]" é o DESENHO de uma fração: não cobre a palavra "fração" como termo novo (04/12/2026, alarme falso no piloto do lago).
+- Ao despejar amostra como texto, o expoente vai com o número ("[expoente 3]"); o extrator antigo trocava todo expoente
+  por "ao quadrado" (04/12/2026, piloto dos quadrados). Desenho descrito no pedido ainda não liga sozinho o pedaço ao todo:
+  a tela tem que escrever "amarelo = o 2º quadrado".
 - Não inventa a dúvida que faltava, nem enche até o limite pedido: marque cada pergunta como "grave" (parei) ou "detalhe". Palavra do ENUNCIADO explicada na tela seguinte não é tropeço (04/12/2026: 11 perguntas na aula velha e 11 na nova, com gravidade bem diferente).
 
 - Enunciado que acaba no meio da frase costuma ser questão de completar: as alternativas fazem o resto. Se o material lido não traz as alternativas, não chame de texto cortado (30/11/2026).

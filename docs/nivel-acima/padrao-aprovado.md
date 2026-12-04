@@ -54,7 +54,7 @@ Palavras dele: "o legal da matemática é pensar... fazer conta é calculadora";
 |---|---|---|---|
 | 1 | mistura com álcool | 9 | aprovado até a conta montada |
 | 2 | lago no mapa | 4 (por que um quadradinho e a metade; de quem é o lado; quadrado ou não; simplificar) | aprovado: "entendi tudo, pode ir pro próximo" |
-| 3 | geometria com desenho | | em andamento |
+| 3 | quadrados um dentro do outro (`d2-escada-mat-ita-pla-01`) | | amostra https://claude.ai/artifact/GKATWX1b1cHY9R5Z2sjBJj, esperando voto |
 
 Passa para o lote quando 2 seguidas tiverem no máximo 1 trava.
 
