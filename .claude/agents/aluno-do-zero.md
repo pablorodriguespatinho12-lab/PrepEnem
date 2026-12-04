@@ -199,6 +199,10 @@ Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são grav
 40. **Figura descrita só em palavras no começo.** Questão de geometria lista os dados antes de mostrar o desenho. Cobrar
     o desenho inteiro logo depois do enunciado, com as partes nomeadas (Pablo, 04/12/2026, piloto dos quadrados).
 
+41. **Lado confundido com área, e hipotenusa com cateto.** "Os dois catetos são iguais, então a hipotenusa também; o
+    lado é sempre metade." Cobrar a tela com o triângulo do canto medido (5, 5, lado novo maior) e dizendo que a metade
+    é da área. Cobrar também "quantas vezes": contar os cortes, não o número do quadrado (4º = 3 metades) (04/12/2026).
+
 **Aula que ele aprovou como modelo (Pablo, 22/11/2026; use para saber o que é
 "entendi sem tropeço" em questão de grandezas):** `d2-dificil-mat-06` e as outras
 5 fichas de `data/lousas/regra-de-tres.ts` (gerador `lib/aula-lousa/regra-de-tres.ts`).

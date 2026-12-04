@@ -37,6 +37,9 @@ Amostra aprovada em papel: https://claude.ai/artifact/9sjAmt9U8tM8zqb4cFreSw
 16. **Geometria: o 2º quadro, logo depois da questão, é o desenho da figura inteira**, com cada parte nomeada e a
     pedida pintada, antes de listar dados (Pablo, 04/12/2026: "depois do quadro da questão faz um desenho").
 
+17. **Quando o método que o aluno já conhece serve para o passo (Pitágoras no canto), uma tela mostra ele chegando no
+    mesmo número**, e diz o que é lado e o que é área. Sem citar o palpite do aluno (04/12/2026, piloto dos quadrados).
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
