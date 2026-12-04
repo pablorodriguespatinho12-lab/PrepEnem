@@ -1,0 +1,48 @@
+// Confere uma amostra em blocos (HTML) antes de mandar ao Pablo:
+// quadro que precisa rolar, partes coladas (menos de 14 px) e a questão inteira no 1º quadro.
+// Uso: node docs/nivel-acima/conferir-amostra.cjs <amostra.html> [foto.png]
+const path = require('path');
+const { chromium } = require(path.join(__dirname, '../../node_modules/playwright'));
+const FOLGA = 14;
+
+(async () => {
+  const [arquivo, foto] = process.argv.slice(2);
+  const b = await chromium.launch();
+  const p = await b.newPage({ viewport: { width: 1100, height: 650 }, reducedMotion: 'reduce' });
+  const erros = [];
+  p.on('pageerror', (e) => erros.push(e.message));
+  await p.goto('file://' + path.resolve(arquivo));
+  await p.waitForTimeout(1500);
+  const total = await p.evaluate(() => document.querySelectorAll('section').length);
+  const achados = [];
+  const fotos = [];
+  for (let i = 0; i < total; i++) {
+    const r = await p.evaluate((folga) => {
+      const s = document.querySelector('section.on');
+      const out = [];
+      if (s.scrollHeight > s.clientHeight + 1 || s.scrollWidth > s.clientWidth + 1) out.push('precisa rolar');
+      const partes = [...s.querySelectorAll('.eq, svg, .al')].map((e) => e.getBoundingClientRect());
+      for (let k = 1; k < partes.length; k++) {
+        const vao = partes[k].top - partes[k - 1].bottom;
+        const minimo = s.querySelector('.al') ? 6 : folga;
+        if (vao < minimo) out.push(`coladas: ${Math.round(vao)} px`);
+      }
+      return out;
+    }, FOLGA);
+    r.forEach((x) => achados.push(`quadro ${i + 1}: ${x}`));
+    fotos.push((await p.screenshot()).toString('base64'));
+    if (i < total - 1) await p.click('#z');
+  }
+  const primeiro = await p.evaluate(() => document.querySelector('section h2').textContent);
+  if (!/quest/i.test(primeiro)) achados.push('o 1º quadro não é a questão inteira');
+  if (foto) {
+    const g = await b.newPage({ viewport: { width: 1100, height: Math.ceil(total / 2) * 325 } });
+    await g.setContent('<body style="margin:0;display:grid;grid-template-columns:550px 550px">'
+      + fotos.map((x) => `<img width=550 src="data:image/png;base64,${x}">`).join(''));
+    await g.screenshot({ path: foto });
+  }
+  await b.close();
+  console.log(`${total} quadros; erros de tela: ${erros.length}; achados: ${achados.length}`);
+  achados.forEach((a) => console.log(' - ' + a));
+  process.exit(achados.length || erros.length ? 1 : 0);
+})();

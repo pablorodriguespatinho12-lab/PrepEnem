@@ -44,3 +44,5 @@ Limites honestos: 1 execução por versão (um modelo pode variar de uma rodada 
 foi escrita depois de ver o T1 escapar, então o 8 de 8 mede o texto que eu já conhecia. O teste real é a
 próxima aula nova: se o Pablo ainda disser "não entendi" de algo que o agente não achou, acrescente o
 tropeço novo em `.claude/agents/aluno-do-zero.md`, plante-o em `jornada-teste.txt` e some uma linha aqui.
+
+04/12/2026: tipos 27 a 34 acrescentados e T11, T12, T13 plantados. Ainda NÃO rodado (o agente editado só carrega na próxima sessão).

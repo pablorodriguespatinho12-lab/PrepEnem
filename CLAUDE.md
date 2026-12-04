@@ -20,6 +20,11 @@
 8. **O Pablo tem TDAH**: toda mensagem final passa por `explicar-ao-pablo` —
    curta, pelo que aparece na tela, no máximo duas opções.
 
+9. **Toda correção e toda dúvida do Pablo vira registro na mesma resposta** (04/12/2026, "essa é a última vez que
+   falo"): causa, conserto em toda a família, trava por programa se der, tipo novo no `aluno-do-zero` e "aprendi: X,
+   gravei em Y". Amostra em blocos só vai para ele depois de `node docs/nivel-acima/conferir-amostra.cjs <html>`
+   dar 0 achados.
+
 ## Ferramentas em `.claude/`
 
 - **Ordem e economia:** `combinar-skills`, `token-economy` (vale dentro de todas), `distribuir-trabalho`.

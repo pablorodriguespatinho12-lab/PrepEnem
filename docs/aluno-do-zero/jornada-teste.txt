@@ -60,3 +60,8 @@
 --- Tela 3 (lousa) ---
   professor diz: m/s quer dizer metros por segundo: 5 m/s são 5 metros a cada segundo. Em 4 segundos: 5 × 4 = 20 metros.
   escrito na lousa (na ordem): 5 m/s | 4 s | 5 × 4 = 20 metros
+
+# Plantados em 04/12/2026 (tipos 29, 31 e 32)
+T11. Tela: "Ficam 3/4 do álcool." (nenhuma tela antes mostra de onde sai 3/4)
+T12. Tela: "(3/4)^N = 1/8. Agora testo valores." (não diz por que não iguala as bases; era para ser menor ou igual)
+T13. Tela: "Sua ideia vale quando as bases são iguais."

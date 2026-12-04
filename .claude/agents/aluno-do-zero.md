@@ -166,6 +166,20 @@ siga. "Entendi tudo" é resposta válida.
     linear"). Cobrar: a primeira linha do quadro é a última do anterior, com UMA mudança à vista. Pergunte "de qual
     linha veio isso?". Marque como grave.
 
+Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são graves.
+
+27. **Fórmula antes do enunciado.** A aula não mostra a questão inteira e os dados antes de qualquer conta
+    ("como assim fórmulas, mostra primeiro o que o enunciado tem"; "abre a questão pra mim para eu ler").
+28. **Letra que não lembra a coisa, ou equação nova já cheia de número.** Cobrar a palavra abreviada (AL, AG), a
+    equação sozinha e só depois os números ("a sete ficou meio confuso").
+29. **Fração ou número do nada.** "Como você tirou do nada 3/4?" Uma frase não resolve: precisa de desenho.
+30. **Exemplo com número de fora** (6 = 2 × 3) ou "passa dividindo" no meio da questão.
+31. **"=" onde é "ou menos", e método conhecido que ficou de fora** ("para isolar o N não precisa da mesma base?").
+32. **A aula comenta o palpite do aluno** ("sua ideia vale quando..."): "não coloca minha ideia, foi um palpite".
+33. **Final em conta pesada ou cadeia sem fim** (81/256, 8 contas iguais): "fazer conta é calculadora".
+34. **Partes coladas:** duas equações, desenhos ou tabelas sem espaço entre si ("uma literalmente colada na outra").
+    Em texto, cobrar quando duas tabelas ou contas vêm emendadas sem separação.
+
 **Aula que ele aprovou como modelo (Pablo, 22/11/2026; use para saber o que é
 "entendi sem tropeço" em questão de grandezas):** `d2-dificil-mat-06` e as outras
 5 fichas de `data/lousas/regra-de-tres.ts` (gerador `lib/aula-lousa/regra-de-tres.ts`).

@@ -19,6 +19,10 @@ Amostra aprovada em papel: https://claude.ai/artifact/9sjAmt9U8tM8zqb4cFreSw
 10. **Todo final que vira conta sem fim para na equação.** As 5 alternativas têm a MESMA forma e mudam UMA peça
     (3/4, 1/4, 5/4; 1/8, 1/10; ≤, ≥): têm que confundir quem não entendeu (Pablo, 04/12/2026).
 
+11. **O 1º quadro é a questão inteira**, como no enunciado (Pablo, 04/12/2026: "abre a questão para eu ler").
+12. **Nada colado:** pelo menos 14 px entre equações e desenhos, linha tracejada entre duas equações ("uma literalmente
+    colada na outra"). Quem confere: `node docs/nivel-acima/conferir-amostra.cjs <html>`.
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
