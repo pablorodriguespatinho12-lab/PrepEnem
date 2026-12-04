@@ -48,6 +48,9 @@ Amostra aprovada em papel: https://claude.ai/artifact/9sjAmt9U8tM8zqb4cFreSw
 20. **Teorema ganha bloco próprio:** número do lado saindo do enunciado, desenho do corte no lugar certo da figura, o
     teorema com letras sozinho, depois com números, depois a raiz. Espremer num quadro foi reprovado (04/12/2026).
 
+21. **Fórmula na forma curta:** HIP² = CAT² + CAT², raiz com √, e a mesma tela diz o que o ² quer dizer
+    (Pablo, 04/12/2026: "coloca hipotenusa ao quadrado, cateto ao quadrado, simplifica").
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
