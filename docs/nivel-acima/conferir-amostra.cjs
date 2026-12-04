@@ -1,5 +1,6 @@
 // Confere uma amostra em blocos (HTML) antes de mandar ao Pablo:
-// quadro que precisa rolar, partes coladas (menos de 14 px) e a questão inteira no 1º quadro.
+// quadro que precisa rolar, partes coladas (menos de 14 px), fração simplificada sem o ÷ à vista
+// e a questão inteira no 1º quadro.
 // Uso: node docs/nivel-acima/conferir-amostra.cjs <amostra.html> [foto.png]
 const path = require('path');
 const { chromium } = require(path.join(__dirname, '../../node_modules/playwright'));
@@ -26,6 +27,12 @@ const FOLGA = 14;
         const vao = partes[k].top - partes[k - 1].bottom;
         const minimo = s.querySelector('.al') ? 6 : folga;
         if (vao < minimo) out.push(`coladas: ${Math.round(vao)} px`);
+      }
+      if (!s.querySelector('.al')) {
+        const fracs = [...s.querySelectorAll('.fr')].map((e) => [...e.querySelectorAll('i')].map((i) => i.textContent.replace(/\s/g, '')));
+        const nums = fracs.filter(([a, b]) => /^\d+$/.test(a) && /^\d+$/.test(b));
+        const reduziu = nums.some(([a, b]) => nums.some(([c, d]) => a !== c && a * d === b * c));
+        if (reduziu && !fracs.some(([a, b]) => a.includes('÷') && b.includes('÷'))) out.push('simplificou sem mostrar ÷ em cima e embaixo');
       }
       return out;
     }, FOLGA);

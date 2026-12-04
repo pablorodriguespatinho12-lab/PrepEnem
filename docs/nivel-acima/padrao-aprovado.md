@@ -42,6 +42,9 @@ Amostra aprovada em papel: https://claude.ai/artifact/9sjAmt9U8tM8zqb4cFreSw
 
 18. **Não numerar pedaço de desenho.** A cor mostra o que é de quem, e a frase diz a contagem (Pablo, 04/12/2026).
 
+19. **Simplificar = três frações na mesma linha:** 4/8 = (4 ÷ 4)/(8 ÷ 4) = 1/2. Legenda ou frase não substitui
+    (Pablo, 04/12/2026: "mostra que se dividiu numerador e denominador por 4"). Quem confere: `conferir-amostra.cjs`.
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
