@@ -212,6 +212,10 @@ Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são grav
 44. **Fração simplificada sem a divisão à vista.** 4/8 numa linha, 1/2 na outra e "dividido por 4" só na legenda:
     cobrar (4 ÷ 4)/(8 ÷ 4) desenhado entre as duas (Pablo, 04/12/2026).
 
+45. **Teorema aplicado sem aparecer.** "Do nada você colocou 5×5 + 5×5 e depois tirou a raiz." Cobrar, nesta ordem:
+    de onde sai o lado (10×10 = 100), o corte em 5 e 5 desenhado, o teorema com letras e legenda, os números, a raiz
+    (Pablo, 04/12/2026).
+
 **Aula que ele aprovou como modelo (Pablo, 22/11/2026; use para saber o que é
 "entendi sem tropeço" em questão de grandezas):** `d2-dificil-mat-06` e as outras
 5 fichas de `data/lousas/regra-de-tres.ts` (gerador `lib/aula-lousa/regra-de-tres.ts`).

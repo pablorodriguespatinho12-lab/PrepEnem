@@ -45,6 +45,9 @@ Amostra aprovada em papel: https://claude.ai/artifact/9sjAmt9U8tM8zqb4cFreSw
 19. **Simplificar = três frações na mesma linha:** 4/8 = (4 ÷ 4)/(8 ÷ 4) = 1/2. Legenda ou frase não substitui
     (Pablo, 04/12/2026: "mostra que se dividiu numerador e denominador por 4"). Quem confere: `conferir-amostra.cjs`.
 
+20. **Teorema ganha bloco próprio:** número do lado saindo do enunciado, desenho do corte no lugar certo da figura, o
+    teorema com letras sozinho, depois com números, depois a raiz. Espremer num quadro foi reprovado (04/12/2026).
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
