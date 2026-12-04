@@ -196,6 +196,9 @@ Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são grav
 39. **Número grande que dava para simplificar, ou conta pequena largada na "calculadora".** "Tem como simplificar para
     1/2?" Cobrar a simplificação desenhada e, se sobrar conta pequena, o resultado (04/12/2026).
 
+40. **Figura descrita só em palavras no começo.** Questão de geometria lista os dados antes de mostrar o desenho. Cobrar
+    o desenho inteiro logo depois do enunciado, com as partes nomeadas (Pablo, 04/12/2026, piloto dos quadrados).
+
 **Aula que ele aprovou como modelo (Pablo, 22/11/2026; use para saber o que é
 "entendi sem tropeço" em questão de grandezas):** `d2-dificil-mat-06` e as outras
 5 fichas de `data/lousas/regra-de-tres.ts` (gerador `lib/aula-lousa/regra-de-tres.ts`).

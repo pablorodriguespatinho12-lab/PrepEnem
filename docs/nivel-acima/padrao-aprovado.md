@@ -34,6 +34,9 @@ Amostra aprovada em papel: https://claude.ai/artifact/9sjAmt9U8tM8zqb4cFreSw
     12 × 1/4 = 3), vá até o resultado. A regra 9 e a 10 valem só para conta pesada (Pablo, 04/12/2026: "tem como
     simplificar para 1/2... fica mais fácil e nesse caso dá para calcular").
 
+16. **Geometria: o 2º quadro, logo depois da questão, é o desenho da figura inteira**, com cada parte nomeada e a
+    pedida pintada, antes de listar dados (Pablo, 04/12/2026: "depois do quadro da questão faz um desenho").
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
