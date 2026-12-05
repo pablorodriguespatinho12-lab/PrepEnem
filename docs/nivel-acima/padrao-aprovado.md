@@ -69,6 +69,9 @@ questão no fim; cerca de 18 quadros.
 25. **Símbolo novo se explica na 1ª vez que aparece** (o ² no primeiro quadro com ², não dois depois), e potência de
     raiz mostra o corte antes do número: (5√2)² = 5² × (√2 riscada)² = 25 × 2 (aluno cego, 04/12/2026).
 
+26. **Troca de unidade mostra a multiplicação** (72 km = 72 × 1 000 = 72 000 m) e **equação em letras vem depois de 1, 2, 3
+    casos com número** (1 pedaço 1 s, 2 pedaços 2 s) (aluno cego, 04/12/2026, piloto do trem).
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
@@ -90,6 +93,7 @@ Palavras dele: "o legal da matemática é pensar... fazer conta é calculadora";
 | 1 | mistura com álcool | 9 | aprovado até a conta montada |
 | 2 | lago no mapa | 4 (por que um quadradinho e a metade; de quem é o lado; quadrado ou não; simplificar) | aprovado: "entendi tudo, pode ir pro próximo" |
 | 3 | quadrados um dentro do outro (`d2-escada-mat-ita-pla-01`) | 8 (desenho no começo; número nos triângulos; ÷ à vista; Pitágoras espremido; forma com ²; raiz visual; valor no desenho; voltar à equação sem excesso) | aprovado: "legal boa entendi esse" (18 quadros, `amostra-quadrados.html`) |
+| 4 | trem na ponte (`d2-escada-fis-ita-cin-01`) | | amostra `amostra-trem.html` https://claude.ai/artifact/AASt5oNrdyhtf3Yeo6mYzK, esperando voto |
 
 Passa para o lote quando 2 seguidas tiverem no máximo 1 trava.
 
