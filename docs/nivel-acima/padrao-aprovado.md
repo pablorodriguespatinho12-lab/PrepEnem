@@ -158,6 +158,9 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
 49. **Falar com "você" e ação, uma frase corrida:** "se você deixar de graça, tira os 20 reais e tem mais 80 vendas"; a conta
     (20 × 4) vem depois, entre parênteses (Pablo, 07/12/2026, ditou a frase).
 
+50. **Variação se escreve com Δ também em Matemática** (ΔP = quanto o preço subiu), explicando o Δ na 1ª vez e ligando ao P
+    das telas seguintes (Pablo, 07/12/2026: "coloca delta P").
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
