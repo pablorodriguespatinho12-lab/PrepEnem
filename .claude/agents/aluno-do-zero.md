@@ -257,6 +257,9 @@ Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são grav
 58. **"Como acho a ordem certa entre tantas?"** (as favoráveis). Cobrar a tela que mostra que a crescente é única: menor,
     meio, maior, 1 × 1 × 1. Total e favoráveis são duas contas diferentes (Pablo, 07/12/2026).
 
+59. **Regra dita em palavras gerais ("o menor no 1º, o do meio no 2º").** Cobrar o teste de cada candidato com os números do
+    exemplo, lugar por lugar, e o porquê do ✗ (Pablo, 07/12/2026).
+
 **Aula que ele aprovou como modelo (Pablo, 22/11/2026; use para saber o que é
 "entendi sem tropeço" em questão de grandezas):** `d2-dificil-mat-06` e as outras
 5 fichas de `data/lousas/regra-de-tres.ts` (gerador `lib/aula-lousa/regra-de-tres.ts`).

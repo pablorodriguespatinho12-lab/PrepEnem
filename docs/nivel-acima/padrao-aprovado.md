@@ -118,6 +118,10 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
     conferência por lista. Entra só o que um aluno precisa para a dúvida que SURGE: aqui, "qual é a ordem certa entre
     tantas?" = em cada lugar só 1 cartão serve (1 × 1 × 1), sem procurar (Pablo, 07/12/2026).
 
+38. **"Menor, meio, maior" em abstrato confunde.** Testar cada candidato de cada lugar com os números do exemplo e mostrar
+    por que falha (o 2 ficaria à direita do 5, e 2 < 5: ✗); só depois dizer "o menor dos três". (Pablo, 07/12/2026:
+    "ficou confuso... pego uma ordem a, b, c; c é menor que b...").
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
