@@ -26,7 +26,7 @@ const { chromium } = require(path.join(__dirname, '../../node_modules/playwright
       e.replaceWith(` ${e.querySelector('b').textContent} {legenda: ${e.querySelector('small').textContent}} `);
     });
     document.querySelectorAll('section').forEach((s) => s.classList.add('on'));
-    return [...document.querySelectorAll('section')].map((s, i) => `## quadro ${i + 1}\n${s.innerText}`).join('\n\n');
+    return [...document.querySelectorAll('section')].map((s, i) => `## quadro ${i + 1}${typeof q === 'object' && q[i] ? ` (bloco ${q[i].b + 1}: ${q[i].nome})` : ''}\n${s.innerText}`).join('\n\n');
   });
   fs.writeFileSync(saida, texto);
   await b.close();

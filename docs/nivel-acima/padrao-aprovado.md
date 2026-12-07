@@ -140,6 +140,9 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
 43. **Número achado em outro bloco volta com a conta que o criou** (SOMA DE HOJE = 7 × 30 = 210, "do bloco 2") antes de entrar em
     equação nova (Pablo, 07/12/2026: "uai, da onde veio esses 210").
 
+44. **Conta que serve de passo (antes do gasto fixo) ganha nome próprio (GANHO) e o exemplo nunca dá o mesmo número da
+    resposta** (aluno cego no bolo, 07/12/2026).
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
