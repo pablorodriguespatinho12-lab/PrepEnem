@@ -242,6 +242,9 @@ Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são grav
 53. **Isolou a variável pulando a operação nos dois lados.** "O ΔT de baixo sumiu": de onde? Cobrar a linha com × ΔT
     (ou ÷ VM) escrito nos dois lados e o corte em vermelho antes do resultado (Pablo, 07/12/2026).
 
+54. **Probabilidade que conta só um grupo e generaliza.** "Isso vale para todo trio, por quê?" / "TOT agora é 6?" Cobrar
+    FAV e TOT da questão toda (84 e 504), o porquê do × e o agrupamento em trios (aluno cego, 07/12/2026).
+
 **Aula que ele aprovou como modelo (Pablo, 22/11/2026; use para saber o que é
 "entendi sem tropeço" em questão de grandezas):** `d2-dificil-mat-06` e as outras
 5 fichas de `data/lousas/regra-de-tres.ts` (gerador `lib/aula-lousa/regra-de-tres.ts`).

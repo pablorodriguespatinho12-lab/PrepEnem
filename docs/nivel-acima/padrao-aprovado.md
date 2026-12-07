@@ -98,6 +98,11 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
     unidade diz POR QUE troca; conta com valor ganha tira-prova (20 × 30 = 600); aproximação usa ≈** (aluno cego no trem,
     07/12/2026).
 
+33. **Probabilidade conta o espaço INTEIRO da questão** (TOT = 9 × 8 × 7 = 504; FAV = 84 trios), mesmo que exista um atalho
+    por grupo. Usar o atalho (6 filas por trio, 1 crescente) só depois de mostrar que ele vale para os 504, e nunca
+    reaproveitar a mesma letra (FAV, TOT) com outro sentido. "×" se explica: cada escolha do 1º abre N do 2º
+    (aluno cego nos cartões, 07/12/2026).
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
