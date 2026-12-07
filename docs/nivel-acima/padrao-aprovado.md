@@ -98,7 +98,8 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
     unidade diz POR QUE troca; conta com valor ganha tira-prova (20 × 30 = 600); aproximação usa ≈** (aluno cego no trem,
     07/12/2026).
 
-33. **Probabilidade conta o espaço INTEIRO da questão** (TOT = 9 × 8 × 7 = 504; FAV = 84 trios), mesmo que exista um atalho
+33. **(REVISTA em 07/12/2026: Pablo mandou apagar o bloco "todas as ordens" e não repetir o método; a resposta vem de
+    "em todo trio, 1 ordem crescente em 6", sem 504 nem 84.)** Antes: Probabilidade conta o espaço INTEIRO da questão (TOT = 9 × 8 × 7 = 504; FAV = 84 trios), mesmo que exista um atalho
     por grupo. Usar o atalho (6 filas por trio, 1 crescente) só depois de mostrar que ele vale para os 504, e nunca
     reaproveitar a mesma letra (FAV, TOT) com outro sentido. "×" se explica: cada escolha do 1º abre N do 2º
     (aluno cego nos cartões, 07/12/2026).
@@ -126,6 +127,9 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
     (Pablo, 07/12/2026: "substitui 257 por a, b, c... não pode colocar valores"). Só a questão e as contas usam números.
     Antes (substituído): nomear os objetos com letras (a = 2, b = 5, c = 7) quando o raciocínio compara posições**: "o a ficaria à
     direita do b, e a < b". Letra embaixo de cada cartão, valor dito uma vez (Pablo, 07/12/2026: "coloca a b c").
+
+40. **Não repetir o mesmo método com número maior** (3 × 2 × 1 e depois 9 × 8 × 7): um método, uma vez; a resposta usa o
+    resultado já mostrado (Pablo, 07/12/2026: "apaga o bloco 4, não precisa repetir a mesma coisa").
 
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
