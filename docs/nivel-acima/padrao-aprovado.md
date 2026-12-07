@@ -76,6 +76,12 @@ questão no fim; cerca de 18 quadros.
     que o aluno já conhece entra com a origem (km/h ÷ 3,6 = m/s, vindo de 1 000/3 600). Desenho é para figura do
     problema, não para tabela de medidas (Pablo, 07/12/2026, piloto do trem).
 
+28. **Fórmula que o aluno já conhece entra com o nome dele (VM = ΔS/ΔT) e a inversão é mostrada em linha reta:**
+    × ΔT nos dois lados, depois ÷ VM nos dois lados, uma coisa por quadro. Não inventar letras novas (CAMINHO/VEL).
+
+29. **Alternativas com conta pequena mostram conta = valor** (ΔT = 600/72 = 8,3 s), como no banco; só vira equação
+    sem resultado quando a conta é pesada (Pablo, 07/12/2026: "reduzir o máximo possível; equação é para muita conta").
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|

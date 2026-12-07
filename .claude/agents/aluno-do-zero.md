@@ -233,6 +233,9 @@ Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são grav
 50. **Desenho que enfeita conversão de unidade** (barra de 60 risquinhos para 1 hora). Cobrar só a equação e o atalho
     com a origem dele (÷ 3,6); desenho é para figura do problema (Pablo, 07/12/2026).
 
+51. **Fórmula conhecida com letras inventadas.** Aluno sabe VM = ΔS/ΔT; cobrar o nome dele e a inversão passo a passo
+    (× ΔT, ÷ VM), não "quantas vezes VEL cabe" (Pablo, 07/12/2026).
+
 **Aula que ele aprovou como modelo (Pablo, 22/11/2026; use para saber o que é
 "entendi sem tropeço" em questão de grandezas):** `d2-dificil-mat-06` e as outras
 5 fichas de `data/lousas/regra-de-tres.ts` (gerador `lib/aula-lousa/regra-de-tres.ts`).
