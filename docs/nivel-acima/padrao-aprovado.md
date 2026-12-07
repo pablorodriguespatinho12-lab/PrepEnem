@@ -82,6 +82,10 @@ questão no fim; cerca de 18 quadros.
 29. **Alternativas com conta pequena mostram conta = valor** (ΔT = 600/72 = 8,3 s), como no banco; só vira equação
     sem resultado quando a conta é pesada (Pablo, 07/12/2026: "reduzir o máximo possível; equação é para muita conta").
 
+30. **Física: grandeza com símbolo e subíndice, não palavra do enunciado** (ΔSₜ do trem, ΔSₚ da ponte, ΔT, VM, em vez
+    de TREM, PONTE, TEMPO). O aluno tem que se acostumar com a linguagem da física (Pablo, 07/12/2026). Vale para todas
+    as questões de Física; letras-palavra (LADO, ÁREA, AL, AG) continuam em Matemática e Química.
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
