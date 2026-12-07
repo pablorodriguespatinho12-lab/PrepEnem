@@ -114,6 +114,10 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
     ordens; depois, mostrar que listar não serve em tamanho maior (6 cartões = 720). Nunca ensinar contando "uma debaixo
     da outra" (Pablo, 07/12/2026).
 
+37. **O quadro explica; não responde a conversa.** Pergunta dele no chat ("e com 6 cartões?") não vira quadro de resposta nem
+    conferência por lista. Entra só o que um aluno precisa para a dúvida que SURGE: aqui, "qual é a ordem certa entre
+    tantas?" = em cada lugar só 1 cartão serve (1 × 1 × 1), sem procurar (Pablo, 07/12/2026).
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
