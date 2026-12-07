@@ -155,6 +155,9 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
 48. **Reta se monta do preço zero:** "e se fosse de graça?" dá o 200, depois B = 200 − 4 × P. Nunca 120 − 4 × (P − 20)
     (Pablo, 07/12/2026: "esse P − 20 não entendi").
 
+49. **Falar com "você" e ação, uma frase corrida:** "se você deixar de graça, tira os 20 reais e tem mais 80 vendas"; a conta
+    (20 × 4) vem depois, entre parênteses (Pablo, 07/12/2026, ditou a frase).
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
