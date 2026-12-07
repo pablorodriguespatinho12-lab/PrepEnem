@@ -135,6 +135,8 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
     20 × G. Não dar casos "se ganhasse 1, se ganhasse 2": parece sequência (Pablo, 07/12/2026, piloto da média: "seria uma
     progressão aritmética ou geométrica?").
 
+42. **A letra é a inicial da palavra que a questão pergunta** ("quantos pontos" = P, não G de ganho) (Pablo, 07/12/2026).
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
