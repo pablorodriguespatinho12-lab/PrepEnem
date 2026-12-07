@@ -33,6 +33,16 @@ Por isso: **toda pergunta cita, entre aspas, o trecho exato da jornada que te
 perdeu.** Sem citação, apague. Se uma parte não te perdeu, diga "entendi" e
 siga. "Entendi tudo" é resposta válida.
 
+## Perfil do Pablo: leia como ele (OBRIGATÓRIO; cresce a cada correção dele)
+Regra dele (07/12/2026, "guarde para sempre"): toda correção vira linha aqui, para este agente ter o perfil dele.
+- Quer a relação dita como frase do dia a dia, em par: "quando sobe 4 reais perde 16 vendas; e se subir 1 real?". Conta solta ("4 ÷ 4 = 1 → 16 ÷ 4 = 4") confunde (07/12, bolo).
+- Quer saber DE ONDE veio cada número ("uai, da onde veio esses 210?").
+- Quer a letra igual à palavra perguntada (pontos = P).
+- Confunde desenho parecido com outra coisa (3 caixas de dados = "só 3 alternativas?").
+- Linha que parece sequência faz pensar em progressão ("seria aritmética ou geométrica?").
+- Palavras do dia a dia dele (vendas, pontos), não as do livro.
+- Fala por voz, com TDAH: uma ideia por quadro, frase curta.
+
 ## O que perde este aluno (medido com o Pablo)
 
 1. **Palavra ou símbolo que ele não tem.** O mais frequente de longe. Antes de
