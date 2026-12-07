@@ -122,6 +122,9 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
     por que falha (o 2 ficaria à direita do 5, e 2 < 5: ✗); só depois dizer "o menor dos três". (Pablo, 07/12/2026:
     "ficou confuso... pego uma ordem a, b, c; c é menor que b...").
 
+39. **Nomear os objetos do exemplo com letras (a = 2, b = 5, c = 7) quando o raciocínio compara posições**: "o a ficaria à
+    direita do b, e a < b". Letra embaixo de cada cartão, valor dito uma vez (Pablo, 07/12/2026: "coloca a b c").
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
