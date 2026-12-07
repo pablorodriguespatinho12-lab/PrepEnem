@@ -162,6 +162,9 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
     (Pablo, 07/12/2026: "coloca delta P"; "não precisava explicar, era só adicionar"). Vale sobre a parte do Δ da regra 32.
     Pedido pequeno dele = só o pedido, sem frase nova junto.
 
+51. **Conta com letra nasce de um caso com número, em frase com "você":** "se você vende por R$ 20 e gastou 10, sobram 10",
+    depois a mesma conta com P (Pablo, 07/12/2026: "esse aqui ficou confuso, como assim?" no P − 10 solto).
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
