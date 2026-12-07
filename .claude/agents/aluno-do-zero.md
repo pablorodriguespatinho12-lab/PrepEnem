@@ -251,6 +251,9 @@ Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são grav
 56. **Quadro de dados só em texto numa questão de objetos** (cartões, bolas). Cobrar o desenho pequeno com o que sai e o
     "?" do que a questão pede (Pablo, 07/12/2026).
 
+57. **Contar listando um a um.** "E se fossem 6 cartões?" Cobrar a conta por lugares (3 × 2 × 1, 6 × 5 × ... × 1) antes da
+    lista, e a lista só como conferência (Pablo, 07/12/2026).
+
 **Aula que ele aprovou como modelo (Pablo, 22/11/2026; use para saber o que é
 "entendi sem tropeço" em questão de grandezas):** `d2-dificil-mat-06` e as outras
 5 fichas de `data/lousas/regra-de-tres.ts` (gerador `lib/aula-lousa/regra-de-tres.ts`).

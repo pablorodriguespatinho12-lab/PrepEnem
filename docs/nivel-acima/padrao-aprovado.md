@@ -110,6 +110,10 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
     é crescente?" (Pablo, 07/12/2026: "mostra saindo 3 e que o enunciado quer a probabilidade de esses 3 serem
     crescentes"). Desenho de objetos: pequeno, para não encher a tela.
 
+36. **Contagem: o método que escala vem primeiro, listar só confere.** Vagas com a conta (3 × 2 × 1) antes de escrever as
+    ordens; depois, mostrar que listar não serve em tamanho maior (6 cartões = 720). Nunca ensinar contando "uma debaixo
+    da outra" (Pablo, 07/12/2026).
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
