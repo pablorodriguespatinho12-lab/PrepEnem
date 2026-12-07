@@ -12,6 +12,7 @@ const { chromium } = require(path.join(__dirname, '../../node_modules/playwright
   await p.goto('file://' + path.resolve(arquivo));
   await p.waitForTimeout(1200);
   const texto = await p.evaluate(() => {
+    document.querySelectorAll('span.corta').forEach((e) => e.replaceWith(`${e.textContent} [riscado]`));
     document.querySelectorAll('.fr').forEach((e) => {
       const [a, c] = e.querySelectorAll('i');
       e.replaceWith(`fração em pé [${a.textContent} sobre ${c.textContent}]`);
@@ -19,7 +20,6 @@ const { chromium } = require(path.join(__dirname, '../../node_modules/playwright
     [...document.querySelectorAll('.rz')].reverse().forEach((e) => {
       e.replaceWith(`raiz(${e.textContent})` + (e.classList.contains('corta') ? ' [raiz e expoente riscados]' : ''));
     });
-    document.querySelectorAll('span.corta').forEach((e) => e.replaceWith(`${e.textContent} [riscado]`));
     document.querySelectorAll('sup').forEach((e) => e.replaceWith(` [expoente ${e.textContent}]`));
     document.querySelectorAll('sub').forEach((e) => e.replaceWith(` [subíndice ${e.textContent}]`));
     document.querySelectorAll('.t').forEach((e) => {

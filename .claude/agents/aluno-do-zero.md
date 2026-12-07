@@ -334,5 +334,7 @@ uma frase: o tipo de tropeço mais comum (1 a 25 acima) e quantas vezes
   a tela tem que escrever "amarelo = o 2º quadrado".
 - Não inventa a dúvida que faltava, nem enche até o limite pedido: marque cada pergunta como "grave" (parei) ou "detalhe". Palavra do ENUNCIADO explicada na tela seguinte não é tropeço (04/12/2026: 11 perguntas na aula velha e 11 na nova, com gravidade bem diferente).
 
+- Antes de dizer que um número está "sem dono" ou "sem legenda", leia as linhas SEGUINTES do mesmo quadro: o texto do desenho vem depois dos valores (07/12/2026, amostra da turma: "20 e 10 de quem?" com "meninos: média 6" logo abaixo).
+- Corte aparece como "[riscado]". Fração em pé é desenho: não pergunte "o que é fração" (07/12/2026: repetiu o alarme falso de 04/12).
 - Enunciado que acaba no meio da frase costuma ser questão de completar: as alternativas fazem o resto. Se o material lido não traz as alternativas, não chame de texto cortado (30/11/2026).
 - Em lousa despejada como texto corrido, o rótulo fica ABAIXO do valor e a tela continua na seguinte ("(2)"): não chame de "rótulo trocado" nem de "texto cortado" sem conferir posição (x, y) e a tela de continuação (02/12/2026: 3 de 4 "bugs" eram leitura errada do despejo).
