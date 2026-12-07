@@ -103,6 +103,9 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
     reaproveitar a mesma letra (FAV, TOT) com outro sentido. "×" se explica: cada escolha do 1º abre N do 2º
     (aluno cego nos cartões, 07/12/2026).
 
+34. **Palavra do aluno, não do enunciado:** "fila" soou estranho; na aula é "ordem" (3 cartões em ordem, 6 ordens
+    desse trio). Só a questão (1º quadro) fica com as palavras originais (Pablo, 07/12/2026).
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
