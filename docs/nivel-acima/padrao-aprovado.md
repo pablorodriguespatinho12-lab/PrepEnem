@@ -120,6 +120,8 @@ Palavras dele: "o legal da matemática é pensar... fazer conta é calculadora";
 Passa para o lote quando 2 seguidas tiverem no máximo 1 trava.
 
 ## Como levar às outras
+Antes de chamar o aluno cego: gerar o texto (`node docs/nivel-acima/texto-amostra.cjs <html> <saida.md>`), CONFERIR que o arquivo
+existe, e só então chamar (os dois na mesma chamada falharam em 07/12: o agente leu um arquivo que ainda não existia).
 Levas pequenas: escrever pela receita, aluno-do-zero (Haiku) lê, conferir cada reclamação, dúvida grave vira quadro,
 revisor-de-fatos, amostra, gravar. **Aberto:** o tocador do site não tem blocos nem alternativa em fração desenhada;
 trocar alternativas de questão já respondida precisa ser decidido antes de gravar.
