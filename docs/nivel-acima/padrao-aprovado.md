@@ -137,6 +137,9 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
 
 42. **A letra é a inicial da palavra que a questão pergunta** ("quantos pontos" = P, não G de ganho) (Pablo, 07/12/2026).
 
+43. **Número achado em outro bloco volta com a conta que o criou** (SOMA DE HOJE = 7 × 30 = 210, "do bloco 2") antes de entrar em
+    equação nova (Pablo, 07/12/2026: "uai, da onde veio esses 210").
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
