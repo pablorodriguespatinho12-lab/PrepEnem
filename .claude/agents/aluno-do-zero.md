@@ -230,6 +230,9 @@ Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são grav
     caminho só e a volta à pergunta: achou o 2º quadrado, escreve a proporção 50/100 = 1/2 e monta a equação da questão
     (Pablo, 04/12/2026).
 
+50. **Desenho que enfeita conversão de unidade** (barra de 60 risquinhos para 1 hora). Cobrar só a equação e o atalho
+    com a origem dele (÷ 3,6); desenho é para figura do problema (Pablo, 07/12/2026).
+
 **Aula que ele aprovou como modelo (Pablo, 22/11/2026; use para saber o que é
 "entendi sem tropeço" em questão de grandezas):** `d2-dificil-mat-06` e as outras
 5 fichas de `data/lousas/regra-de-tres.ts` (gerador `lib/aula-lousa/regra-de-tres.ts`).

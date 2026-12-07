@@ -72,6 +72,10 @@ questão no fim; cerca de 18 quadros.
 26. **Troca de unidade mostra a multiplicação** (72 km = 72 × 1 000 = 72 000 m) e **equação em letras vem depois de 1, 2, 3
     casos com número** (1 pedaço 1 s, 2 pedaços 2 s) (aluno cego, 04/12/2026, piloto do trem).
 
+27. **Conversão de unidade não leva desenho** (a barra de 60 risquinhos foi reprovada): linha de equação, e o atalho
+    que o aluno já conhece entra com a origem (km/h ÷ 3,6 = m/s, vindo de 1 000/3 600). Desenho é para figura do
+    problema, não para tabela de medidas (Pablo, 07/12/2026, piloto do trem).
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
