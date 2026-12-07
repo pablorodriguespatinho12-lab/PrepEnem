@@ -131,6 +131,10 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
 40. **Não repetir o mesmo método com número maior** (3 × 2 × 1 e depois 9 × 8 × 7): um método, uma vez; a resposta usa o
     resultado já mostrado (Pablo, 07/12/2026: "apaga o bloco 4, não precisa repetir a mesma coisa").
 
+41. **Quando todos recebem o MESMO valor, a tela diz isso primeiro** (frase do enunciado) e junta com G + G + ... + G =
+    20 × G. Não dar casos "se ganhasse 1, se ganhasse 2": parece sequência (Pablo, 07/12/2026, piloto da média: "seria uma
+    progressão aritmética ou geométrica?").
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|

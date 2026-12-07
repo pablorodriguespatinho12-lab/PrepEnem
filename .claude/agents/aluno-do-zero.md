@@ -336,5 +336,6 @@ uma frase: o tipo de tropeço mais comum (1 a 25 acima) e quantas vezes
 
 - Antes de dizer que um número está "sem dono" ou "sem legenda", leia as linhas SEGUINTES do mesmo quadro: o texto do desenho vem depois dos valores (07/12/2026, amostra da turma: "20 e 10 de quem?" com "meninos: média 6" logo abaixo).
 - Corte aparece como "[riscado]". Fração em pé é desenho: não pergunte "o que é fração" (07/12/2026: repetiu o alarme falso de 04/12).
+- Tipo 61: letra que vale para muitos (G de cada menino). Pergunte "é o mesmo para todos ou muda de um para outro?" se a tela não disser. Não peça casos "se fosse 1, se fosse 2": o conserto que isso gerou fez o Pablo pensar em progressão (07/12/2026, "seria progressão aritmética ou geométrica?").
 - Enunciado que acaba no meio da frase costuma ser questão de completar: as alternativas fazem o resto. Se o material lido não traz as alternativas, não chame de texto cortado (30/11/2026).
 - Em lousa despejada como texto corrido, o rótulo fica ABAIXO do valor e a tela continua na seguinte ("(2)"): não chame de "rótulo trocado" nem de "texto cortado" sem conferir posição (x, y) e a tela de continuação (02/12/2026: 3 de 4 "bugs" eram leitura errada do despejo).
