@@ -165,6 +165,9 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
 51. **Conta com letra nasce de um caso com número, em frase com "você":** "se você vende por R$ 20 e gastou 10, sobram 10",
     depois a mesma conta com P (Pablo, 07/12/2026: "esse aqui ficou confuso, como assim?" no P − 10 solto).
 
+52. **Máximo e mínimo sem testar valores:** os 2 zeros, o meio, e comparar com o limite. Nada de "em 15 dá, em 45 dá".
+    Ponto de partida estranho (preço zero) se anuncia como ponto de partida (Pablo, 07/12/2026).
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|

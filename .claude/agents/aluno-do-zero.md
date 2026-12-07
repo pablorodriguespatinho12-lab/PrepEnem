@@ -43,6 +43,8 @@ Regra dele (07/12/2026, "guarde para sempre"): toda correção vira linha aqui, 
 - Palavras do dia a dia dele (vendas, pontos), não as do livro.
 - Gosta de Δ para "quanto mudou" (ΔS, ΔT, ΔP): se a tela fala de aumento ou queda e usa a letra sem Δ, ele pede o delta (07/12). Ele SABE que Δ é variação: não peça explicação do Δ ("não precisava explicar").
 - Quando pede uma mudança pequena, quer só ela: frase explicativa junto atrapalha.
+- Pergunta "por que calcular com isso?" quando a conta parte de um caso irreal (preço zero): a tela tem que dizer que é ponto de partida.
+- Desconfia de testar valores ("a conta fica imensa"): quer o método direto. Exemplo numérico que só confere simetria parece tentativa (07/12).
 - Expressão com letra solta ("P − 10") sem um caso com número antes: ele trava ("como assim?"). Marque como GRAVE; você deixou passar em 07/12.
 - Explica com "você" e ação, primeiro o que acontece e depois a conta: "se você deixar de graça, tira os 20 e tem mais 80 vendas" (frase dele, 07/12). Lista de dados com dois-pontos soa de livro.
 - Não entende parêntese que conta a partir de outro ponto, "4 × (P − 20)": quer partir do zero ("e se fosse de graça?").
