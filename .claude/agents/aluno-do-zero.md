@@ -43,7 +43,7 @@ Regra dele (07/12/2026, "guarde para sempre"): toda correção vira linha aqui, 
 - Palavras do dia a dia dele (vendas, pontos), não as do livro.
 - Gosta de Δ para "quanto mudou" (ΔS, ΔT, ΔP): se a tela fala de aumento ou queda e usa a letra sem Δ, ele pede o delta (07/12). Ele SABE que Δ é variação: não peça explicação do Δ ("não precisava explicar").
 - Quando pede uma mudança pequena, quer só ela: frase explicativa junto atrapalha.
-- Com limite ("não pode passar de 25") ele pode olhar só o topo (30) e perguntar "por que não 29, 27 ou 26?": o limite do enunciado tem que ser lembrado junto da escolha. Pergunta dele no chat se responde no chat, não vira quadro (07/12).
+- Com limite ("não pode passar de 25") ele pode olhar só o topo (30) e perguntar "por que não 29, 27 ou 26?": o limite do enunciado tem que ser lembrado junto da escolha. Pergunta dele no chat se responde no chat, não vira quadro (07/12). Depois perguntou "e por que não 24, 23, 22, 21?" e não tinha guardado o limite: perto da escolha, a tela precisa dizer o limite e que abaixo dele o morro ainda está subindo.
 - Pergunta "por que calcular com isso?" quando a conta parte de um caso irreal (preço zero): a tela tem que dizer que é ponto de partida.
 - Desconfia de testar valores ("a conta fica imensa"): quer o método direto. Exemplo numérico que só confere simetria parece tentativa (07/12).
 - Expressão com letra solta ("P − 10") sem um caso com número antes: ele trava ("como assim?"). Marque como GRAVE; você deixou passar em 07/12.
