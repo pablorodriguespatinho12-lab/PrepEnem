@@ -86,6 +86,10 @@ questão no fim; cerca de 18 quadros.
     de TREM, PONTE, TEMPO). O aluno tem que se acostumar com a linguagem da física (Pablo, 07/12/2026). Vale para todas
     as questões de Física; letras-palavra (LADO, ÁREA, AL, AG) continuam em Matemática e Química.
 
+31. **Inverter a fórmula = fazer a operação nos DOIS lados à vista e riscar o que corta** (× ΔT dos dois lados, ΔT de cima
+    e de baixo riscados; ÷ VM dos dois lados, VM riscado). Não basta escrever o resultado (Pablo, 07/12/2026: "só mostra
+    você multiplicando nos lados e cortando"). Vale para toda isolação, em Física e Matemática.
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
