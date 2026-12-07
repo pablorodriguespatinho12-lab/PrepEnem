@@ -163,6 +163,7 @@ Palavras dele: "o legal da matemática é pensar... fazer conta é calculadora";
 | 3 | quadrados um dentro do outro (`d2-escada-mat-ita-pla-01`) | 8 (desenho no começo; número nos triângulos; ÷ à vista; Pitágoras espremido; forma com ²; raiz visual; valor no desenho; voltar à equação sem excesso) | aprovado: "legal boa entendi esse" (18 quadros, `amostra-quadrados.html`) |
 | 5 | cartões em fila (`d2-escada-mat-ita-com-01`) | | amostra `amostra-cartoes.html` https://claude.ai/artifact/2u6VjsgSpmVF5mHWhn8FLS, esperando voto |
 | 4 | trem na ponte (`d2-escada-fis-ita-cin-01`) | 5 (barra de unidade; fórmula conhecida e inversão; reduzir até o fim; símbolos da Física; mostrar o corte) | aprovado: "fechou o trem" (16 quadros, `amostra-trem.html`) |
+| 6 | média da turma (`d2-escada-mat-ita-est-01`) | 3 (parecia progressão; letra G no lugar de P; de onde veio o 210) | aprovado: "entendi e gostei da questão" (`amostra-turma.html`, https://claude.ai/artifact/XtQ8wwkHkGj3vkASEaAR7z) |
 
 Passa para o lote quando 2 seguidas tiverem no máximo 1 trava.
 
