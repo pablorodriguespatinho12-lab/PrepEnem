@@ -163,3 +163,6 @@ existe, e só então chamar (os dois na mesma chamada falharam em 07/12: o agent
 Levas pequenas: escrever pela receita, aluno-do-zero (Haiku) lê, conferir cada reclamação, dúvida grave vira quadro,
 revisor-de-fatos, amostra, gravar. **Aberto:** o tocador do site não tem blocos nem alternativa em fração desenhada;
 trocar alternativas de questão já respondida precisa ser decidido antes de gravar.
+
+**Piloto 5 (cartões, probabilidade) APROVADO em 07/12/2026** ("certo entendi"). As regras 34 a 40 vieram dele neste piloto,
+então ainda não conta como piloto com no máximo 1 trava.
