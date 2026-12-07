@@ -94,6 +94,10 @@ questão no fim; cerca de 18 quadros.
 convertida em linha de equação com o atalho (÷ 3,6); isolar com a operação nos dois lados e o corte; conta pequena vai até
 o valor, inclusive nas alternativas; cerca de 16 quadros.
 
+32. **Símbolo da Física (Δ, subíndice) e a palavra "isolar" se explicam na 1ª tela em que aparecem; toda tela de troca de
+    unidade diz POR QUE troca; conta com valor ganha tira-prova (20 × 30 = 600); aproximação usa ≈** (aluno cego no trem,
+    07/12/2026).
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
@@ -115,6 +119,7 @@ Palavras dele: "o legal da matemática é pensar... fazer conta é calculadora";
 | 1 | mistura com álcool | 9 | aprovado até a conta montada |
 | 2 | lago no mapa | 4 (por que um quadradinho e a metade; de quem é o lado; quadrado ou não; simplificar) | aprovado: "entendi tudo, pode ir pro próximo" |
 | 3 | quadrados um dentro do outro (`d2-escada-mat-ita-pla-01`) | 8 (desenho no começo; número nos triângulos; ÷ à vista; Pitágoras espremido; forma com ²; raiz visual; valor no desenho; voltar à equação sem excesso) | aprovado: "legal boa entendi esse" (18 quadros, `amostra-quadrados.html`) |
+| 5 | cartões em fila (`d2-escada-mat-ita-com-01`) | | amostra `amostra-cartoes.html` https://claude.ai/artifact/2u6VjsgSpmVF5mHWhn8FLS, esperando voto |
 | 4 | trem na ponte (`d2-escada-fis-ita-cin-01`) | 5 (barra de unidade; fórmula conhecida e inversão; reduzir até o fim; símbolos da Física; mostrar o corte) | aprovado: "fechou o trem" (16 quadros, `amostra-trem.html`) |
 
 Passa para o lote quando 2 seguidas tiverem no máximo 1 trava.
