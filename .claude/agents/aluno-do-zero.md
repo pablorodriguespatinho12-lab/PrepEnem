@@ -260,8 +260,8 @@ Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são grav
 59. **Regra dita em palavras gerais ("o menor no 1º, o do meio no 2º").** Cobrar o teste de cada candidato com os números do
     exemplo, lugar por lugar, e o porquê do ✗ (Pablo, 07/12/2026).
 
-60. **Raciocínio de posição só com números repetidos** ("o 2 ficaria à direita do 5"). Cobrar letras a, b, c para os
-    cartões, com o valor dito uma vez (Pablo, 07/12/2026).
+60. **Exemplo hipotético com números** (2, 5, 7). Cobrar só letras a < b < c nos quadros de raciocínio; números ficam
+    na questão e nas contas (Pablo, 07/12/2026).
 
 **Aula que ele aprovou como modelo (Pablo, 22/11/2026; use para saber o que é
 "entendi sem tropeço" em questão de grandezas):** `d2-dificil-mat-06` e as outras
