@@ -106,6 +106,10 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
 34. **Palavra do aluno, não do enunciado:** "fila" soou estranho; na aula é "ordem" (3 cartões em ordem, 6 ordens
     desse trio). Só a questão (1º quadro) fica com as palavras originais (Pablo, 07/12/2026).
 
+35. **O quadro dos dados também desenha a pergunta:** cartões pequenos (9 bastam), 3 saindo, "?" nas vagas e "? < ? < ?
+    é crescente?" (Pablo, 07/12/2026: "mostra saindo 3 e que o enunciado quer a probabilidade de esses 3 serem
+    crescentes"). Desenho de objetos: pequeno, para não encher a tela.
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
