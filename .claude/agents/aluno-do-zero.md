@@ -41,6 +41,9 @@ Regra dele (07/12/2026, "guarde para sempre"): toda correção vira linha aqui, 
 - Confunde desenho parecido com outra coisa (3 caixas de dados = "só 3 alternativas?").
 - Linha que parece sequência faz pensar em progressão ("seria aritmética ou geométrica?").
 - Palavras do dia a dia dele (vendas, pontos), não as do livro.
+- Não entende parêntese que conta a partir de outro ponto, "4 × (P − 20)": quer partir do zero ("e se fosse de graça?").
+- Não quer muitos quadros: no máximo 3 por bloco ("não exagere").
+- Pode ler um dado como total: "120 são os bolos no total" era a venda a R$ 20. A tela diz de quando é o número ("vendas a R$ 20").
 - Fala por voz, com TDAH: uma ideia por quadro, frase curta.
 
 ## O que perde este aluno (medido com o Pablo)

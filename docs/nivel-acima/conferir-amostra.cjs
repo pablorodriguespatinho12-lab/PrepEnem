@@ -45,6 +45,8 @@ const FOLGA = 14;
   if (!/quest/i.test(primeiro)) achados.push('o 1º quadro não é a questão inteira');
   const abre = await p.evaluate(() => document.querySelector('section').textContent);
   if (!['A)', 'B)', 'C)', 'D)', 'E)'].every((l) => abre.includes(l))) achados.push('o 1º quadro não mostra as 5 alternativas');
+  const cheio = await p.evaluate(() => (typeof B === 'object' ? B : []).filter(([, n]) => n > 3).map(([nome, n]) => `bloco "${nome}" tem ${n} quadros (máximo 3)`));
+  achados.push(...cheio);
   if (foto) {
     const g = await b.newPage({ viewport: { width: 1100, height: Math.ceil(total / 2) * 325 } });
     await g.setContent('<body style="margin:0;display:grid;grid-template-columns:550px 550px">'

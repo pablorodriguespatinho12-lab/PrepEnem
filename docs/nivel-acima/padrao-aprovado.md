@@ -150,6 +150,11 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
 46. **Regra de "a cada 1" se diz como frase em par:** "sobe 4 reais, perde 16 vendas" em cima, ÷ 4 nos dois lados, "sobe 1 real,
     perde 4 vendas" embaixo (Pablo, 07/12/2026, piloto do bolo).
 
+47. **No máximo 3 quadros por bloco** (Pablo, 07/12/2026: "não exagere"). Quem confere: `conferir-amostra.cjs`.
+
+48. **Reta se monta do preço zero:** "e se fosse de graça?" dá o 200, depois B = 200 − 4 × P. Nunca 120 − 4 × (P − 20)
+    (Pablo, 07/12/2026: "esse P − 20 não entendi").
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
