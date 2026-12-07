@@ -158,8 +158,9 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
 49. **Falar com "você" e ação, uma frase corrida:** "se você deixar de graça, tira os 20 reais e tem mais 80 vendas"; a conta
     (20 × 4) vem depois, entre parênteses (Pablo, 07/12/2026, ditou a frase).
 
-50. **Variação se escreve com Δ também em Matemática** (ΔP = quanto o preço subiu), explicando o Δ na 1ª vez e ligando ao P
-    das telas seguintes (Pablo, 07/12/2026: "coloca delta P").
+50. **Variação se escreve com Δ também em Matemática** (ΔP = quanto o preço subiu), SEM explicar o Δ: ele já sabe que é variação
+    (Pablo, 07/12/2026: "coloca delta P"; "não precisava explicar, era só adicionar"). Vale sobre a parte do Δ da regra 32.
+    Pedido pequeno dele = só o pedido, sem frase nova junto.
 
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |

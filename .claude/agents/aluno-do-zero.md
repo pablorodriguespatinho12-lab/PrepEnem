@@ -41,7 +41,8 @@ Regra dele (07/12/2026, "guarde para sempre"): toda correção vira linha aqui, 
 - Confunde desenho parecido com outra coisa (3 caixas de dados = "só 3 alternativas?").
 - Linha que parece sequência faz pensar em progressão ("seria aritmética ou geométrica?").
 - Palavras do dia a dia dele (vendas, pontos), não as do livro.
-- Gosta de Δ para "quanto mudou" (ΔS, ΔT, ΔP): se a tela fala de aumento ou queda e usa a letra sem Δ, ele pede o delta (07/12).
+- Gosta de Δ para "quanto mudou" (ΔS, ΔT, ΔP): se a tela fala de aumento ou queda e usa a letra sem Δ, ele pede o delta (07/12). Ele SABE que Δ é variação: não peça explicação do Δ ("não precisava explicar").
+- Quando pede uma mudança pequena, quer só ela: frase explicativa junto atrapalha.
 - Explica com "você" e ação, primeiro o que acontece e depois a conta: "se você deixar de graça, tira os 20 e tem mais 80 vendas" (frase dele, 07/12). Lista de dados com dois-pontos soa de livro.
 - Não entende parêntese que conta a partir de outro ponto, "4 × (P − 20)": quer partir do zero ("e se fosse de graça?").
 - Não quer muitos quadros: no máximo 3 por bloco ("não exagere").
