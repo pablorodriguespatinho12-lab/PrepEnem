@@ -90,6 +90,10 @@ questão no fim; cerca de 18 quadros.
     e de baixo riscados; ÷ VM dos dois lados, VM riscado). Não basta escrever o resultado (Pablo, 07/12/2026: "só mostra
     você multiplicando nos lados e cortando"). Vale para toda isolação, em Física e Matemática.
 
+**Acerto do piloto 4, para repetir em toda Física:** desenho da cena logo após a questão; ΔS com subíndice, ΔT, VM; unidade
+convertida em linha de equação com o atalho (÷ 3,6); isolar com a operação nos dois lados e o corte; conta pequena vai até
+o valor, inclusive nas alternativas; cerca de 16 quadros.
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
@@ -111,7 +115,7 @@ Palavras dele: "o legal da matemática é pensar... fazer conta é calculadora";
 | 1 | mistura com álcool | 9 | aprovado até a conta montada |
 | 2 | lago no mapa | 4 (por que um quadradinho e a metade; de quem é o lado; quadrado ou não; simplificar) | aprovado: "entendi tudo, pode ir pro próximo" |
 | 3 | quadrados um dentro do outro (`d2-escada-mat-ita-pla-01`) | 8 (desenho no começo; número nos triângulos; ÷ à vista; Pitágoras espremido; forma com ²; raiz visual; valor no desenho; voltar à equação sem excesso) | aprovado: "legal boa entendi esse" (18 quadros, `amostra-quadrados.html`) |
-| 4 | trem na ponte (`d2-escada-fis-ita-cin-01`) | | amostra `amostra-trem.html` https://claude.ai/artifact/AASt5oNrdyhtf3Yeo6mYzK, esperando voto |
+| 4 | trem na ponte (`d2-escada-fis-ita-cin-01`) | 5 (barra de unidade; fórmula conhecida e inversão; reduzir até o fim; símbolos da Física; mostrar o corte) | aprovado: "fechou o trem" (16 quadros, `amostra-trem.html`) |
 
 Passa para o lote quando 2 seguidas tiverem no máximo 1 trava.
 
