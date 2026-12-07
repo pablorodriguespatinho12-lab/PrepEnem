@@ -143,6 +143,10 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
 44. **Conta que serve de passo (antes do gasto fixo) ganha nome próprio (GANHO) e o exemplo nunca dá o mesmo número da
     resposta** (aluno cego no bolo, 07/12/2026).
 
+45. **O 1º quadro mostra a questão inteira COM as 5 alternativas; dado em tabela é desenhado como tabela** (linhas e
+    nomes), nunca em 3 caixas soltas que parecem opções (Pablo, 07/12/2026: "uai, mas é só 3 alternativas?").
+    Quem confere: `conferir-amostra.cjs`.
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
