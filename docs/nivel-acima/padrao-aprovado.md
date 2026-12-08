@@ -174,8 +174,6 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
     você chegou em 25, se poderia ser 24, 23, 22?"). Os pontos 22, 23, 24, 25 aparecem na subida do morro.
     Ele quer o CAMINHO PELA EQUAÇÃO, não só o desenho (08/12/2026): dizer que a equação não dá 25, dá o topo (30);
     depois "topo cabe no limite? usa o topo : usa o limite", com o caso contrário (limite 40, resposta 30).
-    E "o topo fica no meio" não se afirma sem prova: trocar P por 30 + d e chegar em 1600 − 4d² (Pablo, 08/12/2026:
-    "como você soube que a partir do 30 começa a ser desperdício?").
 
 54. **Divisão nunca aparece pronta:** antes vem a pergunta ("quantos reais até tirar as 200?") e a conta com a incógnita
     (4 × P = 200); só depois 200 ÷ 4 (Pablo, 08/12/2026: "não entendi o porquê 200 dividido por 4").
@@ -188,6 +186,10 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
 56. **Resultado com letra diz o que cada número é** (1600 = ganho no preço 30; 4d² = o que se perde saindo dele) e a
     tela abre com a pergunta que a letra responde. Quadro enxuto: sem frase repetida e sem passo trivial, mas sem
     pular a conta (Pablo, 08/12/2026: "o que quer dizer esses 1600?", "muito poluído, enxuga, mas não demais").
+
+57. **Dúvida extra se responde fora da aula:** pergunta que vai além do que a questão pede (por que o meio é o topo, o que
+    acontece saindo do 30) não vira quadro; a aula fica com o necessário para resolver (Pablo, 08/12/2026: "é mais uma
+    dúvida, então não coloca nos quadros"). Antes de acrescentar quadro por causa de uma pergunta, decidir qual é o caso.
 
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
