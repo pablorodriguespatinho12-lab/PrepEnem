@@ -55,6 +55,7 @@ const FOLGA = 14;
     await g.screenshot({ path: foto });
   }
   await b.close();
+  achados.push(...require('./conferir-registro.cjs').conferirRegistro());
   console.log(`${total} quadros; erros de tela: ${erros.length}; achados: ${achados.length}`);
   achados.forEach((a) => console.log(' - ' + a));
   process.exit(achados.length || erros.length ? 1 : 0);

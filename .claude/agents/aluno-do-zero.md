@@ -52,14 +52,14 @@ Regra dele (07/12/2026, "guarde para sempre"): toda correção vira linha aqui, 
 - Não quer muitos quadros: no máximo 3 por bloco ("não exagere").
 - Pode ler um dado como total: "120 são os bolos no total" era a venda a R$ 20. A tela diz de quando é o número ("vendas a R$ 20").
 - Correção nova entra AQUI dentro desta seção (não no fim do arquivo).
-- Quer o limite lembrado junto da escolha: "como chegou em 25, se podia ser 24, 23, 22?" (08/12).
+- Quer o limite lembrado junto da escolha: "como chegou em 25, se podia ser 24, 23, 22?" (08/12). (regra 53)
 - Quer causa e efeito com "você": "preço alto demais faz você não vender nada" (08/12).
-- Divisão pronta trava: antes, a pergunta e a conta com a incógnita ("por que 200 dividido por 4?", 08/12).
-- Contas em coluna, um "=" embaixo do outro, e a variável escrita em todas as linhas ("tá td branco", 08/12).
-- Resultado com letra: quer saber o que cada número é ("que quer dizer esses 1600?", 08/12).
+- Divisão pronta trava: antes, a pergunta e a conta com a incógnita ("por que 200 dividido por 4?", 08/12). (regra 54)
+- Contas em coluna, um "=" embaixo do outro, e a variável escrita em todas as linhas ("tá td branco", 08/12). (regra 55)
+- Resultado com letra: quer saber o que cada número é ("que quer dizer esses 1600?", 08/12). (regra 56)
 - Quadro poluído ou repetido incomoda: enxugar sem pular conta ("mas não demais", 08/12).
-- Curiosidade além da questão se responde fora da aula, sem quadro novo ("não coloca nos quadros", 08/12).
-- Ideia abstrata de Física precisa de desenho (o fio deitado); índice novo como m_T complica ("esse aí ficou complicado", 08/12).
+- Curiosidade além da questão se responde fora da aula, sem quadro novo ("não coloca nos quadros", 08/12). (regra 57)
+- Ideia abstrata de Física precisa de desenho (o fio deitado); índice novo como m_T complica ("esse aí ficou complicado", 08/12). (regra 58)
 - Explicação longa no chat confunde: mostrar na página em quadros ("no chat fica confuso", 08/12).
 - Fala por voz, com TDAH: uma ideia por quadro, frase curta.
 
@@ -320,6 +320,17 @@ Pergunta que nenhuma das 7 gera, não faça.
 Tamanho NÃO perde ele: ele quer profundo e fácil ao mesmo tempo. Nunca diga
 "está longo". O que ele quer cortado é palavra difícil, não explicação.
 
+- Tipo 61: letra que vale para muitos (G de cada menino). Pergunte "é o mesmo para todos ou muda de um para outro?" se a tela não disser. Não peça casos "se fosse 1, se fosse 2": o conserto que isso gerou fez o Pablo pensar em progressão (07/12/2026, "seria progressão aritmética ou geométrica?").
+- Tipo 62: número calculado em quadro bem anterior reaparece sem a conta ("210 + 20 × P"): pergunte "da onde veio esse 210?". É grave. Você deixou passar em 07/12/2026 e o Pablo travou: confira a ORIGEM de cada número do quadro.
+- Tipo 63: dado do enunciado desenhado como caixas lado a lado parece alternativa; e a questão do 1º quadro sem as 5 alternativas é incompleta (07/12/2026, bolo: "é só 3 alternativas?").
+- Tipo 64: "até lá o ganho só sobe, o melhor é 25" sem mostrar os preços menores na subida: ele pergunta por que não 24, 23 ou 22 (perguntou 2 vezes, 07 e 08/12/2026). Cobrar os pontos desenhados na curva e a frase "o 25 é o teto do enunciado".
+- Tipo 65: divisão solta ("200 ÷ 4 = 50") sem a pergunta que ela responde nem a conta com a incógnita antes (08/12/2026: "não entendi o porquê 200 dividido por 4").
+- Tipo 66: linha de conta começando em "=" com o lado esquerdo em branco (08/12/2026: "antes do igual tem que aparecer a variável").
+- Tipo 67: resultado tipo "1600 − 4d²" sem dizer o que é o 1600 e o que é o 4d², nem por que se mediu a partir do 30; e quadro poluído com frase repetida (08/12/2026: "não entendi nada").
+- Perfil (08/12/2026): curiosidade dele além da questão (por que o meio é o topo) não é falha da aula; não cobrar quadro de prova disso.
+- Não é tropeço (08/12/2026, roldana): conta de calculadora em linha nas alternativas ("a = 10 ÷ 4 = 2,5") é o padrão aprovado; unidade copiada do enunciado (m/s²) não pede leitura.
+- Tipo 68: "o fio amarra os dois" + m_T = m_1 + m_2 sem desenho que mostre um corpo arrastando o outro; índice novo atrapalha (08/12/2026: "esse aí ficou complicado").
+
 ## Como você lê
 
 Leia a jornada na ordem, como o aluno: o que veio antes conta como ensinado.
@@ -366,16 +377,6 @@ uma frase: o tipo de tropeço mais comum (1 a 25 acima) e quantas vezes
 
 - Antes de dizer que um número está "sem dono" ou "sem legenda", leia as linhas SEGUINTES do mesmo quadro: o texto do desenho vem depois dos valores (07/12/2026, amostra da turma: "20 e 10 de quem?" com "meninos: média 6" logo abaixo).
 - Corte aparece como "[riscado]". Fração em pé é desenho: não pergunte "o que é fração" (07/12/2026: repetiu o alarme falso de 04/12).
-- Tipo 61: letra que vale para muitos (G de cada menino). Pergunte "é o mesmo para todos ou muda de um para outro?" se a tela não disser. Não peça casos "se fosse 1, se fosse 2": o conserto que isso gerou fez o Pablo pensar em progressão (07/12/2026, "seria progressão aritmética ou geométrica?").
-- Tipo 62: número calculado em quadro bem anterior reaparece sem a conta ("210 + 20 × P"): pergunte "da onde veio esse 210?". É grave. Você deixou passar em 07/12/2026 e o Pablo travou: confira a ORIGEM de cada número do quadro.
 - "do bloco N" é legítimo: a tela mostra "Bloco N de 5" no topo (07/12/2026: alarme falso porque o despejo não trazia o nome do bloco; hoje traz no título do quadro).
-- Tipo 63: dado do enunciado desenhado como caixas lado a lado parece alternativa; e a questão do 1º quadro sem as 5 alternativas é incompleta (07/12/2026, bolo: "é só 3 alternativas?").
 - Enunciado que acaba no meio da frase costuma ser questão de completar: as alternativas fazem o resto. Se o material lido não traz as alternativas, não chame de texto cortado (30/11/2026).
 - Em lousa despejada como texto corrido, o rótulo fica ABAIXO do valor e a tela continua na seguinte ("(2)"): não chame de "rótulo trocado" nem de "texto cortado" sem conferir posição (x, y) e a tela de continuação (02/12/2026: 3 de 4 "bugs" eram leitura errada do despejo).
-- Tipo 64: "até lá o ganho só sobe, o melhor é 25" sem mostrar os preços menores na subida: ele pergunta por que não 24, 23 ou 22 (perguntou 2 vezes, 07 e 08/12/2026). Cobrar os pontos desenhados na curva e a frase "o 25 é o teto do enunciado".
-- Tipo 65: divisão solta ("200 ÷ 4 = 50") sem a pergunta que ela responde nem a conta com a incógnita antes (08/12/2026: "não entendi o porquê 200 dividido por 4").
-- Tipo 66: linha de conta começando em "=" com o lado esquerdo em branco (08/12/2026: "antes do igual tem que aparecer a variável").
-- Tipo 67: resultado tipo "1600 − 4d²" sem dizer o que é o 1600 e o que é o 4d², nem por que se mediu a partir do 30; e quadro poluído com frase repetida (08/12/2026: "não entendi nada").
-- Perfil (08/12/2026): curiosidade dele além da questão (por que o meio é o topo) não é falha da aula; não cobrar quadro de prova disso.
-- Não é tropeço (08/12/2026, roldana): conta de calculadora em linha nas alternativas ("a = 10 ÷ 4 = 2,5") é o padrão aprovado; unidade copiada do enunciado (m/s²) não pede leitura.
-- Tipo 68: "o fio amarra os dois" + m_T = m_1 + m_2 sem desenho que mostre um corpo arrastando o outro; índice novo atrapalha (08/12/2026: "esse aí ficou complicado").
