@@ -180,6 +180,9 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
 54. **Divisão nunca aparece pronta:** antes vem a pergunta ("quantos reais até tirar as 200?") e a conta com a incógnita
     (4 × P = 200); só depois 200 ÷ 4 (Pablo, 08/12/2026: "não entendi o porquê 200 dividido por 4").
 
+55. **Contas em coluna:** nome do grupo à esquerda, um "=" embaixo do outro, uma conta por linha, tracejado só ENTRE
+    grupos, nunca entre o nome e a conta dele (Pablo, 08/12/2026: "organiza melhor essas equações, tá bagunçado").
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
