@@ -171,6 +171,8 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
 53. **"Máximo permitido" diz de onde vem o número e por que os menores perdem:** o 25 é o teto do enunciado; antes do
     topo, cada passo à direita sobe, então 22 < 23 < 24 < 25 pelo desenho, sem conta (Pablo, 07 e 08/12/2026: "como
     você chegou em 25, se poderia ser 24, 23, 22?"). Os pontos 22, 23, 24, 25 aparecem na subida do morro.
+    Ele quer o CAMINHO PELA EQUAÇÃO, não só o desenho (08/12/2026): dizer que a equação não dá 25, dá o topo (30);
+    depois "topo cabe no limite? usa o topo : usa o limite", com o caso contrário (limite 40, resposta 30).
 
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
