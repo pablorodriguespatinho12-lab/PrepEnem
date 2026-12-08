@@ -128,6 +128,7 @@
       const xs2 = bordas(grupo.flatMap((c) => [c.x, c.x + c.w]));
       const ys2 = bordas(grupo.flatMap((c) => [c.y, c.y + c.h]));
       const [e2, d2, t2, b2] = [xs2[0], xs2.at(-1), ys2[0], ys2.at(-1)];
+      if (grupo.length !== (xs2.length - 1) * (ys2.length - 1)) continue; // forma irregular (o lago): fica peça a peça
       const pintadas = itens.filter((it) => it.k === 'hl' && grupo.some((c) => c.x === it.x && c.y === it.y));
       if (pintadas.length && pintadas.length !== grupo.length) continue; // pintura parcial: fica peça a peça
       for (const velho of [...grupo, ...pintadas]) itens.splice(itens.indexOf(velho), 1);

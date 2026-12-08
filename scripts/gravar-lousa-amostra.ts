@@ -57,6 +57,9 @@ async function main() {
   for (const { id, conteudo, alts } of novos) {
     if (alts) await prisma.question.update({ where: { id }, data: alts });
     await prisma.explicacaoPronta.update({ where: { questionId: id }, data: { conteudo } });
+    // As marcas "Não entendi" eram das telas antigas: a aula trocou, saem da fila.
+    const { count } = await prisma.relatoAula.updateMany({ where: { questionId: id, resolvido: false }, data: { resolvido: true } });
+    if (count) console.log(`${id}: ${count} marcas "Não entendi" fechadas`);
   }
   console.log(`Gravadas: ${novos.length}`);
 }

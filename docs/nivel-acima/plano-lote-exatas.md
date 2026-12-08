@@ -47,3 +47,6 @@ Na 1ª leva, antes de tudo: fazer o programa que transforma o texto da aula nas 
 - 08/12 14h: quadrados gravado com as alternativas em conta (A a E trocadas; nunca respondida). Erro meu na 1ª gravação:
   o programa só pintava retângulo e tudo de amarelo (ponte do trem saiu amarela, 4º quadrado sem cor). Depois de copiar
   desenho, comparar COR a cor com o texto da tela ("azul", "amarela", "vermelha").
+- 08/12 14h40: álcool (ari-00b) e lago (acima-mat-03) no site; 8 marcas "Não entendi" fechadas. Sem a tela final de
+  alternativas (não batiam com o banco). HTML em `amostra-alcool.html` e `amostra-lago.html`.
+- **Feitas 8 de 92. Faltam 84, todas precisam de texto novo** (não há mais aula aprovada em papel).
