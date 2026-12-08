@@ -173,6 +173,8 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
     você chegou em 25, se poderia ser 24, 23, 22?"). Os pontos 22, 23, 24, 25 aparecem na subida do morro.
     Ele quer o CAMINHO PELA EQUAÇÃO, não só o desenho (08/12/2026): dizer que a equação não dá 25, dá o topo (30);
     depois "topo cabe no limite? usa o topo : usa o limite", com o caso contrário (limite 40, resposta 30).
+    E "o topo fica no meio" não se afirma sem prova: trocar P por 30 + d e chegar em 1600 − 4d² (Pablo, 08/12/2026:
+    "como você soube que a partir do 30 começa a ser desperdício?").
 
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
