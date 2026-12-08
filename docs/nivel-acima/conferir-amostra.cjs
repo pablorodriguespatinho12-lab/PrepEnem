@@ -28,6 +28,7 @@ const FOLGA = 14;
         const minimo = s.querySelector('.al') ? 6 : folga;
         if (vao < minimo) out.push(`coladas: ${Math.round(vao)} px`);
       }
+      if ([...s.querySelectorAll('.ct tr')].some((t) => !t.cells[1].textContent.trim())) out.push('linha sem a variável antes do =');
       if (!s.querySelector('.al')) {
         const fracs = [...s.querySelectorAll('.fr')].map((e) => [...e.querySelectorAll('i')].map((i) => i.textContent.replace(/\s/g, '')));
         const nums = fracs.filter(([a, b]) => /^\d+$/.test(a) && /^\d+$/.test(b));

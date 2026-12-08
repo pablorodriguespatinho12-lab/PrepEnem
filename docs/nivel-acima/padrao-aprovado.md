@@ -182,6 +182,8 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
 
 55. **Contas em coluna:** nome do grupo à esquerda, um "=" embaixo do outro, uma conta por linha, tracejado só ENTRE
     grupos, nunca entre o nome e a conta dele (Pablo, 08/12/2026: "organiza melhor essas equações, tá bagunçado").
+    A variável aparece antes do "=" em TODAS as linhas, nunca em branco (08/12/2026: "antes do igual tem que aparecer
+    a variável, tá tudo branco").
 
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
