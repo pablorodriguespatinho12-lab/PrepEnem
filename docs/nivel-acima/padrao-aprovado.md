@@ -168,6 +168,10 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
 52. **Máximo e mínimo sem testar valores:** os 2 zeros, o meio, e comparar com o limite. Nada de "em 15 dá, em 45 dá".
     Ponto de partida estranho (preço zero) se anuncia como ponto de partida (Pablo, 07/12/2026).
 
+53. **"Máximo permitido" diz de onde vem o número e por que os menores perdem:** o 25 é o teto do enunciado; antes do
+    topo, cada passo à direita sobe, então 22 < 23 < 24 < 25 pelo desenho, sem conta (Pablo, 07 e 08/12/2026: "como
+    você chegou em 25, se poderia ser 24, 23, 22?"). Os pontos 22, 23, 24, 25 aparecem na subida do morro.
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
