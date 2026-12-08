@@ -28,6 +28,8 @@ Texto (ideia adaptada de blader/humanizer, MIT):
 
 Antes de trocar uma soma por número (A + B vira 30), escreva na mesma tela a equação de onde o número vem; conta de
 porcentagem mostra o meio (10 × 10 sobre 100); vale para decimal e para subtrair fração (08/12/2026, leva 2).
+Antes de entregar, procure TODA divisão, conta com vírgula e divisão por negativo e escreva o passo do meio (54 ÷ 6 não
+sai pronto): foi a trava de 6 em 10 aulas das levas 3 e 4 (08/12/2026).
 
 Gancho que barrar um comando (08/12/2026, `db-guard`): não ponha `DB_CONFIRMED=1` nem contorne por conta própria; pare e
 diga o comando barrado. Quem decide é o coordenador.

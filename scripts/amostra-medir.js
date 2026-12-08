@@ -53,11 +53,14 @@
         faixa.setEnd(no, m.index + m[0].length);
         const r = faixa.getBoundingClientRect();
         const espaco = atual && r.left - atual.dir < 1 ? '' : ' ';
-        if (atual && Math.abs(atual.top - r.top) < 3 && (atual.s + espaco + m[0]).length <= 70) {
+        const mesmaLinha = atual && Math.abs(atual.top - r.top) < 3;
+        if (mesmaLinha && (atual.s + espaco + m[0]).length <= 80) { // 80 = limite do porteiro
           atual.s += espaco + m[0];
           atual.dir = r.right;
         } else {
-          atual = { k: 'tx', s: m[0], top: r.top, alt: r.height, esq: r.left, dir: r.right, tam, cor };
+          // linha maior que o limite: uma metade cola à direita e a outra à esquerda, e o espaço fica
+          if (mesmaLinha) atual.ancora = 'end';
+          atual = { k: 'tx', s: m[0], top: r.top, alt: r.height, esq: r.left, dir: r.right, tam, cor, ancora: mesmaLinha ? 'start' : 'middle' };
           itens.push(atual);
         }
       }
@@ -137,9 +140,15 @@
       const [e2, d2, t2, b2] = [xs2[0], xs2.at(-1), ys2[0], ys2.at(-1)];
       if (grupo.length !== (xs2.length - 1) * (ys2.length - 1)) continue; // forma irregular (o lago): fica peça a peça
       const pintadas = itens.filter((it) => it.k === 'hl' && grupo.some((c) => c.x === it.x && c.y === it.y));
-      if (pintadas.length && pintadas.length !== grupo.length) continue; // pintura parcial: fica peça a peça
       for (const velho of [...grupo, ...pintadas]) itens.splice(itens.indexOf(velho), 1);
-      if (pintadas.length) itens.unshift({ k: 'hl', x: e2, y: t2, w: d2 - e2, h: b2 - t2, cor: pintadas[0].cor });
+      // pintura: vizinhas da mesma linha e cor viram uma faixa só (grade pintada em parte, 54 quadradinhos)
+      const faixas = [];
+      for (const p of [...pintadas].sort((a, b) => a.y - b.y || a.x - b.x)) {
+        const f = faixas.at(-1);
+        if (f && f.cor === p.cor && Math.abs(f.y - p.y) < 1 && Math.abs(f.x + f.w - p.x) < 1) f.w = p.x + p.w - f.x;
+        else faixas.push({ ...p });
+      }
+      itens.unshift(...faixas);
       itens.push({ k: 'caminho', cor: semente.cor, pontos: xs2.flatMap((x) => [['M', [x, t2]], ['L', [x, b2]]]) });
       itens.push({ k: 'caminho', cor: semente.cor, pontos: ys2.flatMap((y) => [['M', [e2, y]], ['L', [d2, y]]]) });
     }
@@ -208,11 +217,16 @@
     const desenho = itens.flatMap((it, j) => {
       const t = arred(0.2 + j * passo);
       if (it.k === 'cheio') return riscos(it.v).map((d) => ({ k: 'caminho', d, cor: it.cor, t, larg: 6 }));
-      if (it.k === 'tx') return { k: 'tx', s: it.s, x: X((it.esq + it.dir) / 2), y: Y(it.top + it.alt * 0.74), tam: arred(it.tam * k), cor: it.cor, ancora: 'middle', t };
+      if (it.k === 'tx') return { k: 'tx', s: it.s, x: X(it.ancora === 'start' ? it.esq : it.ancora === 'end' ? it.dir : (it.esq + it.dir) / 2), y: Y(it.top + it.alt * 0.74), tam: arred(it.tam * k), cor: it.cor, ancora: it.ancora, t };
       if (it.k === 'linha' && it.grossa) return { k: 'caminho', d: `M${X(it.a[0])} ${Y(it.a[1])} L${X(it.b[0])} ${Y(it.b[1])}`, cor: it.cor, t, larg: 6 };
       if (it.k === 'linha') return { k: 'linha', x1: X(it.a[0]), y1: Y(it.a[1]), x2: X(it.b[0]), y2: Y(it.b[1]), cor: it.cor, t };
       if (it.k === 'circ') return { k: 'circ', cx: X(it.c[0]), cy: Y(it.c[1]), r: arred(it.r * k), cor: it.cor, t };
-      if (it.k === 'caminho') return { k: 'caminho', d: it.pontos.map(([c, ...pares]) => c + pares.map(([x, y]) => `${X(x)} ${Y(y)}`).join(' ')).join(' ') + (it.fecha ? ' Z' : ''), cor: it.cor, t, larg: 2 };
+      if (it.k === 'caminho') {
+        const d = it.pontos.map(([c, ...pares]) => c + pares.map(([x, y]) => `${X(x)} ${Y(y)}`).join(' ')).join(' ') + (it.fecha ? ' Z' : '');
+        // caminho de muitos traços soltos (grade) passa do limite do porteiro: parte nos "M"
+        const partes = d.length <= 240 || it.fecha ? [d] : d.split(/(?= M)/).reduce((ps, p) => ((ps.at(-1) + p).length > 240 ? [...ps, p.trim()] : [...ps.slice(0, -1), ps.at(-1) + p]), ['']);
+        return partes.map((p) => ({ k: 'caminho', d: p, cor: it.cor, t, larg: 2 }));
+      }
       return { k: it.k, x: X(it.x), y: Y(it.y), w: arred(it.w * k), h: arred(it.h * k), cor: it.cor, t };
     });
 
