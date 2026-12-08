@@ -58,3 +58,9 @@ Na 1ª leva, antes de tudo: fazer o programa que transforma o texto da aula nas 
 - Defeito achado nas fotos: negrito grudava a palavra vizinha ("volumeaumenta"). Conversor consertado, com trava em
   `amostra-para-lousa.mts`; 13 de 13 convertidas com o mesmo texto e nº de telas do banco.
 - **Falta regravar as 13** (negado à trava automática): `! bash docs/nivel-acima/regravar-copiadas.sh --gravar`.
+
+## Levas 3 e 4 (08/12/2026)
+- 10 aulas (`montar-leva-3.py`, `montar-leva-4.py`), 2 escritores em paralelo; revisor: contas 10 de 10, 2 frases consertadas;
+  aluno-do-zero: 19 pontos, devolvidos aos mesmos escritores. 103 telas fotografadas.
+- Conversor: parte caminho de grade, junta pintura em faixas e não gruda linha de mais de 80 letras.
+- **Falta gravar:** `! bash docs/nivel-acima/regravar-copiadas.sh --gravar` (23 aulas; ensaio passou). Depois: 69 de 92.

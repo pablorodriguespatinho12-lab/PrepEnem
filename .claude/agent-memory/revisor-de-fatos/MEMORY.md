@@ -1,3 +1,4 @@
 - [Definição de primo](erro-definicao-de-primo.md) — sem "maior que 1" o 1 vira primo
 - [Resumo que afirma demais](erro-resumo-das-alternativas-erradas.md) — conferir frase contra cada alternativa e parte x todo
 - [Balão reescrito perde passo](erro-balao-reescrito-perde-passo.md) — soma parcial + total do nada; vizinhos trocados apagam conta
+- [Som como sobe e desce](erro-som-desenhado-como-sobe-e-desce.md) — senoide é pressão; som no ar é longitudinal
