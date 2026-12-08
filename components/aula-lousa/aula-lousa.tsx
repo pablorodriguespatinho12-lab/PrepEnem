@@ -5,6 +5,7 @@ import './lousa.css';
 import { ALTURA, LARGURA, type AulaLousa as Aula, type Cena, type Cor, type Desenho, type Fala } from '@/lib/aula-lousa/tipos';
 import { temFracao } from '@/lib/aula-lousa/fracoes';
 import { acomodarFracoes } from '@/lib/aula-lousa/espaco';
+import { blocosDa } from '@/lib/aula-lousa/blocos';
 import { TextoComFracoes } from './texto-com-fracoes';
 import { NaoEntendi } from './nao-entendi';
 import { Diagrama } from '@/components/visual/diagramas';
@@ -149,6 +150,10 @@ export function AulaLousa({ aula, questionId, onFechar }: { aula: Aula; question
   }, [i, vai]);
 
   const ultima = i === total - 1;
+  const blocos = blocosDa(aula.cenas);
+  const atual = blocos.findIndex((b) => i >= b.inicio && i < b.inicio + b.total);
+  const bloco = blocos[atual];
+  const fimDoBloco = bloco && i === bloco.inicio + bloco.total - 1;
   return (
     <div className={`lousa${pronto ? ' fim' : ''}`}>
       <div className="lousa-topo">
@@ -156,6 +161,19 @@ export function AulaLousa({ aula, questionId, onFechar }: { aula: Aula; question
         <div className="lousa-barra"><i style={{ width: `${((i + 1) / total) * 100}%` }} /></div>
         {questionId && <NaoEntendi key={i} questionId={questionId} tela={i + 1} fala={falas.map(([, f]) => f).join(' ')} />}
       </div>
+
+      {bloco && (
+        <nav className="lousa-blocos" aria-label="Blocos da aula">
+          <div>
+            {blocos.map((b, k) => (
+              <button key={b.inicio} type="button" className={k === atual ? 'aqui' : undefined} aria-current={k === atual ? 'step' : undefined} title={b.nome} onClick={() => vai(b.inicio)}>
+                {k + 1}
+              </button>
+            ))}
+          </div>
+          <span>Bloco {atual + 1} de {blocos.length} · {bloco.nome}</span>
+        </nav>
+      )}
 
       <div className="lousa-quadro" key={`${i}-${rodada}`}>
         {cena.tipo === 'lousa' && (
@@ -194,7 +212,7 @@ export function AulaLousa({ aula, questionId, onFechar }: { aula: Aula; question
         {ultima && onFechar ? (
           <button type="button" className="lousa-btn" onClick={onFechar}>Voltar à questão</button>
         ) : (
-          <button type="button" className="lousa-btn" onClick={proximo}>{i === 0 ? 'Começar' : ultima ? 'De novo' : 'Próximo'}</button>
+          <button type="button" className="lousa-btn" onClick={proximo}>{i === 0 ? 'Começar' : ultima ? 'De novo' : fimDoBloco ? 'Próximo bloco' : 'Próximo'}</button>
         )}
       </div>
     </div>

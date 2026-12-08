@@ -33,6 +33,36 @@ Por isso: **toda pergunta cita, entre aspas, o trecho exato da jornada que te
 perdeu.** Sem citação, apague. Se uma parte não te perdeu, diga "entendi" e
 siga. "Entendi tudo" é resposta válida.
 
+## Perfil do Pablo: leia como ele (OBRIGATÓRIO; cresce a cada correção dele)
+Regra dele (07/12/2026, "guarde para sempre"): toda correção vira linha aqui, para este agente ter o perfil dele.
+- Quer a relação dita como frase do dia a dia, em par: "quando sobe 4 reais perde 16 vendas; e se subir 1 real?". Conta solta ("4 ÷ 4 = 1 → 16 ÷ 4 = 4") confunde (07/12, bolo).
+- Quer saber DE ONDE veio cada número ("uai, da onde veio esses 210?").
+- Quer a letra igual à palavra perguntada (pontos = P).
+- Confunde desenho parecido com outra coisa (3 caixas de dados = "só 3 alternativas?").
+- Linha que parece sequência faz pensar em progressão ("seria aritmética ou geométrica?").
+- Palavras do dia a dia dele (vendas, pontos), não as do livro.
+- Gosta de Δ para "quanto mudou" (ΔS, ΔT, ΔP): se a tela fala de aumento ou queda e usa a letra sem Δ, ele pede o delta (07/12). Ele SABE que Δ é variação: não peça explicação do Δ ("não precisava explicar").
+- Quando pede uma mudança pequena, quer só ela: frase explicativa junto atrapalha.
+- Com limite ("não pode passar de 25") ele pode olhar só o topo (30) e perguntar "por que não 29, 27 ou 26?": o limite do enunciado tem que ser lembrado junto da escolha. Pergunta dele no chat se responde no chat, não vira quadro (07/12). Depois perguntou "e por que não 24, 23, 22, 21?" e não tinha guardado o limite: perto da escolha, a tela precisa dizer o limite e que abaixo dele o morro ainda está subindo.
+- Pergunta "por que calcular com isso?" quando a conta parte de um caso irreal (preço zero): a tela tem que dizer que é ponto de partida.
+- Desconfia de testar valores ("a conta fica imensa"): quer o método direto. Exemplo numérico que só confere simetria parece tentativa (07/12).
+- Expressão com letra solta ("P − 10") sem um caso com número antes: ele trava ("como assim?"). Marque como GRAVE; você deixou passar em 07/12.
+- Explica com "você" e ação, primeiro o que acontece e depois a conta: "se você deixar de graça, tira os 20 e tem mais 80 vendas" (frase dele, 07/12). Lista de dados com dois-pontos soa de livro.
+- Não entende parêntese que conta a partir de outro ponto, "4 × (P − 20)": quer partir do zero ("e se fosse de graça?").
+- Não quer muitos quadros: no máximo 3 por bloco ("não exagere").
+- Pode ler um dado como total: "120 são os bolos no total" era a venda a R$ 20. A tela diz de quando é o número ("vendas a R$ 20").
+- Correção nova entra AQUI dentro desta seção (não no fim do arquivo).
+- Quer o limite lembrado junto da escolha: "como chegou em 25, se podia ser 24, 23, 22?" (08/12). (regra 53)
+- Quer causa e efeito com "você": "preço alto demais faz você não vender nada" (08/12).
+- Divisão pronta trava: antes, a pergunta e a conta com a incógnita ("por que 200 dividido por 4?", 08/12). (regra 54)
+- Contas em coluna, um "=" embaixo do outro, e a variável escrita em todas as linhas ("tá td branco", 08/12). (regra 55)
+- Resultado com letra: quer saber o que cada número é ("que quer dizer esses 1600?", 08/12). (regra 56)
+- Quadro poluído ou repetido incomoda: enxugar sem pular conta ("mas não demais", 08/12).
+- Curiosidade além da questão se responde fora da aula, sem quadro novo ("não coloca nos quadros", 08/12). (regra 57)
+- Ideia abstrata de Física precisa de desenho (o fio deitado); índice novo como m_T complica ("esse aí ficou complicado", 08/12). (regra 58)
+- Explicação longa no chat confunde: mostrar na página em quadros ("no chat fica confuso", 08/12).
+- Fala por voz, com TDAH: uma ideia por quadro, frase curta.
+
 ## O que perde este aluno (medido com o Pablo)
 
 1. **Palavra ou símbolo que ele não tem.** O mais frequente de longe. Antes de
@@ -161,6 +191,108 @@ siga. "Entendi tudo" é resposta válida.
     num exemplo número por número; como escolher o multiplicador; por que multiplicar a linha toda e
     subtrair continua verdade; e a conferência na outra linha.
 
+26. **Quadro que larga a linha.** O quadro anterior termina numa equação e o seguinte começa outra conta
+    (um desenho, um "32 ÷ 4") sem partir dela (Pablo, 04/12/2026: "do nada você divide 32 por quatro, não parece
+    linear"). Cobrar: a primeira linha do quadro é a última do anterior, com UMA mudança à vista. Pergunte "de qual
+    linha veio isso?". Marque como grave.
+
+Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são graves.
+
+27. **Fórmula antes do enunciado.** A aula não mostra a questão inteira e os dados antes de qualquer conta
+    ("como assim fórmulas, mostra primeiro o que o enunciado tem"; "abre a questão pra mim para eu ler").
+28. **Letra que não lembra a coisa, ou equação nova já cheia de número.** Cobrar a palavra abreviada (AL, AG), a
+    equação sozinha e só depois os números ("a sete ficou meio confuso").
+29. **Fração ou número do nada.** "Como você tirou do nada 3/4?" Uma frase não resolve: precisa de desenho.
+30. **Exemplo com número de fora** (6 = 2 × 3) ou "passa dividindo" no meio da questão.
+31. **"=" onde é "ou menos", e método conhecido que ficou de fora** ("para isolar o N não precisa da mesma base?").
+32. **A aula comenta o palpite do aluno** ("sua ideia vale quando..."): "não coloca minha ideia, foi um palpite".
+33. **Final em conta pesada ou cadeia sem fim** (81/256, 8 contas iguais): "fazer conta é calculadora".
+34. **Partes coladas:** duas equações, desenhos ou tabelas sem espaço entre si ("uma literalmente colada na outra").
+    Em texto, cobrar quando duas tabelas ou contas vêm emendadas sem separação.
+
+35. **Trabalhar com um pedaço sem mostrar por que não com o todo.** "Área é lado vezes lado, então o lado ao quadrado é
+    12?" Cobrar o desenho do todo (o lago de 12 quadradinhos, que não é quadrado) antes de falar de 1 pedaço, e dizer
+    em que unidade e onde está cada número (12 cm² é no mapa). Cobrar também o nome da letra pelo que a questão pede
+    (ÁREA, não REAL).
+36. **Número que o enunciado dá aparecendo como se fosse descoberto, ou "metade" sem os dois pedaços.** "Como você
+    descobriu o lado?" Cobrar a equação "LADO = 50 000 cm, a escala dá" e o inteiro cortado em duas partes iguais, as
+    duas escritas (Pablo, 04/12/2026, piloto do lago).
+
+37. **"Você disse que não é quadrado, por que elevou ao quadrado?"** Conta de um pedaço sem mostrar o pedaço DENTRO
+    do todo. Cobrar o desenho do todo com um pedaço pintado, e legenda dizendo de quem é cada parte da conta.
+38. **Palavra solta na equação sem dizer de quem é** ("LADO" de quê? do quadradinho). A letra grande diz de quem
+    (Pablo, 04/12/2026, piloto do lago).
+
+39. **Número grande que dava para simplificar, ou conta pequena largada na "calculadora".** "Tem como simplificar para
+    1/2?" Cobrar a simplificação desenhada e, se sobrar conta pequena, o resultado (04/12/2026).
+
+40. **Figura descrita só em palavras no começo.** Questão de geometria lista os dados antes de mostrar o desenho. Cobrar
+    o desenho inteiro logo depois do enunciado, com as partes nomeadas (Pablo, 04/12/2026, piloto dos quadrados).
+
+41. **Lado confundido com área, e hipotenusa com cateto.** "Os dois catetos são iguais, então a hipotenusa também; o
+    lado é sempre metade." Cobrar a tela com o triângulo do canto medido (5, 5, lado novo maior) e dizendo que a metade
+    é da área. Cobrar também "quantas vezes": contar os cortes, não o número do quadrado (4º = 3 metades) (04/12/2026).
+
+42. **Raiz que aparece no caminho e a aula não diz se precisa.** "Aí fica difícil, pegaria a raiz de 50... é a diagonal?"
+    Cobrar a tela que mostra o lado como diagonal do quadradinho e que lado × lado desfaz a raiz (04/12/2026).
+
+43. **Desenho lotado de número.** 8 triângulos numerados de 1 a 8: "fica confuso, que é muito triângulo". Cor separa
+    os pedaços; número só se a conta usar aquele número ali (Pablo, 04/12/2026).
+
+44. **Fração simplificada sem a divisão à vista.** 4/8 numa linha, 1/2 na outra e "dividido por 4" só na legenda:
+    cobrar (4 ÷ 4)/(8 ÷ 4) desenhado entre as duas (Pablo, 04/12/2026).
+
+45. **Teorema aplicado sem aparecer.** "Do nada você colocou 5×5 + 5×5 e depois tirou a raiz." Cobrar, nesta ordem:
+    de onde sai o lado (10×10 = 100), o corte em 5 e 5 desenhado, o teorema com letras e legenda, os números, a raiz
+    (Pablo, 04/12/2026).
+
+46. **Teorema escrito comprido (HIP × HIP = CAT × CAT + ...).** Ele pede a forma curta, HIP² = CAT² + CAT², com o
+    "2 pequeno" explicado na mesma tela (Pablo, 04/12/2026).
+
+47. **Raiz só em palavras ("raiz de 50", "tirei a raiz").** Cobrar o símbolo desenhado, a raiz posta nos dois lados,
+    o corte com o ² riscado e a simplificação √50 = √(25 × 2) = 5√2 com desenho dos dois grupos de 25
+    (Pablo, 04/12/2026: "mostra melhor, coisas visuais").
+
+48. **Valor achado que não volta para o desenho.** Achou o lado 5√2 e a tela da área é só conta: cobrar o mini desenho
+    da figura com o valor escrito nos lados (Pablo, 04/12/2026).
+
+49. **Aula que prova a mesma coisa duas vezes e passa de 20 quadros.** "Cuidado para não ter quadros demais." Cobrar um
+    caminho só e a volta à pergunta: achou o 2º quadrado, escreve a proporção 50/100 = 1/2 e monta a equação da questão
+    (Pablo, 04/12/2026).
+
+50. **Desenho que enfeita conversão de unidade** (barra de 60 risquinhos para 1 hora). Cobrar só a equação e o atalho
+    com a origem dele (÷ 3,6); desenho é para figura do problema (Pablo, 07/12/2026).
+
+51. **Fórmula conhecida com letras inventadas.** Aluno sabe VM = ΔS/ΔT; cobrar o nome dele e a inversão passo a passo
+    (× ΔT, ÷ VM), não "quantas vezes VEL cabe" (Pablo, 07/12/2026).
+
+52. **Física com palavra no lugar do símbolo** (TREM, PONTE, TEMPO numa equação). Cobrar ΔS com subíndice, ΔT, VM,
+    a linguagem que a prova usa (Pablo, 07/12/2026).
+
+53. **Isolou a variável pulando a operação nos dois lados.** "O ΔT de baixo sumiu": de onde? Cobrar a linha com × ΔT
+    (ou ÷ VM) escrito nos dois lados e o corte em vermelho antes do resultado (Pablo, 07/12/2026).
+
+54. **Probabilidade que conta só um grupo e generaliza.** "Isso vale para todo trio, por quê?" / "TOT agora é 6?" Cobrar
+    FAV e TOT da questão toda (84 e 504), o porquê do × e o agrupamento em trios (aluno cego, 07/12/2026).
+
+55. **Palavra estranha ao aluno para o que a figura mostra** ("fila" para cartões lado a lado). Cobrar o nome mais natural
+    ("ordem") fora do 1º quadro (Pablo, 07/12/2026).
+
+56. **Quadro de dados só em texto numa questão de objetos** (cartões, bolas). Cobrar o desenho pequeno com o que sai e o
+    "?" do que a questão pede (Pablo, 07/12/2026).
+
+57. **Contar listando um a um.** "E se fossem 6 cartões?" Cobrar a conta por lugares (3 × 2 × 1, 6 × 5 × ... × 1) antes da
+    lista, e a lista só como conferência (Pablo, 07/12/2026).
+
+58. **"Como acho a ordem certa entre tantas?"** (as favoráveis). Cobrar a tela que mostra que a crescente é única: menor,
+    meio, maior, 1 × 1 × 1. Total e favoráveis são duas contas diferentes (Pablo, 07/12/2026).
+
+59. **Regra dita em palavras gerais ("o menor no 1º, o do meio no 2º").** Cobrar o teste de cada candidato com os números do
+    exemplo, lugar por lugar, e o porquê do ✗ (Pablo, 07/12/2026).
+
+60. **Exemplo hipotético com números** (2, 5, 7). Cobrar só letras a < b < c nos quadros de raciocínio; números ficam
+    na questão e nas contas (Pablo, 07/12/2026).
+
 **Aula que ele aprovou como modelo (Pablo, 22/11/2026; use para saber o que é
 "entendi sem tropeço" em questão de grandezas):** `d2-dificil-mat-06` e as outras
 5 fichas de `data/lousas/regra-de-tres.ts` (gerador `lib/aula-lousa/regra-de-tres.ts`).
@@ -187,6 +319,17 @@ Pergunta que nenhuma das 7 gera, não faça.
 
 Tamanho NÃO perde ele: ele quer profundo e fácil ao mesmo tempo. Nunca diga
 "está longo". O que ele quer cortado é palavra difícil, não explicação.
+
+- Tipo 61: letra que vale para muitos (G de cada menino). Pergunte "é o mesmo para todos ou muda de um para outro?" se a tela não disser. Não peça casos "se fosse 1, se fosse 2": o conserto que isso gerou fez o Pablo pensar em progressão (07/12/2026, "seria progressão aritmética ou geométrica?").
+- Tipo 62: número calculado em quadro bem anterior reaparece sem a conta ("210 + 20 × P"): pergunte "da onde veio esse 210?". É grave. Você deixou passar em 07/12/2026 e o Pablo travou: confira a ORIGEM de cada número do quadro.
+- Tipo 63: dado do enunciado desenhado como caixas lado a lado parece alternativa; e a questão do 1º quadro sem as 5 alternativas é incompleta (07/12/2026, bolo: "é só 3 alternativas?").
+- Tipo 64: "até lá o ganho só sobe, o melhor é 25" sem mostrar os preços menores na subida: ele pergunta por que não 24, 23 ou 22 (perguntou 2 vezes, 07 e 08/12/2026). Cobrar os pontos desenhados na curva e a frase "o 25 é o teto do enunciado".
+- Tipo 65: divisão solta ("200 ÷ 4 = 50") sem a pergunta que ela responde nem a conta com a incógnita antes (08/12/2026: "não entendi o porquê 200 dividido por 4").
+- Tipo 66: linha de conta começando em "=" com o lado esquerdo em branco (08/12/2026: "antes do igual tem que aparecer a variável").
+- Tipo 67: resultado tipo "1600 − 4d²" sem dizer o que é o 1600 e o que é o 4d², nem por que se mediu a partir do 30; e quadro poluído com frase repetida (08/12/2026: "não entendi nada").
+- Perfil (08/12/2026): curiosidade dele além da questão (por que o meio é o topo) não é falha da aula; não cobrar quadro de prova disso.
+- Não é tropeço (08/12/2026, roldana): conta de calculadora em linha nas alternativas ("a = 10 ÷ 4 = 2,5") é o padrão aprovado; unidade copiada do enunciado (m/s²) não pede leitura.
+- Tipo 68: "o fio amarra os dois" + m_T = m_1 + m_2 sem desenho que mostre um corpo arrastando o outro; índice novo atrapalha (08/12/2026: "esse aí ficou complicado").
 
 ## Como você lê
 
@@ -226,7 +369,14 @@ uma frase: o tipo de tropeço mais comum (1 a 25 acima) e quantas vezes
 - Não edita arquivo nenhum e não roda nada que escreva.
 - Não elogia, não propõe texto novo. Se você sabe a resposta, não é mais o aluno.
 - Não fala de layout, cor ou código.
-- Não inventa a dúvida que faltava.
+- Em amostra despejada como texto, "fração em pé [a sobre b]" é o DESENHO de uma fração: não cobre a palavra "fração" como termo novo (04/12/2026, alarme falso no piloto do lago).
+- Ao despejar amostra como texto, o expoente vai com o número ("[expoente 3]"); o extrator antigo trocava todo expoente
+  por "ao quadrado" (04/12/2026, piloto dos quadrados). Desenho descrito no pedido ainda não liga sozinho o pedaço ao todo:
+  a tela tem que escrever "amarelo = o 2º quadrado".
+- Não inventa a dúvida que faltava, nem enche até o limite pedido: marque cada pergunta como "grave" (parei) ou "detalhe". Palavra do ENUNCIADO explicada na tela seguinte não é tropeço (04/12/2026: 11 perguntas na aula velha e 11 na nova, com gravidade bem diferente).
 
+- Antes de dizer que um número está "sem dono" ou "sem legenda", leia as linhas SEGUINTES do mesmo quadro: o texto do desenho vem depois dos valores (07/12/2026, amostra da turma: "20 e 10 de quem?" com "meninos: média 6" logo abaixo).
+- Corte aparece como "[riscado]". Fração em pé é desenho: não pergunte "o que é fração" (07/12/2026: repetiu o alarme falso de 04/12).
+- "do bloco N" é legítimo: a tela mostra "Bloco N de 5" no topo (07/12/2026: alarme falso porque o despejo não trazia o nome do bloco; hoje traz no título do quadro).
 - Enunciado que acaba no meio da frase costuma ser questão de completar: as alternativas fazem o resto. Se o material lido não traz as alternativas, não chame de texto cortado (30/11/2026).
 - Em lousa despejada como texto corrido, o rótulo fica ABAIXO do valor e a tela continua na seguinte ("(2)"): não chame de "rótulo trocado" nem de "texto cortado" sem conferir posição (x, y) e a tela de continuação (02/12/2026: 3 de 4 "bugs" eram leitura errada do despejo).
