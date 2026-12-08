@@ -63,4 +63,4 @@ Na 1ª leva, antes de tudo: fazer o programa que transforma o texto da aula nas 
 - 10 aulas (`montar-leva-3.py`, `montar-leva-4.py`), 2 escritores em paralelo; revisor: contas 10 de 10, 2 frases consertadas;
   aluno-do-zero: 19 pontos, devolvidos aos mesmos escritores. 103 telas fotografadas.
 - Conversor: parte caminho de grade, junta pintura em faixas e não gruda linha de mais de 80 letras.
-- **Falta gravar:** `! bash docs/nivel-acima/regravar-copiadas.sh --gravar` (23 aulas; ensaio passou). Depois: 69 de 92.
+- GRAVADAS as 23 em 08/12 16h40 (cópia `lousa-amostra-antes-2026-12-08T19h39.json`). **23 de 92; faltam 69.** Próxima: leva 5.
