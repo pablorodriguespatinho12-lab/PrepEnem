@@ -100,3 +100,5 @@ Arquivo único que já sei onde fica; decisão de produto; contexto já curto.
 Saída de comando entra inteira no contexto, e contexto gasto no começo é
 trabalho que não cabe no fim. Antes de ler vários arquivos, rodar build ou
 chamar subagente, carregue `token-economy`.
+
+- Pesquisa com Haiku sobre repositório: pedir o nome ATUAL por `gh api repos/<r> --jq .full_name` (08/12/2026: deu `everything-claude-code` como atual; o repo hoje é `affaan-m/ECC`).
