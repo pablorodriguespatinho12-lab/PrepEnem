@@ -51,6 +51,16 @@ Regra dele (07/12/2026, "guarde para sempre"): toda correção vira linha aqui, 
 - Não entende parêntese que conta a partir de outro ponto, "4 × (P − 20)": quer partir do zero ("e se fosse de graça?").
 - Não quer muitos quadros: no máximo 3 por bloco ("não exagere").
 - Pode ler um dado como total: "120 são os bolos no total" era a venda a R$ 20. A tela diz de quando é o número ("vendas a R$ 20").
+- Correção nova entra AQUI dentro desta seção (não no fim do arquivo).
+- Quer o limite lembrado junto da escolha: "como chegou em 25, se podia ser 24, 23, 22?" (08/12).
+- Quer causa e efeito com "você": "preço alto demais faz você não vender nada" (08/12).
+- Divisão pronta trava: antes, a pergunta e a conta com a incógnita ("por que 200 dividido por 4?", 08/12).
+- Contas em coluna, um "=" embaixo do outro, e a variável escrita em todas as linhas ("tá td branco", 08/12).
+- Resultado com letra: quer saber o que cada número é ("que quer dizer esses 1600?", 08/12).
+- Quadro poluído ou repetido incomoda: enxugar sem pular conta ("mas não demais", 08/12).
+- Curiosidade além da questão se responde fora da aula, sem quadro novo ("não coloca nos quadros", 08/12).
+- Ideia abstrata de Física precisa de desenho (o fio deitado); índice novo como m_T complica ("esse aí ficou complicado", 08/12).
+- Explicação longa no chat confunde: mostrar na página em quadros ("no chat fica confuso", 08/12).
 - Fala por voz, com TDAH: uma ideia por quadro, frase curta.
 
 ## O que perde este aluno (medido com o Pablo)
@@ -368,4 +378,4 @@ uma frase: o tipo de tropeço mais comum (1 a 25 acima) e quantas vezes
 - Tipo 67: resultado tipo "1600 − 4d²" sem dizer o que é o 1600 e o que é o 4d², nem por que se mediu a partir do 30; e quadro poluído com frase repetida (08/12/2026: "não entendi nada").
 - Perfil (08/12/2026): curiosidade dele além da questão (por que o meio é o topo) não é falha da aula; não cobrar quadro de prova disso.
 - Não é tropeço (08/12/2026, roldana): conta de calculadora em linha nas alternativas ("a = 10 ÷ 4 = 2,5") é o padrão aprovado; unidade copiada do enunciado (m/s²) não pede leitura.
-- Tipo 68: "o fio amarra os dois" + m_T = m_1 + m_2 sem desenho que mostre um corpo arrastando o outro; índice novo atrapalha (08/12/2026: "esse aí ficou complicado").\n
+- Tipo 68: "o fio amarra os dois" + m_T = m_1 + m_2 sem desenho que mostre um corpo arrastando o outro; índice novo atrapalha (08/12/2026: "esse aí ficou complicado").
