@@ -36,3 +36,11 @@ aluno dá ~1,3 milhão. O custo de escrever é palpite (?): medir `/usage` antes
 A divisão em 5 e a ordem são escolha minha, sem estudo externo citado (?).
 Na 1ª leva, antes de tudo: fazer o programa que transforma o texto da aula nas telas do site (ainda não existe).
 
+
+## Leva 1 (08/12/2026): as aulas já aprovadas em papel
+- No site: roldana (din-01), trem (cin-01), turma (est-01), cartões (com-01), bolo (fun-00a). Conferido por foto em 2.
+- Programa: `scripts/amostra-para-lousa.mts` (mede o HTML aprovado) e `scripts/gravar-lousa-amostra.ts` (grava com cópia).
+  Cópia do antes: `~/backups-prepenem/lousa-amostra-antes-2026-12-08T16h55.json`. Custo de agente: zero.
+- Falta quadrados (pla-01): as alternativas aprovadas (contas) não batem com as do banco em C, D e E; ele nunca respondeu,
+  então trocar no banco e conferir cópias de texto na explicação.
+- Falta álcool (ari-00b, 8 marcas "Não entendi") e lago: a aula aprovada só existe no artefato; salvar o HTML no repositório.

@@ -8,7 +8,7 @@ import { respostaPorExtenso } from '../resposta-por-extenso';
 
 const MIN_CENAS = 3;
 const MAX_CENAS = 44;
-const MAX_DESENHOS = 40;
+const MAX_DESENHOS = 60;
 const MAX_FALAS = 4;
 const MAX_TEMPO = 40;
 const MAX_TEXTO_LOUSA = 80;
