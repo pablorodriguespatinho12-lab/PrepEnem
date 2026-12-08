@@ -185,6 +185,10 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
     A variável aparece antes do "=" em TODAS as linhas, nunca em branco (08/12/2026: "antes do igual tem que aparecer
     a variável, tá tudo branco").
 
+56. **Resultado com letra diz o que cada número é** (1600 = ganho no preço 30; 4d² = o que se perde saindo dele) e a
+    tela abre com a pergunta que a letra responde. Quadro enxuto: sem frase repetida e sem passo trivial, mas sem
+    pular a conta (Pablo, 08/12/2026: "o que quer dizer esses 1600?", "muito poluído, enxuga, mas não demais").
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
