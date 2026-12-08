@@ -10,3 +10,4 @@
 - Botão "não entendi" no balão: o aluno marca e a lista vem para o conserto. Base: [Worden e outros, ACM 2025](https://dl.acm.org/doi/pdf/10.1145/3698205.3729546), botão de relatar explicação (WPI/ASSISTments, não Stanford).
 - Segundo modelo conferindo a própria explicação: no mesmo estudo marcou 13,98% e tirou quase todos os erros; custa token.
 - Aberto: na amostra de 15 telas descartadas por vizinho (345), várias têm balão defasado (fala a conta da tela ao lado).
+- (08/12) Aulas copiadas do papel (din-01, cin-01, est-01, com-01, fun-00a, pla-01): regravar questão ou lousa a partir de `data/revisao-final` ou `lousa-do-robo.ts` desfaz. Falta trava nesses programas.
