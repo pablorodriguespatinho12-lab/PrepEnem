@@ -54,5 +54,7 @@ Na 1ª leva, antes de tudo: fazer o programa que transforma o texto da aula nas 
 ## Leva 2 (08/12/2026): cubo, espelho, fio, caixas, função
 - Escritas (`montar-leva-2.py`), conferidor 0 achados, revisor-de-fatos 0 erros de conta, aluno-do-zero lido e consertado.
 - Custo: escritor 140 mil, revisor 59 mil, aluno 63 mil tokens (262 mil para 5 aulas).
-- **Falta gravar:** o Pablo roda `! bash docs/nivel-acima/gravar-leva-2.sh` (a guarda do banco e a trava automática
-  barram para mim). Depois: conferir por SQL e fotografar 1 ou 2 aulas no site.
+- GRAVADAS em 08/12 15h30 (SQL: 5 de 5; cópia `lousa-amostra-antes-2026-12-08T18h32.json`); 62 telas fotografadas.
+- Defeito achado nas fotos: negrito grudava a palavra vizinha ("volumeaumenta"). Conversor consertado, com trava em
+  `amostra-para-lousa.mts`; 13 de 13 convertidas com o mesmo texto e nº de telas do banco.
+- **Falta regravar as 13** (negado à trava automática): `! bash docs/nivel-acima/regravar-copiadas.sh --gravar`.
