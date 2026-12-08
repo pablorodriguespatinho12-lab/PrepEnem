@@ -32,6 +32,10 @@
     // 1. Texto: palavra por palavra, juntando as vizinhas de mesma linha e estilo.
     const andar = document.createTreeWalker(secao, NodeFilter.SHOW_TEXT);
     let no;
+    // A linha segue de um nó para o outro quando só o negrito os separa: medidos à parte, os pedaços se
+    // encostavam no site ("volumeaumenta", "danormal", 08/12/2026).
+    let atual = null;
+    let caixaDaLinha = null;
     while ((no = andar.nextNode())) {
       const pai = no.parentElement;
       const estilo = getComputedStyle(pai);
@@ -40,14 +44,17 @@
       const tam = parseFloat(estilo.fontSize) * escalaSvg;
       if (tam < 4) continue;
       const cor = corDe(noSvg ? estilo.fill : estilo.color);
-      let atual = null;
+      const caixa = noSvg ? pai : pai.closest(':not(b):not(strong)');
+      if (caixa !== caixaDaLinha || (atual && (atual.tam !== tam || atual.cor !== cor))) atual = null;
+      caixaDaLinha = caixa;
       for (const m of no.textContent.matchAll(/\S+/g)) {
         const faixa = document.createRange();
         faixa.setStart(no, m.index);
         faixa.setEnd(no, m.index + m[0].length);
         const r = faixa.getBoundingClientRect();
-        if (atual && Math.abs(atual.top - r.top) < 3 && (atual.s + ' ' + m[0]).length <= 70) {
-          atual.s += ' ' + m[0];
+        const espaco = atual && r.left - atual.dir < 1 ? '' : ' ';
+        if (atual && Math.abs(atual.top - r.top) < 3 && (atual.s + espaco + m[0]).length <= 70) {
+          atual.s += espaco + m[0];
           atual.dir = r.right;
         } else {
           atual = { k: 'tx', s: m[0], top: r.top, alt: r.height, esq: r.left, dir: r.right, tam, cor };

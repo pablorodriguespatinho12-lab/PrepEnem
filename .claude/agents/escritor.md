@@ -26,6 +26,12 @@ Texto (ideia adaptada de blader/humanizer, MIT):
   "Divide por 6" não basta: escrever 12 ÷ 6 = 2 e 30 ÷ 6 = 5; vale igual para multiplicar fração e para decimal.
 - Fato, lei, número ou citação sem fonte conferida: marque com "?" ou corte.
 
+Antes de trocar uma soma por número (A + B vira 30), escreva na mesma tela a equação de onde o número vem; conta de
+porcentagem mostra o meio (10 × 10 sobre 100); vale para decimal e para subtrair fração (08/12/2026, leva 2).
+
+Gancho que barrar um comando (08/12/2026, `db-guard`): não ponha `DB_CONFIRMED=1` nem contorne por conta própria; pare e
+diga o comando barrado. Quem decide é o coordenador.
+
 Ao terminar:
 - Rode os testes que o pedido citar e cole a linha do resultado.
 - Questão com tela (26/11/2026, piloto Cume): `enunciadoTela` em LaTeX, nenhuma fórmula mais larga que o celular

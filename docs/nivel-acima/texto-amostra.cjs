@@ -13,7 +13,8 @@ const { chromium } = require(path.join(__dirname, '../../node_modules/playwright
   await p.waitForTimeout(1200);
   const texto = await p.evaluate(() => {
     document.querySelectorAll('span.corta').forEach((e) => e.replaceWith(`${e.textContent} [riscado]`));
-    document.querySelectorAll('.fr').forEach((e) => {
+    // De dentro para fora: fração dentro de fração virava "12" e o aluno acusava bug (08/12/2026).
+    [...document.querySelectorAll('.fr')].reverse().forEach((e) => {
       const [a, c] = e.querySelectorAll('i');
       e.replaceWith(`fração em pé [${a.textContent} sobre ${c.textContent}]`);
     });

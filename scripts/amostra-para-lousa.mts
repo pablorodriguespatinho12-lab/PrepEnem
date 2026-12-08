@@ -15,6 +15,11 @@ const MEDIR = readFileSync(new URL('./amostra-medir.js', import.meta.url), 'utf8
 
 const navegador = await chromium.launch();
 const pagina = await navegador.newPage({ viewport: { width: 1100, height: 900 }, reducedMotion: 'reduce' });
+
+// Trava (08/12/2026): negrito no meio da frase tem de sair num texto só, senão as palavras grudam no site.
+await pagina.setContent('<section></section><section><h2>t</h2><div>o <b>volume</b> aumenta</div></section><script>const B=[["x",2]]</script>');
+const prova = (await pagina.evaluate(MEDIR)) as { desenho: { s?: string }[] }[];
+if (!prova[0].desenho.some((d) => d.s === 'o volume aumenta')) throw new Error('conversor voltou a separar o negrito');
 await pagina.goto('file://' + resolve(arquivo));
 await pagina.addStyleTag({ url: 'https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap' });
 await pagina.addStyleTag({ content: "*{font-family:'Caveat'!important;font-weight:700!important}" });

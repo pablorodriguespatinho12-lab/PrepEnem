@@ -50,3 +50,11 @@ Na 1ª leva, antes de tudo: fazer o programa que transforma o texto da aula nas 
 - 08/12 14h40: álcool (ari-00b) e lago (acima-mat-03) no site; 8 marcas "Não entendi" fechadas. Sem a tela final de
   alternativas (não batiam com o banco). HTML em `amostra-alcool.html` e `amostra-lago.html`.
 - **Feitas 8 de 92. Faltam 84, todas precisam de texto novo** (não há mais aula aprovada em papel).
+
+## Leva 2 (08/12/2026): cubo, espelho, fio, caixas, função
+- Escritas (`montar-leva-2.py`), conferidor 0 achados, revisor-de-fatos 0 erros de conta, aluno-do-zero lido e consertado.
+- Custo: escritor 140 mil, revisor 59 mil, aluno 63 mil tokens (262 mil para 5 aulas).
+- GRAVADAS em 08/12 15h30 (SQL: 5 de 5; cópia `lousa-amostra-antes-2026-12-08T18h32.json`); 62 telas fotografadas.
+- Defeito achado nas fotos: negrito grudava a palavra vizinha ("volumeaumenta"). Conversor consertado, com trava em
+  `amostra-para-lousa.mts`; 13 de 13 convertidas com o mesmo texto e nº de telas do banco.
+- **Falta regravar as 13** (negado à trava automática): `! bash docs/nivel-acima/regravar-copiadas.sh --gravar`.
