@@ -191,7 +191,7 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
     acontece saindo do 30) não vira quadro; a aula fica com o necessário para resolver (Pablo, 08/12/2026: "é mais uma
     dúvida, então não coloca nos quadros"). Antes de acrescentar quadro por causa de uma pergunta, decidir qual é o caso.
 
-## O que ele reprovou, e o conserto
+58. **Ideia física abstrata (os dois corpos andam juntos) ganha desenho que a mostra** (o fio deitado, um arrastando o\n    outro), não frase + soma de símbolos. Nada de índice novo (m_T) quando "m = 3 + 1" basta (Pablo, 08/12/2026,\n    roldana: "esse aí ficou complicado").\n\n## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|
 | "a 1 travou, como assim fórmulas" | fórmulas antes dos dados | receita 1 e 2 |
