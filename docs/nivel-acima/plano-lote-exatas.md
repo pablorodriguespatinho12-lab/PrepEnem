@@ -19,3 +19,20 @@ Ok do Pablo em 08/12/2026 (caixinha): "Sim, e descansa". Ele não testa uma por 
   Contas alinhadas: usar `tx` com `ancora` `end`/`start` nas colunas (não precisou de peça nova).
 - Passo 2 (SQL): exatas de nível acima = 92 (Matemática 55, Física 37); já respondidas por ele = 5 (Matemática).
 - Falta: passo 3. Gravar no banco já foi negado ao modo automático antes (30/11): se negar, ele roda com `!`.
+
+## Orquestração do passo 3 (pedido dele, 08/12/2026: econômico, estruturado, sem erro; aluno do zero em TUDO)
+Levas de 5 questões (92 = 19 levas). Ordem do barato ao caro; leva só é gravada depois dos 6 itens.
+1. `escritor` (um só, reaproveitado com SendMessage) escreve as 5 pela receita; recebe colado o trecho das regras.
+2. Programa, custo zero: `validarLousa`, conta verdadeira, bloco em todas as telas, nada fora da tela (400 x 280),
+   variável antes do "=". Falha nova que programa pega vira teste.
+3. `revisor-de-fatos`: conta e gabarito das 5.
+4. `aluno-do-zero` (Haiku): lê as 5; EU confiro cada reclamação e anoto o erro dele no arquivo do agente.
+5. Eu fotografo 1 ou 2 aulas da leva no site.
+6. Cópia do antes em `~/backups-prepenem/`, gravar, conferir por SQL.
+
+Começar pelas marcadas "Não entendi" (`d2-escada-mat-ita-ari-00b` tinha 8 marcas em 04/12).
+Custo medido em 24/11 (outra frente): aluno do zero 14 mil tokens/questão, gabarito 8,6 mil/questão. Para 92 só o
+aluno dá ~1,3 milhão. O custo de escrever é palpite (?): medir `/usage` antes e depois da leva 1 e decidir o ritmo.
+A divisão em 5 e a ordem são escolha minha, sem estudo externo citado (?).
+Na 1ª leva, antes de tudo: fazer o programa que transforma o texto da aula nas telas do site (ainda não existe).
+
