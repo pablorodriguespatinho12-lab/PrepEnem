@@ -35,7 +35,10 @@ export interface DesenhoEq {
   partes: { s: string; leg?: string; cor?: Cor }[];
 }
 
-export type Cena =
+/** `bloco`: nome do grupo de telas, que vira botão no topo da aula. */
+export type Cena = TipoDeCena & { bloco?: string };
+
+type TipoDeCena =
   | { tipo: 'lousa'; fala: Fala[]; desenho: Desenho[] }
   /** A questão em papel, com o texto real do ENEM (ou da questão). */
   | { tipo: 'papel'; fala: Fala[]; rotulo: string; texto: string; alternativas?: string[] }

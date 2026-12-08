@@ -11,6 +11,12 @@
 .lousa-topo { display: flex; align-items: center; gap: 10px; padding-right: 30px; /* o × do diálogo */ font-size: 13px; font-weight: 700; color: hsl(var(--muted-foreground)); }
 .lousa-barra { flex: 1; height: 8px; background: hsl(var(--foreground) / .14); }
 .lousa-barra i { display: block; height: 100%; background: var(--l-amarelo); transition: width .25s steps(6); }
+.lousa-blocos { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 12px; font-size: 13px; font-weight: 700; color: hsl(var(--muted-foreground)); }
+.lousa-blocos div { display: flex; gap: 6px; }
+.lousa-blocos button { font: inherit; min-width: 30px; padding: 3px 8px; background: transparent; color: hsl(var(--foreground)); border: 1px solid hsl(var(--foreground) / .4); border-radius: 8px; cursor: pointer; }
+.lousa-blocos button.aqui { background: hsl(var(--foreground)); color: hsl(var(--background)); }
+.lousa-blocos button:focus { outline: none; }
+.lousa-blocos button:focus-visible { text-decoration: underline; }
 .lousa-travei { font: inherit; white-space: nowrap; padding: 4px 12px; background: transparent; color: hsl(var(--foreground)); border: 1px solid hsl(var(--foreground) / .4); border-radius: 999px; cursor: pointer; }
 .lousa-travei:disabled { cursor: default; opacity: .7; }
 

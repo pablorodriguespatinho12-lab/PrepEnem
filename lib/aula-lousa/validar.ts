@@ -127,6 +127,12 @@ function equacao(bruto: unknown): Desenho[] {
   return partes.length ? expandirEquacao({ k: 'eq', y: n[0], t: n[1], tam: n[2], partes }) : [];
 }
 
+function comBloco(bruto: unknown): Cena | null {
+  const limpa = cena(bruto);
+  const bloco = texto(objeto(bruto).bloco, 40);
+  return limpa && bloco ? { ...limpa, bloco } : limpa;
+}
+
 function cena(bruto: unknown): Cena | null {
   const c = objeto(bruto);
   const fala = falas(c.fala);
@@ -162,6 +168,6 @@ function cena(bruto: unknown): Cena | null {
 
 /** Devolve a aula limpa, ou null se sobrar menos de 3 telas boas. */
 export function validarLousa(bruto: unknown): AulaLousa | null {
-  const cenas = lista(objeto(bruto).cenas).map(cena).filter((c): c is Cena => c !== null).slice(0, MAX_CENAS);
+  const cenas = lista(objeto(bruto).cenas).map(comBloco).filter((c): c is Cena => c !== null).slice(0, MAX_CENAS);
   return cenas.length >= MIN_CENAS ? { cenas } : null;
 }

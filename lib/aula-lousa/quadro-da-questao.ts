@@ -18,6 +18,7 @@ export function comEnunciadoAtual(aula: AulaLousa, enunciado: string, alternativ
   const cabem = alts.every((a) => a.length <= MAX_ALTERNATIVA);
   const novas = dividirEnunciado(enunciado).map((texto, k, partes): Papel => ({
     tipo: 'papel',
+    bloco: velhas[0].bloco,
     fala: k === 0 ? velhas[0].fala : [[0.3, 'Continua a questão.']],
     rotulo: partes.length > 1 ? `A questão (${k + 1} de ${partes.length})` : 'A questão',
     texto,
