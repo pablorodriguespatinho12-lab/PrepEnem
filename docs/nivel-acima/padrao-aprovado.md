@@ -177,6 +177,9 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
     E "o topo fica no meio" não se afirma sem prova: trocar P por 30 + d e chegar em 1600 − 4d² (Pablo, 08/12/2026:
     "como você soube que a partir do 30 começa a ser desperdício?").
 
+54. **Divisão nunca aparece pronta:** antes vem a pergunta ("quantos reais até tirar as 200?") e a conta com a incógnita
+    (4 × P = 200); só depois 200 ÷ 4 (Pablo, 08/12/2026: "não entendi o porquê 200 dividido por 4").
+
 ## O que ele reprovou, e o conserto
 | Reprovado (fala dele) | Erro meu | Conserto |
 |---|---|---|

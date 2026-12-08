@@ -363,3 +363,4 @@ uma frase: o tipo de tropeço mais comum (1 a 25 acima) e quantas vezes
 - Enunciado que acaba no meio da frase costuma ser questão de completar: as alternativas fazem o resto. Se o material lido não traz as alternativas, não chame de texto cortado (30/11/2026).
 - Em lousa despejada como texto corrido, o rótulo fica ABAIXO do valor e a tela continua na seguinte ("(2)"): não chame de "rótulo trocado" nem de "texto cortado" sem conferir posição (x, y) e a tela de continuação (02/12/2026: 3 de 4 "bugs" eram leitura errada do despejo).
 - Tipo 64: "até lá o ganho só sobe, o melhor é 25" sem mostrar os preços menores na subida: ele pergunta por que não 24, 23 ou 22 (perguntou 2 vezes, 07 e 08/12/2026). Cobrar os pontos desenhados na curva e a frase "o 25 é o teto do enunciado".
+- Tipo 65: divisão solta ("200 ÷ 4 = 50") sem a pergunta que ela responde nem a conta com a incógnita antes (08/12/2026: "não entendi o porquê 200 dividido por 4").
