@@ -50,3 +50,9 @@ Na 1ª leva, antes de tudo: fazer o programa que transforma o texto da aula nas 
 - 08/12 14h40: álcool (ari-00b) e lago (acima-mat-03) no site; 8 marcas "Não entendi" fechadas. Sem a tela final de
   alternativas (não batiam com o banco). HTML em `amostra-alcool.html` e `amostra-lago.html`.
 - **Feitas 8 de 92. Faltam 84, todas precisam de texto novo** (não há mais aula aprovada em papel).
+
+## Leva 2 (08/12/2026): cubo, espelho, fio, caixas, função
+- Escritas (`montar-leva-2.py`), conferidor 0 achados, revisor-de-fatos 0 erros de conta, aluno-do-zero lido e consertado.
+- Custo: escritor 140 mil, revisor 59 mil, aluno 63 mil tokens (262 mil para 5 aulas).
+- **Falta gravar:** o Pablo roda `! bash docs/nivel-acima/gravar-leva-2.sh` (a guarda do banco e a trava automática
+  barram para mim). Depois: conferir por SQL e fotografar 1 ou 2 aulas no site.
