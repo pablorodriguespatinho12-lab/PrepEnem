@@ -13,7 +13,7 @@ import type { NomeDiagrama } from '@/lib/visual/especificacao';
 
 const COR: Record<Cor, string> = {
   tinta: '#1b2430', azul: '#1f6fd1', vermelho: '#d63a2f', verde: '#1f9d55',
-  amarelo: '#ffe14a', cinza: '#5a6b66', rosa: '#ff8d7a', verdeClaro: '#b9ecc0',
+  amarelo: '#ffe14a', cinza: '#5a6b66', rosa: '#ff8d7a', verdeClaro: '#b9ecc0', azulClaro: '#c5defa',
 };
 const SEGUNDOS_DE_FOLGA = 1.6;
 const LETRAS = ['A', 'B', 'C', 'D', 'E'];

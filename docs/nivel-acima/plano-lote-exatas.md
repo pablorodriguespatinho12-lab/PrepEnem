@@ -44,3 +44,6 @@ Na 1ª leva, antes de tudo: fazer o programa que transforma o texto da aula nas 
 - Falta quadrados (pla-01): as alternativas aprovadas (contas) não batem com as do banco em C, D e E; ele nunca respondeu,
   então trocar no banco e conferir cópias de texto na explicação.
 - Falta álcool (ari-00b, 8 marcas "Não entendi") e lago: a aula aprovada só existe no artefato; salvar o HTML no repositório.
+- 08/12 14h: quadrados gravado com as alternativas em conta (A a E trocadas; nunca respondida). Erro meu na 1ª gravação:
+  o programa só pintava retângulo e tudo de amarelo (ponte do trem saiu amarela, 4º quadrado sem cor). Depois de copiar
+  desenho, comparar COR a cor com o texto da tela ("azul", "amarela", "vermelha").

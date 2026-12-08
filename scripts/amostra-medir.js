@@ -7,10 +7,20 @@
   const corDe = (rgb) => {
     const [r, g, b] = (rgb.match(/[\d.]+/g) || [0, 0, 0]).map(Number);
     if (r > 150 && g < 100 && b < 100) return 'vermelho';
+    if (r > 180 && g > 130 && b < 160) return 'amarelo';
     if (g > 110 && r < 100 && b < 120) return 'verde';
     if (b > 150 && r < 100) return 'azul';
     if (r > 100 && Math.abs(r - b) < 70 && Math.abs(r - g) < 30) return 'cinza';
     return 'tinta';
+  };
+  // Cor de preenchimento do papel → cor da lousa (null = sem pintura ou branco).
+  const fundoDe = (rgb) => {
+    if (!rgb || rgb === 'none' || /rgba\([^)]*,\s*0\)$/.test(rgb)) return null;
+    const [r, g, b] = rgb.match(/[\d.]+/g).map(Number);
+    if (r > 230 && g > 230 && b > 220) return null;
+    if (r > 200 && g > 170 && b < 160) return 'amarelo';
+    if (b > 200 && r > 150) return 'azulClaro';
+    return corDe(rgb);
   };
   const visivel = (rgb) => rgb && rgb !== 'none' && !/rgba\([^)]*,\s*0\)$/.test(rgb);
 
@@ -53,7 +63,7 @@
       const e = getComputedStyle(el);
       const cor = corDe(e.stroke);
       const n = (a) => Number(el.getAttribute(a));
-      if (el.tagName === 'line') itens.push({ k: 'linha', a: p(n('x1'), n('y1')), b: p(n('x2'), n('y2')), cor });
+      if (el.tagName === 'line') itens.push({ k: 'linha', a: p(n('x1'), n('y1')), b: p(n('x2'), n('y2')), cor, grossa: parseFloat(e.strokeWidth) >= 4 });
       else if (el.tagName === 'polygon' || el.tagName === 'polyline') {
         const v = el.getAttribute('points').match(/-?[\d.]+/g).map(Number);
         const pontos = [];
@@ -64,8 +74,13 @@
       else if (el.tagName === 'rect') {
         const [x, y] = p(n('x'), n('y'));
         const caixa = { x, y, w: n('width') * m.a, h: n('height') * m.d };
-        if (visivel(e.fill)) itens.unshift({ k: 'hl', ...caixa });
-        itens.push({ k: 'caixa', ...caixa, cor: visivel(e.stroke) ? cor : 'tinta' });
+        // pintura quase transparente (área "proibido"): só o contorno na cor dela, senão tampa a letra
+        const alfa = Number((e.fill.match(/[\d.]+/g) || [])[3] ?? 1);
+        const clara = alfa * parseFloat(e.fillOpacity) * parseFloat(e.opacity) < 0.4;
+        if (clara && fundoDe(e.fill)) itens.push({ k: 'caixa', ...caixa, cor: fundoDe(e.fill) });
+        else if (fundoDe(e.fill)) itens.unshift({ k: 'hl', ...caixa, cor: fundoDe(e.fill) });
+        if (visivel(e.stroke)) itens.push({ k: 'caixa', ...caixa, cor });
+        else if (!clara) itens.push({ k: 'caixa', ...caixa, cor: 'tinta' });
       } else {
         const d = el.getAttribute('d');
         if (/[^MLQCZ\d\s.,-]/.test(d)) throw new Error(`tela ${i + 2}: caminho não suportado: ${d}`);
@@ -78,6 +93,23 @@
         });
         itens.push({ k: 'caminho', pontos, fecha: /Z/.test(d), cor });
       }
+    }
+
+    // Formas pintadas que não são retângulo (losango, bolinha): guardadas para virar riscos largos.
+    for (const el of secao.querySelectorAll('svg polygon, svg circle, svg path')) {
+      const cor = fundoDe(getComputedStyle(el).fill);
+      if (!cor || (el.tagName === 'path' && !/z/i.test(el.getAttribute('d')))) continue;
+      const m = el.getScreenCTM();
+      const p = (x, y) => [m.a * x + m.c * y + m.e, m.b * x + m.d * y + m.f];
+      let v;
+      if (el.tagName === 'circle') {
+        const [cx, cy, r] = ['cx', 'cy', 'r'].map((a) => Number(el.getAttribute(a)));
+        v = Array.from({ length: 16 }, (_, j) => p(cx + r * Math.cos((j * Math.PI) / 8), cy + r * Math.sin((j * Math.PI) / 8)));
+      } else {
+        const n = (el.getAttribute('points') || el.getAttribute('d')).match(/-?[\d.]+/g).map(Number);
+        v = Array.from({ length: n.length / 2 }, (_, j) => p(n[2 * j], n[2 * j + 1]));
+      }
+      itens.unshift({ k: 'cheio', v, cor });
     }
 
     // 2b. Muitos quadradinhos iguais e encostados viram 1 fundo + 2 caminhos (o porteiro corta em 60).
@@ -99,7 +131,7 @@
       const pintadas = itens.filter((it) => it.k === 'hl' && grupo.some((c) => c.x === it.x && c.y === it.y));
       if (pintadas.length && pintadas.length !== grupo.length) continue; // pintura parcial: fica peça a peça
       for (const velho of [...grupo, ...pintadas]) itens.splice(itens.indexOf(velho), 1);
-      if (pintadas.length) itens.unshift({ k: 'hl', x: e2, y: t2, w: d2 - e2, h: b2 - t2 });
+      if (pintadas.length) itens.unshift({ k: 'hl', x: e2, y: t2, w: d2 - e2, h: b2 - t2, cor: pintadas[0].cor });
       itens.push({ k: 'caminho', cor: semente.cor, pontos: xs2.flatMap((x) => [['M', [x, t2]], ['L', [x, b2]]]) });
       itens.push({ k: 'caminho', cor: semente.cor, pontos: ys2.flatMap((y) => [['M', [e2, y]], ['L', [d2, y]]]) });
     }
@@ -130,6 +162,7 @@
     for (const it of itens) {
       if (it.k === 'tx') { xs.push(it.esq, it.dir); ys.push(it.top, it.top + it.alt); }
       else if (it.k === 'linha') { xs.push(it.a[0], it.b[0]); ys.push(it.a[1], it.b[1]); }
+      else if (it.k === 'cheio') for (const [x, y] of it.v) { xs.push(x); ys.push(y); }
       else if (it.k === 'circ') { xs.push(it.c[0] - it.r, it.c[0] + it.r); ys.push(it.c[1] - it.r, it.c[1] + it.r); }
       else if (it.k === 'caminho') for (const [, ...pares] of it.pontos) for (const [x, y] of pares) { xs.push(x); ys.push(y); }
       else { xs.push(it.x, it.x + it.w); ys.push(it.y, it.y + it.h); }
@@ -141,13 +174,38 @@
     const Y = (v) => arred(140 + (v - (y0 + y1) / 2) * k);
     const passo = 2.4 / Math.max(1, itens.length);
 
-    const desenho = itens.map((it, j) => {
+    // Riscos horizontais de 6 de largura, a cada 5, dentro da forma.
+    const riscos = (v) => {
+      const pts = v.map(([x, y]) => [X(x), Y(y)]);
+      const topo = Math.min(...pts.map((q) => q[1]));
+      const base = Math.max(...pts.map((q) => q[1]));
+      const partes = [''];
+      for (let y = topo + Math.min(3, (base - topo) / 2); y <= base - 2; y += 5) {
+        const cortes = [];
+        pts.forEach(([ax, ay], j) => {
+          const [bx, by] = pts[(j + 1) % pts.length];
+          if ((ay <= y && by > y) || (by <= y && ay > y)) cortes.push(ax + ((y - ay) / (by - ay)) * (bx - ax));
+        });
+        cortes.sort((a, b) => a - b);
+        if (cortes.length < 2) continue;
+        const [e, d] = [cortes[0], cortes.at(-1)];
+        const folga = Math.min(3, (d - e) / 2);
+        const traco = `M${arred(e + folga)} ${arred(y)} L${arred(d - folga)} ${arred(y)} `;
+        if ((partes.at(-1) + traco).length > 240) partes.push('');
+        partes[partes.length - 1] += traco;
+      }
+      return partes.filter(Boolean).map((d) => d.trim());
+    };
+
+    const desenho = itens.flatMap((it, j) => {
       const t = arred(0.2 + j * passo);
+      if (it.k === 'cheio') return riscos(it.v).map((d) => ({ k: 'caminho', d, cor: it.cor, t, larg: 6 }));
       if (it.k === 'tx') return { k: 'tx', s: it.s, x: X((it.esq + it.dir) / 2), y: Y(it.top + it.alt * 0.74), tam: arred(it.tam * k), cor: it.cor, ancora: 'middle', t };
+      if (it.k === 'linha' && it.grossa) return { k: 'caminho', d: `M${X(it.a[0])} ${Y(it.a[1])} L${X(it.b[0])} ${Y(it.b[1])}`, cor: it.cor, t, larg: 6 };
       if (it.k === 'linha') return { k: 'linha', x1: X(it.a[0]), y1: Y(it.a[1]), x2: X(it.b[0]), y2: Y(it.b[1]), cor: it.cor, t };
       if (it.k === 'circ') return { k: 'circ', cx: X(it.c[0]), cy: Y(it.c[1]), r: arred(it.r * k), cor: it.cor, t };
       if (it.k === 'caminho') return { k: 'caminho', d: it.pontos.map(([c, ...pares]) => c + pares.map(([x, y]) => `${X(x)} ${Y(y)}`).join(' ')).join(' ') + (it.fecha ? ' Z' : ''), cor: it.cor, t, larg: 2 };
-      return { k: it.k, x: X(it.x), y: Y(it.y), w: arred(it.w * k), h: arred(it.h * k), ...(it.k === 'caixa' ? { cor: it.cor } : {}), t };
+      return { k: it.k, x: X(it.x), y: Y(it.y), w: arred(it.w * k), h: arred(it.h * k), cor: it.cor, t };
     });
 
     const pequena = desenho.filter((d) => d.k === 'tx' && d.tam < 10).length;

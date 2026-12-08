@@ -10,7 +10,7 @@ export const ALTURA = 280;
 /** Frase do professor: [segundo em que aparece, texto]. */
 export type Fala = [number, string];
 
-export const CORES = ['tinta', 'azul', 'vermelho', 'verde', 'amarelo', 'cinza', 'rosa', 'verdeClaro'] as const;
+export const CORES = ['tinta', 'azul', 'vermelho', 'verde', 'amarelo', 'cinza', 'rosa', 'verdeClaro', 'azulClaro'] as const;
 export type Cor = (typeof CORES)[number];
 
 export type Ancora = 'start' | 'middle' | 'end';
