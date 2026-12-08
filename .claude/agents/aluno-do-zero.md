@@ -367,3 +367,4 @@ uma frase: o tipo de tropeço mais comum (1 a 25 acima) e quantas vezes
 - Tipo 66: linha de conta começando em "=" com o lado esquerdo em branco (08/12/2026: "antes do igual tem que aparecer a variável").
 - Tipo 67: resultado tipo "1600 − 4d²" sem dizer o que é o 1600 e o que é o 4d², nem por que se mediu a partir do 30; e quadro poluído com frase repetida (08/12/2026: "não entendi nada").
 - Perfil (08/12/2026): curiosidade dele além da questão (por que o meio é o topo) não é falha da aula; não cobrar quadro de prova disso.
+- Não é tropeço (08/12/2026, roldana): conta de calculadora em linha nas alternativas ("a = 10 ÷ 4 = 2,5") é o padrão aprovado; unidade copiada do enunciado (m/s²) não pede leitura.

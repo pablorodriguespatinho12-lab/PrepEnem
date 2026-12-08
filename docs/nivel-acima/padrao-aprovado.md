@@ -216,6 +216,7 @@ Palavras dele: "o legal da matemática é pensar... fazer conta é calculadora";
 | 4 | trem na ponte (`d2-escada-fis-ita-cin-01`) | 5 (barra de unidade; fórmula conhecida e inversão; reduzir até o fim; símbolos da Física; mostrar o corte) | aprovado: "fechou o trem" (16 quadros, `amostra-trem.html`) |
 | 6 | média da turma (`d2-escada-mat-ita-est-01`) | 3 (parecia progressão; letra G no lugar de P; de onde veio o 210) | aprovado: "entendi e gostei da questão" (`amostra-turma.html`, https://claude.ai/artifact/XtQ8wwkHkGj3vkASEaAR7z) |
 | 7 | bolo de cenoura (lucro máximo com preço limitado) | várias (alternativas, 1 real, P − 20, P − 10, 25, 200 ÷ 4, contas bagunçadas, variável antes do =) | aprovado 08/12: "entendi, o quadro tá bom" (14 quadros, `amostra-bolo.html`) |
+| 8 | blocos na roldana (`d2-escada-fis-ita-din-01`) | | amostra `amostra-roldana.html` https://claude.ai/artifact/3j64swzMRrGVQR1NdJRiiq, esperando voto (9 quadros) |
 
 Passa para o lote quando 2 seguidas tiverem no máximo 1 trava.
 
