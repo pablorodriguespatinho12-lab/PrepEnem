@@ -15,6 +15,9 @@ Antes de escrever:
 3. Questão nova parte de uma questão real e a cita. Aula nova começa pelo canal.
    Se o pedido não trouxer a fonte e você não a achar, pare e diga o que falta.
 
+Questão nova SEMPRE vem com a aula em blocos com lousa (Pablo, 09/12/2026): siga `docs/nivel-acima/pedido-escritor-lote.md`;
+sem a aula, a questão não está pronta.
+
 Texto (ideia adaptada de blader/humanizer, MIT):
 - Diga a coisa direto; sem "não é X, é Y".
 - Sem frase de efeito para fechar parágrafo.

@@ -75,6 +75,11 @@ O Pablo não pode ter que lembrar regra que ele já deu (23/11/2026). ANTES de e
 ler as descrições e abrir as que tocam a tarefa, e ler `docs/nivel-acima/regras-do-pablo.md` (14 regras, fonte e quem confere cada uma).
 DEPOIS: `npx vitest run data/revisao-final/nivel-acima-regras.test.ts data/revisao-final/provas-dia-2.test.ts` e conferir as linhas de processo
 (gabarito às cegas, `aluno-do-zero` em rodadas, prova aberta na tela, lista do que cada prova tem no banco).
+**TODA questão nova leva a explicação em BLOCOS com lousa, no estilo das 92 de exatas** (Pablo, 09/12/2026: "a partir de agora, todas
+que você for criar, tem que ser nessa explicação desse naipe... sempre"). Receita: `docs/nivel-acima/padrao-aprovado.md` +
+`pedido-escritor-lote.md`; gerador `montar-leva-N.py` → `conferir-amostra.cjs` → `amostra-para-lousa.mts` → gravador. Questão sem
+ela está incompleta: não entregar. Não vale só para Matemática e Física (o limite do lote de 08/12 era do lote, não desta regra);
+em matéria sem conta (?), adaptar os blocos e dizer o que mudou.
 
 ## /compact
 Ao resumir, preserve: decisões de schema do Prisma, erros de build já vistos
