@@ -76,6 +76,7 @@ export function QuadroDeProvas({ provas, onExcluir }: { provas: ProvaDoQuadro[];
         <Link href="/provas/criar" className="m-sec">+ Nova prova</Link>
         <Link href="/simulado" className="m-sec">Rápida ou simulado</Link>
         <Link href="/caderno-erros" className="m-sec">Refazer erros</Link>
+        <Link href="/provas/desafios" className="m-sec">Desafios da semana</Link>
         <button type="button" className="m-sec" aria-expanded={maisJeitos} onClick={() => setMaisJeitos((v) => !v)}>
           Mais jeitos
         </button>

@@ -8,6 +8,7 @@ se não achar, o script PARA com erro. Nunca posicionar rótulo "no olho" com de
 Uso: python3 docs/desafios/montar-figuras.py
 """
 import html
+import json
 import math
 import re
 from pathlib import Path
@@ -310,6 +311,18 @@ h2{{margin:0 0 8px;font-weight:400;font-size:26px}}p{{margin:8px 0}}.aviso{{font
 '''
 
 
+def dados():
+    """Os mesmos 5 desafios em JSON para a aba Provas do site (data/desafios/geometria-plana.json). Sem gabarito."""
+    saida = []
+    for i, (paragrafos, fig) in enumerate(zip(enunciados(), FIGURAS), start=1):
+        svg, aviso = fig()
+        saida.append({'titulo': f'Desafio {i}', 'paragrafos': paragrafos, 'svg': svg, 'aviso': aviso})
+    return saida
+
+
 if __name__ == '__main__':
+    alvo = AQUI.parent.parent / 'data' / 'desafios'
+    alvo.mkdir(parents=True, exist_ok=True)
+    (alvo / 'geometria-plana.json').write_text(json.dumps({'tema': 'Geometria Plana', 'desafios': dados()}, ensure_ascii=False, indent=1))
     (AQUI / 'geometria-plana.html').write_text(pagina())
     print('ok: nenhum rótulo toca traço nem outro texto')
