@@ -32,6 +32,7 @@ model User {
   studyProgress     StudyProgress[]
   calculoProgresso  CalculoProgresso[]
   leituras          RegistroLeitura[]
+  rabiscosDesafio   RabiscoDesafio[]
 
   @@index([username])
   relatosAula RelatoAula[]
@@ -417,4 +418,18 @@ model RegistroLeitura {
 
   @@unique([userId, livro, dia])
   @@index([userId, dia])
+}
+
+// Rabisco que o Pablo fazia por cima da figura de um desafio, guardado quando ele clica em Limpar
+// (09/12/2026), para a gente analisar junto como o raciocínio evoluiu. `tracos` = lista de {cor, pontos}.
+model RabiscoDesafio {
+  id        String   @id @default(cuid())
+  userId    String
+  desafio   String // ex.: "geometria-plana-Desafio 1"
+  tracos    Json
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, desafio, createdAt])
 }
