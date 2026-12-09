@@ -64,6 +64,19 @@ def oval(cx, cy, rx, ry, fundo='none'):
                    f'C{cx - kx} {cy + ry} {cx - rx} {cy + ky} {cx - rx} {cy} Z', fundo=fundo)
 
 
+def tres_enchem(cilindro):
+    """Três pontudos cheios despejados enchem o reto de mesma boca e altura."""
+    partes = []
+    for i in range(3):
+        x = 30 + 60 * i
+        partes.append(caminho(f'M{x} 8 L{x + 22} 52 L{x + 44} 8 Z', fundo=AMARELO))
+    partes.append(seta(215, 30, 262, 30))
+    partes.append(quadro(278, 8, 44, 44, cor=AMARELO))
+    if cilindro:
+        partes.append(oval(300, 8, 22, 5, AMARELO))
+    return desenho(66, *partes, largura=370)
+
+
 # ================ 1. dois sistemas ================
 def sistema(nome, linhas):
     return contas((nome, linhas))
@@ -86,7 +99,8 @@ sistemas_aula = [
     ('a 3ª do I é repetida', 'some a 1ª com a 2ª, de cada lado do ='
      + contas(('1ª + 2ª', [('x + 2x', '3x'), ('2y + 3y', '5y'), ('z − z', '0'), ('4 + 1', '5')]),
               ('fica', [('3x + 5y', '<b>5</b>')]))
-     + 'é a própria 3ª: sobram 2 contas para 3 letras<br>então você <b>escolhe o y</b> e acha o x e o z'),
+     + 'é a própria 3ª: sobram 2 contas para 3 letras<br>se você <b>escolhe o y</b>, faltam só 2 letras, x e z:<br>'
+       '3x + 5y = 5 dá o x, e depois a 1ª dá o z'),
     ('uma solução: escolha y = 1', contas(
         ('3x + 5y = 5', [('3x + 5 × 1', '5'), ('3x + 5 − 5', '5 − 5'), ('3x', '0'), ('x', '<b>0</b> (3 × 0 = 0)')]),
         ('x + 2y + z = 4', [('0 + 2 × 1 + z', '4'), ('z', '4 − 2 = <b>2</b>')]))
@@ -163,7 +177,7 @@ planos_aula = [
      + 'aqui o plano 1 é o mais barato'),
     ('onde a situação vira', linha_minutos(rotulo(100, 36, 'plano 1: 30'), rotulo(245, 36, 'plano 1 sobe'),
                                           rotulo(170, 98, 'plano 2: 54 parado até 120'))
-     + 'e em 120 minutos, quanto está o plano 1?'
+     + 'em 120, quanto está o plano 1?<br>75 centavos são <b>50 + 25</b>: 0,75 = 0,50 + 0,25'
      + contas(('em 120', [('a mais', '120 − 60 = 60'), ('60 × 0,75', '60 × 0,50 + 60 × 0,25 = 30 + 15 = 45'),
                           (C1, '30 + 45 = <b>75</b>')]))
      + '75 já passou de 54: a virada está <b>entre 60 e 120</b>'),
@@ -173,7 +187,7 @@ planos_aula = [
      + contas(('empate', [(C1, C2), ('30 + 0,75 × (t − 60)', '54')]),
               ('− 30 nos dois lados', [(f'{risca(30)} + 0,75 × (t − 60) {risca("− 30")}', '54 − 30'),
                                        ('0,75 × (t − 60)', '<b>24</b>')]))),
-    ('o 0,75 vira fração', '0,75 é 75 de cada 100 centavos de 1 real'
+    ('o 0,75 vira fração', '25 centavos cabem 3 vezes em 75 e 4 vezes em 100'
      + eq(('0,75', 'por minuto'), '=', (fr(75, 100), '75 centavos'))
      + eq((fr(75, 100), 'o mesmo'), '=', (fr('75 ÷ 25', '100 ÷ 25'), 'os dois ÷ 25'), '=', (fr(3, 4), '3 de 4'))
      + eq((fr('3 × (t − 60)', 4), '0,75 × (t − 60)'), '=', ('24', 'do empate'))),
@@ -223,7 +237,7 @@ def partes_suco():
 
 suco_aula = [
     abre('mat-ita-esp-00a', 17),
-    ('o desenho', desenho(192, garrafa(60), rotulo(100, 9, '10 cm'), rotulo(36, 90, '24 cm'),
+    ('o desenho', desenho(192, garrafa(60), rotulo(168, 25, '10 cm'), rotulo(36, 90, '24 cm'),
                           rotulo(100, 112, 'até 3/4'), rotulo(100, 172, 'garrafa (cilindro)'),
                           copo(285, 40, 55, 100), rotulo(285, 24, '10 cm'), rotulo(363, 92, '9 cm'),
                           rotulo(285, 172, 'copo (cone)'))
@@ -238,7 +252,7 @@ suco_aula = [
     ('o volume da garrafa', desenho(100, oval(195, 78, 55, 14, AMARELO), traco(140, 22, 140, 78), traco(250, 22, 250, 78),
                                     oval(195, 22, 55, 14), rotulo(305, 56, 'altura'), rotulo(80, 84, 'fundo'))
      + eq(('volume', 'o que cabe'), '=', ('π × raio × raio', 'área do fundo redondo'), '×', ('altura', 'subindo'))
-     + '<b>π</b> (lê-se "pi"): um número fixo, perto de 3,14<br>deixe escrito π: ele vai se cortar no fim<br>'
+     + '<b>área</b>: quantos quadrados de 1 cm cobrem o fundo<br><b>π</b> ("pi"): número fixo, perto de 3,14; vai se cortar no fim<br>'
        'volume se mede em <b>cm³</b>: cubinhos de 1 cm'),
     ('a altura e o raio', desenho(62, ''.join(quadro(55 + 70 * i, 4, 70, 32, cor=AMARELO if i < 3 else None) for i in range(4)),
                                   ''.join(rotulo(90 + 70 * i, 26, '6 cm') for i in range(4)), rotulo(195, 56, '24 cm em 4 partes'))
@@ -260,9 +274,9 @@ suco_aula = [
      + 'o suco forma um cone <b>do mesmo formato</b> do copo:<br>a altura fica em 80%, a largura também'
      + contas(('altura do suco', [(fr('80 × 9', 100), f'{fr(720, 100)} = 7,2 cm')]),
               ('largura', [(fr('80 × 10', 100), f'{fr(800, 100)} = 8 cm, raio {fr(8, 2)} = 4 cm')]))),
-    ('a porção de um copo', 'um cone enche 1 de 3 partes do cilindro de mesma boca e altura:<br>faça o cilindro e divida por 3'
-     + eq(('P', 'porção'), '=', (fr('π × 4 × 4 × 7,2', 3), 'cilindro dividido por 3'))
-     + contas(('7,2 por 3', [(fr('7,2', 3), '2,4 (porque 3 × 2,4 = 7,2)')]),
+    ('a porção de um copo', tres_enchem(True)
+     + 'fato medido: <b>3 cones cheios</b> enchem 1 cilindro<br>de mesma boca e altura; 1 cone é o cilindro dividido por 3'
+     + contas(('cone', [('P', fr('π × 4 × 4 × 7,2', 3))]), ('7,2 por 3', [(fr('7,2', 3), '2,4 (porque 3 × 2,4 = 7,2)')]),
               ('porção', [('P', 'π × 16 × 2,4'), ('16 × 2,4', '16 × 2 + 16 × 0,4 = 32 + 6,4 = 38,4'),
                           ('P', '<b>38,4π</b>')]))),
     ('quantos copos cabem', eq(('N', 'copos'), '=', (fr(f'607,5{risca("π")}', f'38,4{risca("π")}'), 'U dividido por P'))
@@ -305,9 +319,10 @@ piramide_aula = [
     ('o caminho', 'as duas alturas juntas fazem o copo inteiro'
      + eq(('L', 'bebida'), '=', ('20', 'copo'), '−', ('T', 'vazio'))
      + '1º: quanto espaço ficou vazio, em cm³<br>2º: que altura T tem uma pirâmide com esse espaço'),
-    ('o copo inteiro', 'a pirâmide enche 1 de 3 partes do bloco<br>de mesma base e mesma altura'
-     + eq(('volume', 'da pirâmide'), '=', (fr('lado × lado × altura', 3), 'bloco dividido por 3'))
-     + contas(('copo', [('copo', fr('6 × 6 × 20', 3)), ('copo', fr(720, 3)),
+    ('o copo inteiro', tres_enchem(False)
+     + 'fato medido: <b>3 pirâmides cheias</b> enchem 1 bloco<br>de mesma base e mesma altura'
+     + contas(('pirâmide', [('volume', fr('lado × lado × altura', 3))]),
+              ('copo', [('copo', fr('6 × 6 × 20', 3)), ('copo', fr(720, 3)),
                         ('copo', '<b>240</b> cm³ (3 × 240 = 720)')]))),
     ('a bebida antes do gole', 'a bebida é uma pirâmide do mesmo formato do copo:<br>altura 16 de 20, lado também'
      + contas(('16 de 20', [(fr(16, 20), f'{fr("16 ÷ 4", "20 ÷ 4")} = {fr(4, 5)}')]),
@@ -324,7 +339,7 @@ piramide_aula = [
      + 'o vazio tem o mesmo formato:<br>altura 10 dá lado 0,3 × 10 = 3<br>altura T dá lado <b>0,3 × T</b>'),
     ('o volume do vazio com T', contas(
         ('pirâmide', [('V', fr('0,3 × T × 0,3 × T × T', 3))]),
-        ('0,3 × 0,3', [('0,3 × 0,3', '0,09'), (fr('0,09', 3), '0,03 (3 × 0,03 = 0,09)')]),
+        ('0,3 × 0,3', [('0,3 × 0,3', f'{fr(3, 10)} × {fr(3, 10)} = {fr(9, 100)} = 0,09'), (fr('0,09', 3), '0,03 (3 × 0,03 = 0,09)')]),
         ('fica', [('V', f'<b>0,03 × {T3}</b>')]))
      + 'teste com T = 10: 0,03 × 10 × 10 × 10 = 0,03 × 1 000 = 30<br>'
        f'pirâmide de lado 3: {fr("3 × 3 × 10", 3)} = {fr(90, 3)} = 30 (3 × 30 = 90) ✓'),
@@ -372,6 +387,17 @@ def grade():
     return desenho(174, *partes, largura=330)
 
 
+def arestas():
+    """As 12 beiradas, uma cor para cada medida."""
+    grupos = [
+        (VERMELHO, [(100, 50, 250, 50), (100, 130, 250, 130), (150, 15, 300, 15), (150, 95, 300, 95)]),
+        ('#2b6cb0', [(100, 50, 100, 130), (250, 50, 250, 130), (150, 15, 150, 95), (300, 15, 300, 95)]),
+        ('#2f855a', [(100, 50, 150, 15), (250, 50, 300, 15), (100, 130, 150, 95), (250, 130, 300, 95)]),
+    ]
+    return desenho(155, *[traco(*pontos, cor, 3.5) for cor, linhas in grupos for pontos in linhas],
+                   rotulo(175, 149, 'x'), rotulo(84, 95, 'y'), rotulo(288, 128, 'z'))
+
+
 SOMA = 'x + y + z'
 PARES = 'xy + yz + xz'
 
@@ -386,6 +412,9 @@ vareta_aula = [
      'quer: <b>V</b>, a maior vareta, em cm inteiros'
      + eq(('V + 1 + 1', 'vareta e 2 espumas'), '≤', ('D', 'diagonal'))
      + '<b>≤</b>: menor ou igual'),
+    ('as 12 arestas', arestas()
+     + '<b>4 vermelhas</b>, deitadas de lado a lado: medem <b>x</b><br><b>4 azuis</b>, em pé: medem <b>y</b><br>'
+       '<b>4 verdes</b>, indo para o fundo: medem <b>z</b><br>4 + 4 + 4 = 12 arestas'),
     ('as arestas, em cm', '1 m tem 100 cm; as respostas são em cm'
      + contas(('em cm', [('0,96 m', '0,96 × 100 = 96 cm (vírgula 2 casas)')]),
               ('4 de cada', [('4x + 4y + 4z', '96')]),
@@ -393,12 +422,12 @@ vareta_aula = [
                                       (fr(96, 4), f'{fr(80, 4)} + {fr(16, 4)} = 20 + 4 = 24'),
                                       (SOMA, '<b>24</b>')]))
      + '<b>4x</b> quer dizer 4 × x'),
-    ('as faces, em cm²', '<b>1 m²</b> é um quadrado de 100 cm por 100 cm:<br>100 × 100 = 10 000 cm²'
-     + contas(('em cm²', [('0,0376 m²', '0,0376 × 10 000 = 376 cm² (4 casas)')]),
+    ('as faces, em cm²', '<b>1 m²</b> é um quadrado de 100 cm por 100 cm:<br>100 × 100 = 10 000 cm² (a vírgula anda 4 casas)'
+     + contas(('em cm²', [('0,0376 m²', '0,0376 × 10 000 = 376 cm²')]),
               ('3 pares de faces', [('2xy + 2yz + 2xz', '376')]),
-              ('÷ 2 nos dois lados', [(fr('2xy + 2yz + 2xz', 2), fr(376, 2)),
+              ('÷ 2', [(fr('2xy + 2yz + 2xz', 2), fr(376, 2)),
                                       (PARES, '<b>188</b> (2 × 188 = 376)')]))
-     + '<b>xy</b> é x × y, a área de uma face'),
+     + '<b>xy</b> é x × y, a área de uma face<br>2 de cada: tampa e fundo, frente e trás, os 2 lados'),
     ('a diagonal do fundo', desenho(118, quadro(105, 8, 180, 80), traco(105, 88, 285, 8, VERMELHO, 3),
                                     rotulo(195, 108, 'x'), rotulo(92, 54, 'y'), rotulo(180, 40, 'F'))
      + '<b>F</b>: diagonal do fundo da caixa; Pitágoras'
@@ -432,7 +461,7 @@ vareta_aula = [
      + eq(('V', 'maior vareta'), '=', ('12 cm', 'sem a espuma'))
      + '<b>alternativa C</b>'),
 ]
-BLOCOS_VARETA = [('O que a questão dá', 3), ('Tudo em cm', 2), ('A diagonal', 2), ('O quadrado da soma', 2),
+BLOCOS_VARETA = [('O que a questão dá', 3), ('Tudo em cm', 3), ('A diagonal', 2), ('O quadrado da soma', 2),
                  ('A resposta', 3)]
 
 AULAS = [

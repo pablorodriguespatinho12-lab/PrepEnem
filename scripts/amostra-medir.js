@@ -20,7 +20,9 @@
     if (r > 230 && g > 230 && b > 220) return null;
     if (r > 200 && g > 170 && b < 160) return 'amarelo';
     if (b > 200 && r > 150) return 'azulClaro';
-    return corDe(rgb);
+    // Cor clara sem par na lousa (rosa) virava preto e tampava o desenho (08/12/2026).
+    const cor = corDe(rgb);
+    return cor === 'tinta' && Math.min(r, g, b) > 140 ? 'amarelo' : cor;
   };
   const visivel = (rgb) => rgb && rgb !== 'none' && !/rgba\([^)]*,\s*0\)$/.test(rgb);
 

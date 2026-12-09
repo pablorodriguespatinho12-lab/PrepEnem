@@ -88,7 +88,8 @@ maquina_aula = [
               ('para a dívida D', [('com juros', '1 × D + 0,1 × D'), ('com juros', '<b>1,1 × D</b>')]),
               ('teste', [('com D = 100', '100 + 10 = 110 ✓')]))
      + '<b>1,1P</b> quer dizer 1,1 × P'),
-    ('com P: até 30 dias', contas(('hoje', [('dívida', '3 310 − P')]),
+    ('com P: até 30 dias', 'a dívida começa no preço, <b>3 310</b><br>no exemplo: 3 310 − 1 000; agora <b>P</b> no lugar do 1 000'
+     + contas(('hoje', [('dívida', '3 310 − P')]),
                                   ('30 dias', [('depois de pagar', '1,1 × (3 310 − P) − P')]),
                                   ('1,1 vezes cada um', [('décimo de 3 310', f'{fr("3 310", 10)} = 331'),
                                                          ('1,1 × 3 310', '3 310 + 331 = 3 641'),
@@ -97,6 +98,7 @@ maquina_aula = [
     ('com P: até 60 dias', contas(('60 dias', [('depois de pagar', '1,1 × (3 641 − 2,1P) − P')]),
                                   ('1,1 vezes cada um', [('décimo de 3 641', f'{fr("3 641", 10)} = 364,1'),
                                                          ('1,1 × 3 641', '3 641 + 364,1 = 4 005,1'),
+                                                         ('décimo de 2,1P', f'{fr("2,1P", 10)} = 0,21P'),
                                                          ('1,1 × 2,1P', '2,1P + 0,21P = 2,31P'),
                                                          ('depois de pagar', '4 005,1 − 2,31P − P')]),
                                   ('junta os P', [('2,31P + 1P', '3,31P'), ('depois de pagar', '<b>4 005,1 − 3,31P</b>')]))),
@@ -171,9 +173,8 @@ painel_aula = [
        'termina em 1: a vizinha tem que ser 0,<br>e antes dela vem qualquer aprovado de <b>1</b>'
      + contas(('somando', [('A3', 'A2 + A1'), ('A3', '3 + 2 = <b>5</b>')]))),
     ('até 12 lâmpadas', 'vale para qualquer tamanho: some os <b>dois anteriores</b>'
-     + contas(('', [('A4', '5 + 3 = 8'), ('A5', '8 + 5 = 13'), ('A6', '13 + 8 = 21'), ('A7', '21 + 13 = 34'),
-                    ('A8', '34 + 21 = 55'), ('A9', '55 + 34 = 89'), ('A10', '89 + 55 = 144'),
-                    ('A11', '144 + 89 = 233'), ('A12', '233 + 144 = 377'), ('T', '<b>377</b>')]))),
+     + contas(('', [('A4', 'A3 + A2 = 5 + 3 = 8'), ('A5', 'A4 + A3 = 8 + 5 = 13'), ('A6', 'A5 + A4 = 13 + 8 = 21'), ('A7', 'A6 + A5 = 21 + 13 = 34'), ('A8', 'A7 + A6 = 34 + 21 = 55'), ('A9', 'A8 + A7 = 55 + 34 = 89'), ('A10', 'A9 + A8 = 89 + 55 = 144'), ('A11', 'A10 + A9 = 144 + 89 = 233'), ('A12', 'A11 + A10 = 233 + 144 = 377'),
+                    ('T', '<b>377</b>')]))),
     ('agora o N: 5 acesas', contas(('apagadas', [('apagadas', '12 − 5'), ('apagadas', '<b>7</b>')]))
      + desenho(48, vaos())
      + 'ponha as 7 apagadas em fila<br><b>vão</b> (traço vermelho): lugar onde cabe uma acesa<br>'
@@ -181,7 +182,7 @@ painel_aula = [
      + contas(('', [('vãos', '7 + 1 = <b>8</b>')]))),
     ('uma acesa por vão', desenho(48, vaos(cheios=(0, 2, 3, 5, 7)))
      + 'em vãos diferentes, sempre há uma apagada<br>entre duas acesas: o painel é aprovado<br><br>'
-       'escolher os <b>5 vãos cheios</b> é o mesmo que<br>escolher os <b>3 vãos vazios</b><br>'
+       'quem escolhe os <b>3 vazios</b> já decidiu os <b>5 cheios</b><br>(são os que sobram: 8 − 3 = 5)<br>'
        'então N = quantos jeitos de escolher 3 entre 8'),
     ('escolher 3 entre 8', 'escolhendo um de cada vez: 8 opções, depois 7, depois 6'
      + contas(('em ordem', [('escolhas', '8 × 7 × 6'), ('escolhas', '56 × 6 = 336 (8 × 7 = 56)')]))
@@ -270,9 +271,10 @@ clinica_aula = [
     ('a conta montada', eq(('Pq', 'parte que é doente'), '=', (fr('Dc', 'Dc + Sc'), 'doentes sobre acusados'))
      + eq(('Pq', 'parte que é doente'), '=', (fr('729', '729 + 259'), 'os valores do bloco 5'))
      + eq(('Pq', 'parte que é doente'), '=', (fr(729, 988), '729 + 259 = 988'))),
-    ('a resposta', 'quantos de cada <b>100</b>? calcule 729 × 100 = 72 900<br>e veja quantos 988 cabem aí'
+    ('a resposta', 'quantos de cada <b>100</b>? quantos 988 cabem em 729 × 100 = 72 900<br>'
+                   '988 é quase 1 000, e 729 de 1 000 são 72,9 de 100;<br>dividindo por menos dá mais: teste <b>73</b> e <b>74</b>'
      + contas(('', [('988 × 73', '69 160 + 2 964 = 72 124'), ('988 × 74', '72 124 + 988 = 73 112')]))
-     + '72 900 fica entre os dois, mais perto do de <b>74</b><br><b>≈</b> quer dizer "mais ou menos"'
+     + '72 900 fica entre os dois, mais perto do de <b>74</b>; <b>≈</b> quer dizer "mais ou menos"'
      + eq(('Pq', 'parte que é doente'), '≈', ('74%', 'alternativa D'))),
 ]
 BLOCOS_CLINICA = [('O que a questão dá', 3), ('Quem é quem', 2), ('A regra no doente', 3), ('A regra na sadia', 3),
@@ -342,11 +344,11 @@ campeonato_aula = [
     ('a conta montada', eq(('P', 'a chance'), '=', (fr('U', 'M'), 'um sobre pelo menos um'))
      + eq(('P', 'a chance'), '=', (fr('1 386', '1 736'), 'dos blocos 4 e 5'))
      + 'os dois são pares: dá para dividir por 2'
-     + eq(('P', 'a chance'), '=', (fr('1 386 ÷ 2', '1 736 ÷ 2'), 'os dois ÷ 2'), '=', (fr(693, 868), 'metades'))),
-    ('a resposta', 'os dois ainda dividem por 7'
+     + eq(('P', 'a chance'), '=', (fr('1 386 ÷ 2', '1 736 ÷ 2'), 'os dois ÷ 2'), '=', (fr(693, 868), '2 × 693 = 1 386; 2 × 868 = 1 736'))),
+    ('a resposta', 'teste outro divisor: 2 não (693 é ímpar)<br>3 não (3 × 289 = 867, sobra 1 do 868)<br>'
+                   '5 não (não terminam em 0 ou 5); <b>7 serve</b>'
      + eq(('P', 'a chance'), '=', (fr('693 ÷ 7', '868 ÷ 7'), 'os dois ÷ 7'), '=', (fr(99, 124), 'simplificado'))
-     + contas(('porque', [('7 × 99', '693'), ('7 × 124', '868')]),
-              ('e no ÷ 2', [('2 × 693', '1 386'), ('2 × 868', '1 736')]))
+     + contas(('porque', [('7 × 99', '693'), ('7 × 124', '868')]))
      + '<b>alternativa E</b>'),
 ]
 BLOCOS_CAMPEONATO = [('O que a questão dá', 3), ('Jogos e empates', 3), ('Como contar', 1),
@@ -390,7 +392,7 @@ cafe_aula = [
      + '<b>36x</b> é 36 × x<br>24 × 100 = 2 400 e 24 × x = 24x<br>36x − 24x = 12x'
      + contas(('teste, x = 10', [('G', '2 400 + 120 = 2 520 ✓')]))),
     ('o que sobra da torra', 'perde 20%: sobram 80 de cada 100, que é <b>0,8</b><br>'
-                             'perde 25%: sobram 75 de cada 100, que é <b>0,75</b><br><b>K</b>: kg de café torrado'
+                             'perde 25%: sobram 75 de cada 100, que é <b>0,75</b><br><b>1 centésimo</b>: 1 parte de 100 (0,75 são 75 centésimos)<br><b>K</b>: kg de café torrado'
      + contas(('', [('K', '0,8x + 0,75 × (100 − x)'), ('K', '0,8x + 75 − 0,75x'), ('K', '<b>75 + 0,05x</b>')]))
      + '0,75 × 100 = 75<br>0,8 − 0,75: 80 centésimos − 75 centésimos = 5 centésimos'),
     ('quantos pacotes', '1 kg = 1 000 g'
@@ -400,7 +402,7 @@ cafe_aula = [
     ('o dinheiro da venda', 'cada pacote rende R$ 12,50'
      + contas(('', [('V', '12,5 × P'), ('V', '12,5 × (300 + 0,2x)'), ('V', '<b>3 750 + 2,5x</b>')]),
               ('12,5 × 300', [('12 × 300', '3 600'), ('0,5 × 300', '150 (metade de 300)'), ('soma', '3 750')]),
-              ('12,5 × 0,2', [('125 × 2', '250; com 2 casas, 2,50')]))),
+              ('12,5 × 0,2', [('sem vírgula', '125 × 2 = 250'), ('casas', '1 + 1 = 2'), ('12,5 × 0,2', '2,50 = 2,5')]))),
     ('montar', eq(('G', 'gasto'), '=', ('0,8', '80%'), '×', ('V', 'venda'))
      + contas(('com x', [('2 400 + 12x', '0,8 × (3 750 + 2,5x)')]),
               ('0,8 × 3 750', [('8 × 3 750', '30 000; com 1 casa, 3 000')]),

@@ -8,6 +8,7 @@ metadata:
 - Reaproveitar funções com `exec` do trecho de `montar-amostras-antigas.py` antes de "# ---------------- álcool"; `montar-leva-2.py` já tem `questao`, `contas` (coluna com variável), `desenho`, `seta`.
   **How to apply:** quadro com desenho + 3 ou mais linhas de conta estoura a altura; encurtar a frase de abertura.
 - Em `eq()`, `<sub>` solta da letra (vira "VM2"): embrulhar o valor em `<span>`. O conferidor não pega; ver a foto (ver `montar-leva-05.py`).
+- Dentro de SVG (`rotulo`) `<sup>` também quebra (conferidor dá 0): usar `a²`. Letra de distância "x" se confunde com ×: usar outra maiúscula.
 - Dentro de SVG (`rotulo`) `<sub>` quebra o texto: usar `d₁`. O conferidor dá 0 achados mesmo assim e não vê rótulo sobreposto nem onda cortada; abrir a foto (2º argumento dele).
 - 4 `eq()` com legenda num quadro (ou 3 com 2 linhas de texto) estouram a altura; `contas()` em coluna cabe cerca de 10 linhas (troque o "=" por "≤" para desigualdade).
 - Conferir por programa que o texto do 1º quadro e as 5 alternativas batem com o JSON do lote (tirar as tags e comparar sem espaços).
@@ -22,5 +23,6 @@ metadata:
 - Linha de `contas()` que começa com ">" sai "= >" e o conferidor dá 0: inequação vai em `eq()` ou em frase.
 - Frase concatenada sem `<br>` no fim gruda na seguinte ("baentão") e o conferidor dá 0: ver a foto. Tabela larga de times cabe deitada (ver `montar-leva-14.py`).
 - Rótulo de SVG em cima de oval (boca de copo): deixar 15 px de folga; o conferidor não vê a sobreposição.
+- Regra de três composta: mostrar antes "cães × gramas × dias = ração" e dividir antes por agora explica por que as inversas ficam do lado dos dias (`montar-leva-17.py`).
 - Cone ou pirâmide semelhante: calcular altura e lado do sólido menor e aplicar a fórmula direto; dispensa o "cubo da razão" (`montar-leva-15.py`).
 - Enunciado com 2 tabelas e 700+ letras cabe no 1º quadro com texto 16,5px e tabela 15,5px (`montar-leva-13.py`); 18px estoura.

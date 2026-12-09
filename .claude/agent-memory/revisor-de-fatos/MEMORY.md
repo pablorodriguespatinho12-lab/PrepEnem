@@ -4,3 +4,4 @@
 - [Balão reescrito perde passo](erro-balao-reescrito-perde-passo.md) — soma parcial + total do nada; vizinhos trocados apagam conta
 - [Som como sobe e desce](erro-som-desenhado-como-sobe-e-desce.md) — senoide é pressão; som no ar é longitudinal
 - [Frase de intuição na mecânica](erro-frase-de-intuicao-na-mecanica.md) — m/s narrado como metro; "sem o fio iria reto" com peso
+- [Fração riscada no dump](fraccao-riscada-no-dump.md) — "73 [riscado]" é 7/3; conferir o HTML
