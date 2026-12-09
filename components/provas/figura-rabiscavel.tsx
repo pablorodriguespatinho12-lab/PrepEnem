@@ -3,6 +3,7 @@
 // A figura (SVG nosso) fica intacta; os traços vivem numa camada à parte, no mesmo viewBox, e ficam salvos
 // só neste navegador (localStorage) para ele continuar a semana toda.
 import { useEffect, useRef, useState } from 'react';
+import { toast } from 'sonner';
 import { PenLine, Undo2, Trash2, Check, Ruler } from 'lucide-react';
 
 type Ponto = [number, number];
@@ -80,6 +81,24 @@ export function FiguraRabiscavel({ id, svg, rotulo }: { id: string; svg: string;
       document.body.style.userSelect = antes;
     };
   }, [editando]);
+
+  // Limpar guarda antes de apagar (Pablo, 09/12/2026: "toda vez que eu limpar... vc guarda aquilo que eu tinha
+  // feito para analisar o progresso do meu pensamento"). Se não conseguir guardar, NÃO apaga.
+  const limpar = async () => {
+    if (tracos.length === 0) return;
+    try {
+      const r = await fetch('/api/desafios/rabisco', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ desafio: id, tracos }),
+      });
+      if (!r.ok) throw new Error(String(r.status));
+      setTracos([]);
+      toast.success('Guardei o que você tinha feito');
+    } catch {
+      toast.error('Não consegui guardar o rabisco, então não apaguei');
+    }
+  };
 
   const ponto = (e: React.PointerEvent): Ponto => {
     const r = camada.current!.getBoundingClientRect();
@@ -162,7 +181,7 @@ export function FiguraRabiscavel({ id, svg, rotulo }: { id: string; svg: string;
             <button type="button" disabled={tracos.length === 0} onClick={() => setTracos(tracos.slice(0, -1))} className={`${botao} bg-primary/10 text-primary-text hover:bg-primary/15 disabled:opacity-40`}>
               <Undo2 className="w-4 h-4" /> Desfazer
             </button>
-            <button type="button" disabled={tracos.length === 0} onClick={() => setTracos([])} className={`${botao} bg-primary/10 text-primary-text hover:bg-primary/15 disabled:opacity-40`}>
+            <button type="button" disabled={tracos.length === 0} onClick={limpar} className={`${botao} bg-primary/10 text-primary-text hover:bg-primary/15 disabled:opacity-40`}>
               <Trash2 className="w-4 h-4" /> Limpar
             </button>
           </>
