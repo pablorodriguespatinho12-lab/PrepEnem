@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { ChevronLeft } from 'lucide-react';
+import { FiguraRabiscavel } from '@/components/provas/figura-rabiscavel';
 import geometria from '@/data/desafios/geometria-plana.json';
 
 // Desafios da semana (Pablo, 09/12/2026): questões de pensar, sem alternativas e sem gabarito aqui.
@@ -22,13 +23,7 @@ export default function DesafiosPage() {
             {d.paragrafos.map((p) => (
               <p key={p} className="type-body">{p}</p>
             ))}
-            <div
-              className="rounded-xl p-2"
-              style={{ background: '#fffdf6' }}
-              role="img"
-              aria-label={`Figura do ${d.titulo}`}
-              dangerouslySetInnerHTML={{ __html: d.svg }}
-            />
+            <FiguraRabiscavel id={`geometria-plana-${d.titulo}`} svg={d.svg} rotulo={`Figura do ${d.titulo}`} />
             <p className="type-caption text-muted-foreground text-center">{d.aviso}</p>
           </article>
         ))}
