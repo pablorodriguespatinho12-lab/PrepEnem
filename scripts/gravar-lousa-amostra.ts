@@ -3,6 +3,7 @@ loadEnvConfig(process.cwd());
 import { existsSync, readFileSync, writeFileSync } from 'fs';
 import { PrismaClient } from '@prisma/client';
 import { validarLousa } from '../lib/aula-lousa/validar';
+import { VERSAO_EXPLICACAO } from '../lib/tutor/pronta';
 import type { AulaLousa, Cena } from '../lib/aula-lousa/tipos';
 
 // Grava no site as aulas aprovadas em papel (saída de amostra-para-lousa.mts). Só troca `conteudo.lousa`;
@@ -23,7 +24,12 @@ async function main() {
   for (const [id, nome] of pares) {
     const q = await prisma.question.findUnique({ where: { id } });
     const e = await prisma.explicacaoPronta.findUnique({ where: { questionId: id } });
-    if (!q || !e) throw new Error(`${id}: questão ou explicação não encontrada`);
+    if (!q) throw new Error(`${id}: questão não encontrada`);
+    // Questão antiga sem ficha de explicação (3 em 08/12/2026): cria com o texto que ela já tem.
+    const base = (e?.conteudo as object | undefined) ?? {
+      ideia: `A resposta é a alternativa ${q.respostaCorreta}.`,
+      passos: [{ titulo: 'Como resolver', texto: q.explicacao ?? 'Veja a aula.' }],
+    };
     const arquivoAlts = `${pasta}/${nome}.alts.json`;
     const alts: Record<string, string> | null = existsSync(arquivoAlts) ? JSON.parse(readFileSync(arquivoAlts, 'utf8')) : null;
     if (alts && (await prisma.userProgress.count({ where: { questionId: id } })) > 0) throw new Error(`${id}: já respondida, alternativa não muda`);
@@ -44,9 +50,9 @@ async function main() {
     const limpo = aula.cenas[0];
     if (limpo.tipo !== 'papel' || limpo.texto.length < q.enunciado.trim().length - 20) throw new Error(`${id}: enunciado cortado`);
     antes[id] = alts
-      ? { conteudo: e.conteudo, alternativas: [q.alternativaA, q.alternativaB, q.alternativaC, q.alternativaD, q.alternativaE] }
-      : e.conteudo;
-    novos.push({ id, conteudo: { ...(e.conteudo as object), lousa: aula }, alts });
+      ? { conteudo: e?.conteudo ?? null, alternativas: [q.alternativaA, q.alternativaB, q.alternativaC, q.alternativaD, q.alternativaE] }
+      : e?.conteudo ?? null;
+    novos.push({ id, conteudo: { ...base, lousa: aula }, alts });
     console.log(`${id}: ${aula.cenas.length} telas`);
   }
 
@@ -56,7 +62,11 @@ async function main() {
   console.log(`Cópia: ${copia}`);
   for (const { id, conteudo, alts } of novos) {
     if (alts) await prisma.question.update({ where: { id }, data: alts });
-    await prisma.explicacaoPronta.update({ where: { questionId: id }, data: { conteudo } });
+    await prisma.explicacaoPronta.upsert({
+      where: { questionId: id },
+      update: { conteudo },
+      create: { questionId: id, versao: VERSAO_EXPLICACAO, conteudo, revisada: true },
+    });
     // As marcas "Não entendi" eram das telas antigas: a aula trocou, saem da fila.
     const { count } = await prisma.relatoAula.updateMany({ where: { questionId: id, resolvido: false }, data: { resolvido: true } });
     if (count) console.log(`${id}: ${count} marcas "Não entendi" fechadas`);

@@ -40,7 +40,8 @@
 /* "Mostrar tudo": tudo já desenhado. */
 .lousa.fim .tr { animation: none; stroke-dashoffset: 0; }
 .lousa.fim .tx, .lousa.fim .f, .lousa.fim .pop { animation: none; opacity: 1; transform: none; }
-.lousa.fim .wipe { animation: none; transform: none; }
+/* opacity: com "reduzir movimento" o amarelo começa invisível e sumia no "Mostrar tudo" (08/12/2026) */
+.lousa.fim .wipe { animation: none; opacity: 1; transform: none; }
 
 /* a questão em papel */
 .lousa-papel { width: 100%; height: 100%; overflow: auto; padding: 12px 14px; color: var(--l-tinta); display: flex; flex-direction: column; gap: 10px; font-size: clamp(13px, 3.4vw, 19px); line-height: 1.36; font-weight: 600; }

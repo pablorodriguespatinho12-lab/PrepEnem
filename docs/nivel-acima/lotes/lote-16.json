@@ -1,0 +1,1163 @@
+[
+ {
+  "id": "d2-escada-mat-ita-esp-00d",
+  "nome": "mat-ita-esp-00d",
+  "enunciado": "Uma loja vende 8 bolas de gude idênticas, de raio r desconhecido, em duas embalagens. Na caixa cúbica, as bolas ficam em 2 camadas de 4, encostadas umas nas outras e nas paredes. No tubo cilíndrico, ficam em 4 camadas de 2 bolas, cada camada bem em cima da outra (empilhadas retas, sem encaixe), encostadas umas nas outras, nas paredes e nas duas tampas. A fração vazia de uma embalagem é o volume que não é bola dividido pelo volume dela. A loja quer fabricar uma caixa nova, com a mesma base quadrada da caixa cúbica, só que mais alta, para que a fração vazia dela seja igual à do tubo. Use π = 3. Em quantos por cento a altura da caixa nova é maior que a da caixa cúbica?",
+  "A": "16,7%",
+  "B": "33,3%",
+  "C": "66,7%",
+  "D": "50%",
+  "E": "100%",
+  "resposta": "D",
+  "explicacao": {
+   "conferencia": "8 bolas: 8 · 4r³ = 32r³. Tubo: 3 · (2r)² · 8r = 96r³, bolas 32/96 = 1/3. Caixa nova: bolas 1/3, volume 3 · 32r³ = 96r³; base 16r², altura 96r³ ÷ 16r² = 6r. (6r − 4r) ÷ 4r = 1/2 = 50%. Resposta: alternativa D. Erros: Alternativa A = Subtraiu as frações vazias do tubo e da caixa cúbica, 2/3 − 1/2 = 1/6, e deu os pontos percentuais; Alternativa B = Dividiu a diferença das alturas pela altura nova, 2r ÷ 6r, e não pela da caixa cúbica; Alternativa C = Respondeu a fração vazia do tubo, 2/3; Alternativa E = Comparou os volumes vazios do tubo e da caixa cúbica, 64r³ contra 32r³.",
+   "ideia": "Dê o raio r às bolas: tudo vira múltiplo de r³ e o r some das frações. Fração vazia igual à do tubo quer dizer que as bolas ocupam a mesma fração do volume: ache o volume da caixa nova, depois a altura, e compare com a base certa.",
+   "pecas": [
+    {
+     "termo": "Fração vazia",
+     "significado": "Volume que não é bola ÷ volume da embalagem. Não depende do tamanho do r."
+    },
+    {
+     "termo": "Mesma fração",
+     "significado": "Se as bolas são 1/3 do total, o total é 3 vezes as bolas."
+    },
+    {
+     "termo": "Base da porcentagem",
+     "significado": "\"Maior que\" divide pelo valor de antes, a caixa cúbica."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "esfera",
+        "nome": "Volume da esfera",
+        "formula": "4/3 · π · r · r · r"
+       },
+       {
+        "figura": "cilindro",
+        "nome": "Volume do cilindro",
+        "formula": "π · raio · raio · altura"
+       },
+       {
+        "figura": "caixa",
+        "nome": "Volume da caixa",
+        "formula": "base · altura"
+       },
+       {
+        "figura": "porcentagem",
+        "nome": "Quantos % maior",
+        "formula": "(novo − antigo) ÷ antigo · 100"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Bolas",
+        "8, idênticas, raio r desconhecido"
+       ],
+       [
+        "Caixa cúbica",
+        "2 camadas de 4 bolas"
+       ],
+       [
+        "Tubo cilíndrico",
+        "4 camadas de 2 bolas, encostadas nas tampas"
+       ],
+       [
+        "Caixa nova",
+        "mesma base da cúbica, mais alta, mesma fração vazia do tubo"
+       ],
+       [
+        "π",
+        "3"
+       ],
+       [
+        "Quero",
+        "em quantos % a altura da caixa nova é maior"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "O desenho",
+     "texto": "Veja a caixa cúbica: 8 bolas de raio r, 2 camadas de 4, encostadas umas nas outras e nas paredes.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "caixa-bolas-2x2x2",
+      "rotulos": []
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Quanto mais, sobre o que era antes: a diferença das alturas dividida pela altura da caixa cúbica. A altura nova vem do volume novo, e esse vem da fração do tubo.\nAgora é só achar O, G, T, F, V e N, uma por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "P = (N − O) ÷ O · 100",
+      "leitura": "percentual = (altura nova − altura da caixa cúbica) ÷ altura da caixa cúbica · 100",
+      "letras": [
+       {
+        "letra": "P",
+        "oque": "quantos por cento a altura da caixa nova é maior (o que a questão quer)"
+       },
+       {
+        "letra": "O",
+        "oque": "altura da caixa cúbica (a original), em r"
+       },
+       {
+        "letra": "N",
+        "oque": "altura da caixa nova, em r"
+       },
+       {
+        "letra": "V",
+        "oque": "volume da caixa nova, em r³"
+       },
+       {
+        "letra": "F",
+        "oque": "fração do tubo ocupada pelas bolas"
+       },
+       {
+        "letra": "T",
+        "oque": "volume do tubo, em r³"
+       },
+       {
+        "letra": "G",
+        "oque": "volume das 8 bolas de gude, em r³"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando O: a altura da caixa cúbica",
+     "texto": "Diâmetro da bola = 2 · raio = 2r. Duas bolas lado a lado ocupam 2 · 2r = 4r. A caixa cúbica tem 2 bolas por aresta: O = 4r, e a base é 4r por 4r.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "caixa-bolas-2x2x2",
+      "rotulos": [
+       "",
+       "4r"
+      ]
+     }
+    },
+    {
+     "titulo": "Achando G: as 8 bolas",
+     "texto": "Volume da esfera = 4/3 · π · r · r · r. Com π = 3: 4/3 · 3 = 12/3 = 4, então cada bola tem 4 · r³ (r³ = r · r · r). Oito bolas: G = 8 · 4 · r³ = 32 · r³."
+    },
+    {
+     "titulo": "Achando T: o tubo",
+     "texto": "Duas bolas lado a lado: o diâmetro do tubo é 4r e o raio 2r. 4 camadas de 2r: altura 8r. Volume = π · raio · raio · altura = 3 · 2r · 2r · 8r = 3 · 4 · 8 · r³. 3 · 4 = 12 e 12 · 8 = 96. T = 96 · r³.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "tubo-bolas-4x2",
+      "rotulos": [
+       "",
+       "4r",
+       "8r",
+       "raio do tubo: 2r"
+      ]
+     }
+    },
+    {
+     "titulo": "Achando F: a fração das bolas no tubo",
+     "texto": "F = G ÷ T = 32 ÷ 96. Como 96 = 3 · 32, F = 1/3: as bolas são 1/3 do tubo (o vazio é 2/3). O r³ some na divisão."
+    },
+    {
+     "titulo": "Achando V: o volume da caixa nova",
+     "texto": "A caixa nova tem a mesma fração vazia, 2/3, então as 8 bolas ocupam 1/3 dela. Se 32 é 1/3 do total, o total é 3 · 32 = 96. Teste: se 5 é 1/3 do total, o total é 15. V = 96 · r³."
+    },
+    {
+     "titulo": "Achando N: a altura da caixa nova",
+     "texto": "Volume = base · altura, com base 4r · 4r = 16 · r · r. 96 · r · r · r = 16 · r · r · N. 96 ÷ 16 = 6 e (r · r · r) ÷ (r · r) = r. Logo N = 6r.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "caixa-nova-6r",
+      "rotulos": [
+       "4r",
+       "2r",
+       "6r",
+       "4r"
+      ]
+     }
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "P = (N − O) ÷ O · 100 = (6r − 4r) ÷ 4r · 100. 6r − 4r = 2r, e 2r ÷ 4r = 2/4 = 1/2 (o r some). 1/2 · 100 = 50.\nAtenção: dividir por 6r, a altura nova, dá 1/3 = 33,3%; a base é a caixa de antes.\nResposta: alternativa D.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "O",
+        "4r"
+       ],
+       [
+        "G",
+        "32r³"
+       ],
+       [
+        "T",
+        "96r³"
+       ],
+       [
+        "F",
+        "1/3"
+       ],
+       [
+        "V",
+        "96r³"
+       ],
+       [
+        "N",
+        "6r"
+       ],
+       [
+        "P",
+        "50%"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: raio desconhecido → tudo é múltiplo de r³ e o r some; mesma fração vazia quer dizer bolas na mesma fração do volume, e \"maior que\" divide pelo valor de antes.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "8 bolas; caixa 2 × 2 × 2; tubo 4 × 2"
+       ],
+       [
+        "1. Tabela do que eu tenho (cont.)",
+        "caixa nova, mesma base e mesma fração do tubo; π = 3"
+       ],
+       [
+        "2. Equação em letras",
+        "P = (N − O) ÷ O · 100"
+       ],
+       [
+        "3. Uma letra por vez",
+        "O = 4r; G = 32r³; T = 96r³; F = 1/3; V = 96r³; N = 6r"
+       ],
+       [
+        "3. Uma letra por vez (cont.)",
+        "P = 50%"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "As bolas de uma caixa somam 10 cm³ e ocupam 1/2 dela, que tem base de 5 cm². Uma caixa nova, com a mesma base, deve deixar as bolas ocupando só 1/4. A altura nova é maior em quantos por cento?",
+    "opcoes": [
+     "100%",
+     "50%",
+     "200%",
+     "25%"
+    ],
+    "certa": "100%",
+    "resposta": "Se 10 é metade, o total é 20 e a altura é 20 ÷ 5 = 4. Se 10 é 1/4, o total é 40 e a altura é 40 ÷ 5 = 8. (8 − 4) ÷ 4 = 1 = 100%."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-est-00a",
+  "nome": "mat-ita-est-00a",
+  "enunciado": "Uma escola acompanha a média de Matemática das três turmas do 9º ano. O quadro mostra o que se sabe da última prova. A média 6,5 do 9º B inclui 6 alunos que fizeram uma prova adaptada e tiraram 8,0 cada um; a coordenação decidiu tirar esses 6 alunos do cálculo da escola, e as notas dos demais continuam valendo. A meta é que a média das três turmas, sem esses 6 alunos, seja de 6,2, no mínimo. Qual precisa ser, no mínimo, a média do 9º C para a escola atingir a meta?\n\nTurma | Alunos | Média na prova\n9º A | 30 | 5,8\n9º B | 20% a mais que o 9º A | 6,5\n9º C | 4 para cada 5 do 9º A | ?\n\nEssa média deverá ser de:",
+  "A": "4,7",
+  "B": "6,25",
+  "C": "6,3",
+  "D": "6,85",
+  "E": "6,7",
+  "resposta": "E",
+  "explicacao": {
+   "conferencia": "Alunos que contam: 30 + 30 + 24 = 84; pontos que a escola precisa: 84 · 6,2 = 520,8. O 9º A tem 174 e o 9º B, sem os 6, tem 234 − 48 = 186. Faltam 520,8 − 174 − 186 = 160,8, e 160,8 ÷ 24 = 6,7. Resposta: alternativa E. Erros: Alternativa A = Tirou os 6 alunos do número de alunos, mas deixou as notas deles nos pontos do 9º B; Alternativa B = Esqueceu de tirar os 6 alunos da conta; Alternativa C = Fez a média simples das médias, sem pesos: 3 · 6,2 − 5,8 − 6,5; Alternativa D = Leu \"20% a mais\" como \"20% a menos\": o 9º B teria 24 alunos.",
+   "ideia": "Os pesos vêm escondidos: 20% a mais e 4 para cada 5 viram número de alunos. Tire do 9º B os 6 alunos e as notas deles, ache os pontos que a escola precisa e desconte os do 9º A e do 9º B.",
+   "pecas": [
+    {
+     "termo": "Média",
+     "significado": "A soma das notas dividida pela quantidade de alunos. Por isso soma = média × quantidade."
+    },
+    {
+     "termo": "Média ponderada",
+     "significado": "Média de turmas de tamanhos diferentes: some os pontos de cada turma e divida pelo total de alunos."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "media",
+        "nome": "Média",
+        "formula": "soma ÷ quantidade; soma = média × quantidade"
+       },
+       {
+        "figura": "porcentagem",
+        "nome": "20% a mais",
+        "formula": "novo = antigo × 1,20"
+       },
+       {
+        "figura": "texto",
+        "nome": "Razão 4 para 5",
+        "formula": "turma C = 4/5 da turma A"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "9º A",
+        "30 alunos, média 5,8"
+       ],
+       [
+        "9º B",
+        "20% a mais que o 9º A, média 6,5"
+       ],
+       [
+        "9º C",
+        "4 alunos para cada 5 do 9º A, média ?"
+       ],
+       [
+        "Fora da conta",
+        "6 alunos do 9º B, nota 8,0 cada"
+       ],
+       [
+        "Meta",
+        "média 6,2 no mínimo, sem esses 6"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "A escola precisa de um total de pontos. Tirando os pontos do 9º A e os do 9º B que contam, o que sobra é do 9º C, e dividimos pelos alunos dele.\nO quadro não dá o número de alunos do 9º B nem do 9º C: primeiro acho H e L. Depois T, W e Q, uma por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "M = (T − W − Q) ÷ L",
+      "leitura": "média do 9º C = pontos que faltam para o 9º C ÷ alunos do 9º C",
+      "letras": [
+       {
+        "letra": "M",
+        "oque": "média do 9º C (o que a questão quer)"
+       },
+       {
+        "letra": "T",
+        "oque": "pontos que a escola precisa, sem os 6 alunos"
+       },
+       {
+        "letra": "W",
+        "oque": "pontos do 9º A"
+       },
+       {
+        "letra": "Q",
+        "oque": "pontos do 9º B que contam, sem os 6"
+       },
+       {
+        "letra": "H",
+        "oque": "alunos do 9º B"
+       },
+       {
+        "letra": "L",
+        "oque": "alunos do 9º C"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando H: alunos do 9º B",
+     "texto": "20% a mais que o 9º A: 20% de 30 = 30 ÷ 5 = 6 (20 de cada 100 é 1 de cada 5).\nH = 30 + 6 = 36 alunos."
+    },
+    {
+     "titulo": "Achando L: alunos do 9º C",
+     "texto": "4 para cada 5 do 9º A. Em 30 alunos do 9º A cabem 30 ÷ 5 = 6 grupos de 5.\nCada grupo vale 4 do 9º C: 6 · 4 = 24. L = 24 alunos."
+    },
+    {
+     "titulo": "Achando T: pontos que a escola precisa",
+     "texto": "Alunos que contam: 30 + (36 − 6) + 24 = 30 + 30 + 24 = 84.\nPontos = média × alunos: 84 · 6,2. 84 · 6 = 504 e 84 · 0,2 = 16,8. Então 504 + 16,8 = 520,8. T = 520,8."
+    },
+    {
+     "titulo": "Achando W: pontos do 9º A",
+     "texto": "30 · 5,8: 30 · 5 = 150 e 30 · 0,8 = 24.\nEntão 150 + 24 = 174. W = 174."
+    },
+    {
+     "titulo": "Achando Q: pontos do 9º B que contam",
+     "texto": "Os 36 alunos do 9º B somam 36 · 6,5: 36 · 6 = 216 e 36 · 0,5 = 18, então 234 pontos.\nOs 6 que saem somam 6 · 8,0 = 48.\nQ = 234 − 48 = 186 (de 30 alunos)."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "M = (520,8 − 174 − 186) ÷ 24.\n520,8 − 174 = 346,8 e 346,8 − 186 = 160,8. Então M = 160,8 ÷ 24.\n24 · 6 = 144 e sobra 160,8 − 144 = 16,8. 24 · 0,7 = 16,8. Então M = 6 + 0,7 = 6,7.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "H",
+        "36 alunos"
+       ],
+       [
+        "L",
+        "24 alunos"
+       ],
+       [
+        "T",
+        "520,8 pontos"
+       ],
+       [
+        "W",
+        "174 pontos"
+       ],
+       [
+        "Q",
+        "186 pontos"
+       ],
+       [
+        "M",
+        "6,7"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Volta na equação (2 de 2)",
+     "texto": "Resposta: alternativa E. Conferindo: 174 + 186 + 24 · 6,7 = 174 + 186 + 160,8 = 520,8, e 520,8 ÷ 84 = 6,2 (84 · 6 = 504, sobram 16,8, e 84 · 0,2 = 16,8)."
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: média de turmas com pesos escondidos → ponha cada peso em número de alunos, tire do cálculo o que o texto manda tirar, ache os pontos que a escola precisa e desconte os que já tem.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "9º A: 30 e 5,8; 9º B: 36 e 6,5, menos 6 de 8,0; 9º C: 24 e ?"
+       ],
+       [
+        "1. Tabela do que eu tenho (cont.)",
+        "meta 6,2"
+       ],
+       [
+        "2. Equação em letras",
+        "M = (T − W − Q) ÷ L"
+       ],
+       [
+        "3. Uma letra por vez",
+        "H = 36; L = 24; T = 520,8; W = 174; Q = 186; M = 6,7"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Turma de 20 alunos, média 5,5. Entram 5 alunos e a turma de 25 precisa de média 6,0. Qual a média dos 5 que entraram?",
+    "opcoes": [
+     "6,0",
+     "6,5",
+     "8,0",
+     "7,5"
+    ],
+    "certa": "8,0",
+    "resposta": "Pontos: 25 · 6,0 = 150. Já tem 20 · 5,5 = 110. Faltam 40, e 40 ÷ 5 = 8,0."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-est-00b",
+  "nome": "mat-ita-est-00b",
+  "enunciado": "Numa turma de 11 alunos, as notas inteiras (de 0 a 10) de um simulado estão na tabela, e a mediana é 7. Dois alunos que haviam faltado fazem a prova depois, e a turma passa a ter 13 alunos. A escola exige nota mínima 6 para aprovação. Deseja-se que a mediana das 13 notas seja exatamente 6. Sem importar qual aluno tirou qual nota (o par {5, 6} é o mesmo que {6, 5}), quantos pares de notas dos dois alunos atendem a essa condição?\n\nNota | 4 | 5 | 7 | 8 | 10\nAlunos | 2 | 3 | 3 | 2 | 1",
+  "A": "7",
+  "B": "6",
+  "C": "11",
+  "D": "13",
+  "E": "21",
+  "resposta": "A",
+  "explicacao": {
+   "conferencia": "Com 13 notas a mediana é a 7ª. Há 5 notas abaixo de 6, então as duas novas são ≤ 6 e no máximo uma é menor que 6. Pares: {6, 6} (1) e {6, k} com k de 0 a 5 (6). Total 1 + 6 = 7. Resposta: alternativa A. Erros: Alternativa B = Esqueceu o par {6, 6}: contou só um 6 com outra nota de 0 a 5; Alternativa C = Deixou a outra nota livre: um 6 e qualquer nota de 0 a 10; Alternativa D = Contou pares ordenados: (6, k) e (k, 6) separados; Alternativa E = Contou pares de notas diferentes de 0 a 6, sem exigir que um deles seja 6.",
+   "ideia": "Com 13 notas, a mediana é a 7ª. Veja quantas notas já estão abaixo de 6 e transforme isso em duas regras para as 2 notas novas.",
+   "pecas": [
+    {
+     "termo": "Mediana",
+     "significado": "A nota do meio, com todas em fila da menor para a maior."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "media",
+        "nome": "Mediana",
+        "formula": "a nota do meio, em fila"
+       },
+       {
+        "figura": "contagem",
+        "nome": "Posição da mediana",
+        "formula": "(quantidade + 1) ÷ 2"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "2 alunos",
+        "tiraram 4"
+       ],
+       [
+        "3 alunos",
+        "tiraram 5"
+       ],
+       [
+        "3 alunos",
+        "tiraram 7"
+       ],
+       [
+        "2 alunos",
+        "tiraram 8"
+       ],
+       [
+        "1 aluno",
+        "tirou 10"
+       ],
+       [
+        "Quero",
+        "mediana exata 6 com 2 notas novas (13 alunos)"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Vou descobrir que, para dar certo, os pares têm de ter pelo menos um 6. Separo em dois grupos para contar sem repetir: os dois 6 e um só 6.\nPrimeiro vem o preparo: o que a mediana exige das 2 notas novas. Depois acho P e Q.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "N = P + Q",
+      "leitura": "pares que servem = pares com dois 6 + pares com um só 6",
+      "letras": [
+       {
+        "letra": "N",
+        "oque": "pares de notas que servem (o que a questão quer)"
+       },
+       {
+        "letra": "P",
+        "oque": "pares com dois 6"
+       },
+       {
+        "letra": "Q",
+        "oque": "pares com um só 6 (a outra nota é de 0 a 5)"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Preparo: a mediana de 13 notas",
+     "texto": "Mediana é a nota do meio, com as notas em fila da menor para a maior. Com 13 notas há 6 de cada lado e a do meio é a 7ª. (Conta: (13 + 1) ÷ 2 = 7.)\nPara a 7ª valer 6, as 2 notas novas têm de encaixar certo na fila."
+    },
+    {
+     "titulo": "Preparo: o que as 11 notas já têm",
+     "texto": "Em fila: 4, 4, 5, 5, 5, 7, 7, 7, 8, 8, 10.\nAbaixo de 6 há 5 notas (4, 4, 5, 5, 5) e ninguém tirou 6. Acima de 6 há 6 notas. A nota mínima de aprovação (6) não entra na conta."
+    },
+    {
+     "titulo": "Preparo: duas regras para a 7ª ser 6",
+     "texto": "Exemplo: fila 3, 4, 4, 5, 5, 5, 6, 7, 7, 7, 8, 8, 10 (13 notas): o 6 é o 7º e antes dele há 6 notas.\nDaí saem duas regras para o 6 ser o 7º da fila:\n(1) Antes do 6 ficam no máximo 6 notas (com 7 antes, ele seria o 8º)."
+    },
+    {
+     "titulo": "Preparo: duas regras para a 7ª ser 6 (2 de 2)",
+     "texto": "(2) Contando o próprio 6, ficam pelo menos 7 notas até ele (com menos, o 7º já seria maior que 6)."
+    },
+    {
+     "titulo": "Preparo: traduzindo para as 2 notas novas",
+     "texto": "Hoje são 5 abaixo de 6. Regra (1): no máximo uma nova é menor que 6 (5 + 1 = 6 cabe; 5 + 2 = 7 não cabe).\nRegra (2): as notas até 6 (menores ou iguais a 6) são hoje 5, as mesmas de antes, porque ninguém tirou 6. Para chegar a 7, as duas novas têm de ser menores ou iguais a 6 (escreve-se ≤ 6)."
+    },
+    {
+     "titulo": "Achando P: pares com dois 6",
+     "texto": "As duas são menores ou iguais a 6 (≤ 6) e no máximo uma é menor que 6. Então pelo menos uma é exatamente 6.\nCom dois 6 só existe o par {6, 6}. Então P = 1."
+    },
+    {
+     "titulo": "Achando Q: pares com um só 6",
+     "texto": "A outra nota é menor que 6, de 0 a 5: 0, 1, 2, 3, 4, 5, que são 6 notas.\nCada uma forma um par diferente: {6, 0}, {6, 1}, ..., {6, 5}. Então Q = 6.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "Os 7 pares",
+      "cabecalho": [
+       "Grupo",
+       "Pares",
+       "Quantos"
+      ],
+      "linhas": [
+       [
+        "Dois 6",
+        "{6, 6}",
+        "1"
+       ],
+       [
+        "Um só 6",
+        "{6, 0} {6, 1} {6, 2} {6, 3} {6, 4} {6, 5}",
+        "6"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "N = P + Q = 1 + 6 = 7 pares.\nConferindo um par: com {6, 3}, a fila de 13 fica 3, 4, 4, 5, 5, 5, 6, 7, ... e a 7ª é 6.\nResposta: alternativa A.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "P",
+        "1 par"
+       ],
+       [
+        "Q",
+        "6 pares"
+       ],
+       [
+        "N",
+        "7 pares"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: com 13 notas, a mediana é a 7ª → conte quantas notas já estão abaixo de 6 e veja o que isso exige das 2 notas novas.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "11 notas em tabela; mais 2; mediana 6 com 13 notas"
+       ],
+       [
+        "2. Equação em letras",
+        "N = P + Q"
+       ],
+       [
+        "3. Uma letra por vez",
+        "P = 1; Q = 6; N = 7"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Com 7 notas, qual posição da fila (da menor para a maior) é a mediana?",
+    "opcoes": [
+     "4ª",
+     "3ª",
+     "7ª",
+     "3,5ª"
+    ],
+    "certa": "4ª",
+    "resposta": "Mediana de 7 notas: (7 + 1) ÷ 2 = 4. É a 4ª da fila, com 3 notas de cada lado."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-est-00c",
+  "nome": "mat-ita-est-00c",
+  "enunciado": "Uma empresa tem 8 funcionários. Hoje o salário médio deles é R$ 2 500,00 e o desvio-padrão é R$ 300,00. O coeficiente de variação (CV) de um grupo é o desvio-padrão dividido pela média, e a empresa só divulga a folha de pagamento se o CV for menor que 10%. Hoje o CV é 12%, e a folha não pode ser divulgada. A diretoria decidiu dar a todos um reajuste de 10% sobre o salário e, depois do reajuste, um abono mensal do mesmo valor para cada funcionário, em reais inteiros. O quadro resume a situação.\n\nSituação | Média (R$) | Desvio-padrão (R$) | CV\nHoje | 2 500 | 300 | 12%\nDepois do reajuste e do abono | ? | ? | menor que 10%\n\nQual é o menor valor inteiro do abono, em reais, que permite à empresa divulgar a folha?",
+  "A": "R$ 251",
+  "B": "R$ 551",
+  "C": "R$ 501",
+  "D": "R$ 550",
+  "E": "R$ 801",
+  "resposta": "B",
+  "explicacao": {
+   "conferencia": "Depois do reajuste: média 2 750 e desvio 330. O abono soma na média e não muda o desvio. CV < 0,10 pede 330 < 0,10 · (2 750 + G), ou seja 2 750 + G > 3 300 e G > 550. Menor inteiro: 551. Resposta: alternativa B. Erros: Alternativa A = Não reajustou o desvio (ficou 300): 300 ÷ (2 750 + G) < 0,10 dá G > 250; Alternativa C = Pôs o abono antes do reajuste: 330 ÷ (1,10 · (2 500 + G)) < 0,10 dá G > 500; Alternativa D = Aceitou CV igual a 10%: 330 ÷ 3 300 = 0,10 não é menor que 0,10; Alternativa E = Não reajustou a média (ficou 2 500): 330 ÷ (2 500 + G) < 0,10 dá G > 800.",
+   "ideia": "O reajuste de 10% multiplica a média e o desvio por 1,10; o abono fixo soma só na média, o desvio não muda. O desvio tem de ficar abaixo de 1/10 da média nova.",
+   "pecas": [
+    {
+     "termo": "Desvio-padrão",
+     "significado": "Quanto os valores se afastam da média, em geral. Quanto maior, mais espalhados."
+    },
+    {
+     "termo": "Coeficiente de variação",
+     "significado": "Desvio-padrão ÷ média. Compara o tamanho do desvio com o da média, sem unidade."
+    },
+    {
+     "termo": "Abono fixo",
+     "significado": "Soma o mesmo valor a todos: a média sobe esse valor e o desvio fica igual."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "media",
+        "nome": "Coeficiente de variação",
+        "formula": "CV = desvio ÷ média"
+       },
+       {
+        "figura": "porcentagem",
+        "nome": "Reajuste de 10%",
+        "formula": "novo = antigo · 1,10"
+       },
+       {
+        "figura": "texto",
+        "nome": "Abono fixo",
+        "formula": "média + abono; o desvio não muda"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Hoje",
+        "média R$ 2 500 e desvio-padrão R$ 300"
+       ],
+       [
+        "Reajuste",
+        "10% sobre o salário de todos"
+       ],
+       [
+        "Abono",
+        "mesmo valor para todos, depois do reajuste"
+       ],
+       [
+        "Divulga se",
+        "CV menor que 10%"
+       ],
+       [
+        "Quero",
+        "menor abono inteiro, em reais"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "CV menor que 10% quer dizer desvio menor que 1/10 da média, ou média maior que 10 vezes o desvio. Teste: média 1 000 e desvio 90; 90 é menos que 1/10 de 1 000 (100), e 1 000 é mais que 10 · 90 = 900. A média nova é M + G; o desvio novo é S.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "G > 10 · S − M",
+      "leitura": "o abono precisa levar a média nova a mais de 10 vezes o desvio novo",
+      "letras": [
+       {
+        "letra": "G",
+        "oque": "abono, em reais (o que a questão quer)"
+       },
+       {
+        "letra": "S",
+        "oque": "desvio-padrão depois do reajuste"
+       },
+       {
+        "letra": "M",
+        "oque": "média depois do reajuste, antes do abono"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras (2 de 2)",
+     "texto": "Os 8 funcionários e o CV de 12% de hoje estão no enunciado, mas não entram na conta.\nAgora é só achar S e M, uma por vez."
+    },
+    {
+     "titulo": "Achando S: o desvio depois do reajuste",
+     "texto": "Desvio-padrão é o quanto os salários se afastam da média. Exemplo: 2 000 e 3 000, média 2 500, afastamento 500. Com reajuste de 10%: 2 200 e 3 300, média 2 750, afastamento 550 (500 · 1,1). Com abono de 100: 2 300 e 3 400, os dois sobem 100 e o afastamento segue 550."
+    },
+    {
+     "titulo": "Achando S: o desvio depois do reajuste (2 de 2)",
+     "texto": "Aqui: 300 · 1,10 = 300 + 30 = 330. O abono não muda o desvio. S = 330."
+    },
+    {
+     "titulo": "Achando M: a média depois do reajuste",
+     "texto": "A média também é multiplicada por 1,10.\n2 500 · 1,10 = 2 500 + 250 = 2 750. M = 2 750 (o abono entra depois)."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "O CV novo é 330 ÷ (2 750 + G) e tem de ser menor que 0,10.\n330 ÷ (algo) < 0,10 quer dizer que \"algo\" tem de ser maior que 330 ÷ 0,10 = 3 300. Teste do sentido: 330 ÷ 4 000 = 0,0825 (menor que 0,10) e 330 ÷ 3 000 = 0,11 (maior): quanto maior o \"algo\", menor a fração.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "S",
+        "R$ 330"
+       ],
+       [
+        "M",
+        "R$ 2 750"
+       ],
+       [
+        "G",
+        "mais de R$ 550, logo R$ 551"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Volta na equação (2 de 2)",
+     "texto": "2 750 + G > 3 300, então G > 3 300 − 2 750 = 550. O menor inteiro é 551.\nResposta: alternativa B. Conferindo: 2 750 + 551 = 3 301, e 330 ÷ 3 301 é um pouco menos que 330 ÷ 3 300 = 0,1, então é menor que 0,10. Com 550 dá exatamente 0,10, que não é menor."
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: reajuste de % multiplica média e desvio; abono fixo só soma na média → o CV novo é o desvio novo ÷ (média nova + abono); precisa ser menor que 10%.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "média 2 500; desvio 300; reajuste 10%; abono fixo; CV < 10%"
+       ],
+       [
+        "2. Equação em letras",
+        "G > 10 · S − M"
+       ],
+       [
+        "3. Uma letra por vez",
+        "S = 330; M = 2 750; G > 550, logo 551"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "5 salários: média R$ 1 000 e desvio R$ 100. Reajuste de 10% e depois um abono de R$ 50 para todos. Qual é o desvio novo?",
+    "opcoes": [
+     "R$ 110",
+     "R$ 150",
+     "R$ 100",
+     "R$ 160"
+    ],
+    "certa": "R$ 110",
+    "resposta": "O reajuste multiplica o desvio: 100 · 1,10 = 110. O abono não muda o desvio."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-fun-00c",
+  "nome": "mat-ita-fun-00c",
+  "enunciado": "Para cada número inteiro k, com −10 ≤ k ≤ 20 (k vai de −10 a 20, e \"≤\" lê-se \"menor ou igual\"), considere a equação t⁴ − 6t² + k = 0, na incógnita real t. A tabela mostra alguns valores da função h(u) = u² − 6u, que ajuda a estudar essa equação. Em quantos valores de k a equação tem exatamente duas soluções reais distintas?\n\nu | −1 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7\nh(u) | 7 | 0 | −5 | −8 | −9 | −8 | −5 | 0 | 7",
+  "A": "8",
+  "B": "9",
+  "C": "10",
+  "D": "11",
+  "E": "12",
+  "resposta": "D",
+  "explicacao": {
+   "conferencia": "Com u = t², h(u) = −k. Cada u positivo dá 2 valores de t, u = 0 dá 1 e u negativo dá 0. Os k de −10 a −1 dão um u negativo e um u maior que 6 (2 soluções), e k = 9 dá só u = 3 (2 soluções). Total 10 + 1 = 11. Resposta: alternativa D. Erros: Alternativa A = Contou os k de 1 a 8: duas raízes positivas em u, mas 4 soluções em t; Alternativa B = Contou os k de 1 a 9, tratando todos como se dessem 2 soluções; Alternativa C = Contou só os k negativos e esqueceu o k = 9; Alternativa E = Incluiu o k = 0, que parece dar 2 soluções mas dá 3.",
+   "ideia": "Troque t² por u: cada u positivo vira dois valores de t. Na tabela de h(u) = u² − 6u, veja quais valores de −k dão exatamente um u positivo.",
+   "pecas": [
+    {
+     "termo": "Troca de variável",
+     "significado": "Chamar t² de u: a equação de grau 4 vira de grau 2."
+    },
+    {
+     "termo": "Fundo da curva",
+     "significado": "O ponto mais baixo da curva de h (a curva em U): aqui é −9, em u = 3."
+    },
+    {
+     "termo": "Contar soluções",
+     "significado": "Cada u positivo dá 2 valores de t."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "grafico",
+        "nome": "Troca de variável",
+        "formula": "u = t²  (t⁴ = u²)"
+       },
+       {
+        "figura": "contagem",
+        "nome": "Quantos t por u",
+        "formula": "u > 0: 2;  u = 0: 1;  u < 0: 0"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Equação",
+        "t⁴ − 6t² + k = 0, t real"
+       ],
+       [
+        "k",
+        "inteiro de −10 a 20 (31 valores)"
+       ],
+       [
+        "h(u)",
+        "u² − 6u (tabela do enunciado)"
+       ],
+       [
+        "Quero",
+        "k com exatamente 2 soluções reais distintas"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Separo os 31 valores de k em dois grupos, os negativos e os de 0 a 20, e conto os que servem em cada um.\nAgora é só achar P e Q, uma por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "N = P + Q",
+      "leitura": "k que servem = k negativos que servem + k de 0 a 20 que servem",
+      "letras": [
+       {
+        "letra": "N",
+        "oque": "quantos valores de k servem (o que a questão quer)"
+       },
+       {
+        "letra": "P",
+        "oque": "quantos k negativos servem"
+       },
+       {
+        "letra": "Q",
+        "oque": "quantos k de 0 a 20 servem"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando P: troque t² por u",
+     "texto": "Chame t² de u. Como t⁴ = t² · t², a equação vira u² − 6u + k = 0.\nPasse k para o outro lado, trocando o sinal: u² − 6u = −k, ou h(u) = −k. Teste com k = 5: u² − 6u + 5 = 0 e u² − 6u = −5."
+    },
+    {
+     "titulo": "Achando P: quantos t dá cada u",
+     "texto": "Cada u gera valores de t por t² = u: u positivo dá 2 (t e −t), u = 0 dá 1 (t = 0) e u negativo não dá nenhum."
+    },
+    {
+     "titulo": "Achando P: ler o gráfico de h",
+     "texto": "h(0) = 0 e h(6) = 0. Entre 0 e 6, h fica abaixo de zero, com fundo −9 em u = 3. Fora de 0 a 6, h fica acima de zero: h(−1) = 7 e h(7) = 7.",
+     "visual": {
+      "tipo": "grafico",
+      "titulo": "h(u) = u² − 6u (o eixo horizontal é u)",
+      "funcoes": [
+       {
+        "expr": "x^2-6*x",
+        "rotulo": "h",
+        "cor": "a"
+       }
+      ],
+      "pontos": [
+       {
+        "x": 3,
+        "y": -9,
+        "rotulo": "fundo"
+       },
+       {
+        "x": 0,
+        "y": 0,
+        "rotulo": "0"
+       },
+       {
+        "x": 6,
+        "y": 0,
+        "rotulo": "6"
+       }
+      ],
+      "x": [
+       -2,
+       8
+      ],
+      "y": [
+       -10,
+       10
+      ]
+     }
+    },
+    {
+     "titulo": "Achando P: k negativo",
+     "texto": "Com k negativo, −k é positivo (k = −7 pede h(u) = 7). Então há um u menor que 0 (sem t) e um u maior que 6 (2 valores de t): 2 soluções."
+    },
+    {
+     "titulo": "Achando P: testando k = −1",
+     "texto": "Teste com k = −1: h(u) = 1. A curva não pula valores: h(−1) = 7 e h(0) = 0, então no caminho ela passa pelo 1, e um u está entre −1 e 0 (negativo). Do mesmo jeito h(6) = 0 e h(7) = 7: outro u entre 6 e 7."
+    },
+    {
+     "titulo": "Achando P: contando os k negativos",
+     "texto": "Com k = −10: h(u) = 10, ainda mais longe: u menor que −1 e maior que 7. Sempre um u negativo e um maior que 6. Isso vale para k = −10, −9, ..., −1: são 10 valores, P = 10."
+    },
+    {
+     "titulo": "Achando Q: o fundo de h",
+     "texto": "O menor valor de h é −9. Então h(u) = −k só tem solução se −k ≥ −9 (≥ lê-se \"maior ou igual\"). Teste: k = 10 dá −k = −10, menor que −9, não serve; k = 9 dá −9, serve. Então k tem que ser 9 ou menos. Com k = 10, 11, ..., 20 não existe u."
+    },
+    {
+     "titulo": "Achando Q: o caso k = 9",
+     "texto": "Com k = 9: h(u) = −9 só em u = 3, um u positivo. t² = 3: t é o número que vezes ele mesmo dá 3 (√3, um pouco mais de 1,7 porque 1,7 · 1,7 = 2,89), e o oposto, −√3. Não precisa do valor: só importa que são 2 soluções."
+    },
+    {
+     "titulo": "Achando Q: os k de 0 a 8",
+     "texto": "Com k de 1 a 8, −k fica entre −8 e −1: há dois u, entre 0 e 6, ambos positivos: 4 soluções. Com k = 0: u = 0 (1 solução) e u = 6 (2 soluções): 3 soluções. Nenhum desses serve.\nEntre 0 e 20 só o k = 9 serve: Q = 1."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "N = P + Q = 10 + 1 = 11.\nConferindo a contagem dos k: os dois extremos entram (de 1 a 3 são 3 números: 3 − 1 + 1). Por isso de −10 a 20 são 20 − (−10) + 1 = 31 valores. Servem os 10 negativos e o k = 9.\nResposta: alternativa D.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "P",
+        "10 valores de k"
+       ],
+       [
+        "Q",
+        "1 valor (k = 9)"
+       ],
+       [
+        "N",
+        "11 valores de k"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: equação com t⁴ e t² → troque t² por u, leia no gráfico quantos u dá cada k e lembre: u positivo dá 2 valores de t.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "t⁴ − 6t² + k = 0; k de −10 a 20; tabela de h(u)"
+       ],
+       [
+        "2. Equação em letras",
+        "N = P + Q"
+       ],
+       [
+        "3. Uma letra por vez",
+        "P = 10 (k negativos); Q = 1 (k = 9); N = 11"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "t⁴ − 4t² + k = 0, com k inteiro de −5 a 6. Em quantos k há exatamente 2 soluções reais?",
+    "opcoes": [
+     "6",
+     "5",
+     "4",
+     "7"
+    ],
+    "certa": "6",
+    "resposta": "Com u = t²: h(u) = u² − 4u tem fundo −4 em u = 2. Os k de −5 a −1 dão 2 soluções (5 valores) e k = 4 dá só u = 2 (2 soluções). Total 5 + 1 = 6."
+   },
+   "seuErro": null
+  }
+ }
+]

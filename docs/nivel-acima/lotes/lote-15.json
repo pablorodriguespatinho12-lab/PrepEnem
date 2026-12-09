@@ -1,0 +1,1192 @@
+[
+ {
+  "id": "d2-escada-mat-ita-equ-00b",
+  "nome": "mat-ita-equ-00b",
+  "enunciado": "Considere os sistemas lineares abaixo, nas incógnitas reais x, y e z, em que m, n e k são constantes reais.\n(I)  x + 2y + z = 4,  2x + 3y − z = 1,  3x + 5y = 5.\n(II)  x + 2y + z = 4,  x + my + nz = 11,  kx + y − z = m − n.\nSabendo que (I) e (II) têm exatamente o mesmo conjunto solução, o valor de k é:",
+  "A": "−2",
+  "B": "5/4",
+  "C": "2",
+  "D": "28/5",
+  "E": "4/5",
+  "resposta": "E",
+  "explicacao": {
+   "conferencia": "I é uma reta: (x, y, z) = ((5 − 5t)/3, t, (7 − t)/3). Em II: t = 0 dá n = 4, t = 1 dá m = 3, e a 3ª dá k · 5/3 − 7/3 = −1, então k = 4/5. Resposta: alternativa E. Erros: Alternativa A = Usou z = 7/3 com sinal de mais: 5k/3 + 7/3 = −1, que dá k = −2; Alternativa B = Inverteu a razão: de 5k = 4 escreveu k = 5/4; Alternativa C = Usou t = 0 com o lado direito trocado: 5k/3 − 7/3 = +1, em vez de −1; Alternativa D = Usou m + n = 7 no lado direito, em vez de m − n.",
+   "ideia": "Somando as duas primeiras equações de I sai a terceira: I não é um ponto, é uma reta de soluções. Para II ter a mesma reta, os pontos dela têm que servir em II, e isso fixa m, n e k.",
+   "pecas": [
+    {
+     "termo": "Sistema indeterminado",
+     "significado": "Tem infinitas soluções. Aqui são os pontos de uma reta, um para cada valor de t."
+    },
+    {
+     "termo": "Mesmo conjunto solução",
+     "significado": "Todo ponto de I serve em II. Como II não pode ter mais pontos, ela também é uma reta."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "texto",
+        "nome": "Dar nome a uma letra",
+        "formula": "y = t, e as outras ficam em função de t"
+       },
+       {
+        "figura": "texto",
+        "nome": "Conta do 1º grau em t",
+        "formula": "vale em 2 valores de t, vale em todos"
+       },
+       {
+        "figura": "porcentagem",
+        "nome": "Frações com o mesmo fundo",
+        "formula": "1/3 + 4/3 = 5/3"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Sistema I",
+        "x + 2y + z = 4; 2x + 3y − z = 1; 3x + 5y = 5"
+       ],
+       [
+        "Sistema II",
+        "x + 2y + z = 4; x + my + nz = 11; kx + y − z = m − n"
+       ],
+       [
+        "Condição",
+        "I e II têm o mesmo conjunto solução"
+       ],
+       [
+        "Quero",
+        "k"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Todo ponto de I tem que servir em II. Escrevo a 3ª equação de II com x, y e z, que vêm da reta do sistema I: achamos nos passos seguintes (com y = t).\nt não tem um valor só: é o nome do y, e cada t dá um ponto da reta. Agora é só achar t, n e m, uma por vez, e voltar nesta equação para achar k.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "k · x + y − z = m − n",
+      "leitura": "a 3ª equação de II, com as soluções de I no lugar de x, y e z",
+      "letras": [
+       {
+        "letra": "k",
+        "oque": "constante da 3ª equação de II (o que a questão quer)"
+       },
+       {
+        "letra": "t",
+        "oque": "nome dado ao y: cada t dá uma solução de I"
+       },
+       {
+        "letra": "n",
+        "oque": "constante do z na 2ª equação de II"
+       },
+       {
+        "letra": "m",
+        "oque": "constante do y na 2ª equação de II"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando t: as soluções do sistema I",
+     "texto": "t não tem um valor só: é o nome do y, e cada t dá um ponto da reta. Vamos achar x e z em função de t."
+    },
+    {
+     "titulo": "Achando t: as soluções do sistema I (2 de 3)",
+     "texto": "Some as duas primeiras equações de I: 3x + 5y + 0z = 5. É a 3ª equação. Uma equação também não traz nada novo quando é a soma de outras duas. Teste: x + y = 7 e x − y = 1 somam 2x = 8; uma 3ª equação 2x = 8 não diz nada além das duas."
+    },
+    {
+     "titulo": "Achando t: as soluções do sistema I (3 de 3)",
+     "texto": "Com 2 equações e 3 letras, sobra 1 letra livre. Exemplo menor: x + y = 5 tem 2 letras e 1 equação, e tem infinitas soluções (a aula Antes)."
+    },
+    {
+     "titulo": "Achando t: x e z em função de t",
+     "texto": "Dê nome a y: y = t. Com t = 1: 3x + 5 = 5, x = 0 e z = 4 − 0 − 2 = 2. Com t = 0: 3x + 0 = 5, x = 5/3 e z = 4 − 5/3 = 7/3. Com t = 4: 3x + 20 = 5, x = −5 e z = 4 + 5 − 8 = 1.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "Alguns pontos de I",
+      "cabecalho": [
+       "t = y",
+       "x",
+       "z"
+      ],
+      "linhas": [
+       [
+        "0",
+        "5/3",
+        "7/3"
+       ],
+       [
+        "1",
+        "0",
+        "2"
+       ],
+       [
+        "4",
+        "−5",
+        "1"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Achando t: x e z em função de t (2 de 2)",
+     "texto": "Com t qualquer: 3x = 5 − 5t, x = (5 − 5t)/3. E z = 4 − x − 2t, com 4 = 12/3 e 2t = 6t/3: z = 12/3 − (5 − 5t)/3 − 6t/3 = (12 − 5 + 5t − 6t)/3 = (7 − t)/3. Teste com t = 1: (7 − 1)/3 = 2, igual ao z de cima."
+    },
+    {
+     "titulo": "Achando n: o ponto t = 0",
+     "texto": "A 1ª equação de II é igual à 1ª de I: já vale. A 2ª, x + my + nz = 11, tem que valer em todo ponto de I."
+    },
+    {
+     "titulo": "Achando n: o ponto t = 0 (2 de 2)",
+     "texto": "Em t = 0 (x = 5/3, y = 0, z = 7/3): 5/3 + n · 7/3 = 11. Para sumir os \"÷ 3\", multiplico os dois lados por 3 (o que faço de um lado faço do outro): 3 vezes 5/3 é 5, n · 7/3 vezes 3 é 7n e 11 · 3 = 33. Fica 5 + 7n = 33, então 7n = 28 (33 − 5) e n = 4."
+    },
+    {
+     "titulo": "Achando m: o ponto t = 1",
+     "texto": "Em t = 1 (x = 0, y = 1, z = 2): 0 + m · 1 + n · 2 = 11. Com n = 4: m + 8 = 11, m = 3.\nA conta em t é de 1º grau e vale em t = 0 e em t = 1, então vale em todo t."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "Agora a 3ª equação de II: kx + y − z = m − n = 3 − 4 = −1. Com x = (5 − 5t)/3 e z = (7 − t)/3 ela é k · (5 − 5t)/3 + t − (7 − t)/3 = −1.\nEm t = 0 (x = 5/3, y = 0, z = 7/3): k · 5/3 − 7/3 = −1. −1 + 7/3 = −3/3 + 7/3 = 4/3, então 5k/3 = 4/3. Vezes 3 nos dois lados: 5k = 4, k = 4/5.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "k",
+        "4/5"
+       ],
+       [
+        "t",
+        "y = t"
+       ],
+       [
+        "n",
+        "4"
+       ],
+       [
+        "m",
+        "3"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Volta na equação (2 de 2)",
+     "texto": "Conferindo em t = 3 (x = −10/3, y = 3, z = 4/3): 4/5 · (−10/3) = −40/15 (em cima com em cima, embaixo com embaixo) = −8/3 (÷ 5). Com 3 = 9/3: −8/3 + 9/3 − 4/3 = −3/3 = −1. Certo.\nResposta: alternativa E."
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"mesmo conjunto solução\" e a 3ª equação de I é a soma das duas primeiras: I é uma reta. Dê nome a y e ponha os pontos da reta em II.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "I é uma reta; y = t; pontos (5/3, 0, 7/3) e (0, 1, 2)"
+       ],
+       [
+        "2. Equação em letras",
+        "k · x + y − z = m − n"
+       ],
+       [
+        "3. Uma letra por vez",
+        "t = 0 dá n = 4; t = 1 dá m = 3; 3ª de II dá k = 4/5"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Os sistemas x + y = 7 e 3x + 3y = 21 têm as mesmas soluções. Com y = t, quanto vale x?",
+    "opcoes": [
+     "7 − t",
+     "7 + t",
+     "t − 7",
+     "21 − t"
+    ],
+    "certa": "7 − t",
+    "resposta": "x + y = 7 dá x = 7 − y = 7 − t. A 2ª equação é a 1ª vezes 3: não traz nada novo."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-equ-00c",
+  "nome": "mat-ita-equ-00c",
+  "enunciado": "Uma pessoa está comparando dois planos de celular só pelo que gasta com ligações, porque a internet é igual nos dois. Plano 1: R$ 30 por mês, com 60 minutos de ligações incluídos; cada minuto além disso custa R$ 0,75. Plano 2: R$ 54 por mês, com 120 minutos incluídos; cada minuto além disso custa R$ 0,50. Ela fala t minutos por mês, com t inteiro, e quer saber a partir de quando o plano 2 compensa. O menor valor de t para o qual o plano 2 fica estritamente mais barato do que o plano 1 é:",
+  "A": "36",
+  "B": "92",
+  "C": "93",
+  "D": "120",
+  "E": "157",
+  "resposta": "C",
+  "explicacao": {
+   "conferencia": "O plano 2 fica em R$ 54 até 120 min. O plano 1 chega a 54 em t = 92 (empate) e passa disso a partir de 93: o menor t com o plano 2 estritamente mais barato é 93. Resposta: alternativa C. Erros: Alternativa A = Usou t > 36, que só vale depois dos 120 minutos; Alternativa B = Parou na igualdade (92): \"mais barato\" pede estritamente menor; Alternativa D = Pegou os 120 minutos incluídos do plano 2; Alternativa E = Contou os 60 minutos incluídos nos dois planos: o plano 2 só compensa com t > 156.",
+   "ideia": "Cada plano tem uma conta por partes. Compare onde elas se cruzam, e lembre que \"estritamente mais barato\" exclui o empate.",
+   "pecas": [
+    {
+     "termo": "Excedente",
+     "significado": "O que passa da franquia (dos minutos já incluídos no plano)."
+    },
+    {
+     "termo": "Estritamente",
+     "significado": "Estritamente mais barato: menor mesmo, sem contar o empate (igual)."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "grafico",
+        "nome": "Plano com franquia",
+        "formula": "R$ 30 + R$ 0,75 · (minutos − 60)"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Plano 1",
+        "R$ 30 · 60 min · R$ 0,75"
+       ],
+       [
+        "Plano 2",
+        "R$ 54 · 120 min · R$ 0,50"
+       ],
+       [
+        "Quero",
+        "menor t com o plano 2 estritamente mais barato"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Cada plano tem um custo que depende de t. Procuro o menor t em que C2 é menor que C1, e não igual.\nAgora é só achar C1 e C2, uma por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "C1 = 30 + 0,75 · (t − 60)  e  C2 = 54",
+      "leitura": "custo do plano 1 depois dos 60 minutos; custo do plano 2 até 120 minutos",
+      "letras": [
+       {
+        "letra": "t",
+        "oque": "minutos falados (o que a questão quer)"
+       },
+       {
+        "letra": "C1",
+        "oque": "custo do plano 1, em reais"
+       },
+       {
+        "letra": "C2",
+        "oque": "custo do plano 2, em reais"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando C1: o excedente do plano 1",
+     "texto": "Até 60 min o plano 1 custa R$ 30. Depois dos 60, cobra R$ 0,75 por minuto além (o excedente). Com t = 70: 70 − 60 = 10 minutos além, e custa 30 + 0,75 · 10 = 37,50. Em letras, depois dos 60 min: C1 = 30 + 0,75 · (t − 60)."
+    },
+    {
+     "titulo": "Achando C2: o plano 2",
+     "texto": "Até 120 minutos, C2 = 54, o preço fixo. Com t = 70 o plano 2 custa 54, mais caro que o plano 1 (37,50). Até 60 min: C1 = 30 e C2 = 54, então o plano 2 não compensa."
+    },
+    {
+     "titulo": "Achando C1: quando passa de 54",
+     "texto": "Entre 60 e 120 min, C2 = 54. O plano 1 passa de 54 quando 0,75 · (t − 60) > 24 (24 = 54 − 30; \">\" lê-se \"maior que\"). Então t − 60 > 24 ÷ 0,75. Multiplicando os dois por 100: 2 400 ÷ 75 = 32 (conferindo: 0,75 · 32 = 24)."
+    },
+    {
+     "titulo": "Achando C1: quando passa de 54 (2 de 2)",
+     "texto": "Se 0,75 · 32 = 24, com t − 60 maior que 32 o plano 1 passa de 54. t − 60 > 32 quer dizer t > 32 + 60 = 92 (some 60 dos dois lados)."
+    },
+    {
+     "titulo": "Achando C1: t = 92 e t = 93",
+     "texto": "Em t = 92: C1 = 30 + 0,75 · 32 = 54 = C2. Empate: o plano 2 ainda não é mais barato.\nEm t = 93: C1 = 30 + 0,75 · 33 = 30 + 24,75 = 54,75 e C2 = 54. O plano 2 é mais barato."
+    },
+    {
+     "titulo": "Achando C2: acima de 120 min",
+     "texto": "Só para conferir: acima de 120 min a resposta não muda, porque já achamos t = 93, que é menor. Aqui os dois cobram excedente. 0,75 · (t − 60) é 0,75 vezes t menos 0,75 vezes 60. Teste com t = 70: 0,75 · 10 = 7,5 e 0,75 · 70 − 45 = 52,5 − 45 = 7,5."
+    },
+    {
+     "titulo": "Achando C2: acima de 120 min (2 de 2)",
+     "texto": "Então C1 = 30 + 0,75 · t − 45 = 0,75 · t − 15. C2 = 54 + 0,5 · (t − 120) = 54 + 0,5 · t − 60 = 0,5 · t − 6 (0,5 · 120 = 60)."
+    },
+    {
+     "titulo": "Achando C2: a diferença acima de 120",
+     "texto": "C1 − C2 = (0,75 · t − 15) − (0,5 · t − 6). Menos na frente do parêntese troca o sinal de cada termo de dentro: − (0,5 · t − 6) vira − 0,5 · t + 6 (teste: 10 − (3 − 1) = 8 e 10 − 3 + 1 = 8). Fica 0,75 · t − 15 − 0,5 · t + 6 = 0,25 · t − 9 (0,75 − 0,5 = 0,25 e −15 + 6 = −9)."
+    },
+    {
+     "titulo": "Achando C2: a diferença acima de 120 (2 de 2)",
+     "texto": "Com t = 36: 0,25 · 36 = 9 e 9 − 9 = 0; para t maior que 36 dá mais que 0, então o plano 2 continua mais barato."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "t = 93: C1 = 54,75 e C2 = 54, então o plano 2 é mais barato. Em t = 92 há empate (54 e 54). O menor t é 93.\nResposta: alternativa C.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "t",
+        "93 minutos"
+       ],
+       [
+        "C1",
+        "R$ 54,75 com t = 93"
+       ],
+       [
+        "C2",
+        "R$ 54 com t = 93"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: Cada plano tem uma conta por partes. Compare onde elas se cruzam e lembre que \"estritamente mais barato\" exclui o empate.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "plano 1: R$ 30, 60 min, R$ 0,75"
+       ],
+       [
+        "1. Tabela do que eu tenho (cont.)",
+        "plano 2: R$ 54, 120 min, R$ 0,50"
+       ],
+       [
+        "2. Equação em letras",
+        "C1 = 30 + 0,75 · (t − 60)  e  C2 = 54"
+       ],
+       [
+        "3. Uma letra por vez",
+        "C1 e C2 por partes; t > 92; menor t inteiro = 93"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Plano M: R$ 20 com 50 min incluídos e R$ 1 por minuto extra. Plano N: R$ 35 fixos. A partir de quantos minutos N fica estritamente mais barato?",
+    "opcoes": [
+     "65",
+     "66",
+     "70",
+     "85"
+    ],
+    "certa": "66",
+    "resposta": "M = 20 + (t − 50) > 35, então t − 50 > 15 e t > 65. O menor inteiro é 66."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-esp-00a",
+  "nome": "mat-ita-esp-00a",
+  "enunciado": "Numa lanchonete, o suco de laranja concentrado é guardado em garrafas de vidro cilíndricas que têm 10 cm de diâmetro interno e 24 cm de altura. No fim do dia, sobrou uma garrafa com o concentrado até 3/4 da altura. Para a degustação grátis do dia seguinte, o dono vai misturar esse concentrado com água, na proporção de 2 partes de concentrado para 1 parte de água, e servir em copos de papel em forma de cone com a ponta para baixo, com 10 cm de diâmetro na boca e 9 cm de altura, comprados a R$ 0,30 cada. Para o suco não derramar, cada copo é servido só até 80% da altura (e não até a borda), e não se servem copos pela metade. Na preparação, 10% da mistura fica agarrada na jarra e nas paredes e se perde. Considere que o suco não faz espuma. Quantos copos o dono consegue servir completamente?",
+  "A": "15",
+  "B": "10",
+  "C": "11",
+  "D": "16",
+  "E": "17",
+  "resposta": "A",
+  "explicacao": {
+   "conferencia": "Concentrado: π · 25 · 18 = 450π; mistura 2:1: 450π ÷ 2 · 3 = 675π; sem a perda de 10%: 675π · 0,9 = 607,5π. Copo a 80%: 75π · 0,512 = 38,4π. 607,5 ÷ 38,4 = 15,8: 15 copos. Resposta: alternativa A. Erros: Alternativa B = Tomou 80% da altura como 80% do volume do copo (60π): 607,5 ÷ 60 = 10,1; Alternativa C = Serviu o concentrado puro, sem água e sem perda: 450 ÷ 38,4 = 11,7; Alternativa D = Arredondou 15,8 para cima: o 16º copo não enche (614,4 é mais que 607,5); Alternativa E = Esqueceu a perda de 10%: 675 ÷ 38,4 = 17,6.",
+   "ideia": "Antes, ache quanto líquido existe de fato: concentrado, mais a água da mistura, menos a perda. Depois, o suco servido até 80% da altura forma um cone menor semelhante ao copo, e o volume vai com o cubo da razão; conte só os copos inteiros.",
+   "pecas": [
+    {
+     "termo": "Semelhante",
+     "significado": "Mesmo formato, tamanho diferente: tudo cresce na mesma razão."
+    },
+    {
+     "termo": "Partes",
+     "significado": "2 partes de concentrado e 1 de água: a mistura tem 3 partes, e o concentrado é 2 delas."
+    },
+    {
+     "termo": "Copos inteiros",
+     "significado": "Só conta o copo que enche: 15 copos e um pouco são 15."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "circulo",
+        "nome": "π (pi)",
+        "formula": "número fixo, cerca de 3,14"
+       },
+       {
+        "figura": "cilindro",
+        "nome": "Volume do cilindro",
+        "formula": "π · raio · raio · altura"
+       },
+       {
+        "figura": "cone",
+        "nome": "Volume do cone",
+        "formula": "⅓ · π · raio · raio · altura"
+       },
+       {
+        "figura": "cone",
+        "nome": "Por que ⅓",
+        "formula": "cilindro 225π; cone 225π ÷ 3 = 75π"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Garrafa",
+        "diâmetro 10 cm, altura 24 cm, concentrado até 3/4"
+       ],
+       [
+        "Mistura",
+        "2 partes de concentrado para 1 de água"
+       ],
+       [
+        "Perda",
+        "10% da mistura"
+       ],
+       [
+        "Copo (cone)",
+        "diâmetro 10 cm, altura 9 cm"
+       ],
+       [
+        "Servir",
+        "até 80% da altura do copo"
+       ],
+       [
+        "Preço do copo",
+        "R$ 0,30: não entra na conta"
+       ],
+       [
+        "Quero",
+        "número de copos completos"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "O desenho",
+     "texto": "Veja o copo: um cone com a ponta para baixo, 10 cm de diâmetro e 9 cm de altura. O suco sobe só 80 de cada 100 partes da altura (80%) e forma um cone menor.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "copo-cone-80",
+      "rotulos": []
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Cada copo leva uma porção P de mistura; a mistura útil é U. Dividindo, vê-se quantos copos. U nasce de G, o concentrado da garrafa: com a água dá M, e depois da perda dá U.\nAgora é só achar G, M, U e P, uma por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "N = U ÷ P",
+      "leitura": "número de copos = mistura que sobrou depois da perda ÷ volume de um copo, só copos inteiros",
+      "letras": [
+       {
+        "letra": "N",
+        "oque": "número de copos (o que a questão quer)"
+       },
+       {
+        "letra": "G",
+        "oque": "concentrado da garrafa, em cm³"
+       },
+       {
+        "letra": "M",
+        "oque": "mistura pronta, com a água, em cm³"
+       },
+       {
+        "letra": "U",
+        "oque": "mistura útil, a que sobra depois da perda de 10%, em cm³"
+       },
+       {
+        "letra": "P",
+        "oque": "porção de suco de um copo servido a 80% da altura, em cm³"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando G: o concentrado da garrafa",
+     "texto": "3/4 de 24: 24 ÷ 4 = 6 e 6 · 3 = 18 cm de altura. Raio = diâmetro ÷ 2 = 5 cm. Volume = π · raio · raio · altura = π · 5 · 5 · 18 = π · 25 · 18. 25 · 18 = 250 + 200 = 450. G = 450π cm³ (π é só um número fixo; vai se cortar no fim)."
+    },
+    {
+     "titulo": "Achando M: a mistura com água",
+     "texto": "2 partes de concentrado para 1 de água: 3 partes no total. O concentrado (450π) é 2 partes: 1 parte = 450π ÷ 2 = 225π (400 ÷ 2 = 200 e 50 ÷ 2 = 25). A mistura tem 3 partes: M = 3 · 225π = 675π cm³."
+    },
+    {
+     "titulo": "Achando U: depois da perda",
+     "texto": "Perde 10%, então fica 90% = 90 ÷ 100 = 0,9 da mistura. 675 · 0,9: 675 · 9 = 6 075 (675 · 10 = 6 750 menos 675) e uma casa depois da vírgula: 607,5. U = 607,5π cm³."
+    },
+    {
+     "titulo": "Achando P: o copo cheio",
+     "texto": "O sinal ⅓ se lê um terço: é dividir por 3. Volume do cone = ⅓ · π · raio · raio · altura = ⅓ · π · 5 · 5 · 9. 25 · 9 = 225 e 225 ÷ 3 = 75. O copo cheio tem 75π cm³."
+    },
+    {
+     "titulo": "Achando P: o copo a 80% (2 de 3)",
+     "texto": "80% = 80 ÷ 100 = 0,8. O suco é um cone menor, com o mesmo formato do copo: cada medida dele é 0,8 vez a do copo. O volume depende de 3 medidas, então vai com 0,8 · 0,8 · 0,8: 0,8 · 0,8 = 0,64 e 0,64 · 0,8 = 0,512.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "copo-cone-80",
+      "rotulos": [
+       "7,2 cm",
+       "8 cm"
+      ]
+     }
+    },
+    {
+     "titulo": "Achando P: o copo a 80% (3 de 3)",
+     "texto": "75π · 0,512: 75 · 512 = 38 400 (75 · 500 = 37 500 e 75 · 12 = 900). 0,512 tem três casas depois da vírgula, então 38 400 vira 38,4. P = 38,4π cm³."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "N = 607,5π ÷ 38,4π. O π some: 6π ÷ 3π = 2, igual a 6 ÷ 3. Fica 607,5 ÷ 38,4 = 6 075 ÷ 384 (vezes 10 nos dois). 384 · 15 = 5 760 (10x: 3 840; 5x: 1 920) e sobram 315, menos que 384: dá 15 e pouco.\nSó os completos: 15 · 38,4 = 576 cabe em 607,5; 16 · 38,4 = 614,4 passa.\nResposta: alternativa A.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "G",
+        "450π cm³"
+       ],
+       [
+        "M",
+        "675π cm³"
+       ],
+       [
+        "U",
+        "607,5π cm³"
+       ],
+       [
+        "P",
+        "38,4π cm³"
+       ],
+       [
+        "N",
+        "15 copos"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: servir até 80% da altura forma um cone menor de mesmo formato: o volume vai com 0,8 · 0,8 · 0,8; antes de dividir, ache o líquido de verdade (mistura com água, menos a perda).",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "garrafa 10 × 24 até 3/4; mistura 2:1; perda 10%"
+       ],
+       [
+        "1. Tabela do que eu tenho (cont.)",
+        "copo cone a 80%"
+       ],
+       [
+        "2. Equação em letras",
+        "N = U ÷ P"
+       ],
+       [
+        "3. Uma letra por vez",
+        "G = 450π; M = 675π; U = 607,5π; P = 38,4π; N = 15"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Sobraram 100π cm³ de suco, misturado com água na proporção de 1 parte de suco para 1 de água. Cada copo cônico cheio tem 20π cm³ e é servido até 50% da altura. Sem perdas, quantos copos?",
+    "opcoes": [
+     "20",
+     "40",
+     "80",
+     "160"
+    ],
+    "certa": "80",
+    "resposta": "Mistura: 100π é 1 parte, então 2 partes = 200π. A 50% da altura o volume é (1/2)³ = 1/8 de 20π = 2,5π. 200 ÷ 2,5 = 80."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-esp-00b",
+  "nome": "mat-ita-esp-00b",
+  "enunciado": "Um copo tem a forma de uma pirâmide de base quadrada, de lado 6 cm e altura 20 cm, e está apoiado na ponta, com bebida até 16 cm de altura. Bebe-se 30 mL e, em seguida, o copo é virado e apoiado na base quadrada. Qual é, aproximadamente, a altura da bebida no copo virado?",
+  "A": "4,3 cm",
+  "B": "3,0 cm",
+  "C": "5,4 cm",
+  "D": "6,3 cm",
+  "E": "7,7 cm",
+  "resposta": "B",
+  "explicacao": {
+   "conferencia": "Copo: 36 · 20 ÷ 3 = 240 cm³. Bebida: 0,8³ · 240 = 122,88; depois do gole, 92,88. Vazio: 147,12 = 0,613 do copo; R · R · R = 0,613, R ≈ 0,85 e T ≈ 17 cm. Bebida: 20 − 17 = 3 cm. Resposta: alternativa B. Erros: Alternativa A = Esqueceu o gole: vazio de 117,12 cm³, e 20 − 15,7; Alternativa C = Achou a pirâmide da bebida que sobrou (14,6 cm) e fez 20 − 14,6, como se a bebida ficasse na ponta; Alternativa D = Tomou 80% da altura como 80% do volume (192 cm³), sem o cubo; Alternativa E = Fez a altura vazia como 0,613 de 20 (sem tirar a raiz cúbica): 20 − 12,3.",
+   "ideia": "Com a ponta para baixo, a bebida é uma pirâmide semelhante ao copo, e o volume vai com o cubo da razão das alturas. Virado o copo, o vazio é a pirâmide pequena do topo: ache a altura dela por tentativa de R · R · R e tire de 20.",
+   "pecas": [
+    {
+     "termo": "Semelhante",
+     "significado": "Mesmo formato, tamanho diferente: tudo cresce pela mesma razão. O volume vai com razão · razão · razão."
+    },
+    {
+     "termo": "Raiz cúbica",
+     "significado": "O número que, vezes ele mesmo, vezes ele mesmo, dá o valor. Não precisa ser exata: basta prender entre dois vizinhos."
+    },
+    {
+     "termo": "mL e cm³",
+     "significado": "1 mL cabe num cubinho de 1 cm de lado: 1 mL = 1 cm³."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "cone",
+        "nome": "Volume da pirâmide",
+        "formula": "⅓ · área da base · altura"
+       },
+       {
+        "figura": "cone",
+        "nome": "Por que ⅓",
+        "formula": "a pirâmide cabe 3 vezes no prisma igual"
+       },
+       {
+        "figura": "cone",
+        "nome": "Semelhança",
+        "formula": "volume na razão das alturas ao cubo"
+       },
+       {
+        "figura": "texto",
+        "nome": "mL e cm³",
+        "formula": "1 mL = 1 cm³"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Copo",
+        "pirâmide de base quadrada, lado 6 cm, altura 20 cm"
+       ],
+       [
+        "Antes",
+        "ponta para baixo, bebida até 16 cm de altura"
+       ],
+       [
+        "Gole",
+        "30 mL (1 mL = 1 cm³)"
+       ],
+       [
+        "Depois",
+        "copo virado, apoiado na base"
+       ],
+       [
+        "Quero",
+        "altura da bebida, em cm"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "O desenho",
+     "texto": "Veja o copo virado, apoiado na base. A bebida fica embaixo (o tronco) e o vazio é a pirâmide menor do topo. O copo tem 20 cm de altura.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "piramide-cortada",
+      "rotulos": [
+       "20 cm",
+       "o vazio é a pirâmide menor; a bebida é o tronco",
+       "",
+       "",
+       "base quadrada de lado 6 cm; desenho fora de escala"
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "A bebida e o vazio dividem os 20 cm do copo. O vazio é uma pirâmide semelhante ao copo, com razão R e volume R · R · R · P.\nAgora é só achar P, S, V, R e T, uma por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "L = 20 − T  e  R · R · R = V ÷ P",
+      "leitura": "altura da bebida = 20 − altura do vazio; razão das alturas ao cubo = volume do vazio ÷ volume do copo todo",
+      "letras": [
+       {
+        "letra": "L",
+        "oque": "altura do líquido (a bebida) no copo virado (o que a questão quer)"
+       },
+       {
+        "letra": "T",
+        "oque": "altura da pirâmide vazia, no topo"
+       },
+       {
+        "letra": "R",
+        "oque": "razão entre a altura do vazio e a do copo, T ÷ 20"
+       },
+       {
+        "letra": "V",
+        "oque": "volume do vazio, em cm³"
+       },
+       {
+        "letra": "S",
+        "oque": "bebida que sobra depois do gole, em cm³"
+       },
+       {
+        "letra": "P",
+        "oque": "volume da pirâmide, o copo todo, em cm³"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando P: o copo todo",
+     "texto": "Base quadrada = 6 · 6 = 36 cm². A pirâmide cabe 3 vezes no prisma de mesma base e altura (por isso o ⅓). Volume = ⅓ · base · altura = ⅓ · 36 · 20 = 720 ÷ 3 = 240 cm³."
+    },
+    {
+     "titulo": "Achando S: a bebida que sobra",
+     "texto": "Ponta para baixo, a bebida é uma pirâmide do mesmo formato do copo (semelhante), razão das alturas 16 ÷ 20 = 8 ÷ 10 = 0,8 (dividindo por 2). O volume vai com 0,8 · 0,8 · 0,8: 0,8 · 0,8 = 0,64 e 0,64 · 0,8 = 0,512 do copo."
+    },
+    {
+     "titulo": "Achando S: a bebida que sobra (2 de 2)",
+     "texto": "0,512 · 240: 512 · 24 = 12 288 (512 · 20 = 10 240 e 512 · 4 = 2 048). Três casas depois da vírgula: 12,288, e vezes 10 (240 = 24 · 10): 122,88 cm³. O gole é 30 mL = 30 cm³. S = 122,88 − 30 = 92,88 cm³."
+    },
+    {
+     "titulo": "Achando V: o vazio",
+     "texto": "V = 240 − 92,88 = 147,12 cm³. Fração do copo: 147,12 ÷ 240. Corte um zero dos dois: 14,712 ÷ 24. 24 · 0,6 = 14,4 e sobram 0,312. 24 · 0,01 = 0,24 e sobram 0,072. 24 · 0,003 = 0,072. Soma: 0,6 + 0,01 + 0,003 = 0,613."
+    },
+    {
+     "titulo": "Achando R: a razão das alturas",
+     "texto": "Virado, o vazio é a pirâmide pequena do topo: R · R · R = 0,613. 0,8 · 0,8 · 0,8 = 0,512 (pouco) e 0,9 · 0,9 · 0,9 = 0,729 (muito). Teste 0,85: 0,85 · 0,85 = 0,7225 e 0,7225 · 0,85 = 0,614125, quase 0,613. Logo R ≈ 0,85."
+    },
+    {
+     "titulo": "Achando R: o erro importa?",
+     "texto": "O cubo de 0,85 dá 0,614, passa de 0,613 em 0,001. Teste 0,86 · 0,86 · 0,86 = 0,636: 0,01 a mais em R sobe o cubo 0,022. Então 0,001 de cubo é cerca de 0,0005 em R, e 0,0005 · 20 = 0,01 cm. As alternativas distam 0,9 cm ou mais: 0,85 basta."
+    },
+    {
+     "titulo": "Achando T: a altura do vazio",
+     "texto": "T = R · 20 = 0,85 · 20 = 17 cm (0,85 · 2 = 1,7 e vezes 10). O vazio é a pirâmide pequena do topo, com cerca de 17 cm de altura.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "piramide-cortada",
+      "rotulos": [
+       "20 cm",
+       "o vazio é a pirâmide menor; a bebida é o tronco",
+       "≈ 17 cm",
+       "",
+       "base quadrada de lado 6 cm; desenho fora de escala"
+      ]
+     }
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "L = 20 − T = 20 − 17 = 3 cm.\nConferindo: bebida de 3 cm de altura, num copo de 20 cm, fica pouca bebida, e o vazio é a maior parte.\nResposta: alternativa B.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "P",
+        "240 cm³"
+       ],
+       [
+        "S",
+        "92,88 cm³"
+       ],
+       [
+        "V",
+        "147,12 cm³"
+       ],
+       [
+        "R",
+        "≈ 0,85"
+       ],
+       [
+        "T",
+        "≈ 17 cm"
+       ],
+       [
+        "L",
+        "≈ 3,0 cm"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: bebida em recipiente de ponta para baixo é um sólido semelhante, e o volume vai com o cubo: ache o vazio (copo − bebida − gole), descubra a altura dele pelo cubo e tire de 20.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "pirâmide 6 × 6 × 20; bebida até 16; gole de 30 mL"
+       ],
+       [
+        "1. Tabela do que eu tenho (cont.)",
+        "copo virado"
+       ],
+       [
+        "2. Equação em letras",
+        "L = 20 − T  e  R · R · R = V ÷ P"
+       ],
+       [
+        "3. Uma letra por vez",
+        "P = 240; S = 92,88; V = 147,12; R ≈ 0,85; T ≈ 17; L ≈ 3"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Um copo de pirâmide tem 8 cm de altura e 80 cm³, cheio até a borda com a ponta para baixo. Bebe-se 10 mL e vira-se o copo. Qual a altura da bebida?",
+    "opcoes": [
+     "4 cm",
+     "2 cm",
+     "7 cm",
+     "1 cm"
+    ],
+    "certa": "4 cm",
+    "resposta": "Vazio: 10 ÷ 80 = 1/8 = (1/2)³, então o vazio tem 8 · 1/2 = 4 cm de altura. Bebida: 8 − 4 = 4 cm."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-esp-00c",
+  "nome": "mat-ita-esp-00c",
+  "enunciado": "Uma fábrica de embalagens guardou, de um modelo de caixa em forma de bloco retangular, apenas estes dados, sem as medidas das arestas:\n\nDado | Valor\nSoma das 12 arestas | 0,96 m\nÁrea total (as 6 faces) | 0,0376 m²\nPeso da caixa vazia | 120 g\n\nUm artesão quer guardar nessa caixa uma vareta reta, protegida por uma espuma de 1 cm em cada ponta: a vareta com as duas espumas é que precisa caber inteira, sem dobrar, podendo encostar nas paredes e nos cantos. O comprimento da vareta, sem a espuma, é um número inteiro de centímetros. Qual é o maior comprimento possível, em centímetros?",
+  "A": "13",
+  "B": "14",
+  "C": "12",
+  "D": "17",
+  "E": "21",
+  "resposta": "C",
+  "explicacao": {
+   "conferencia": "sm = 96 ÷ 4 = 24 cm; pr = 376 ÷ 2 = 188 cm²; dg · dg = 24 · 24 − 2 · 188 = 576 − 376 = 200, dg está entre 14,1 e 14,2. Com lv = 12, 12 + 2 = 14 cabe; com lv = 13, 13 + 2 = 15 não cabe. A maior vareta inteira tem 12 cm. Resposta: alternativa C. Erros: Alternativa A = Descontou só 1 cm de espuma no total: 14,1 − 1 = 13,1; Alternativa B = Esqueceu a espuma: a vareta de 14 cm com as espumas (16 cm) não cabe; Alternativa D = Subtraiu só metade da área: 576 − 188 = 388, a raiz é 19,7, menos 2 de espuma; Alternativa E = Leu 0,0376 m² como 37,6 cm² (1 m² = 100 cm², não 10 000): 576 − 37,6, raiz 23,2, menos 2.",
+   "ideia": "A maior reta dentro do bloco é a diagonal, mas você não tem as medidas: a soma delas ao quadrado, menos 2 vezes a soma dos produtos dois a dois, dá a diagonal ao quadrado. Passe tudo para cm, ache a diagonal e desconte as duas espumas.",
+   "pecas": [
+    {
+     "termo": "Diagonal do bloco",
+     "significado": "O segmento de um canto ao canto oposto, o maior que cabe na caixa."
+    },
+    {
+     "termo": "Aresta",
+     "significado": "Cada um dos 12 segmentos onde duas faces se encontram: 4 de cada medida."
+    },
+    {
+     "termo": "Espuma",
+     "significado": "Ocupa 1 cm em cada ponta: a vareta mais 2 cm é que tem de caber na diagonal."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "caixa",
+        "nome": "Soma das 12 arestas",
+        "formula": "4 · (x + y + z)"
+       },
+       {
+        "figura": "caixa",
+        "nome": "Área total",
+        "formula": "2 · (x · y + y · z + z · x)"
+       },
+       {
+        "figura": "caixa",
+        "nome": "Diagonal do bloco",
+        "formula": "dg² = x² + y² + z²"
+       },
+       {
+        "figura": "texto",
+        "nome": "m² em cm²",
+        "formula": "1 m² = 100 · 100 = 10 000 cm²"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Soma das 12 arestas",
+        "0,96 m"
+       ],
+       [
+        "Área total (6 faces)",
+        "0,0376 m²"
+       ],
+       [
+        "Peso da caixa vazia",
+        "120 g: não entra na conta"
+       ],
+       [
+        "Espuma",
+        "1 cm em cada ponta da vareta"
+       ],
+       [
+        "Medidas da caixa",
+        "não informadas"
+       ],
+       [
+        "Quero",
+        "maior vareta (sem espuma), inteira, em cm"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "O desenho",
+     "texto": "Veja a caixa (desenho fora de escala). As três medidas são x, y e z, e nenhuma delas é dada. A vareta mais comprida vai de um canto ao canto oposto.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "vareta-na-caixa",
+      "rotulos": [
+       "y",
+       "x",
+       "z",
+       "",
+       "",
+       "desenho fora de escala: as medidas x, y e z são desconhecidas"
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "A vareta com as espumas mede lv + 2 e tem de caber na diagonal dg. A diagonal sai de sm e pr, que vêm dos dois dados da tabela, já em centímetros.\nAgora é só achar sm, pr e dg, uma por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "dg · dg = sm · sm − 2 · pr  e  lv + 2 não passa de dg",
+      "leitura": "diagonal ao quadrado = (x + y + z)² − 2 · (x · y + y · z + z · x); vareta mais as duas espumas cabe na diagonal",
+      "letras": [
+       {
+        "letra": "lv",
+        "oque": "vareta inteira sem a espuma, o maior valor possível, em cm (o que a questão quer)"
+       },
+       {
+        "letra": "dg",
+        "oque": "diagonal do bloco, em cm"
+       },
+       {
+        "letra": "sm",
+        "oque": "soma das três medidas, x + y + z, em cm"
+       },
+       {
+        "letra": "pr",
+        "oque": "soma dos produtos dois a dois, x · y + y · z + z · x, em cm²"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando sm: a soma das três medidas",
+     "texto": "1 m = 100 cm: 0,96 m = 96 cm (vírgula 2 casas para a direita). Um bloco tem 12 arestas, 4 de cada medida: 4 · x + 4 · y + 4 · z = 4 · (x + y + z) = 96. Teste: 4 · 2 + 4 · 3 = 20 = 4 · 5. sm = 96 ÷ 4 = 24 cm."
+    },
+    {
+     "titulo": "Achando pr: a soma dos produtos",
+     "texto": "1 m² = 100 cm · 100 cm = 10 000 cm²: 0,0376 m² = 376 cm² (vírgula 4 casas à direita). As 6 faces são 3 pares iguais: tampa e fundo (x · y), frente e trás (y · z), as duas laterais (z · x). Então 2 · x · y + 2 · y · z + 2 · z · x = 2 · pr = 376. pr = 376 ÷ 2 = 188 cm²."
+    },
+    {
+     "titulo": "Achando dg: o truque da soma",
+     "texto": "dg · dg = x · x + y · y + z · z (Pitágoras duas vezes). (x + y + z) · (x + y + z) = x · x + y · y + z · z + 2 · pr: cada produto de duas medidas aparece 2 vezes. Teste 1, 2, 3: 36 = 14 + 2 · 11. Logo dg · dg = sm · sm − 2 · pr.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "vareta-na-caixa",
+      "rotulos": [
+       "y",
+       "x",
+       "z",
+       "",
+       "",
+       "desenho fora de escala: as medidas x, y e z são desconhecidas"
+      ]
+     }
+    },
+    {
+     "titulo": "Achando dg: a conta (2 de 3)",
+     "texto": "sm · sm = 24 · 24 = 576 (24 · 20 = 480 e 24 · 4 = 96). 2 · pr = 2 · 188 = 376. dg · dg = 576 − 376 = 200."
+    },
+    {
+     "titulo": "Achando dg: a raiz (3 de 3)",
+     "texto": "Raiz de 200: 14 · 14 = 196 (pouco) e 15 · 15 = 225 (muito). Afinando: 14,1 · 14,1 = 198,81 (pouco) e 14,2 · 14,2 = 201,64 (muito). Então dg está entre 14,1 e 14,2."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "A vareta com as espumas mede lv + 1 + 1 = lv + 2 e tem de caber na diagonal: lv + 2 ≤ dg, com dg entre 14,1 e 14,2.\nlv = 12: 12 + 2 = 14, menor que 14,1: cabe. lv = 13: 13 + 2 = 15, maior que 14,2: não cabe. O maior inteiro é 12 cm.\nResposta: alternativa C.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "sm",
+        "24 cm"
+       ],
+       [
+        "pr",
+        "188 cm²"
+       ],
+       [
+        "dg",
+        "≈ 14,1 cm"
+       ],
+       [
+        "lv",
+        "12 cm"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: dados que não dão as medidas: a diagonal ao quadrado é (soma das medidas)² − 2 · (soma dos produtos dois a dois); passe m e m² para cm e cm², e desconte a espuma antes de pegar o maior inteiro.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "soma das arestas 0,96 m; área total 0,0376 m²"
+       ],
+       [
+        "1. Tabela do que eu tenho (cont.)",
+        "espuma 1 cm em cada ponta"
+       ],
+       [
+        "2. Equação em letras",
+        "dg · dg = sm · sm − 2 · pr  e  lv + 2 não passa de dg"
+       ],
+       [
+        "3. Uma letra por vez",
+        "sm = 24; pr = 188; dg ≈ 14,1; lv = 12"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Uma caixa tem soma das 12 arestas 76 cm e área total 192 cm². Qual o comprimento da diagonal?",
+    "opcoes": [
+     "13 cm",
+     "19 cm",
+     "12 cm",
+     "25 cm"
+    ],
+    "certa": "13 cm",
+    "resposta": "Soma das medidas: 76 ÷ 4 = 19; soma dos produtos: 192 ÷ 2 = 96. Diagonal ao quadrado = 19 · 19 − 2 · 96 = 361 − 192 = 169, e 13 · 13 = 169."
+   },
+   "seuErro": null
+  }
+ }
+]

@@ -1,0 +1,369 @@
+[
+ {
+  "id": "cmwz9c4wz000dnmvi7xebrbe5",
+  "nome": "cmwz9c4wz000dnmvi7xebrbe5",
+  "enunciado": "Uma fábrica tem 50 operários com salário de R$ 4.000,00 e 30 supervisores com salário de R$ 10.000,00. O sindicato negociou um aumento de 12% para os operários e um aumento de x% para os supervisores. A empresa estabeleceu que, após os aumentos, (i) o salário médio mensal não pode ultrapassar R$ 7.500,00 e (ii) o total da folha de pagamento não pode exceder R$ 720.000,00. Qual é o maior valor inteiro de x que satisfaz ambas as condições?",
+  "A": "20%",
+  "B": "22%",
+  "C": "24%",
+  "D": "25%",
+  "E": "27%",
+  "resposta": "D",
+  "explicacao": "Operários após aumento: 4.000×1,12 = 4.480 → total 50×4.480 = 224.000. Seja x o aumento dos supervisores: total = 224.000 + 30×10.000(1+x) = 524.000 + 300.000x. Média ≤ 7.500 ⇒ total ≤ 7.500×80 = 600.000 ⇒ 300.000x ≤ 76.000 ⇒ x ≤ 25,33%. O limite de R$ 720.000 é menos restritivo, logo o maior inteiro é 25%."
+ },
+ {
+  "id": "cmwz9ebf9000p12thg3zd8fad",
+  "nome": "cmwz9ebf9000p12thg3zd8fad",
+  "enunciado": "Em uma campanha de marketing, a plataforma A recebeu 3.000 visualizações, 10% clicaram e 3% das que clicaram compraram o produto, com investimento de R$100,00. A plataforma B recebeu 1.500 visualizações, 20% clicaram e 4% das que clicaram compraram, com investimento de R$150,00. Se a equipe aumentar o investimento em 50% em ambas as plataformas, mantendo as mesmas proporções de visualizações, cliques e compras, qual será o novo valor médio de investimento por comprador?",
+  "A": "R$10,00",
+  "B": "R$11,90",
+  "C": "R$12,50",
+  "D": "R$13,00",
+  "E": "R$14,00",
+  "resposta": "B",
+  "explicacao": "Investimento total passa de R$250 para R$375. Visualizações, cliques e compras aumentam proporcionalmente, resultando em 31,5 compradores. O novo custo médio é 375 ÷ 31,5 ≈ R$11,90 por comprador."
+ },
+ {
+  "id": "cmwz9eogj000v12thqu5f04qx",
+  "nome": "cmwz9eogj000v12thqu5f04qx",
+  "enunciado": "Se φ é a solução positiva da equação φ² = φ + 1, então para todo inteiro n≥1 vale φⁿ = Fₙ φ + Fₙ₋₁, onde Fₖ denota o k‑ésimo número de Fibonacci (F₁ = 1, F₂ = 1). Determine o menor n tal que a soma dos coeficientes a e b na escrita φⁿ = aφ + b seja exatamente 34, e indique os valores de a e b.",
+  "A": "n=7, a=13, b=8",
+  "B": "n=8, a=21, b=13",
+  "C": "n=9, a=34, b=21",
+  "D": "n=6, a=8, b=5",
+  "E": "n=10, a=55, b=34",
+  "resposta": "B",
+  "explicacao": "Como a = Fₙ e b = Fₙ₋₁, a + b = Fₙ₊₁. Procurando Fₙ₊₁ = 34, tem‑se F₉ = 34, logo n = 8, a = F₈ = 21 e b = F₇ = 13."
+ },
+ {
+  "id": "d2-acima-mat-01",
+  "nome": "acima-mat-01",
+  "enunciado": "Uma loja quer ganhar 20% do preço de VENDA em cada produto (e não 20% do custo). Um produto custa R$ 240 para a loja. Numa promoção, esse produto é vendido com 10% de desconto sobre o preço de venda. Nessa promoção, o lucro da loja, em porcentagem do custo, é de",
+  "A": "12,5%",
+  "B": "10%",
+  "C": "18%",
+  "D": "30%",
+  "E": "22,5%",
+  "resposta": "A",
+  "explicacao": {
+   "conferencia": "PV = 240/0,8 = 300; PP = 300*0,9 = 270; L = (270-240)/240 = 12,5%. A. B = 20-10; C = 20*0,9; D = 30 reais lidos como %; E = 12,5+10.",
+   "ideia": "Lucro de 20% sobre a venda quer dizer que o custo é os outros 80% da venda: venda = 240 ÷ 0,80 = 300. Com 10% de desconto, a venda cai para 270 e o lucro é 30 sobre um custo de 240.",
+   "pecas": [
+    {
+     "termo": "Lucro sobre a venda",
+     "significado": "O lucro é uma parte do preço de venda, não do custo."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Estas são as fórmulas que a questão usa. Já estão prontas: é só usar.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "porcentagem",
+        "nome": "Custo com lucro sobre a venda",
+        "formula": "custo = venda × (1 − lucro)"
+       },
+       {
+        "figura": "porcentagem",
+        "nome": "Desconto de 10%",
+        "formula": "preço × 0,90"
+       },
+       {
+        "figura": "porcentagem",
+        "nome": "Lucro sobre o custo",
+        "formula": "lucro em reais ÷ custo × 100"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os números do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Custo do produto",
+        "R$ 240"
+       ],
+       [
+        "Lucro desejado",
+        "20% do preço de VENDA"
+       ],
+       [
+        "Desconto na promoção",
+        "10% sobre o preço de venda"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "A questão quer o lucro na promoção, em % do custo.\nPor que dividir pelo custo? A questão pede o lucro em relação ao custo. Se você gastou 200 e ganhou 50, o lucro é 50 ÷ 200 = 25% do custo.\nAgora é só achar cada letra.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "L = (PP − 240) ÷ 240 × 100",
+      "leitura": "lucro em % = o que sobrou em reais ÷ custo × 100",
+      "letras": [
+       {
+        "letra": "L",
+        "oque": "lucro na promoção, em % do custo (o que a questão quer)"
+       },
+       {
+        "letra": "PV",
+        "oque": "preço de venda, sem promoção"
+       },
+       {
+        "letra": "PP",
+        "oque": "preço na promoção"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando PV: o seu jeito",
+     "texto": "Parece certo fazer 240 × 1,20 = 288. Mas esse 20% é do preço de VENDA, não do custo.\nSe o lucro é 20% da venda, o custo é os outros 80% da venda.\n240 = PV × 0,80\nPV = 240 ÷ 0,80 = 300"
+    },
+    {
+     "titulo": "Achando PP (preço na promoção)",
+     "texto": "O desconto de 10% é sobre o preço de venda, 300.\nPP = 300 × 0,90 = 270"
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "L = (270 − 240) ÷ 240 × 100\nL = 30 ÷ 240 × 100 = 12,5\nLetra A. Na promoção a loja ganha 30 reais, que são 12,5% do custo.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "PV",
+        "300"
+       ],
+       [
+        "PP",
+        "270"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: lucro \"sobre a venda\" → o custo é o que resta da venda: divida o custo por (1 − lucro). Depois aplique o desconto na venda.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "custo 240; 20% da venda; desconto 10%"
+       ],
+       [
+        "2. Equação em letras",
+        "L = (PP − 240) ÷ 240 × 100"
+       ],
+       [
+        "3. Achar cada letra",
+        "PV = 300; PP = 270"
+       ],
+       [
+        "4. Substituir",
+        "30 ÷ 240 × 100 = 12,5"
+       ]
+      ]
+     }
+    }
+   ],
+   "seuErro": null,
+   "checagem": {
+    "pergunta": "Custo R$ 80. A loja quer 20% de lucro sobre a venda. Qual o preço de venda?",
+    "opcoes": [
+     "R$ 96",
+     "R$ 100",
+     "R$ 120",
+     "R$ 84"
+    ],
+    "certa": "R$ 100",
+    "resposta": "80 ÷ 0,80 = 100. Os 80 são 80% da venda."
+   }
+  }
+ },
+ {
+  "id": "d2-acima-mat-02",
+  "nome": "acima-mat-02",
+  "enunciado": "Três funcionários, que faltaram 1, 2 e 3 vezes no ano, dividem um bônus de R$ 9 900 em partes inversamente proporcionais ao número de faltas: quem faltou menos recebe mais. A diferença entre o maior e o menor bônus é de",
+  "A": "R$ 3 300",
+  "B": "R$ 5 400",
+  "C": "R$ 3 600",
+  "D": "R$ 1 800",
+  "E": "R$ 4 500",
+  "resposta": "C",
+  "explicacao": {
+   "conferencia": "Partes 6,3,2 (soma 11); 1 parte = 9900/11 = 900; maior 5400, menor 1800; diferença = 4*900 = 3600. C. A = 4950-1650 (proporção direta); B = maior; D = menor; E = maior-900.",
+   "ideia": "Inversamente proporcional a 1, 2 e 3 faltas quer dizer proporcional a 1, 1/2 e 1/3. Multiplicando por 6, as partes viram 6, 3 e 2, que somam 11.",
+   "pecas": [
+    {
+     "termo": "Inversamente proporcional",
+     "significado": "Quanto maior o número de faltas, menor a parte que a pessoa recebe."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Estas são as fórmulas que a questão usa. Já estão prontas: é só usar.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "porcentagem",
+        "nome": "Partes inversas",
+        "formula": "parte de cada um ∝ 1 ÷ faltas"
+       },
+       {
+        "figura": "porcentagem",
+        "nome": "Valor de 1 parte",
+        "formula": "bônus ÷ soma das partes"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os números do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Faltas dos 3",
+        "1, 2 e 3"
+       ],
+       [
+        "Bônus total",
+        "R$ 9 900"
+       ],
+       [
+        "Regra",
+        "quem faltou menos recebe mais"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "A questão quer a diferença entre o maior e o menor bônus.\nPor que inverso? Quem faltou 1 vez leva 1 parte; quem faltou 2 vezes, metade disso (1/2); quem faltou 3, um terço (1/3). Fração é ruim para dividir dinheiro, então a próxima tela troca as frações por números inteiros.\nAgora é só achar cada letra.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "D = maior − menor = 6 × U − 2 × U",
+      "leitura": "o maior leva 6 partes e o menor 2, de U reais cada",
+      "letras": [
+       {
+        "letra": "D",
+        "oque": "quantos reais o maior bônus tem a mais que o menor (o que a questão quer)"
+       },
+       {
+        "letra": "S",
+        "oque": "em quantos pedaços iguais o bônus é cortado, somando os pedaços dos 3"
+       },
+       {
+        "letra": "U",
+        "oque": "quantos reais vale cada pedaço (todo pedaço vale igual)"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando S (soma das partes)",
+     "texto": "Inverso de cada número de faltas: 1, 1/2 e 1/3.\nPor que × 6? Multiplicar TODAS pelo mesmo número não muda quem leva mais nem quantas vezes mais, como dobrar uma receita. Escolho 6 porque é o MMC (mínimo múltiplo comum) de 1, 2 e 3: o menor número que dá para dividir por todos, e as frações somem.\n1 × 6 = 6; 1/2 × 6 = 3; 1/3 × 6 = 2\nConfere: 6 é o dobro de 3 e o triplo de 2, igual a 1 ser o dobro de 1/2 e o triplo de 1/3.\nS = 6 + 3 + 2 = 11"
+    },
+    {
+     "titulo": "Achando U: o seu jeito",
+     "texto": "Parece certo dividir direto, nas partes 1, 2 e 3. Isso dá 1 650, 3 300 e 4 950.\nMas aí quem mais faltou ganha mais. O contrário do pedido.\nCom as partes certas:\nU = 9 900 ÷ 11 = 900"
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "Maior: 6 × 900 = 5 400\nMenor: 2 × 900 = 1 800\nD = 5 400 − 1 800 = 3 600\nAtalho: tire as partes antes, (6 − 2) × 900 = 4 × 900 = 3 600\nLetra C.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "S",
+        "11"
+       ],
+       [
+        "U",
+        "900"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"inversamente proporcional\" → use o inverso (1 ÷ número) e multiplique tudo pelo MMC dos números para tirar as frações; depois divida o total pela soma das partes.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "faltas 1, 2, 3; R$ 9 900"
+       ],
+       [
+        "2. Equação em letras",
+        "D = 6 × U − 2 × U"
+       ],
+       [
+        "3. Achar cada letra",
+        "S = 11; U = 900"
+       ],
+       [
+        "4. Substituir",
+        "4 × 900 = 3 600"
+       ]
+      ]
+     }
+    }
+   ],
+   "seuErro": null,
+   "checagem": {
+    "pergunta": "Bônus de R$ 600 em partes inversas a 1 e 2 faltas (partes 2 e 1). Quanto recebe quem faltou 1 vez?",
+    "opcoes": [
+     "R$ 400",
+     "R$ 200",
+     "R$ 300",
+     "R$ 500"
+    ],
+    "certa": "R$ 400",
+    "resposta": "2 + 1 = 3 partes. 600 ÷ 3 = 200 por parte. 2 partes = 400."
+   }
+  }
+ }
+]

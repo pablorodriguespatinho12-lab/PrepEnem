@@ -12,7 +12,8 @@ const { chromium } = require(path.join(__dirname, '../../node_modules/playwright
   await p.goto('file://' + path.resolve(arquivo));
   await p.waitForTimeout(1200);
   const texto = await p.evaluate(() => {
-    document.querySelectorAll('span.corta').forEach((e) => e.replaceWith(`${e.textContent} [riscado]`));
+    // Move os filhos (não o textContent): fração riscada virava "73" em vez de 7/3 (08/12/2026).
+    document.querySelectorAll('span.corta:not(.rz):not(.fr)').forEach((e) => e.replaceWith(...e.childNodes, ' [riscado]'));
     // De dentro para fora: fração dentro de fração virava "12" e o aluno acusava bug (08/12/2026).
     [...document.querySelectorAll('.fr')].reverse().forEach((e) => {
       const [a, c] = e.querySelectorAll('i');

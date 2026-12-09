@@ -11,3 +11,5 @@
 - Segundo modelo conferindo a própria explicação: no mesmo estudo marcou 13,98% e tirou quase todos os erros; custa token.
 - Aberto: na amostra de 15 telas descartadas por vizinho (345), várias têm balão defasado (fala a conta da tela ao lado).
 - (08/12) Aulas copiadas do papel (din-01, cin-01, est-01, com-01, fun-00a, pla-01): regravar questão ou lousa a partir de `data/revisao-final` ou `lousa-do-robo.ts` desfaz. Falta trava nesses programas.
+- 08/12: questão d2-escada-fis-ter-02 (pneu) usa 30 psi do calibrador como pressão absoluta; com a atmosférica daria cerca de 34,5 psi e não 33 (revisor-de-fatos). Enunciado precisa dizer "considere pressão absoluta".
+- 08/12: questão cmwz9ebf9000p12thg3zd8fad (campanha de marketing) não diz que as visualizações crescem junto com o investimento e dá 31,5 compradores; reescrever o enunciado sem mudar as alternativas.
