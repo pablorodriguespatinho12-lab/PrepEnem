@@ -3,7 +3,7 @@
 // A figura (SVG nosso) fica intacta; os traços vivem numa camada à parte, no mesmo viewBox, e ficam salvos
 // só neste navegador (localStorage) para ele continuar a semana toda.
 import { useEffect, useRef, useState } from 'react';
-import { PenLine, Undo2, Trash2, Check } from 'lucide-react';
+import { PenLine, Undo2, Trash2, Check, Ruler } from 'lucide-react';
 
 type Ponto = [number, number];
 type Traco = { cor: string; pontos: Ponto[] };
@@ -16,6 +16,29 @@ const CORES = [
   { nome: 'Verde', valor: '#1e8449' },
 ] as const;
 
+// Reta automática (Pablo, 09/12/2026: "auto corrigir para ficar reto a linha"): traço comprido cujo desvio
+// máximo da corda é pequeno vira reta; reta quase horizontal ou vertical (até 5°) é alinhada ao eixo.
+const COMPRIMENTO_MINIMO = 24; // abaixo disso é letra ou número, não linha
+const DESVIO_MAXIMO = 0.07; // fração do comprimento
+const ANGULO_EIXO = (5 * Math.PI) / 180;
+
+export function endireitar(pontos: Ponto[]): Ponto[] {
+  if (pontos.length < 3) return pontos;
+  const [x0, y0] = pontos[0];
+  const [x1, y1] = pontos[pontos.length - 1];
+  const dx = x1 - x0;
+  const dy = y1 - y0;
+  const comp = Math.hypot(dx, dy);
+  if (comp < COMPRIMENTO_MINIMO) return pontos;
+  const desvio = Math.max(...pontos.map(([x, y]) => Math.abs(dx * (y0 - y) - (x0 - x) * dy) / comp));
+  if (desvio > DESVIO_MAXIMO * comp) return pontos;
+  const ang = Math.atan2(dy, dx);
+  const perto = (alvo: number) => Math.abs(Math.atan2(Math.sin(ang - alvo), Math.cos(ang - alvo))) < ANGULO_EIXO;
+  if (perto(0) || perto(Math.PI)) return [[x0, y0], [x1, y0]];
+  if (perto(Math.PI / 2) || perto(-Math.PI / 2)) return [[x0, y0], [x0, y1]];
+  return [[x0, y0], [x1, y1]];
+}
+
 const chave = (id: string) => `rabisco-desafio:${id}`;
 const caminho = (pontos: Ponto[]) => pontos.map(([x, y], i) => `${i === 0 ? 'M' : 'L'}${x.toFixed(1)} ${y.toFixed(1)}`).join(' ');
 
@@ -25,6 +48,7 @@ export function FiguraRabiscavel({ id, svg, rotulo }: { id: string; svg: string;
   const [tracos, setTracos] = useState<Traco[]>([]);
   const [atual, setAtual] = useState<Traco | null>(null);
   const [carregado, setCarregado] = useState(false);
+  const [reta, setReta] = useState(true);
   const camada = useRef<SVGSVGElement>(null);
 
   useEffect(() => {
@@ -62,7 +86,7 @@ export function FiguraRabiscavel({ id, svg, rotulo }: { id: string; svg: string;
   };
   const soltar = () => {
     if (!atual) return;
-    setTracos([...tracos, atual]);
+    setTracos([...tracos, reta ? { ...atual, pontos: endireitar(atual.pontos) } : atual]);
     setAtual(null);
   };
 
@@ -112,6 +136,14 @@ export function FiguraRabiscavel({ id, svg, rotulo }: { id: string; svg: string;
                 style={{ background: c.valor, boxShadow: cor === c.valor ? '0 0 0 3px var(--background), 0 0 0 5px ' + c.valor : 'none' }}
               />
             ))}
+            <button
+              type="button"
+              aria-pressed={reta}
+              onClick={() => setReta((v) => !v)}
+              className={`${botao} ${reta ? 'bg-primary text-primary-foreground' : 'bg-primary/10 text-primary-text hover:bg-primary/15'}`}
+            >
+              <Ruler className="w-4 h-4" /> Reta {reta ? 'ligada' : 'desligada'}
+            </button>
             <button type="button" disabled={tracos.length === 0} onClick={() => setTracos(tracos.slice(0, -1))} className={`${botao} bg-primary/10 text-primary-text hover:bg-primary/15 disabled:opacity-40`}>
               <Undo2 className="w-4 h-4" /> Desfazer
             </button>
