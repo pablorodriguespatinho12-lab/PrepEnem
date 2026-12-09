@@ -70,6 +70,17 @@ export function FiguraRabiscavel({ id, svg, rotulo }: { id: string; svg: string;
     }
   }, [tracos, carregado, id]);
 
+  // Enquanto o modo editar está ligado, a página inteira não seleciona texto (arrastar para fora da figura
+  // também seleciona o enunciado). Desliga ao sair do modo ou da página.
+  useEffect(() => {
+    if (!editando) return;
+    const antes = document.body.style.userSelect;
+    document.body.style.userSelect = 'none';
+    return () => {
+      document.body.style.userSelect = antes;
+    };
+  }, [editando]);
+
   const ponto = (e: React.PointerEvent): Ponto => {
     const r = camada.current!.getBoundingClientRect();
     return [((e.clientX - r.left) / r.width) * LARGURA, ((e.clientY - r.top) / r.height) * ALTURA];
@@ -77,6 +88,8 @@ export function FiguraRabiscavel({ id, svg, rotulo }: { id: string; svg: string;
 
   const comecar = (e: React.PointerEvent) => {
     if (!editando) return;
+    e.preventDefault(); // sem isto o navegador começa a selecionar/arrastar texto ao segurar o botão
+    window.getSelection()?.removeAllRanges();
     camada.current!.setPointerCapture(e.pointerId);
     setAtual({ cor, pontos: [ponto(e)] });
   };
@@ -94,14 +107,16 @@ export function FiguraRabiscavel({ id, svg, rotulo }: { id: string; svg: string;
   const todos = atual ? [...tracos, atual] : tracos;
 
   return (
-    <div>
+    <div className={editando ? 'select-none' : undefined} onDragStart={(e) => editando && e.preventDefault()}>
       <div className="relative rounded-xl p-2" style={{ background: '#fffdf6' }}>
         <div role="img" aria-label={rotulo} dangerouslySetInnerHTML={{ __html: svg }} />
         <svg
           ref={camada}
           viewBox={`0 0 ${LARGURA} ${ALTURA}`}
           className="absolute inset-2 w-[calc(100%-1rem)] h-[calc(100%-1rem)]"
-          style={{ touchAction: editando ? 'none' : 'auto', pointerEvents: editando ? 'auto' : 'none', cursor: editando ? 'crosshair' : 'default' }}
+          style={{ touchAction: editando ? 'none' : 'auto', pointerEvents: editando ? 'auto' : 'none', cursor: editando ? 'crosshair' : 'default', userSelect: 'none', WebkitUserSelect: 'none' }}
+          onDragStart={(e) => e.preventDefault()}
+          onMouseDown={(e) => e.preventDefault()}
           onPointerDown={comecar}
           onPointerMove={mover}
           onPointerUp={soltar}
