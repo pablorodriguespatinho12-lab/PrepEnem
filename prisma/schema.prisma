@@ -33,6 +33,7 @@ model User {
   calculoProgresso  CalculoProgresso[]
   leituras          RegistroLeitura[]
   rabiscosDesafio   RabiscoDesafio[]
+  anotacoesDesafio  AnotacaoDesafio[]
 
   @@index([username])
   relatosAula RelatoAula[]
@@ -427,9 +428,24 @@ model RabiscoDesafio {
   userId    String
   desafio   String // ex.: "geometria-plana-Desafio 1"
   tracos    Json
+  anotacao  String? @db.Text // o que ele tinha digitado ao lado, no momento do Limpar
   createdAt DateTime @default(now())
 
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@index([userId, desafio, createdAt])
+}
+
+// Anotação digitada ao lado da figura de um desafio (09/12/2026: escrever com o mouse é difícil, digitar é fácil).
+// Uma linha por desafio, atualizada sozinha enquanto ele digita.
+model AnotacaoDesafio {
+  id        String   @id @default(cuid())
+  userId    String
+  desafio   String
+  texto     String   @db.Text
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, desafio])
 }

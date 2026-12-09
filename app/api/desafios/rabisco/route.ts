@@ -16,7 +16,7 @@ export async function POST(request: Request) {
     if (!rabisco) return NextResponse.json({ error: 'Rabisco inválido' }, { status: 400 });
 
     const salvo = await prisma.rabiscoDesafio.create({
-      data: { userId, desafio: rabisco.desafio, tracos: rabisco.tracos },
+      data: { userId, desafio: rabisco.desafio, tracos: rabisco.tracos, anotacao: rabisco.anotacao },
       select: { id: true },
     });
     return NextResponse.json({ ok: true, id: salvo.id });

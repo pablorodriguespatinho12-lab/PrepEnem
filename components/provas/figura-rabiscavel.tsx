@@ -50,7 +50,11 @@ export function FiguraRabiscavel({ id, svg, rotulo }: { id: string; svg: string;
   const [atual, setAtual] = useState<Traco | null>(null);
   const [carregado, setCarregado] = useState(false);
   const [reta, setReta] = useState(true);
+  const [texto, setTexto] = useState('');
+  const [estado, setEstado] = useState<'' | 'guardando' | 'guardado' | 'erro'>('');
+  const [limpando, setLimpando] = useState(false);
   const camada = useRef<SVGSVGElement>(null);
+  const textoCarregado = useRef(false);
 
   useEffect(() => {
     try {
@@ -71,6 +75,43 @@ export function FiguraRabiscavel({ id, svg, rotulo }: { id: string; svg: string;
     }
   }, [tracos, carregado, id]);
 
+  // Anotação digitada ao lado (Pablo, 09/12/2026: "posso digitar msm tipo anotação ao lado"). Abre com o que está
+  // no servidor (vale em outro computador); guarda sozinha 1,2 s depois de parar de digitar.
+  useEffect(() => {
+    let vivo = true;
+    fetch(`/api/desafios/anotacao?desafio=${encodeURIComponent(id)}`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d: { texto?: string } | null) => {
+        if (vivo && d?.texto) setTexto(d.texto);
+      })
+      .catch(() => undefined)
+      .finally(() => {
+        textoCarregado.current = true;
+      });
+    return () => {
+      vivo = false;
+    };
+  }, [id]);
+
+  const mudouTexto = (novo: string) => {
+    setTexto(novo);
+    setEstado('guardando');
+  };
+
+  useEffect(() => {
+    if (estado !== 'guardando' || !textoCarregado.current) return;
+    const espera = setTimeout(() => {
+      fetch('/api/desafios/anotacao', {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ desafio: id, texto }),
+      })
+        .then((r) => setEstado(r.ok ? 'guardado' : 'erro'))
+        .catch(() => setEstado('erro'));
+    }, 1200);
+    return () => clearTimeout(espera);
+  }, [texto, estado, id]);
+
   // Enquanto o modo editar está ligado, a página inteira não seleciona texto (arrastar para fora da figura
   // também seleciona o enunciado). Desliga ao sair do modo ou da página.
   useEffect(() => {
@@ -85,18 +126,21 @@ export function FiguraRabiscavel({ id, svg, rotulo }: { id: string; svg: string;
   // Limpar guarda antes de apagar (Pablo, 09/12/2026: "toda vez que eu limpar... vc guarda aquilo que eu tinha
   // feito para analisar o progresso do meu pensamento"). Se não conseguir guardar, NÃO apaga.
   const limpar = async () => {
-    if (tracos.length === 0) return;
+    if (tracos.length === 0 || limpando) return;
+    setLimpando(true);
     try {
       const r = await fetch('/api/desafios/rabisco', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ desafio: id, tracos }),
+        body: JSON.stringify({ desafio: id, tracos, anotacao: texto }),
       });
       if (!r.ok) throw new Error(String(r.status));
       setTracos([]);
       toast.success('Guardei o que você tinha feito');
     } catch {
       toast.error('Não consegui guardar o rabisco, então não apaguei');
+    } finally {
+      setLimpando(false);
     }
   };
 
@@ -126,6 +170,7 @@ export function FiguraRabiscavel({ id, svg, rotulo }: { id: string; svg: string;
   const todos = atual ? [...tracos, atual] : tracos;
 
   return (
+    <div className="grid gap-4 md:grid-cols-[3fr_2fr]">
     <div className={editando ? 'select-none' : undefined} onDragStart={(e) => editando && e.preventDefault()}>
       <div className="relative rounded-xl p-2" style={{ background: '#fffdf6' }}>
         <div role="img" aria-label={rotulo} dangerouslySetInnerHTML={{ __html: svg }} />
@@ -181,12 +226,31 @@ export function FiguraRabiscavel({ id, svg, rotulo }: { id: string; svg: string;
             <button type="button" disabled={tracos.length === 0} onClick={() => setTracos(tracos.slice(0, -1))} className={`${botao} bg-primary/10 text-primary-text hover:bg-primary/15 disabled:opacity-40`}>
               <Undo2 className="w-4 h-4" /> Desfazer
             </button>
-            <button type="button" disabled={tracos.length === 0} onClick={limpar} className={`${botao} bg-primary/10 text-primary-text hover:bg-primary/15 disabled:opacity-40`}>
+            <button type="button" disabled={tracos.length === 0 || limpando} onClick={limpar} className={`${botao} bg-primary/10 text-primary-text hover:bg-primary/15 disabled:opacity-40`}>
               <Trash2 className="w-4 h-4" /> Limpar
             </button>
           </>
         )}
       </div>
+    </div>
+    <div className="flex flex-col gap-1.5">
+      <label htmlFor={`anotacao-${id}`} className="type-meta font-medium text-muted-foreground">
+        Minhas anotações
+      </label>
+      <textarea
+        id={`anotacao-${id}`}
+        value={texto}
+        onChange={(e) => mudouTexto(e.target.value)}
+        maxLength={5000}
+        placeholder="Escreva aqui o que você descobriu, as contas, as dúvidas..."
+        className="min-h-48 md:min-h-72 w-full resize-y rounded-xl border border-border bg-background p-3 type-body outline-none focus:ring-1 focus:ring-primary/40"
+      />
+      <p className="type-caption text-muted-foreground" aria-live="polite">
+        {estado === 'guardando' && 'Guardando...'}
+        {estado === 'guardado' && 'Guardado'}
+        {estado === 'erro' && 'Não consegui guardar. Tente de novo.'}
+      </p>
+    </div>
     </div>
   );
 }
