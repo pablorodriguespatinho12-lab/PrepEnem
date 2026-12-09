@@ -15,6 +15,12 @@ metadata:
 - `conferir-amostra.cjs` lê 1/5 = 2/10 como "simplificou sem ÷": para decimal, escrever "10 ÷ 5 = 2, então 1 ÷ 5 = 0,2".
 - Linha de `contas()` com cadeia de frações mais observação quebra no meio e o conferidor dá 0: mandar a observação ou o decimal para a linha de baixo.
 - Ampliar fração (1/5 vira 6/30) também dispara o "sem ÷": pôr a prova de volta na tela, (6÷6)/(30÷6) (ver `montar-leva-10.py`).
+- `contas()` põe "=" em toda linha: lado direito começando com "≈" vira "= ≈" na tela, e o conferidor não pega.
 - Na lousa (`amostra-para-lousa.mts`): path só com M L Q C Z, tracejado vira traço cheio (usar cinza), subíndice na legenda pequena fica ilegível (tamanho 6).
 - O gancho `db-guard` barra qualquer script de `scripts/`, mesmo o conversor, que só grava JSON; conferir no código que não usa banco antes de responder ao aviso dele.
   **Why:** o banco de desenvolvimento é o mesmo de produção.
+- Linha de `contas()` que começa com ">" sai "= >" e o conferidor dá 0: inequação vai em `eq()` ou em frase.
+- Frase concatenada sem `<br>` no fim gruda na seguinte ("baentão") e o conferidor dá 0: ver a foto. Tabela larga de times cabe deitada (ver `montar-leva-14.py`).
+- Rótulo de SVG em cima de oval (boca de copo): deixar 15 px de folga; o conferidor não vê a sobreposição.
+- Cone ou pirâmide semelhante: calcular altura e lado do sólido menor e aplicar a fórmula direto; dispensa o "cubo da razão" (`montar-leva-15.py`).
+- Enunciado com 2 tabelas e 700+ letras cabe no 1º quadro com texto 16,5px e tabela 15,5px (`montar-leva-13.py`); 18px estoura.

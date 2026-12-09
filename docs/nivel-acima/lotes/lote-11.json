@@ -1,5 +1,209 @@
 [
  {
+  "id": "cmwz9c4wz000dnmvi7xebrbe5",
+  "nome": "cmwz9c4wz000dnmvi7xebrbe5",
+  "enunciado": "Uma fábrica tem 50 operários com salário de R$ 4.000,00 e 30 supervisores com salário de R$ 10.000,00. O sindicato negociou um aumento de 12% para os operários e um aumento de x% para os supervisores. A empresa estabeleceu que, após os aumentos, (i) o salário médio mensal não pode ultrapassar R$ 7.500,00 e (ii) o total da folha de pagamento não pode exceder R$ 720.000,00. Qual é o maior valor inteiro de x que satisfaz ambas as condições?",
+  "A": "20%",
+  "B": "22%",
+  "C": "24%",
+  "D": "25%",
+  "E": "27%",
+  "resposta": "D",
+  "explicacao": "Operários após aumento: 4.000×1,12 = 4.480 → total 50×4.480 = 224.000. Seja x o aumento dos supervisores: total = 224.000 + 30×10.000(1+x) = 524.000 + 300.000x. Média ≤ 7.500 ⇒ total ≤ 7.500×80 = 600.000 ⇒ 300.000x ≤ 76.000 ⇒ x ≤ 25,33%. O limite de R$ 720.000 é menos restritivo, logo o maior inteiro é 25%."
+ },
+ {
+  "id": "cmwz9ebf9000p12thg3zd8fad",
+  "nome": "cmwz9ebf9000p12thg3zd8fad",
+  "enunciado": "Em uma campanha de marketing, a plataforma A recebeu 3.000 visualizações, 10% clicaram e 3% das que clicaram compraram o produto, com investimento de R$100,00. A plataforma B recebeu 1.500 visualizações, 20% clicaram e 4% das que clicaram compraram, com investimento de R$150,00. Se a equipe aumentar o investimento em 50% em ambas as plataformas, mantendo as mesmas proporções de visualizações, cliques e compras, qual será o novo valor médio de investimento por comprador?",
+  "A": "R$10,00",
+  "B": "R$11,90",
+  "C": "R$12,50",
+  "D": "R$13,00",
+  "E": "R$14,00",
+  "resposta": "B",
+  "explicacao": "Investimento total passa de R$250 para R$375. Visualizações, cliques e compras aumentam proporcionalmente, resultando em 31,5 compradores. O novo custo médio é 375 ÷ 31,5 ≈ R$11,90 por comprador."
+ },
+ {
+  "id": "cmwz9eogj000v12thqu5f04qx",
+  "nome": "cmwz9eogj000v12thqu5f04qx",
+  "enunciado": "Se φ é a solução positiva da equação φ² = φ + 1, então para todo inteiro n≥1 vale φⁿ = Fₙ φ + Fₙ₋₁, onde Fₖ denota o k‑ésimo número de Fibonacci (F₁ = 1, F₂ = 1). Determine o menor n tal que a soma dos coeficientes a e b na escrita φⁿ = aφ + b seja exatamente 34, e indique os valores de a e b.",
+  "A": "n=7, a=13, b=8",
+  "B": "n=8, a=21, b=13",
+  "C": "n=9, a=34, b=21",
+  "D": "n=6, a=8, b=5",
+  "E": "n=10, a=55, b=34",
+  "resposta": "B",
+  "explicacao": "Como a = Fₙ e b = Fₙ₋₁, a + b = Fₙ₊₁. Procurando Fₙ₊₁ = 34, tem‑se F₉ = 34, logo n = 8, a = F₈ = 21 e b = F₇ = 13."
+ },
+ {
+  "id": "d2-acima-mat-01",
+  "nome": "acima-mat-01",
+  "enunciado": "Uma loja quer ganhar 20% do preço de VENDA em cada produto (e não 20% do custo). Um produto custa R$ 240 para a loja. Numa promoção, esse produto é vendido com 10% de desconto sobre o preço de venda. Nessa promoção, o lucro da loja, em porcentagem do custo, é de",
+  "A": "12,5%",
+  "B": "10%",
+  "C": "18%",
+  "D": "30%",
+  "E": "22,5%",
+  "resposta": "A",
+  "explicacao": {
+   "conferencia": "PV = 240/0,8 = 300; PP = 300*0,9 = 270; L = (270-240)/240 = 12,5%. A. B = 20-10; C = 20*0,9; D = 30 reais lidos como %; E = 12,5+10.",
+   "ideia": "Lucro de 20% sobre a venda quer dizer que o custo é os outros 80% da venda: venda = 240 ÷ 0,80 = 300. Com 10% de desconto, a venda cai para 270 e o lucro é 30 sobre um custo de 240.",
+   "pecas": [
+    {
+     "termo": "Lucro sobre a venda",
+     "significado": "O lucro é uma parte do preço de venda, não do custo."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Estas são as fórmulas que a questão usa. Já estão prontas: é só usar.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "porcentagem",
+        "nome": "Custo com lucro sobre a venda",
+        "formula": "custo = venda × (1 − lucro)"
+       },
+       {
+        "figura": "porcentagem",
+        "nome": "Desconto de 10%",
+        "formula": "preço × 0,90"
+       },
+       {
+        "figura": "porcentagem",
+        "nome": "Lucro sobre o custo",
+        "formula": "lucro em reais ÷ custo × 100"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os números do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Custo do produto",
+        "R$ 240"
+       ],
+       [
+        "Lucro desejado",
+        "20% do preço de VENDA"
+       ],
+       [
+        "Desconto na promoção",
+        "10% sobre o preço de venda"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "A questão quer o lucro na promoção, em % do custo.\nPor que dividir pelo custo? A questão pede o lucro em relação ao custo. Se você gastou 200 e ganhou 50, o lucro é 50 ÷ 200 = 25% do custo.\nAgora é só achar cada letra.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "L = (PP − 240) ÷ 240 × 100",
+      "leitura": "lucro em % = o que sobrou em reais ÷ custo × 100",
+      "letras": [
+       {
+        "letra": "L",
+        "oque": "lucro na promoção, em % do custo (o que a questão quer)"
+       },
+       {
+        "letra": "PV",
+        "oque": "preço de venda, sem promoção"
+       },
+       {
+        "letra": "PP",
+        "oque": "preço na promoção"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando PV: o seu jeito",
+     "texto": "Parece certo fazer 240 × 1,20 = 288. Mas esse 20% é do preço de VENDA, não do custo.\nSe o lucro é 20% da venda, o custo é os outros 80% da venda.\n240 = PV × 0,80\nPV = 240 ÷ 0,80 = 300"
+    },
+    {
+     "titulo": "Achando PP (preço na promoção)",
+     "texto": "O desconto de 10% é sobre o preço de venda, 300.\nPP = 300 × 0,90 = 270"
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "L = (270 − 240) ÷ 240 × 100\nL = 30 ÷ 240 × 100 = 12,5\nLetra A. Na promoção a loja ganha 30 reais, que são 12,5% do custo.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "PV",
+        "300"
+       ],
+       [
+        "PP",
+        "270"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: lucro \"sobre a venda\" → o custo é o que resta da venda: divida o custo por (1 − lucro). Depois aplique o desconto na venda.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "custo 240; 20% da venda; desconto 10%"
+       ],
+       [
+        "2. Equação em letras",
+        "L = (PP − 240) ÷ 240 × 100"
+       ],
+       [
+        "3. Achar cada letra",
+        "PV = 300; PP = 270"
+       ],
+       [
+        "4. Substituir",
+        "30 ÷ 240 × 100 = 12,5"
+       ]
+      ]
+     }
+    }
+   ],
+   "seuErro": null,
+   "checagem": {
+    "pergunta": "Custo R$ 80. A loja quer 20% de lucro sobre a venda. Qual o preço de venda?",
+    "opcoes": [
+     "R$ 96",
+     "R$ 100",
+     "R$ 120",
+     "R$ 84"
+    ],
+    "certa": "R$ 100",
+    "resposta": "80 ÷ 0,80 = 100. Os 80 são 80% da venda."
+   }
+  }
+ },
+ {
   "id": "d2-acima-mat-02",
   "nome": "acima-mat-02",
   "enunciado": "Três funcionários, que faltaram 1, 2 e 3 vezes no ano, dividem um bônus de R$ 9 900 em partes inversamente proporcionais ao número de faltas: quem faltou menos recebe mais. A diferença entre o maior e o menor bônus é de",
@@ -159,716 +363,6 @@
     ],
     "certa": "R$ 400",
     "resposta": "2 + 1 = 3 partes. 600 ÷ 3 = 200 por parte. 2 partes = 400."
-   }
-  }
- },
- {
-  "id": "d2-acima-mat-04",
-  "nome": "acima-mat-04",
-  "enunciado": "Uma piscina é enchida por duas torneiras e esvaziada por um ralo. Sozinha, a torneira A enche a piscina em 6 h e a torneira B, em 4 h. O ralo, sozinho, esvazia a piscina cheia em 12 h. Com a piscina vazia, abrem-se as duas torneiras e o ralo ao mesmo tempo. O tempo para encher a piscina é de",
-  "A": "2 h 24 min",
-  "B": "4 h",
-  "C": "5 h",
-  "D": "3 h",
-  "E": "12 h",
-  "resposta": "D",
-  "explicacao": {
-   "conferencia": "1/6+1/4-1/12 = 4/12 = 1/3 por hora; T = 3 h. D. A = ignora o ralo (12/5 h = 2 h 24 min); B = só a torneira B; C = média (6+4)/2; E = tempo do ralo.",
-   "ideia": "Não se somam tempos: somam-se as partes da piscina por hora. A enche 1/6, B enche 1/4 e o ralo tira 1/12, o que dá 1/3 por hora.",
-   "pecas": [
-    {
-     "termo": "Parte por hora",
-     "significado": "Quanto da piscina uma torneira enche em 1 hora: 1 ÷ horas."
-    }
-   ],
-   "passos": [
-    {
-     "titulo": "As fórmulas desta questão",
-     "texto": "Estas são as fórmulas que a questão usa. Já estão prontas: é só usar.",
-     "visual": {
-      "tipo": "formulas",
-      "itens": [
-       {
-        "figura": "caixa",
-        "nome": "Parte por hora",
-        "formula": "1 piscina ÷ horas para encher sozinha"
-       },
-       {
-        "figura": "porcentagem",
-        "nome": "Juntar tudo aberto",
-        "formula": "soma o que enche e tira o que esvazia"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "O que eu tenho",
-     "texto": "Primeiro, tire os números do enunciado.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "O que eu tenho",
-      "cabecalho": [
-       "Informação",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "Torneira A",
-        "enche em 6 h"
-       ],
-       [
-        "Torneira B",
-        "enche em 4 h"
-       ],
-       [
-        "Ralo",
-        "esvazia em 12 h"
-       ],
-       [
-        "Os 3 abertos juntos",
-        "piscina vazia no começo"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "A equação em letras",
-     "texto": "A questão quer o tempo para encher a piscina com tudo aberto.\nPor que 1 ÷ R? Se a piscina enche 1/3 por hora, em 3 horas enche 3 × 1/3 = 1 piscina inteira.\nAgora é só achar cada letra.",
-     "visual": {
-      "tipo": "equacao",
-      "formula": "T = 1 ÷ R, com R = PA + PB − PR",
-      "leitura": "tempo = 1 piscina ÷ parte que enche por hora",
-      "letras": [
-       {
-        "letra": "T",
-        "oque": "tempo para encher (o que a questão quer)"
-       },
-       {
-        "letra": "R",
-        "oque": "parte que enche por hora, tudo aberto"
-       },
-       {
-        "letra": "PA",
-        "oque": "parte por hora da torneira A"
-       },
-       {
-        "letra": "PB",
-        "oque": "parte por hora da torneira B"
-       },
-       {
-        "letra": "PR",
-        "oque": "parte por hora que o ralo tira"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "Achando PA (parte por hora da A)",
-     "texto": "A enche 1 piscina em 6 h. Em 1 h enche a sexta parte.\nPA = 1/6 = 2/12"
-    },
-    {
-     "titulo": "Achando PB (parte por hora da B)",
-     "texto": "B enche 1 piscina em 4 h. Em 1 h enche a quarta parte.\nPB = 1/4 = 3/12"
-    },
-    {
-     "titulo": "Achando PR (parte por hora do ralo)",
-     "texto": "O ralo esvazia 1 piscina em 12 h. Em 1 h tira a 12ª parte.\nPR = 1/12"
-    },
-    {
-     "titulo": "Achando R: o seu jeito",
-     "texto": "Parece certo tirar a média dos tempos: (6 + 4) ÷ 2 = 5 h. Mas tempos não se somam. O que se soma é a parte por hora.\nTorneiras enchem, o ralo tira:\nR = 2/12 + 3/12 − 1/12 = 4/12 = 1/3"
-    },
-    {
-     "titulo": "Volta na equação",
-     "texto": "T = 1 ÷ (1/3) = 3 h\nLetra D. Com o ralo aberto a piscina enche em 3 h.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "As letras",
-      "cabecalho": [
-       "Letra",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "PA",
-        "1/6 = 2/12"
-       ],
-       [
-        "PB",
-        "1/4 = 3/12"
-       ],
-       [
-        "PR",
-        "1/12"
-       ],
-       [
-        "R",
-        "4/12 = 1/3"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "Questão parecida? Faça assim",
-     "texto": "Pista: vários que enchem e esvaziam juntos → some a PARTE POR HORA de cada um (quem esvazia entra negativo); o tempo é 1 ÷ o total.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "A receita",
-      "cabecalho": [
-       "Passo",
-       "Nesta questão"
-      ],
-      "linhas": [
-       [
-        "1. Tabela do que eu tenho",
-        "6 h, 4 h e ralo 12 h"
-       ],
-       [
-        "2. Equação em letras",
-        "T = 1 ÷ R; R = PA + PB − PR"
-       ],
-       [
-        "3. Achar cada letra",
-        "1/6; 1/4; 1/12; R = 1/3"
-       ],
-       [
-        "4. Substituir",
-        "1 ÷ 1/3 = 3 h"
-       ]
-      ]
-     }
-    }
-   ],
-   "seuErro": null,
-   "checagem": {
-    "pergunta": "A enche em 3 h e B enche em 6 h. Juntas, que parte da piscina enchem em 1 h?",
-    "opcoes": [
-     "1/2",
-     "1/9",
-     "1/3",
-     "1/6"
-    ],
-    "certa": "1/2",
-    "resposta": "1/3 + 1/6 = 2/6 + 1/6 = 3/6 = 1/2."
-   }
-  }
- },
- {
-  "id": "d2-acima-mat-05",
-  "nome": "acima-mat-05",
-  "enunciado": "Cinco números inteiros positivos, escritos em ordem crescente (o menor primeiro, podendo haver repetidos), têm média 7, mediana 6 e uma única moda, igual a 4. O maior valor possível para o último número dessa lista é",
-  "A": "15",
-  "B": "13",
-  "C": "14",
-  "D": "21",
-  "E": "11",
-  "resposta": "C",
-  "explicacao": {
-   "conferencia": "Soma = 7*5 = 35; lista 4,4,6,d,e; d=6 daria 2 modas; d=7; e = 35-14-7 = 14. C. A = d=6 (15); B = d=8; D = esquece d (35-14); E = d=10 (e=11).",
-   "ideia": "A moda 4 tem de aparecer 2 vezes e a mediana 6 é o 3º número, então a lista começa com 4, 4, 6. O 4º número não pode ser 6, senão haveria duas modas; o menor possível é 7.",
-   "pecas": [
-    {
-     "termo": "Moda única",
-     "significado": "Só um número aparece mais vezes que todos os outros."
-    },
-    {
-     "termo": "Mediana",
-     "significado": "Com 5 números em ordem, é o do meio, o 3º."
-    }
-   ],
-   "passos": [
-    {
-     "titulo": "As fórmulas desta questão",
-     "texto": "Estas são as fórmulas que a questão usa. Já estão prontas: é só usar.",
-     "visual": {
-      "tipo": "formulas",
-      "itens": [
-       {
-        "figura": "media",
-        "nome": "Média",
-        "formula": "soma ÷ quantidade"
-       },
-       {
-        "figura": "media",
-        "nome": "Mediana de 5 números",
-        "formula": "o 3º, com os números em ordem"
-       },
-       {
-        "figura": "contagem",
-        "nome": "Moda",
-        "formula": "o número que mais aparece"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "O que eu tenho",
-     "texto": "Primeiro, tire os números do enunciado.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "O que eu tenho",
-      "cabecalho": [
-       "Informação",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "Quantidade de números",
-        "5, em ordem crescente"
-       ],
-       [
-        "Média",
-        "7"
-       ],
-       [
-        "Mediana",
-        "6"
-       ],
-       [
-        "Moda única",
-        "4"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "A equação em letras",
-     "texto": "A questão quer o maior valor possível para o último número.\nPor que tirar? Todos somam S. O que já está fixo sai da soma, e o que sobra é o último. Para o último ser o maior, o 4º tem que ser o menor possível.\nAgora é só achar cada letra.",
-     "visual": {
-      "tipo": "equacao",
-      "formula": "E = S − P − D",
-      "leitura": "último = soma de todos − os 3 primeiros − o 4º",
-      "letras": [
-       {
-        "letra": "E",
-        "oque": "último número (o que a questão quer)"
-       },
-       {
-        "letra": "S",
-        "oque": "soma dos 5 números"
-       },
-       {
-        "letra": "P",
-        "oque": "soma dos 3 primeiros"
-       },
-       {
-        "letra": "D",
-        "oque": "menor 4º número possível"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "Achando S (a soma)",
-     "texto": "Média = soma ÷ quantidade, então soma = média × quantidade.\nS = 7 × 5 = 35"
-    },
-    {
-     "titulo": "Achando P (os 3 primeiros)",
-     "texto": "A moda 4 tem que aparecer mais de uma vez. A mediana 6 é o 3º número.\nOs dois 4 só cabem nas 2 primeiras posições.\nA lista começa com 4, 4, 6.\nP = 4 + 4 + 6 = 14"
-    },
-    {
-     "titulo": "Achando D: o seu jeito",
-     "texto": "Parece certo usar o menor 4º número que existe: 6, igual ao 3º. Mas aí o 6 aparece 2 vezes, igual ao 4. Ficam duas modas, e a moda tem que ser única.\nO 4º tem que ser maior que 6.\nD = 7"
-    },
-    {
-     "titulo": "Volta na equação",
-     "texto": "E = 35 − 14 − 7 = 14\nLetra C. A lista é 4, 4, 6, 7, 14. A soma dá 35 e a média 7.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "As letras",
-      "cabecalho": [
-       "Letra",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "S",
-        "35"
-       ],
-       [
-        "P",
-        "14"
-       ],
-       [
-        "D",
-        "7"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "Questão parecida? Faça assim",
-     "texto": "Pista: média, mediana e moda juntas → soma = média × quantidade; fixe os que a moda e a mediana obrigam; confira se não criou uma moda nova.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "A receita",
-      "cabecalho": [
-       "Passo",
-       "Nesta questão"
-      ],
-      "linhas": [
-       [
-        "1. Tabela do que eu tenho",
-        "5 números; média 7; mediana 6; moda 4"
-       ],
-       [
-        "2. Equação em letras",
-        "E = S − P − D"
-       ],
-       [
-        "3. Achar cada letra",
-        "S = 35; P = 14; D = 7"
-       ],
-       [
-        "4. Substituir",
-        "35 − 14 − 7 = 14"
-       ]
-      ]
-     }
-    }
-   ],
-   "seuErro": null,
-   "checagem": {
-    "pergunta": "Cinco números somam 40. Os 4 primeiros somam 29. Qual é o último?",
-    "opcoes": [
-     "11",
-     "10",
-     "12",
-     "9"
-    ],
-    "certa": "11",
-    "resposta": "40 − 29 = 11."
-   }
-  }
- },
- {
-  "id": "d2-acima-mat-06",
-  "nome": "acima-mat-06",
-  "enunciado": "Num conjunto de dados, a média é 10 e o desvio-padrão é 3. Cada valor do conjunto é multiplicado por 2 e, em seguida, somado a 5. O coeficiente de variação (o desvio-padrão dividido pela média) do novo conjunto é de",
-  "A": "30%",
-  "B": "12%",
-  "C": "44%",
-  "D": "60%",
-  "E": "24%",
-  "resposta": "E",
-  "explicacao": {
-   "conferencia": "M = 10*2+5 = 25; S = 3*2 = 6; CV = 6/25 = 24%. E. A = CV antigo (3/10); B = 3/25; C = 11/25 (3*2+5); D = 6/10.",
-   "ideia": "Multiplicar por 2 e somar 5 leva a média a 10 × 2 + 5 = 25. O desvio-padrão só é dobrado, 6, porque somar o mesmo valor em todos não muda o quanto eles se afastam uns dos outros.",
-   "pecas": [
-    {
-     "termo": "Desvio-padrão",
-     "significado": "Mede o quanto os valores se afastam da média."
-    }
-   ],
-   "passos": [
-    {
-     "titulo": "As fórmulas desta questão",
-     "texto": "Estas são as fórmulas que a questão usa. Já estão prontas: é só usar.",
-     "visual": {
-      "tipo": "formulas",
-      "itens": [
-       {
-        "figura": "media",
-        "nome": "Nova média",
-        "formula": "média × k + s (k multiplica, s soma)"
-       },
-       {
-        "figura": "media",
-        "nome": "Novo desvio-padrão",
-        "formula": "desvio × k (somar não muda)"
-       },
-       {
-        "figura": "porcentagem",
-        "nome": "Coeficiente de variação",
-        "formula": "desvio ÷ média × 100"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "O que eu tenho",
-     "texto": "Primeiro, tire os números do enunciado.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "O que eu tenho",
-      "cabecalho": [
-       "Informação",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "Média de antes",
-        "10"
-       ],
-       [
-        "Desvio-padrão de antes",
-        "3"
-       ],
-       [
-        "Mudança em cada valor",
-        "× 2, depois + 5"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "A equação em letras",
-     "texto": "A questão quer o coeficiente de variação do novo conjunto.\nPor que dividir o desvio pela média? Mostra o tamanho do desvio em relação à média. Desvio 6 com média 25 espalha menos que desvio 6 com média 10.\nAgora é só achar cada letra.",
-     "visual": {
-      "tipo": "equacao",
-      "formula": "C = S ÷ M × 100",
-      "leitura": "coeficiente em % = novo desvio ÷ nova média × 100",
-      "letras": [
-       {
-        "letra": "C",
-        "oque": "coeficiente de variação em % (o que a questão quer)"
-       },
-       {
-        "letra": "M",
-        "oque": "nova média"
-       },
-       {
-        "letra": "S",
-        "oque": "novo desvio-padrão"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "Achando M (nova média)",
-     "texto": "A média sofre as duas contas, na mesma ordem.\nM = 10 × 2 + 5 = 25"
-    },
-    {
-     "titulo": "Achando S: o seu jeito",
-     "texto": "Parece certo fazer a mesma conta no desvio: 3 × 2 + 5 = 11.\nMas desvio mede o quanto os valores se afastam uns dos outros. Somar 5 em todos move todos juntos: a distância entre eles não muda. Multiplicar por 2 abre as distâncias ao dobro.\nS = 3 × 2 = 6"
-    },
-    {
-     "titulo": "Volta na equação",
-     "texto": "C = 6 ÷ 25 × 100 = 24\nLetra E. O novo coeficiente é 24%. Antes era 3 ÷ 10 = 30%.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "As letras",
-      "cabecalho": [
-       "Letra",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "M",
-        "25"
-       ],
-       [
-        "S",
-        "6"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "Questão parecida? Faça assim",
-     "texto": "Pista: dados × k + s → a média sofre as duas contas; o desvio só ganha o × k (o + s não muda o espalhamento).",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "A receita",
-      "cabecalho": [
-       "Passo",
-       "Nesta questão"
-      ],
-      "linhas": [
-       [
-        "1. Tabela do que eu tenho",
-        "média 10; desvio 3; × 2, + 5"
-       ],
-       [
-        "2. Equação em letras",
-        "C = S ÷ M × 100"
-       ],
-       [
-        "3. Achar cada letra",
-        "M = 25; S = 6"
-       ],
-       [
-        "4. Substituir",
-        "6 ÷ 25 × 100 = 24"
-       ]
-      ]
-     }
-    }
-   ],
-   "seuErro": null,
-   "checagem": {
-    "pergunta": "Média 8, desvio 2. Cada valor é multiplicado por 3. Qual o novo desvio?",
-    "opcoes": [
-     "6",
-     "24",
-     "8",
-     "2"
-    ],
-    "certa": "6",
-    "resposta": "Só a multiplicação muda o desvio: 2 × 3 = 6."
-   }
-  }
- },
- {
-  "id": "d2-acima-mat-07",
-  "nome": "acima-mat-07",
-  "enunciado": "Um fazendeiro tem 100 m de tela e quer fazer um curral retangular encostado em um muro reto e longo. Só 3 lados precisam de tela, pois o muro serve de quarto lado, e toda a tela é usada. A maior área possível para o curral, em m², é de",
-  "A": "625",
-  "B": "1 250",
-  "C": "1 200",
-  "D": "2 500",
-  "E": "1 111",
-  "resposta": "B",
-  "explicacao": {
-   "conferencia": "2X+Y = 100; A = X(100-2X) = 100X-2X^2; X = 100/4 = 25; Y = 50; A = 1250. B. A = 25*25 (4 lados iguais); C = 30*40 (chute); D = 50*50; E = 3 lados iguais (33,3^2).",
-   "ideia": "Com o muro, a tela cobre 2 lados de medida X e 1 lado de 100 − 2X, e a área X × (100 − 2X) é uma parábola de boca para baixo. O ponto mais alto está em X = 25.",
-   "pecas": [
-    {
-     "termo": "Ponto mais alto da parábola",
-     "significado": "Em uma parábola com a negativo, é o ponto em x = −b ÷ (2 × a)."
-    }
-   ],
-   "passos": [
-    {
-     "titulo": "As fórmulas desta questão",
-     "texto": "Estas são as fórmulas que a questão usa. Já estão prontas: é só usar.",
-     "visual": {
-      "tipo": "formulas",
-      "itens": [
-       {
-        "figura": "retangulo",
-        "nome": "Área do retângulo",
-        "formula": "base × altura"
-       },
-       {
-        "figura": "grafico",
-        "nome": "Ponto mais alto da parábola",
-        "formula": "x = −b ÷ (2 × a)"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "O que eu tenho",
-     "texto": "Primeiro, tire os números do enunciado.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "O que eu tenho",
-      "cabecalho": [
-       "Informação",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "Tela",
-        "100 m, toda usada"
-       ],
-       [
-        "Lados com tela",
-        "3 (o muro é o 4º lado)"
-       ],
-       [
-        "Forma do curral",
-        "retângulo"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "A equação em letras",
-     "texto": "A questão quer a maior área possível do curral.\nPor que multiplicar? A área de um retângulo é base × altura. O que muda é o jeito de repartir os 100 m de tela entre X e Y.\nAgora é só achar cada letra.",
-     "visual": {
-      "tipo": "equacao",
-      "formula": "A = X × Y",
-      "leitura": "área = lado que sai do muro × lado paralelo ao muro",
-      "letras": [
-       {
-        "letra": "A",
-        "oque": "área do curral (o que a questão quer)"
-       },
-       {
-        "letra": "X",
-        "oque": "cada lado que sai do muro (são 2)"
-       },
-       {
-        "letra": "Y",
-        "oque": "lado paralelo ao muro"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "Achando X: o seu jeito",
-     "texto": "Parece certo dividir a tela em 4 lados iguais de 25 m: área 625. Mas o muro faz um lado de graça, então o lado do muro pode ser maior.\nA tela cobre 2X + Y = 100, logo Y = 100 − 2X.\nA = X × (100 − 2X) = 100X − 2X²\nParábola de boca para baixo: a = −2 e b = 100.\nX = −100 ÷ (2 × (−2)) = −100 ÷ (−4) = 25"
-    },
-    {
-     "titulo": "Achando Y (lado paralelo ao muro)",
-     "texto": "Y = 100 − 2X\nY = 100 − 2 × 25 = 100 − 50 = 50"
-    },
-    {
-     "titulo": "Volta na equação",
-     "texto": "A = 25 × 50 = 1 250\nLetra B. O curral é de 25 m por 50 m.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "As letras",
-      "cabecalho": [
-       "Letra",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "X",
-        "25"
-       ],
-       [
-        "Y",
-        "50"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "Questão parecida? Faça assim",
-     "texto": "Pista: perímetro fixo e pedido de área máxima → escreva a área com 1 letra só, vire parábola de boca para baixo e use x = −b ÷ (2 × a).",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "A receita",
-      "cabecalho": [
-       "Passo",
-       "Nesta questão"
-      ],
-      "linhas": [
-       [
-        "1. Tabela do que eu tenho",
-        "100 m de tela; 3 lados"
-       ],
-       [
-        "2. Equação em letras",
-        "A = X × Y; Y = 100 − 2X"
-       ],
-       [
-        "3. Achar cada letra",
-        "X = 25; Y = 50"
-       ],
-       [
-        "4. Substituir",
-        "25 × 50 = 1 250"
-       ]
-      ]
-     }
-    }
-   ],
-   "seuErro": null,
-   "checagem": {
-    "pergunta": "Área = X × (80 − 2X). Em que X a área é máxima?",
-    "opcoes": [
-     "20",
-     "40",
-     "10",
-     "80"
-    ],
-    "certa": "20",
-    "resposta": "Área = 80X − 2X². X = 80 ÷ (2 × 2) = 20."
    }
   }
  }

@@ -1,5 +1,687 @@
 [
  {
+  "id": "d2-escada-mat-ita-equ-00b",
+  "nome": "mat-ita-equ-00b",
+  "enunciado": "Considere os sistemas lineares abaixo, nas incógnitas reais x, y e z, em que m, n e k são constantes reais.\n(I)  x + 2y + z = 4,  2x + 3y − z = 1,  3x + 5y = 5.\n(II)  x + 2y + z = 4,  x + my + nz = 11,  kx + y − z = m − n.\nSabendo que (I) e (II) têm exatamente o mesmo conjunto solução, o valor de k é:",
+  "A": "−2",
+  "B": "5/4",
+  "C": "2",
+  "D": "28/5",
+  "E": "4/5",
+  "resposta": "E",
+  "explicacao": {
+   "conferencia": "I é uma reta: (x, y, z) = ((5 − 5t)/3, t, (7 − t)/3). Em II: t = 0 dá n = 4, t = 1 dá m = 3, e a 3ª dá k · 5/3 − 7/3 = −1, então k = 4/5. Resposta: alternativa E. Erros: Alternativa A = Usou z = 7/3 com sinal de mais: 5k/3 + 7/3 = −1, que dá k = −2; Alternativa B = Inverteu a razão: de 5k = 4 escreveu k = 5/4; Alternativa C = Usou t = 0 com o lado direito trocado: 5k/3 − 7/3 = +1, em vez de −1; Alternativa D = Usou m + n = 7 no lado direito, em vez de m − n.",
+   "ideia": "Somando as duas primeiras equações de I sai a terceira: I não é um ponto, é uma reta de soluções. Para II ter a mesma reta, os pontos dela têm que servir em II, e isso fixa m, n e k.",
+   "pecas": [
+    {
+     "termo": "Sistema indeterminado",
+     "significado": "Tem infinitas soluções. Aqui são os pontos de uma reta, um para cada valor de t."
+    },
+    {
+     "termo": "Mesmo conjunto solução",
+     "significado": "Todo ponto de I serve em II. Como II não pode ter mais pontos, ela também é uma reta."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "texto",
+        "nome": "Dar nome a uma letra",
+        "formula": "y = t, e as outras ficam em função de t"
+       },
+       {
+        "figura": "texto",
+        "nome": "Conta do 1º grau em t",
+        "formula": "vale em 2 valores de t, vale em todos"
+       },
+       {
+        "figura": "porcentagem",
+        "nome": "Frações com o mesmo fundo",
+        "formula": "1/3 + 4/3 = 5/3"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Sistema I",
+        "x + 2y + z = 4; 2x + 3y − z = 1; 3x + 5y = 5"
+       ],
+       [
+        "Sistema II",
+        "x + 2y + z = 4; x + my + nz = 11; kx + y − z = m − n"
+       ],
+       [
+        "Condição",
+        "I e II têm o mesmo conjunto solução"
+       ],
+       [
+        "Quero",
+        "k"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Todo ponto de I tem que servir em II. Escrevo a 3ª equação de II com x, y e z, que vêm da reta do sistema I: achamos nos passos seguintes (com y = t).\nt não tem um valor só: é o nome do y, e cada t dá um ponto da reta. Agora é só achar t, n e m, uma por vez, e voltar nesta equação para achar k.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "k · x + y − z = m − n",
+      "leitura": "a 3ª equação de II, com as soluções de I no lugar de x, y e z",
+      "letras": [
+       {
+        "letra": "k",
+        "oque": "constante da 3ª equação de II (o que a questão quer)"
+       },
+       {
+        "letra": "t",
+        "oque": "nome dado ao y: cada t dá uma solução de I"
+       },
+       {
+        "letra": "n",
+        "oque": "constante do z na 2ª equação de II"
+       },
+       {
+        "letra": "m",
+        "oque": "constante do y na 2ª equação de II"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando t: as soluções do sistema I",
+     "texto": "t não tem um valor só: é o nome do y, e cada t dá um ponto da reta. Vamos achar x e z em função de t."
+    },
+    {
+     "titulo": "Achando t: as soluções do sistema I (2 de 3)",
+     "texto": "Some as duas primeiras equações de I: 3x + 5y + 0z = 5. É a 3ª equação. Uma equação também não traz nada novo quando é a soma de outras duas. Teste: x + y = 7 e x − y = 1 somam 2x = 8; uma 3ª equação 2x = 8 não diz nada além das duas."
+    },
+    {
+     "titulo": "Achando t: as soluções do sistema I (3 de 3)",
+     "texto": "Com 2 equações e 3 letras, sobra 1 letra livre. Exemplo menor: x + y = 5 tem 2 letras e 1 equação, e tem infinitas soluções (a aula Antes)."
+    },
+    {
+     "titulo": "Achando t: x e z em função de t",
+     "texto": "Dê nome a y: y = t. Com t = 1: 3x + 5 = 5, x = 0 e z = 4 − 0 − 2 = 2. Com t = 0: 3x + 0 = 5, x = 5/3 e z = 4 − 5/3 = 7/3. Com t = 4: 3x + 20 = 5, x = −5 e z = 4 + 5 − 8 = 1.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "Alguns pontos de I",
+      "cabecalho": [
+       "t = y",
+       "x",
+       "z"
+      ],
+      "linhas": [
+       [
+        "0",
+        "5/3",
+        "7/3"
+       ],
+       [
+        "1",
+        "0",
+        "2"
+       ],
+       [
+        "4",
+        "−5",
+        "1"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Achando t: x e z em função de t (2 de 2)",
+     "texto": "Com t qualquer: 3x = 5 − 5t, x = (5 − 5t)/3. E z = 4 − x − 2t, com 4 = 12/3 e 2t = 6t/3: z = 12/3 − (5 − 5t)/3 − 6t/3 = (12 − 5 + 5t − 6t)/3 = (7 − t)/3. Teste com t = 1: (7 − 1)/3 = 2, igual ao z de cima."
+    },
+    {
+     "titulo": "Achando n: o ponto t = 0",
+     "texto": "A 1ª equação de II é igual à 1ª de I: já vale. A 2ª, x + my + nz = 11, tem que valer em todo ponto de I."
+    },
+    {
+     "titulo": "Achando n: o ponto t = 0 (2 de 2)",
+     "texto": "Em t = 0 (x = 5/3, y = 0, z = 7/3): 5/3 + n · 7/3 = 11. Para sumir os \"÷ 3\", multiplico os dois lados por 3 (o que faço de um lado faço do outro): 3 vezes 5/3 é 5, n · 7/3 vezes 3 é 7n e 11 · 3 = 33. Fica 5 + 7n = 33, então 7n = 28 (33 − 5) e n = 4."
+    },
+    {
+     "titulo": "Achando m: o ponto t = 1",
+     "texto": "Em t = 1 (x = 0, y = 1, z = 2): 0 + m · 1 + n · 2 = 11. Com n = 4: m + 8 = 11, m = 3.\nA conta em t é de 1º grau e vale em t = 0 e em t = 1, então vale em todo t."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "Agora a 3ª equação de II: kx + y − z = m − n = 3 − 4 = −1. Com x = (5 − 5t)/3 e z = (7 − t)/3 ela é k · (5 − 5t)/3 + t − (7 − t)/3 = −1.\nEm t = 0 (x = 5/3, y = 0, z = 7/3): k · 5/3 − 7/3 = −1. −1 + 7/3 = −3/3 + 7/3 = 4/3, então 5k/3 = 4/3. Vezes 3 nos dois lados: 5k = 4, k = 4/5.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "k",
+        "4/5"
+       ],
+       [
+        "t",
+        "y = t"
+       ],
+       [
+        "n",
+        "4"
+       ],
+       [
+        "m",
+        "3"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Volta na equação (2 de 2)",
+     "texto": "Conferindo em t = 3 (x = −10/3, y = 3, z = 4/3): 4/5 · (−10/3) = −40/15 (em cima com em cima, embaixo com embaixo) = −8/3 (÷ 5). Com 3 = 9/3: −8/3 + 9/3 − 4/3 = −3/3 = −1. Certo.\nResposta: alternativa E."
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"mesmo conjunto solução\" e a 3ª equação de I é a soma das duas primeiras: I é uma reta. Dê nome a y e ponha os pontos da reta em II.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "I é uma reta; y = t; pontos (5/3, 0, 7/3) e (0, 1, 2)"
+       ],
+       [
+        "2. Equação em letras",
+        "k · x + y − z = m − n"
+       ],
+       [
+        "3. Uma letra por vez",
+        "t = 0 dá n = 4; t = 1 dá m = 3; 3ª de II dá k = 4/5"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Os sistemas x + y = 7 e 3x + 3y = 21 têm as mesmas soluções. Com y = t, quanto vale x?",
+    "opcoes": [
+     "7 − t",
+     "7 + t",
+     "t − 7",
+     "21 − t"
+    ],
+    "certa": "7 − t",
+    "resposta": "x + y = 7 dá x = 7 − y = 7 − t. A 2ª equação é a 1ª vezes 3: não traz nada novo."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-equ-00c",
+  "nome": "mat-ita-equ-00c",
+  "enunciado": "Uma pessoa está comparando dois planos de celular só pelo que gasta com ligações, porque a internet é igual nos dois. Plano 1: R$ 30 por mês, com 60 minutos de ligações incluídos; cada minuto além disso custa R$ 0,75. Plano 2: R$ 54 por mês, com 120 minutos incluídos; cada minuto além disso custa R$ 0,50. Ela fala t minutos por mês, com t inteiro, e quer saber a partir de quando o plano 2 compensa. O menor valor de t para o qual o plano 2 fica estritamente mais barato do que o plano 1 é:",
+  "A": "36",
+  "B": "92",
+  "C": "93",
+  "D": "120",
+  "E": "157",
+  "resposta": "C",
+  "explicacao": {
+   "conferencia": "O plano 2 fica em R$ 54 até 120 min. O plano 1 chega a 54 em t = 92 (empate) e passa disso a partir de 93: o menor t com o plano 2 estritamente mais barato é 93. Resposta: alternativa C. Erros: Alternativa A = Usou t > 36, que só vale depois dos 120 minutos; Alternativa B = Parou na igualdade (92): \"mais barato\" pede estritamente menor; Alternativa D = Pegou os 120 minutos incluídos do plano 2; Alternativa E = Contou os 60 minutos incluídos nos dois planos: o plano 2 só compensa com t > 156.",
+   "ideia": "Cada plano tem uma conta por partes. Compare onde elas se cruzam, e lembre que \"estritamente mais barato\" exclui o empate.",
+   "pecas": [
+    {
+     "termo": "Excedente",
+     "significado": "O que passa da franquia (dos minutos já incluídos no plano)."
+    },
+    {
+     "termo": "Estritamente",
+     "significado": "Estritamente mais barato: menor mesmo, sem contar o empate (igual)."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "grafico",
+        "nome": "Plano com franquia",
+        "formula": "R$ 30 + R$ 0,75 · (minutos − 60)"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Plano 1",
+        "R$ 30 · 60 min · R$ 0,75"
+       ],
+       [
+        "Plano 2",
+        "R$ 54 · 120 min · R$ 0,50"
+       ],
+       [
+        "Quero",
+        "menor t com o plano 2 estritamente mais barato"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Cada plano tem um custo que depende de t. Procuro o menor t em que C2 é menor que C1, e não igual.\nAgora é só achar C1 e C2, uma por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "C1 = 30 + 0,75 · (t − 60)  e  C2 = 54",
+      "leitura": "custo do plano 1 depois dos 60 minutos; custo do plano 2 até 120 minutos",
+      "letras": [
+       {
+        "letra": "t",
+        "oque": "minutos falados (o que a questão quer)"
+       },
+       {
+        "letra": "C1",
+        "oque": "custo do plano 1, em reais"
+       },
+       {
+        "letra": "C2",
+        "oque": "custo do plano 2, em reais"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando C1: o excedente do plano 1",
+     "texto": "Até 60 min o plano 1 custa R$ 30. Depois dos 60, cobra R$ 0,75 por minuto além (o excedente). Com t = 70: 70 − 60 = 10 minutos além, e custa 30 + 0,75 · 10 = 37,50. Em letras, depois dos 60 min: C1 = 30 + 0,75 · (t − 60)."
+    },
+    {
+     "titulo": "Achando C2: o plano 2",
+     "texto": "Até 120 minutos, C2 = 54, o preço fixo. Com t = 70 o plano 2 custa 54, mais caro que o plano 1 (37,50). Até 60 min: C1 = 30 e C2 = 54, então o plano 2 não compensa."
+    },
+    {
+     "titulo": "Achando C1: quando passa de 54",
+     "texto": "Entre 60 e 120 min, C2 = 54. O plano 1 passa de 54 quando 0,75 · (t − 60) > 24 (24 = 54 − 30; \">\" lê-se \"maior que\"). Então t − 60 > 24 ÷ 0,75. Multiplicando os dois por 100: 2 400 ÷ 75 = 32 (conferindo: 0,75 · 32 = 24)."
+    },
+    {
+     "titulo": "Achando C1: quando passa de 54 (2 de 2)",
+     "texto": "Se 0,75 · 32 = 24, com t − 60 maior que 32 o plano 1 passa de 54. t − 60 > 32 quer dizer t > 32 + 60 = 92 (some 60 dos dois lados)."
+    },
+    {
+     "titulo": "Achando C1: t = 92 e t = 93",
+     "texto": "Em t = 92: C1 = 30 + 0,75 · 32 = 54 = C2. Empate: o plano 2 ainda não é mais barato.\nEm t = 93: C1 = 30 + 0,75 · 33 = 30 + 24,75 = 54,75 e C2 = 54. O plano 2 é mais barato."
+    },
+    {
+     "titulo": "Achando C2: acima de 120 min",
+     "texto": "Só para conferir: acima de 120 min a resposta não muda, porque já achamos t = 93, que é menor. Aqui os dois cobram excedente. 0,75 · (t − 60) é 0,75 vezes t menos 0,75 vezes 60. Teste com t = 70: 0,75 · 10 = 7,5 e 0,75 · 70 − 45 = 52,5 − 45 = 7,5."
+    },
+    {
+     "titulo": "Achando C2: acima de 120 min (2 de 2)",
+     "texto": "Então C1 = 30 + 0,75 · t − 45 = 0,75 · t − 15. C2 = 54 + 0,5 · (t − 120) = 54 + 0,5 · t − 60 = 0,5 · t − 6 (0,5 · 120 = 60)."
+    },
+    {
+     "titulo": "Achando C2: a diferença acima de 120",
+     "texto": "C1 − C2 = (0,75 · t − 15) − (0,5 · t − 6). Menos na frente do parêntese troca o sinal de cada termo de dentro: − (0,5 · t − 6) vira − 0,5 · t + 6 (teste: 10 − (3 − 1) = 8 e 10 − 3 + 1 = 8). Fica 0,75 · t − 15 − 0,5 · t + 6 = 0,25 · t − 9 (0,75 − 0,5 = 0,25 e −15 + 6 = −9)."
+    },
+    {
+     "titulo": "Achando C2: a diferença acima de 120 (2 de 2)",
+     "texto": "Com t = 36: 0,25 · 36 = 9 e 9 − 9 = 0; para t maior que 36 dá mais que 0, então o plano 2 continua mais barato."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "t = 93: C1 = 54,75 e C2 = 54, então o plano 2 é mais barato. Em t = 92 há empate (54 e 54). O menor t é 93.\nResposta: alternativa C.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "t",
+        "93 minutos"
+       ],
+       [
+        "C1",
+        "R$ 54,75 com t = 93"
+       ],
+       [
+        "C2",
+        "R$ 54 com t = 93"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: Cada plano tem uma conta por partes. Compare onde elas se cruzam e lembre que \"estritamente mais barato\" exclui o empate.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "plano 1: R$ 30, 60 min, R$ 0,75"
+       ],
+       [
+        "1. Tabela do que eu tenho (cont.)",
+        "plano 2: R$ 54, 120 min, R$ 0,50"
+       ],
+       [
+        "2. Equação em letras",
+        "C1 = 30 + 0,75 · (t − 60)  e  C2 = 54"
+       ],
+       [
+        "3. Uma letra por vez",
+        "C1 e C2 por partes; t > 92; menor t inteiro = 93"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Plano M: R$ 20 com 50 min incluídos e R$ 1 por minuto extra. Plano N: R$ 35 fixos. A partir de quantos minutos N fica estritamente mais barato?",
+    "opcoes": [
+     "65",
+     "66",
+     "70",
+     "85"
+    ],
+    "certa": "66",
+    "resposta": "M = 20 + (t − 50) > 35, então t − 50 > 15 e t > 65. O menor inteiro é 66."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-esp-00a",
+  "nome": "mat-ita-esp-00a",
+  "enunciado": "Numa lanchonete, o suco de laranja concentrado é guardado em garrafas de vidro cilíndricas que têm 10 cm de diâmetro interno e 24 cm de altura. No fim do dia, sobrou uma garrafa com o concentrado até 3/4 da altura. Para a degustação grátis do dia seguinte, o dono vai misturar esse concentrado com água, na proporção de 2 partes de concentrado para 1 parte de água, e servir em copos de papel em forma de cone com a ponta para baixo, com 10 cm de diâmetro na boca e 9 cm de altura, comprados a R$ 0,30 cada. Para o suco não derramar, cada copo é servido só até 80% da altura (e não até a borda), e não se servem copos pela metade. Na preparação, 10% da mistura fica agarrada na jarra e nas paredes e se perde. Considere que o suco não faz espuma. Quantos copos o dono consegue servir completamente?",
+  "A": "15",
+  "B": "10",
+  "C": "11",
+  "D": "16",
+  "E": "17",
+  "resposta": "A",
+  "explicacao": {
+   "conferencia": "Concentrado: π · 25 · 18 = 450π; mistura 2:1: 450π ÷ 2 · 3 = 675π; sem a perda de 10%: 675π · 0,9 = 607,5π. Copo a 80%: 75π · 0,512 = 38,4π. 607,5 ÷ 38,4 = 15,8: 15 copos. Resposta: alternativa A. Erros: Alternativa B = Tomou 80% da altura como 80% do volume do copo (60π): 607,5 ÷ 60 = 10,1; Alternativa C = Serviu o concentrado puro, sem água e sem perda: 450 ÷ 38,4 = 11,7; Alternativa D = Arredondou 15,8 para cima: o 16º copo não enche (614,4 é mais que 607,5); Alternativa E = Esqueceu a perda de 10%: 675 ÷ 38,4 = 17,6.",
+   "ideia": "Antes, ache quanto líquido existe de fato: concentrado, mais a água da mistura, menos a perda. Depois, o suco servido até 80% da altura forma um cone menor semelhante ao copo, e o volume vai com o cubo da razão; conte só os copos inteiros.",
+   "pecas": [
+    {
+     "termo": "Semelhante",
+     "significado": "Mesmo formato, tamanho diferente: tudo cresce na mesma razão."
+    },
+    {
+     "termo": "Partes",
+     "significado": "2 partes de concentrado e 1 de água: a mistura tem 3 partes, e o concentrado é 2 delas."
+    },
+    {
+     "termo": "Copos inteiros",
+     "significado": "Só conta o copo que enche: 15 copos e um pouco são 15."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "circulo",
+        "nome": "π (pi)",
+        "formula": "número fixo, cerca de 3,14"
+       },
+       {
+        "figura": "cilindro",
+        "nome": "Volume do cilindro",
+        "formula": "π · raio · raio · altura"
+       },
+       {
+        "figura": "cone",
+        "nome": "Volume do cone",
+        "formula": "⅓ · π · raio · raio · altura"
+       },
+       {
+        "figura": "cone",
+        "nome": "Por que ⅓",
+        "formula": "cilindro 225π; cone 225π ÷ 3 = 75π"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Garrafa",
+        "diâmetro 10 cm, altura 24 cm, concentrado até 3/4"
+       ],
+       [
+        "Mistura",
+        "2 partes de concentrado para 1 de água"
+       ],
+       [
+        "Perda",
+        "10% da mistura"
+       ],
+       [
+        "Copo (cone)",
+        "diâmetro 10 cm, altura 9 cm"
+       ],
+       [
+        "Servir",
+        "até 80% da altura do copo"
+       ],
+       [
+        "Preço do copo",
+        "R$ 0,30: não entra na conta"
+       ],
+       [
+        "Quero",
+        "número de copos completos"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "O desenho",
+     "texto": "Veja o copo: um cone com a ponta para baixo, 10 cm de diâmetro e 9 cm de altura. O suco sobe só 80 de cada 100 partes da altura (80%) e forma um cone menor.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "copo-cone-80",
+      "rotulos": []
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Cada copo leva uma porção P de mistura; a mistura útil é U. Dividindo, vê-se quantos copos. U nasce de G, o concentrado da garrafa: com a água dá M, e depois da perda dá U.\nAgora é só achar G, M, U e P, uma por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "N = U ÷ P",
+      "leitura": "número de copos = mistura que sobrou depois da perda ÷ volume de um copo, só copos inteiros",
+      "letras": [
+       {
+        "letra": "N",
+        "oque": "número de copos (o que a questão quer)"
+       },
+       {
+        "letra": "G",
+        "oque": "concentrado da garrafa, em cm³"
+       },
+       {
+        "letra": "M",
+        "oque": "mistura pronta, com a água, em cm³"
+       },
+       {
+        "letra": "U",
+        "oque": "mistura útil, a que sobra depois da perda de 10%, em cm³"
+       },
+       {
+        "letra": "P",
+        "oque": "porção de suco de um copo servido a 80% da altura, em cm³"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando G: o concentrado da garrafa",
+     "texto": "3/4 de 24: 24 ÷ 4 = 6 e 6 · 3 = 18 cm de altura. Raio = diâmetro ÷ 2 = 5 cm. Volume = π · raio · raio · altura = π · 5 · 5 · 18 = π · 25 · 18. 25 · 18 = 250 + 200 = 450. G = 450π cm³ (π é só um número fixo; vai se cortar no fim)."
+    },
+    {
+     "titulo": "Achando M: a mistura com água",
+     "texto": "2 partes de concentrado para 1 de água: 3 partes no total. O concentrado (450π) é 2 partes: 1 parte = 450π ÷ 2 = 225π (400 ÷ 2 = 200 e 50 ÷ 2 = 25). A mistura tem 3 partes: M = 3 · 225π = 675π cm³."
+    },
+    {
+     "titulo": "Achando U: depois da perda",
+     "texto": "Perde 10%, então fica 90% = 90 ÷ 100 = 0,9 da mistura. 675 · 0,9: 675 · 9 = 6 075 (675 · 10 = 6 750 menos 675) e uma casa depois da vírgula: 607,5. U = 607,5π cm³."
+    },
+    {
+     "titulo": "Achando P: o copo cheio",
+     "texto": "O sinal ⅓ se lê um terço: é dividir por 3. Volume do cone = ⅓ · π · raio · raio · altura = ⅓ · π · 5 · 5 · 9. 25 · 9 = 225 e 225 ÷ 3 = 75. O copo cheio tem 75π cm³."
+    },
+    {
+     "titulo": "Achando P: o copo a 80% (2 de 3)",
+     "texto": "80% = 80 ÷ 100 = 0,8. O suco é um cone menor, com o mesmo formato do copo: cada medida dele é 0,8 vez a do copo. O volume depende de 3 medidas, então vai com 0,8 · 0,8 · 0,8: 0,8 · 0,8 = 0,64 e 0,64 · 0,8 = 0,512.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "copo-cone-80",
+      "rotulos": [
+       "7,2 cm",
+       "8 cm"
+      ]
+     }
+    },
+    {
+     "titulo": "Achando P: o copo a 80% (3 de 3)",
+     "texto": "75π · 0,512: 75 · 512 = 38 400 (75 · 500 = 37 500 e 75 · 12 = 900). 0,512 tem três casas depois da vírgula, então 38 400 vira 38,4. P = 38,4π cm³."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "N = 607,5π ÷ 38,4π. O π some: 6π ÷ 3π = 2, igual a 6 ÷ 3. Fica 607,5 ÷ 38,4 = 6 075 ÷ 384 (vezes 10 nos dois). 384 · 15 = 5 760 (10x: 3 840; 5x: 1 920) e sobram 315, menos que 384: dá 15 e pouco.\nSó os completos: 15 · 38,4 = 576 cabe em 607,5; 16 · 38,4 = 614,4 passa.\nResposta: alternativa A.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "G",
+        "450π cm³"
+       ],
+       [
+        "M",
+        "675π cm³"
+       ],
+       [
+        "U",
+        "607,5π cm³"
+       ],
+       [
+        "P",
+        "38,4π cm³"
+       ],
+       [
+        "N",
+        "15 copos"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: servir até 80% da altura forma um cone menor de mesmo formato: o volume vai com 0,8 · 0,8 · 0,8; antes de dividir, ache o líquido de verdade (mistura com água, menos a perda).",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "garrafa 10 × 24 até 3/4; mistura 2:1; perda 10%"
+       ],
+       [
+        "1. Tabela do que eu tenho (cont.)",
+        "copo cone a 80%"
+       ],
+       [
+        "2. Equação em letras",
+        "N = U ÷ P"
+       ],
+       [
+        "3. Uma letra por vez",
+        "G = 450π; M = 675π; U = 607,5π; P = 38,4π; N = 15"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Sobraram 100π cm³ de suco, misturado com água na proporção de 1 parte de suco para 1 de água. Cada copo cônico cheio tem 20π cm³ e é servido até 50% da altura. Sem perdas, quantos copos?",
+    "opcoes": [
+     "20",
+     "40",
+     "80",
+     "160"
+    ],
+    "certa": "80",
+    "resposta": "Mistura: 100π é 1 parte, então 2 partes = 200π. A 50% da altura o volume é (1/2)³ = 1/8 de 20π = 2,5π. 200 ÷ 2,5 = 80."
+   },
+   "seuErro": null
+  }
+ },
+ {
   "id": "d2-escada-mat-ita-esp-00b",
   "nome": "mat-ita-esp-00b",
   "enunciado": "Um copo tem a forma de uma pirâmide de base quadrada, de lado 6 cm e altura 20 cm, e está apoiado na ponta, com bebida até 16 cm de altura. Bebe-se 30 mL e, em seguida, o copo é virado e apoiado na base quadrada. Qual é, aproximadamente, a altura da bebida no copo virado?",
@@ -503,732 +1185,6 @@
     ],
     "certa": "13 cm",
     "resposta": "Soma das medidas: 76 ÷ 4 = 19; soma dos produtos: 192 ÷ 2 = 96. Diagonal ao quadrado = 19 · 19 − 2 · 96 = 361 − 192 = 169, e 13 · 13 = 169."
-   },
-   "seuErro": null
-  }
- },
- {
-  "id": "d2-escada-mat-ita-esp-00d",
-  "nome": "mat-ita-esp-00d",
-  "enunciado": "Uma loja vende 8 bolas de gude idênticas, de raio r desconhecido, em duas embalagens. Na caixa cúbica, as bolas ficam em 2 camadas de 4, encostadas umas nas outras e nas paredes. No tubo cilíndrico, ficam em 4 camadas de 2 bolas, cada camada bem em cima da outra (empilhadas retas, sem encaixe), encostadas umas nas outras, nas paredes e nas duas tampas. A fração vazia de uma embalagem é o volume que não é bola dividido pelo volume dela. A loja quer fabricar uma caixa nova, com a mesma base quadrada da caixa cúbica, só que mais alta, para que a fração vazia dela seja igual à do tubo. Use π = 3. Em quantos por cento a altura da caixa nova é maior que a da caixa cúbica?",
-  "A": "16,7%",
-  "B": "33,3%",
-  "C": "66,7%",
-  "D": "50%",
-  "E": "100%",
-  "resposta": "D",
-  "explicacao": {
-   "conferencia": "8 bolas: 8 · 4r³ = 32r³. Tubo: 3 · (2r)² · 8r = 96r³, bolas 32/96 = 1/3. Caixa nova: bolas 1/3, volume 3 · 32r³ = 96r³; base 16r², altura 96r³ ÷ 16r² = 6r. (6r − 4r) ÷ 4r = 1/2 = 50%. Resposta: alternativa D. Erros: Alternativa A = Subtraiu as frações vazias do tubo e da caixa cúbica, 2/3 − 1/2 = 1/6, e deu os pontos percentuais; Alternativa B = Dividiu a diferença das alturas pela altura nova, 2r ÷ 6r, e não pela da caixa cúbica; Alternativa C = Respondeu a fração vazia do tubo, 2/3; Alternativa E = Comparou os volumes vazios do tubo e da caixa cúbica, 64r³ contra 32r³.",
-   "ideia": "Dê o raio r às bolas: tudo vira múltiplo de r³ e o r some das frações. Fração vazia igual à do tubo quer dizer que as bolas ocupam a mesma fração do volume: ache o volume da caixa nova, depois a altura, e compare com a base certa.",
-   "pecas": [
-    {
-     "termo": "Fração vazia",
-     "significado": "Volume que não é bola ÷ volume da embalagem. Não depende do tamanho do r."
-    },
-    {
-     "termo": "Mesma fração",
-     "significado": "Se as bolas são 1/3 do total, o total é 3 vezes as bolas."
-    },
-    {
-     "termo": "Base da porcentagem",
-     "significado": "\"Maior que\" divide pelo valor de antes, a caixa cúbica."
-    }
-   ],
-   "passos": [
-    {
-     "titulo": "As fórmulas desta questão",
-     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
-     "visual": {
-      "tipo": "formulas",
-      "itens": [
-       {
-        "figura": "esfera",
-        "nome": "Volume da esfera",
-        "formula": "4/3 · π · r · r · r"
-       },
-       {
-        "figura": "cilindro",
-        "nome": "Volume do cilindro",
-        "formula": "π · raio · raio · altura"
-       },
-       {
-        "figura": "caixa",
-        "nome": "Volume da caixa",
-        "formula": "base · altura"
-       },
-       {
-        "figura": "porcentagem",
-        "nome": "Quantos % maior",
-        "formula": "(novo − antigo) ÷ antigo · 100"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "O que eu tenho",
-     "texto": "Primeiro, tire os dados do enunciado.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "O que eu tenho",
-      "cabecalho": [
-       "Informação",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "Bolas",
-        "8, idênticas, raio r desconhecido"
-       ],
-       [
-        "Caixa cúbica",
-        "2 camadas de 4 bolas"
-       ],
-       [
-        "Tubo cilíndrico",
-        "4 camadas de 2 bolas, encostadas nas tampas"
-       ],
-       [
-        "Caixa nova",
-        "mesma base da cúbica, mais alta, mesma fração vazia do tubo"
-       ],
-       [
-        "π",
-        "3"
-       ],
-       [
-        "Quero",
-        "em quantos % a altura da caixa nova é maior"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "O desenho",
-     "texto": "Veja a caixa cúbica: 8 bolas de raio r, 2 camadas de 4, encostadas umas nas outras e nas paredes.",
-     "visual": {
-      "tipo": "diagrama",
-      "nome": "caixa-bolas-2x2x2",
-      "rotulos": []
-     }
-    },
-    {
-     "titulo": "A equação em letras",
-     "texto": "Quanto mais, sobre o que era antes: a diferença das alturas dividida pela altura da caixa cúbica. A altura nova vem do volume novo, e esse vem da fração do tubo.\nAgora é só achar O, G, T, F, V e N, uma por vez.",
-     "visual": {
-      "tipo": "equacao",
-      "formula": "P = (N − O) ÷ O · 100",
-      "leitura": "percentual = (altura nova − altura da caixa cúbica) ÷ altura da caixa cúbica · 100",
-      "letras": [
-       {
-        "letra": "P",
-        "oque": "quantos por cento a altura da caixa nova é maior (o que a questão quer)"
-       },
-       {
-        "letra": "O",
-        "oque": "altura da caixa cúbica (a original), em r"
-       },
-       {
-        "letra": "N",
-        "oque": "altura da caixa nova, em r"
-       },
-       {
-        "letra": "V",
-        "oque": "volume da caixa nova, em r³"
-       },
-       {
-        "letra": "F",
-        "oque": "fração do tubo ocupada pelas bolas"
-       },
-       {
-        "letra": "T",
-        "oque": "volume do tubo, em r³"
-       },
-       {
-        "letra": "G",
-        "oque": "volume das 8 bolas de gude, em r³"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "Achando O: a altura da caixa cúbica",
-     "texto": "Diâmetro da bola = 2 · raio = 2r. Duas bolas lado a lado ocupam 2 · 2r = 4r. A caixa cúbica tem 2 bolas por aresta: O = 4r, e a base é 4r por 4r.",
-     "visual": {
-      "tipo": "diagrama",
-      "nome": "caixa-bolas-2x2x2",
-      "rotulos": [
-       "",
-       "4r"
-      ]
-     }
-    },
-    {
-     "titulo": "Achando G: as 8 bolas",
-     "texto": "Volume da esfera = 4/3 · π · r · r · r. Com π = 3: 4/3 · 3 = 12/3 = 4, então cada bola tem 4 · r³ (r³ = r · r · r). Oito bolas: G = 8 · 4 · r³ = 32 · r³."
-    },
-    {
-     "titulo": "Achando T: o tubo",
-     "texto": "Duas bolas lado a lado: o diâmetro do tubo é 4r e o raio 2r. 4 camadas de 2r: altura 8r. Volume = π · raio · raio · altura = 3 · 2r · 2r · 8r = 3 · 4 · 8 · r³. 3 · 4 = 12 e 12 · 8 = 96. T = 96 · r³.",
-     "visual": {
-      "tipo": "diagrama",
-      "nome": "tubo-bolas-4x2",
-      "rotulos": [
-       "",
-       "4r",
-       "8r",
-       "raio do tubo: 2r"
-      ]
-     }
-    },
-    {
-     "titulo": "Achando F: a fração das bolas no tubo",
-     "texto": "F = G ÷ T = 32 ÷ 96. Como 96 = 3 · 32, F = 1/3: as bolas são 1/3 do tubo (o vazio é 2/3). O r³ some na divisão."
-    },
-    {
-     "titulo": "Achando V: o volume da caixa nova",
-     "texto": "A caixa nova tem a mesma fração vazia, 2/3, então as 8 bolas ocupam 1/3 dela. Se 32 é 1/3 do total, o total é 3 · 32 = 96. Teste: se 5 é 1/3 do total, o total é 15. V = 96 · r³."
-    },
-    {
-     "titulo": "Achando N: a altura da caixa nova",
-     "texto": "Volume = base · altura, com base 4r · 4r = 16 · r · r. 96 · r · r · r = 16 · r · r · N. 96 ÷ 16 = 6 e (r · r · r) ÷ (r · r) = r. Logo N = 6r.",
-     "visual": {
-      "tipo": "diagrama",
-      "nome": "caixa-nova-6r",
-      "rotulos": [
-       "4r",
-       "2r",
-       "6r",
-       "4r"
-      ]
-     }
-    },
-    {
-     "titulo": "Volta na equação",
-     "texto": "P = (N − O) ÷ O · 100 = (6r − 4r) ÷ 4r · 100. 6r − 4r = 2r, e 2r ÷ 4r = 2/4 = 1/2 (o r some). 1/2 · 100 = 50.\nAtenção: dividir por 6r, a altura nova, dá 1/3 = 33,3%; a base é a caixa de antes.\nResposta: alternativa D.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "As letras",
-      "cabecalho": [
-       "Letra",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "O",
-        "4r"
-       ],
-       [
-        "G",
-        "32r³"
-       ],
-       [
-        "T",
-        "96r³"
-       ],
-       [
-        "F",
-        "1/3"
-       ],
-       [
-        "V",
-        "96r³"
-       ],
-       [
-        "N",
-        "6r"
-       ],
-       [
-        "P",
-        "50%"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "Questão parecida? Faça assim",
-     "texto": "Pista: raio desconhecido → tudo é múltiplo de r³ e o r some; mesma fração vazia quer dizer bolas na mesma fração do volume, e \"maior que\" divide pelo valor de antes.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "A receita",
-      "cabecalho": [
-       "Passo",
-       "Nesta questão"
-      ],
-      "linhas": [
-       [
-        "1. Tabela do que eu tenho",
-        "8 bolas; caixa 2 × 2 × 2; tubo 4 × 2"
-       ],
-       [
-        "1. Tabela do que eu tenho (cont.)",
-        "caixa nova, mesma base e mesma fração do tubo; π = 3"
-       ],
-       [
-        "2. Equação em letras",
-        "P = (N − O) ÷ O · 100"
-       ],
-       [
-        "3. Uma letra por vez",
-        "O = 4r; G = 32r³; T = 96r³; F = 1/3; V = 96r³; N = 6r"
-       ],
-       [
-        "3. Uma letra por vez (cont.)",
-        "P = 50%"
-       ]
-      ]
-     }
-    }
-   ],
-   "checagem": {
-    "pergunta": "As bolas de uma caixa somam 10 cm³ e ocupam 1/2 dela, que tem base de 5 cm². Uma caixa nova, com a mesma base, deve deixar as bolas ocupando só 1/4. A altura nova é maior em quantos por cento?",
-    "opcoes": [
-     "100%",
-     "50%",
-     "200%",
-     "25%"
-    ],
-    "certa": "100%",
-    "resposta": "Se 10 é metade, o total é 20 e a altura é 20 ÷ 5 = 4. Se 10 é 1/4, o total é 40 e a altura é 40 ÷ 5 = 8. (8 − 4) ÷ 4 = 1 = 100%."
-   },
-   "seuErro": null
-  }
- },
- {
-  "id": "d2-escada-mat-ita-est-00a",
-  "nome": "mat-ita-est-00a",
-  "enunciado": "Uma escola acompanha a média de Matemática das três turmas do 9º ano. O quadro mostra o que se sabe da última prova. A média 6,5 do 9º B inclui 6 alunos que fizeram uma prova adaptada e tiraram 8,0 cada um; a coordenação decidiu tirar esses 6 alunos do cálculo da escola, e as notas dos demais continuam valendo. A meta é que a média das três turmas, sem esses 6 alunos, seja de 6,2, no mínimo. Qual precisa ser, no mínimo, a média do 9º C para a escola atingir a meta?\n\nTurma | Alunos | Média na prova\n9º A | 30 | 5,8\n9º B | 20% a mais que o 9º A | 6,5\n9º C | 4 para cada 5 do 9º A | ?\n\nEssa média deverá ser de:",
-  "A": "4,7",
-  "B": "6,25",
-  "C": "6,3",
-  "D": "6,85",
-  "E": "6,7",
-  "resposta": "E",
-  "explicacao": {
-   "conferencia": "Alunos que contam: 30 + 30 + 24 = 84; pontos que a escola precisa: 84 · 6,2 = 520,8. O 9º A tem 174 e o 9º B, sem os 6, tem 234 − 48 = 186. Faltam 520,8 − 174 − 186 = 160,8, e 160,8 ÷ 24 = 6,7. Resposta: alternativa E. Erros: Alternativa A = Tirou os 6 alunos do número de alunos, mas deixou as notas deles nos pontos do 9º B; Alternativa B = Esqueceu de tirar os 6 alunos da conta; Alternativa C = Fez a média simples das médias, sem pesos: 3 · 6,2 − 5,8 − 6,5; Alternativa D = Leu \"20% a mais\" como \"20% a menos\": o 9º B teria 24 alunos.",
-   "ideia": "Os pesos vêm escondidos: 20% a mais e 4 para cada 5 viram número de alunos. Tire do 9º B os 6 alunos e as notas deles, ache os pontos que a escola precisa e desconte os do 9º A e do 9º B.",
-   "pecas": [
-    {
-     "termo": "Média",
-     "significado": "A soma das notas dividida pela quantidade de alunos. Por isso soma = média × quantidade."
-    },
-    {
-     "termo": "Média ponderada",
-     "significado": "Média de turmas de tamanhos diferentes: some os pontos de cada turma e divida pelo total de alunos."
-    }
-   ],
-   "passos": [
-    {
-     "titulo": "As fórmulas desta questão",
-     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
-     "visual": {
-      "tipo": "formulas",
-      "itens": [
-       {
-        "figura": "media",
-        "nome": "Média",
-        "formula": "soma ÷ quantidade; soma = média × quantidade"
-       },
-       {
-        "figura": "porcentagem",
-        "nome": "20% a mais",
-        "formula": "novo = antigo × 1,20"
-       },
-       {
-        "figura": "texto",
-        "nome": "Razão 4 para 5",
-        "formula": "turma C = 4/5 da turma A"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "O que eu tenho",
-     "texto": "Primeiro, tire os dados do enunciado.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "O que eu tenho",
-      "cabecalho": [
-       "Informação",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "9º A",
-        "30 alunos, média 5,8"
-       ],
-       [
-        "9º B",
-        "20% a mais que o 9º A, média 6,5"
-       ],
-       [
-        "9º C",
-        "4 alunos para cada 5 do 9º A, média ?"
-       ],
-       [
-        "Fora da conta",
-        "6 alunos do 9º B, nota 8,0 cada"
-       ],
-       [
-        "Meta",
-        "média 6,2 no mínimo, sem esses 6"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "A equação em letras",
-     "texto": "A escola precisa de um total de pontos. Tirando os pontos do 9º A e os do 9º B que contam, o que sobra é do 9º C, e dividimos pelos alunos dele.\nO quadro não dá o número de alunos do 9º B nem do 9º C: primeiro acho H e L. Depois T, W e Q, uma por vez.",
-     "visual": {
-      "tipo": "equacao",
-      "formula": "M = (T − W − Q) ÷ L",
-      "leitura": "média do 9º C = pontos que faltam para o 9º C ÷ alunos do 9º C",
-      "letras": [
-       {
-        "letra": "M",
-        "oque": "média do 9º C (o que a questão quer)"
-       },
-       {
-        "letra": "T",
-        "oque": "pontos que a escola precisa, sem os 6 alunos"
-       },
-       {
-        "letra": "W",
-        "oque": "pontos do 9º A"
-       },
-       {
-        "letra": "Q",
-        "oque": "pontos do 9º B que contam, sem os 6"
-       },
-       {
-        "letra": "H",
-        "oque": "alunos do 9º B"
-       },
-       {
-        "letra": "L",
-        "oque": "alunos do 9º C"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "Achando H: alunos do 9º B",
-     "texto": "20% a mais que o 9º A: 20% de 30 = 30 ÷ 5 = 6 (20 de cada 100 é 1 de cada 5).\nH = 30 + 6 = 36 alunos."
-    },
-    {
-     "titulo": "Achando L: alunos do 9º C",
-     "texto": "4 para cada 5 do 9º A. Em 30 alunos do 9º A cabem 30 ÷ 5 = 6 grupos de 5.\nCada grupo vale 4 do 9º C: 6 · 4 = 24. L = 24 alunos."
-    },
-    {
-     "titulo": "Achando T: pontos que a escola precisa",
-     "texto": "Alunos que contam: 30 + (36 − 6) + 24 = 30 + 30 + 24 = 84.\nPontos = média × alunos: 84 · 6,2. 84 · 6 = 504 e 84 · 0,2 = 16,8. Então 504 + 16,8 = 520,8. T = 520,8."
-    },
-    {
-     "titulo": "Achando W: pontos do 9º A",
-     "texto": "30 · 5,8: 30 · 5 = 150 e 30 · 0,8 = 24.\nEntão 150 + 24 = 174. W = 174."
-    },
-    {
-     "titulo": "Achando Q: pontos do 9º B que contam",
-     "texto": "Os 36 alunos do 9º B somam 36 · 6,5: 36 · 6 = 216 e 36 · 0,5 = 18, então 234 pontos.\nOs 6 que saem somam 6 · 8,0 = 48.\nQ = 234 − 48 = 186 (de 30 alunos)."
-    },
-    {
-     "titulo": "Volta na equação",
-     "texto": "M = (520,8 − 174 − 186) ÷ 24.\n520,8 − 174 = 346,8 e 346,8 − 186 = 160,8. Então M = 160,8 ÷ 24.\n24 · 6 = 144 e sobra 160,8 − 144 = 16,8. 24 · 0,7 = 16,8. Então M = 6 + 0,7 = 6,7.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "As letras",
-      "cabecalho": [
-       "Letra",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "H",
-        "36 alunos"
-       ],
-       [
-        "L",
-        "24 alunos"
-       ],
-       [
-        "T",
-        "520,8 pontos"
-       ],
-       [
-        "W",
-        "174 pontos"
-       ],
-       [
-        "Q",
-        "186 pontos"
-       ],
-       [
-        "M",
-        "6,7"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "Volta na equação (2 de 2)",
-     "texto": "Resposta: alternativa E. Conferindo: 174 + 186 + 24 · 6,7 = 174 + 186 + 160,8 = 520,8, e 520,8 ÷ 84 = 6,2 (84 · 6 = 504, sobram 16,8, e 84 · 0,2 = 16,8)."
-    },
-    {
-     "titulo": "Questão parecida? Faça assim",
-     "texto": "Pista: média de turmas com pesos escondidos → ponha cada peso em número de alunos, tire do cálculo o que o texto manda tirar, ache os pontos que a escola precisa e desconte os que já tem.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "A receita",
-      "cabecalho": [
-       "Passo",
-       "Nesta questão"
-      ],
-      "linhas": [
-       [
-        "1. Tabela do que eu tenho",
-        "9º A: 30 e 5,8; 9º B: 36 e 6,5, menos 6 de 8,0; 9º C: 24 e ?"
-       ],
-       [
-        "1. Tabela do que eu tenho (cont.)",
-        "meta 6,2"
-       ],
-       [
-        "2. Equação em letras",
-        "M = (T − W − Q) ÷ L"
-       ],
-       [
-        "3. Uma letra por vez",
-        "H = 36; L = 24; T = 520,8; W = 174; Q = 186; M = 6,7"
-       ]
-      ]
-     }
-    }
-   ],
-   "checagem": {
-    "pergunta": "Turma de 20 alunos, média 5,5. Entram 5 alunos e a turma de 25 precisa de média 6,0. Qual a média dos 5 que entraram?",
-    "opcoes": [
-     "6,0",
-     "6,5",
-     "8,0",
-     "7,5"
-    ],
-    "certa": "8,0",
-    "resposta": "Pontos: 25 · 6,0 = 150. Já tem 20 · 5,5 = 110. Faltam 40, e 40 ÷ 5 = 8,0."
-   },
-   "seuErro": null
-  }
- },
- {
-  "id": "d2-escada-mat-ita-est-00b",
-  "nome": "mat-ita-est-00b",
-  "enunciado": "Numa turma de 11 alunos, as notas inteiras (de 0 a 10) de um simulado estão na tabela, e a mediana é 7. Dois alunos que haviam faltado fazem a prova depois, e a turma passa a ter 13 alunos. A escola exige nota mínima 6 para aprovação. Deseja-se que a mediana das 13 notas seja exatamente 6. Sem importar qual aluno tirou qual nota (o par {5, 6} é o mesmo que {6, 5}), quantos pares de notas dos dois alunos atendem a essa condição?\n\nNota | 4 | 5 | 7 | 8 | 10\nAlunos | 2 | 3 | 3 | 2 | 1",
-  "A": "7",
-  "B": "6",
-  "C": "11",
-  "D": "13",
-  "E": "21",
-  "resposta": "A",
-  "explicacao": {
-   "conferencia": "Com 13 notas a mediana é a 7ª. Há 5 notas abaixo de 6, então as duas novas são ≤ 6 e no máximo uma é menor que 6. Pares: {6, 6} (1) e {6, k} com k de 0 a 5 (6). Total 1 + 6 = 7. Resposta: alternativa A. Erros: Alternativa B = Esqueceu o par {6, 6}: contou só um 6 com outra nota de 0 a 5; Alternativa C = Deixou a outra nota livre: um 6 e qualquer nota de 0 a 10; Alternativa D = Contou pares ordenados: (6, k) e (k, 6) separados; Alternativa E = Contou pares de notas diferentes de 0 a 6, sem exigir que um deles seja 6.",
-   "ideia": "Com 13 notas, a mediana é a 7ª. Veja quantas notas já estão abaixo de 6 e transforme isso em duas regras para as 2 notas novas.",
-   "pecas": [
-    {
-     "termo": "Mediana",
-     "significado": "A nota do meio, com todas em fila da menor para a maior."
-    }
-   ],
-   "passos": [
-    {
-     "titulo": "As fórmulas desta questão",
-     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
-     "visual": {
-      "tipo": "formulas",
-      "itens": [
-       {
-        "figura": "media",
-        "nome": "Mediana",
-        "formula": "a nota do meio, em fila"
-       },
-       {
-        "figura": "contagem",
-        "nome": "Posição da mediana",
-        "formula": "(quantidade + 1) ÷ 2"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "O que eu tenho",
-     "texto": "Primeiro, tire os dados do enunciado.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "O que eu tenho",
-      "cabecalho": [
-       "Informação",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "2 alunos",
-        "tiraram 4"
-       ],
-       [
-        "3 alunos",
-        "tiraram 5"
-       ],
-       [
-        "3 alunos",
-        "tiraram 7"
-       ],
-       [
-        "2 alunos",
-        "tiraram 8"
-       ],
-       [
-        "1 aluno",
-        "tirou 10"
-       ],
-       [
-        "Quero",
-        "mediana exata 6 com 2 notas novas (13 alunos)"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "A equação em letras",
-     "texto": "Vou descobrir que, para dar certo, os pares têm de ter pelo menos um 6. Separo em dois grupos para contar sem repetir: os dois 6 e um só 6.\nPrimeiro vem o preparo: o que a mediana exige das 2 notas novas. Depois acho P e Q.",
-     "visual": {
-      "tipo": "equacao",
-      "formula": "N = P + Q",
-      "leitura": "pares que servem = pares com dois 6 + pares com um só 6",
-      "letras": [
-       {
-        "letra": "N",
-        "oque": "pares de notas que servem (o que a questão quer)"
-       },
-       {
-        "letra": "P",
-        "oque": "pares com dois 6"
-       },
-       {
-        "letra": "Q",
-        "oque": "pares com um só 6 (a outra nota é de 0 a 5)"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "Preparo: a mediana de 13 notas",
-     "texto": "Mediana é a nota do meio, com as notas em fila da menor para a maior. Com 13 notas há 6 de cada lado e a do meio é a 7ª. (Conta: (13 + 1) ÷ 2 = 7.)\nPara a 7ª valer 6, as 2 notas novas têm de encaixar certo na fila."
-    },
-    {
-     "titulo": "Preparo: o que as 11 notas já têm",
-     "texto": "Em fila: 4, 4, 5, 5, 5, 7, 7, 7, 8, 8, 10.\nAbaixo de 6 há 5 notas (4, 4, 5, 5, 5) e ninguém tirou 6. Acima de 6 há 6 notas. A nota mínima de aprovação (6) não entra na conta."
-    },
-    {
-     "titulo": "Preparo: duas regras para a 7ª ser 6",
-     "texto": "Exemplo: fila 3, 4, 4, 5, 5, 5, 6, 7, 7, 7, 8, 8, 10 (13 notas): o 6 é o 7º e antes dele há 6 notas.\nDaí saem duas regras para o 6 ser o 7º da fila:\n(1) Antes do 6 ficam no máximo 6 notas (com 7 antes, ele seria o 8º)."
-    },
-    {
-     "titulo": "Preparo: duas regras para a 7ª ser 6 (2 de 2)",
-     "texto": "(2) Contando o próprio 6, ficam pelo menos 7 notas até ele (com menos, o 7º já seria maior que 6)."
-    },
-    {
-     "titulo": "Preparo: traduzindo para as 2 notas novas",
-     "texto": "Hoje são 5 abaixo de 6. Regra (1): no máximo uma nova é menor que 6 (5 + 1 = 6 cabe; 5 + 2 = 7 não cabe).\nRegra (2): as notas até 6 (menores ou iguais a 6) são hoje 5, as mesmas de antes, porque ninguém tirou 6. Para chegar a 7, as duas novas têm de ser menores ou iguais a 6 (escreve-se ≤ 6)."
-    },
-    {
-     "titulo": "Achando P: pares com dois 6",
-     "texto": "As duas são menores ou iguais a 6 (≤ 6) e no máximo uma é menor que 6. Então pelo menos uma é exatamente 6.\nCom dois 6 só existe o par {6, 6}. Então P = 1."
-    },
-    {
-     "titulo": "Achando Q: pares com um só 6",
-     "texto": "A outra nota é menor que 6, de 0 a 5: 0, 1, 2, 3, 4, 5, que são 6 notas.\nCada uma forma um par diferente: {6, 0}, {6, 1}, ..., {6, 5}. Então Q = 6.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "Os 7 pares",
-      "cabecalho": [
-       "Grupo",
-       "Pares",
-       "Quantos"
-      ],
-      "linhas": [
-       [
-        "Dois 6",
-        "{6, 6}",
-        "1"
-       ],
-       [
-        "Um só 6",
-        "{6, 0} {6, 1} {6, 2} {6, 3} {6, 4} {6, 5}",
-        "6"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "Volta na equação",
-     "texto": "N = P + Q = 1 + 6 = 7 pares.\nConferindo um par: com {6, 3}, a fila de 13 fica 3, 4, 4, 5, 5, 5, 6, 7, ... e a 7ª é 6.\nResposta: alternativa A.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "As letras",
-      "cabecalho": [
-       "Letra",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "P",
-        "1 par"
-       ],
-       [
-        "Q",
-        "6 pares"
-       ],
-       [
-        "N",
-        "7 pares"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "Questão parecida? Faça assim",
-     "texto": "Pista: com 13 notas, a mediana é a 7ª → conte quantas notas já estão abaixo de 6 e veja o que isso exige das 2 notas novas.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "A receita",
-      "cabecalho": [
-       "Passo",
-       "Nesta questão"
-      ],
-      "linhas": [
-       [
-        "1. Tabela do que eu tenho",
-        "11 notas em tabela; mais 2; mediana 6 com 13 notas"
-       ],
-       [
-        "2. Equação em letras",
-        "N = P + Q"
-       ],
-       [
-        "3. Uma letra por vez",
-        "P = 1; Q = 6; N = 7"
-       ]
-      ]
-     }
-    }
-   ],
-   "checagem": {
-    "pergunta": "Com 7 notas, qual posição da fila (da menor para a maior) é a mediana?",
-    "opcoes": [
-     "4ª",
-     "3ª",
-     "7ª",
-     "3,5ª"
-    ],
-    "certa": "4ª",
-    "resposta": "Mediana de 7 notas: (7 + 1) ÷ 2 = 4. É a 4ª da fila, com 3 notas de cada lado."
    },
    "seuErro": null
   }

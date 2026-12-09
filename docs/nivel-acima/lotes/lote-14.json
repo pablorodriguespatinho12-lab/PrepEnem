@@ -1,5 +1,635 @@
 [
  {
+  "id": "d2-escada-mat-ita-ari-00c",
+  "nome": "mat-ita-ari-00c",
+  "enunciado": "Uma loja anuncia uma máquina de lavar por R$ 3 310 à vista. Quem prefere parcelar segue o contrato abaixo, com juros de 10% ao mês, cobrados somente sobre o que ainda se deve depois de cada pagamento, mês a mês. A 1ª parcela é uma entrada e, por ser paga na hora, não rende juros. As três parcelas têm o mesmo valor, e a última deixa a dívida zerada.\n\nQuando | O que se paga\nHoje, na compra | 1ª parcela (entrada)\n30 dias depois | 2ª parcela\n60 dias depois | 3ª parcela, que quita a dívida\n\nUm cliente raciocinou: \"3 310 dividido por 3 é 1 103,33, e ainda vêm os juros\". Qual é o valor de cada parcela, em reais, para que a loja receba exatamente o equivalente ao preço à vista?",
+  "A": "1 210",
+  "B": "1 000",
+  "C": "1 103",
+  "D": "1 214",
+  "E": "1 335",
+  "resposta": "A",
+  "explicacao": {
+   "conferencia": "No dia 60: V = 3 310 · 1,21 = 4 005,1; K = 1,21 + 1,1 + 1 = 3,31; P = 4 005,1 ÷ 3,31 = 1 210. Conferindo: saldo 3 310 − 1 210 = 2 100; 2 100 · 1,1 − 1 210 = 1 100; 1 100 · 1,1 − 1 210 = 0. Resposta: alternativa A. Erros: Alternativa B = Deu o valor de hoje da última parcela (3 310 ÷ 3,31) e não levou ao dia 60; Alternativa C = Dividiu 3 310 por 3 e ignorou os juros; Alternativa D = Pôs 10% de juros no total e dividiu por 3: 3 310 · 1,1 ÷ 3 = 1 213,67; Alternativa E = Pôs 21% no total e dividiu por 3: 3 310 · 1,21 ÷ 3 = 1 335,03.",
+   "ideia": "A entrada não rende juros e a dívida cresce 10% por mês. Leve tudo para o dia 60: o preço à vista, parado até lá, tem de valer o mesmo que as três parcelas, cada uma levada com os juros do tempo que ficou na mão do cliente.",
+   "pecas": [
+    {
+     "termo": "Saldo devedor",
+     "significado": "O que ainda se deve depois de pagar a parcela. Só ele rende juros."
+    },
+    {
+     "termo": "Levar para o dia 60",
+     "significado": "Dinheiro de hoje cresce 10% por mês: ×1,1 em 30 dias e ×1,1 ×1,1 = ×1,21 em 60 dias."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. A porcentagem é o número antes do % (em 10%, é 10: 1 + 10 ÷ 100 = 1,1). O ponto · significa vezes.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "porcentagem",
+        "nome": "Acrescentar uma porcentagem",
+        "formula": "novo = antigo · (1 + porcentagem ÷ 100)"
+       },
+       {
+        "figura": "porcentagem",
+        "nome": "Levar ao dia 60",
+        "formula": "dia 60 = hoje · 1,1 · 1,1"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Preço à vista",
+        "R$ 3 310"
+       ],
+       [
+        "Parcelas",
+        "3 iguais: hoje, em 30 e em 60 dias"
+       ],
+       [
+        "Juros",
+        "10% ao mês, só sobre o saldo devedor"
+       ],
+       [
+        "Entrada",
+        "paga na hora, sem juros"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "De onde vem cada fórmula (1 de 4)",
+     "texto": "Com juros de 10% ao mês, R$ 100 de hoje viram R$ 110 em 30 dias (100 · 1,1) e R$ 121 em 60 dias (110 · 1,1)."
+    },
+    {
+     "titulo": "De onde vem cada fórmula (2 de 4)",
+     "texto": "R$ 100 hoje e R$ 100 daqui a 60 dias não valem o mesmo: os de hoje viram R$ 121 em 60 dias. Só dá para somar dinheiro quando todos estão na MESMA data. Escolho o dia 60, o último: assim todo dinheiro só anda para a frente, multiplicando, e nenhum precisa voltar no tempo."
+    },
+    {
+     "titulo": "De onde vem cada fórmula (3 de 4)",
+     "texto": "Uma parcela paga hoje vale, no dia 60, P · 1,1 · 1,1. A do dia 30 vale P · 1,1. A do dia 60 vale P. E os R$ 3 310 à vista valem 3 310 · 1,1 · 1,1. As duas somas têm de ser iguais."
+    },
+    {
+     "titulo": "De onde vem cada fórmula (4 de 4)",
+     "texto": "A entrada não paga juros: a dívida começa em 3 310 − P. Mas, na comparação, dinheiro de hoje vale mais que o do dia 60 (R$ 100 hoje = R$ 121 no dia 60). Por isso a entrada, paga hoje, conta P · 1,21 no dia 60. É a regra do exemplo de R$ 100; não é juro cobrado sobre ela."
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "No dia 60, as três parcelas valem P · 1,21 + P · 1,1 + P. P é o mesmo que 1 · P. Teste com P = 100: 121 + 110 + 100 = 331, e 100 · 3,31 = 331. Então a soma é P · K, com K = 1,21 + 1,1 + 1. Isso tem de ser igual a V, o preço à vista levado ao dia 60.\nAgora é só achar K e V.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "P · K = V",
+      "leitura": "parcela · (soma dos fatores) = preço à vista levado ao dia 60",
+      "letras": [
+       {
+        "letra": "P",
+        "oque": "valor de cada parcela, em R$ (o que a questão quer)"
+       },
+       {
+        "letra": "K",
+        "oque": "soma dos números pelos quais cada parcela é multiplicada até o dia 60 (1,21, 1,1 e 1)"
+       },
+       {
+        "letra": "V",
+        "oque": "preço à vista levado ao dia 60, em R$"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando K: a soma dos fatores",
+     "texto": "1ª parcela (hoje): ×1,1 duas vezes, 1,1 · 1,1: sem vírgulas, 11 · 11 = 121; há 1 + 1 = 2 casas: 1,21.\n2ª parcela (30 dias): ×1,1.\n3ª parcela (60 dias): ×1.\nK = 1,21 + 1,1 + 1: 1,21 + 1,10 = 2,31 e 2,31 + 1 = 3,31."
+    },
+    {
+     "titulo": "Achando V: o preço à vista no dia 60",
+     "texto": "V = 3 310 · 1,21. Sem vírgulas: 3 310 · 121 = 331 000 + 66 200 + 3 310 = 400 510 (3 310 · 100, 3 310 · 20 e 3 310 · 1). Há 2 casas, então V = 4 005,10 = 4 005,1."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "P · 3,31 = 4 005,1. Quero P: desfaço o × 3,31 dividindo.\nP = 4 005,1 ÷ 3,31. Multiplico os dois por 100 (o resultado da divisão não muda) para sumir a vírgula: 400 510 ÷ 331.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "K",
+        "3,31"
+       ],
+       [
+        "V",
+        "4 005,1"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Volta na equação (2 de 3)",
+     "texto": "Divisão grande: vou tirando de 400 510 pedaços de 331 que sei calcular. 331 · 1 000 = 331 000; sobram 69 510. 331 · 200 = 66 200; sobram 3 310. 331 · 10 = 3 310; sobra 0. P = 1 000 + 200 + 10 = 1 210."
+    },
+    {
+     "titulo": "Volta na equação (3 de 3)",
+     "texto": "Conferindo: saldo 3 310 − 1 210 = 2 100; 2 100 · 1,1 = 2 310, menos 1 210 = 1 100; 1 100 · 1,1 = 1 210, menos 1 210 = 0.\nResposta: alternativa A."
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"parcelas iguais, a 1ª na compra, juros só sobre o saldo\" → leve tudo para a última data: cada parcela ganha ×1,1 por mês que ficou antes dela, e o preço à vista também.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "3 310 à vista; 3 parcelas iguais; 10% ao mês"
+       ],
+       [
+        "1. Tabela do que eu tenho (cont.)",
+        "entrada sem juros"
+       ],
+       [
+        "2. Equação em letras",
+        "P · K = V"
+       ],
+       [
+        "3. Uma letra por vez",
+        "K = 3,31; V = 4 005,1; P = 1 210"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "À vista R$ 210, duas parcelas iguais (hoje e em 30 dias), juros de 10% ao mês. Qual a parcela?",
+    "opcoes": [
+     "R$ 110",
+     "R$ 105",
+     "R$ 115,50",
+     "R$ 100"
+    ],
+    "certa": "R$ 110",
+    "resposta": "No dia 30: V = 210 · 1,1 = 231 e K = 1,1 + 1 = 2,1; P = 231 ÷ 2,1 = 110. Conferindo: saldo 100, com 10%: 110."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-com-00b",
+  "nome": "mat-ita-com-00b",
+  "enunciado": "Um painel tem 12 lâmpadas em fila. No teste de fábrica, cada lâmpada fica acesa ou apagada ao acaso, com chance 1/2 e sem depender das outras. A máquina só aprova painéis que não têm duas lâmpadas acesas lado a lado. Entre os painéis aprovados, a probabilidade de que tenham exatamente 5 lâmpadas acesas é:",
+  "A": "7/512",
+  "B": "21/233",
+  "C": "56/377",
+  "D": "99/512",
+  "E": "56/233",
+  "resposta": "C",
+  "explicacao": {
+   "conferencia": "Aprovados: a(12) = 377, somando os dois anteriores. Com 5 acesas: 7 apagadas, 8 vãos, C(8, 5) = 56. P = 56/377. Resposta: alternativa C. Erros: Alternativa A = Ignorou a condição de aprovação: 56 ÷ 4 096, todos os painéis possíveis; Alternativa B = Contou 11 lâmpadas em vez de 12: C(7, 5) ÷ 233; Alternativa D = Ignorou a proibição de vizinhas acesas: C(12, 5) ÷ 4 096 = 792 ÷ 4 096; Alternativa E = Pôs o 56 certo sobre o total de 11 lâmpadas (233) e não 12 (377).",
+   "ideia": "O total de painéis aprovados é a soma dos dois anteriores, olhando a última lâmpada. Com 5 acesas, encaixe-as nos vãos entre as 7 apagadas; a chance 1/2 só faz todo painel valer igual.",
+   "pecas": [
+    {
+     "termo": "Recorrência",
+     "significado": "Uma regra que acha cada número a partir dos anteriores: a(n) = a(n−1) + a(n−2)."
+    },
+    {
+     "termo": "C(8, 5)",
+     "significado": "Quantos jeitos de escolher 5 entre 8, sem ligar para a ordem: 56."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "contagem",
+        "nome": "Probabilidade",
+        "formula": "favoráveis ÷ possíveis"
+       },
+       {
+        "figura": "contagem",
+        "nome": "Combinação",
+        "formula": "C(n, k): escolher k entre n"
+       },
+       {
+        "figura": "contagem",
+        "nome": "Recorrência",
+        "formula": "a(n) = a(n−1) + a(n−2)"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Painel",
+        "12 lâmpadas em fila"
+       ],
+       [
+        "Cada lâmpada",
+        "acesa com chance 1/2, sem depender das outras"
+       ],
+       [
+        "Painel aprovado",
+        "sem 2 lâmpadas acesas lado a lado"
+       ],
+       [
+        "Quero",
+        "chance de exatamente 5 acesas, entre os aprovados"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "O desenho",
+     "texto": "Veja um painel aprovado de 6 lâmpadas: amarelo é acesa e branco é apagada, e nenhuma acesa fica ao lado de outra acesa.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "painel-lampadas",
+      "rotulos": []
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Todos os painéis aprovados têm a mesma chance, então só é preciso contar: favoráveis ÷ possíveis.\nAgora é só achar T e N, uma letra por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "P = N ÷ T",
+      "leitura": "chance = painéis aprovados com 5 acesas ÷ painéis aprovados",
+      "letras": [
+       {
+        "letra": "P",
+        "oque": "chance de ter exatamente 5 acesas (o que a questão quer)"
+       },
+       {
+        "letra": "N",
+        "oque": "painéis aprovados com exatamente 5 acesas"
+       },
+       {
+        "letra": "T",
+        "oque": "total de painéis aprovados"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando T: contar os aprovados (1 de 4)",
+     "texto": "Cada lâmpada tem 2 jeitos (acesa ou apagada). Com 12 lâmpadas, 2 multiplicado 12 vezes: 2 · 2 = 4; 4 · 4 = 16; 16 · 16 = 256; 256 · 16 = 4 096 painéis, cada um com chance 1/4 096.\nOs aprovados têm todos a mesma chance: o 1/4 096 se corta e a chance é N ÷ T (teste: (3 · 5) ÷ (7 · 5) = 3/7)."
+    },
+    {
+     "titulo": "Achando T: contar os aprovados (2 de 4)",
+     "texto": "Olhe a última lâmpada. Apagada: as 11 de antes são um painel aprovado qualquer. Acesa: a anterior tem de ser apagada, e as 10 de antes são um aprovado qualquer.\nCom a(n) = painéis aprovados de n lâmpadas: a(12) = a(11) + a(10)."
+    },
+    {
+     "titulo": "Achando T: contar os aprovados (3 de 4)",
+     "texto": "Teste com 1 = acesa e 0 = apagada. a(1) = 2 (0 ou 1). a(2) = 3 (00, 01, 10; o 11 não vale). Com 3 lâmpadas, terminando em 0: 000, 010, 100, são 3 = a(2). Terminando em 1: 001 e 101, são 2 = a(1).\na(3) = 3 + 2 = 5. A regra confere."
+    },
+    {
+     "titulo": "Achando T: contar os aprovados (4 de 4)",
+     "texto": "a(4) = 5 + 3 = 8; a(5) = 8 + 5 = 13; a(6) = 13 + 8 = 21; a(7) = 21 + 13 = 34.\na(8) = 34 + 21 = 55; a(9) = 55 + 34 = 89; a(10) = 89 + 55 = 144; a(11) = 144 + 89 = 233.\na(12) = 233 + 144 = 377.\nT = 377 painéis aprovados."
+    },
+    {
+     "titulo": "Achando N: os vãos entre as apagadas (1 de 3)",
+     "texto": "Com 5 acesas, sobram 12 − 5 = 7 apagadas. Vão é o lugar onde uma acesa pode entrar: antes da 1ª apagada, entre duas apagadas vizinhas, ou depois da última.\nNo desenho, 3 apagadas dão 4 vãos. 7 apagadas dão 7 + 1 = 8 vãos.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "painel-lampadas",
+      "rotulos": [
+       "",
+       "",
+       "exemplo: 3 apagadas deixam 4 vãos (1 a 4)",
+       "cada acesa entra num vão diferente"
+      ]
+     }
+    },
+    {
+     "titulo": "Achando N: os vãos entre as apagadas (2 de 3)",
+     "texto": "Cada acesa vai num vão diferente, e assim nenhuma fica colada em outra: entre duas acesas há sempre uma apagada.\nVale também a volta: num painel aprovado, as 5 acesas estão separadas por apagadas, então cada uma ocupa um vão diferente. Nenhum aprovado fica de fora."
+    },
+    {
+     "titulo": "Achando N: escolher os vãos (3 de 3)",
+     "texto": "Escolher 5 vãos entre 8 é o mesmo que escolher os 3 que ficam vazios: C(8, 5) = C(8, 3).\n8 · 7 · 6 = 336, e 3 · 2 · 1 = 6. 336 ÷ 6 = 56.\nN = 56 painéis."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "P = N ÷ T = 56 ÷ 377.\n56 = 2 · 2 · 2 · 7, então só o 2 e o 7 poderiam cortar. 377 é ímpar: o 2 não divide. 7 · 53 = 371 e 7 · 54 = 378: 377 não é múltiplo de 7.\nSem fator comum, a fração não simplifica: P = 56/377.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "T",
+        "377 painéis"
+       ],
+       [
+        "N",
+        "56 painéis"
+       ],
+       [
+        "P",
+        "56/377"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Volta na equação (2 de 2)",
+     "texto": "Resposta: alternativa C. Conferindo: 377 · 0,15 = 56,55 (377 · 15 = 5 655), que passa de 56. Logo 56 ÷ 377 é um pouco menos que 0,15."
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"sem duas acesas vizinhas\" → olhe a última lâmpada (total = soma dos dois anteriores); para um número fixo de acesas, encaixe-as nos vãos entre as apagadas.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "12 lâmpadas; chance 1/2 cada"
+       ],
+       [
+        "1. Tabela do que eu tenho (cont.)",
+        "aprovado: sem 2 acesas vizinhas; 5 acesas"
+       ],
+       [
+        "2. Equação em letras",
+        "P = N ÷ T"
+       ],
+       [
+        "3. Uma letra por vez",
+        "T = 377; N = 56; P = 56/377"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "5 lâmpadas em fila, nenhuma acesa ao lado de outra acesa. Quantos painéis têm exatamente 2 acesas?",
+    "opcoes": [
+     "4",
+     "6",
+     "10",
+     "3"
+    ],
+    "certa": "6",
+    "resposta": "Sobram 3 apagadas e 4 vãos. Escolher 2 vãos entre 4: 4 · 3 ÷ 2 = 6. (C(5, 2) = 10 ignora a proibição.)"
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-com-00c",
+  "nome": "mat-ita-com-00c",
+  "enunciado": "Uma clínica aplicou um protocolo de exames em 10 000 pessoas, divididas por idade, com a porcentagem de doentes de cada faixa, como mostra a tabela. Cada exame dá positivo em 90% das pessoas doentes e, por engano, em 10% das sadias, e os resultados de exames repetidos na mesma pessoa não dependem uns dos outros. A regra da clínica é: faz-se o 1º e o 2º exame; se os dois derem o mesmo resultado, ele vale; se divergirem, faz-se um 3º exame, e o resultado dele decide. Cada exame custa R$ 120, mas esse valor não entra na conta.\n\nFaixa de idade | Pessoas | Com a doença\nMenos de 40 anos | 5 000 | 5%\n40 anos ou mais | 5 000 | 10%\n\nEntre as pessoas que a regra classifica como doentes, a porcentagem aproximada das que realmente têm a doença é:",
+  "A": "42%",
+  "B": "87%",
+  "C": "90%",
+  "D": "74%",
+  "E": "97%",
+  "resposta": "D",
+  "explicacao": {
+   "conferencia": "Doentes 750, sadias 9 250. A regra acusa um doente com 0,972 e uma sadia com 0,028: 729 e 259. 729 ÷ 988 é cerca de 74%. Resposta: alternativa D. Erros: Alternativa A = Parou no 1º exame: 675 ÷ (675 + 925), com 0,9 · 750 doentes e 0,1 · 9 250 sadias; Alternativa B = Só aceitou 2 positivos e ignorou o 3º exame: 607,5 ÷ (607,5 + 92,5); Alternativa C = Pegou a taxa de acerto do exame (90%) como se fosse a resposta; Alternativa E = Pegou a chance de a regra acusar um doente (0,972), sem olhar as sadias acusadas.",
+   "ideia": "Conte pessoas, não porcentagens: ache os doentes e as sadias e a chance de a regra dos exames acusar cada tipo, somando os caminhos da árvore. Depois compare os doentes acusados com todos os acusados.",
+   "pecas": [
+    {
+     "termo": "Caminho da árvore",
+     "significado": "Uma sequência de resultados dos exames: multiplique as chances dela. Caminhos que levam à mesma conclusão se somam."
+    },
+    {
+     "termo": "Desempate",
+     "significado": "O 3º exame só é feito se o 1º e o 2º divergem, e aí ele decide."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "porcentagem",
+        "nome": "Porcentagem de um valor",
+        "formula": "valor ÷ 100 · porcentagem"
+       },
+       {
+        "figura": "contagem",
+        "nome": "Caminho da árvore",
+        "formula": "multiplica as chances de cada etapa"
+       },
+       {
+        "figura": "contagem",
+        "nome": "Bayes por contagem",
+        "formula": "doentes acusados ÷ todos os acusados"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Pessoas",
+        "10 000"
+       ],
+       [
+        "Menos de 40 anos",
+        "5 000 pessoas, 5% com a doença"
+       ],
+       [
+        "40 anos ou mais",
+        "5 000 pessoas, 10% com a doença"
+       ],
+       [
+        "Exame em doente",
+        "positivo em 90% (0,9)"
+       ],
+       [
+        "Exame em sadia",
+        "positivo em 10% (0,1), por engano"
+       ],
+       [
+        "Regra",
+        "2 resultados iguais valem; se divergem, o 3º decide"
+       ],
+       [
+        "Preço de cada exame",
+        "R$ 120: não entra na conta"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Conte pessoas em vez de porcentagens. \"Acusar\" aqui é a regra classificar a pessoa como doente. A regra acusa quem tem 2 positivos, ou 1 positivo e 1 negativo seguidos de um 3º positivo.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "Pq = Dc ÷ (Dc + Sc)",
+      "leitura": "porcentagem = doentes que a regra acusa ÷ todos que a regra acusa",
+      "letras": [
+       {
+        "letra": "Pq",
+        "oque": "porcentagem de doentes entre os acusados (o que a questão quer)"
+       },
+       {
+        "letra": "Dc",
+        "oque": "doentes que a regra classifica como doentes"
+       },
+       {
+        "letra": "Sc",
+        "oque": "sadias que a regra classifica como doentes"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras (2 de 2)",
+     "texto": "Agora é só achar Dc e Sc, uma letra por vez: quantos doentes e sadias existem, e a chance de a regra acusar cada um."
+    },
+    {
+     "titulo": "Achando Dc: quantos doentes (1 de 4)",
+     "texto": "Menos de 40 anos: 5% de 5 000 = 5 000 ÷ 100 · 5 = 250. 40 anos ou mais: 10% de 5 000 = 5 000 ÷ 10 = 500.\nDoentes ao todo: 250 + 500 = 750. Sadias: 10 000 − 750 = 9 250."
+    },
+    {
+     "titulo": "Achando Dc: a regra acusa um doente (2 de 4)",
+     "texto": "Doente: positivo com chance 0,9 e negativo com 0,1. Positivo, positivo: 0,9 · 0,9 = 0,81 (9 · 9 = 81, com 2 casas).\nExames diferentes: positivo, negativo 0,9 · 0,1 = 0,09; negativo, positivo 0,1 · 0,9 = 0,09. Soma: 0,18."
+    },
+    {
+     "titulo": "Achando Dc: a regra acusa um doente (3 de 4)",
+     "texto": "Quando os dois primeiros divergem (chance 0,18), faz-se o 3º exame, positivo com chance 0,9: 0,18 · 0,9 = 0,162 (18 · 9 = 162, com 3 casas).\nA regra acusa o doente com chance 0,81 + 0,162 = 0,972."
+    },
+    {
+     "titulo": "Achando Dc: doentes acusados (4 de 4)",
+     "texto": "Dc = 750 · 0,972. Sem vírgula: 750 · 972. 972 · 75 = 972 · 70 + 972 · 5 = 68 040 + 4 860 = 72 900, e vezes 10: 729 000. 0,972 tem 3 casas: tire 3 zeros, 729.\nDc = 729 doentes acusados."
+    },
+    {
+     "titulo": "Achando Sc: a regra acusa uma sadia (1 de 2)",
+     "texto": "Sadia: positivo com chance 0,1 e negativo com 0,9. Positivo, positivo: 0,1 · 0,1 = 0,01.\nExames diferentes: 0,1 · 0,9 = 0,09, duas vezes: 0,18. O 3º positivo tem chance 0,1: 0,18 · 0,1 = 0,018. A regra acusa a sadia com chance 0,01 + 0,018 = 0,028."
+    },
+    {
+     "titulo": "Achando Sc: sadias acusadas (2 de 2)",
+     "texto": "Sc = 9 250 · 0,028. Sem vírgula: 9 250 · 28 = 9 000 · 28 + 250 · 28 = 252 000 + 7 000 = 259 000.\n0,028 tem 3 casas, então tire 3 zeros: Sc = 259 sadias acusadas."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "Pq = 729 ÷ (729 + 259) = 729 ÷ 988.\nSem calculadora: 988 · 74 = 73 112, então 988 · 0,74 = 731,12; e 988 · 0,73 = 721,24. O 729 fica entre os dois, bem perto do 731,12: Pq é cerca de 0,74.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Dc",
+        "729 pessoas"
+       ],
+       [
+        "Sc",
+        "259 pessoas"
+       ],
+       [
+        "Pq",
+        "cerca de 74%"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Volta na equação (2 de 2)",
+     "texto": "Resposta: alternativa D. Conferindo: 0,74 = 74%, menos que os 90% do exame, porque as sadias são 9 250 de 10 000."
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: conte pessoas: doentes e sadias, a chance de a regra acusar cada tipo (multiplique no caminho, some os caminhos) e divida doentes acusados por todos os acusados.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "10 000 pessoas, 750 doentes; regra dos exames"
+       ],
+       [
+        "2. Equação em letras",
+        "Pq = Dc ÷ (Dc + Sc)"
+       ],
+       [
+        "3. Uma letra por vez",
+        "ache Dc e Sc e volte"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Uma pessoa doente faz 2 exames independentes, cada um positivo com chance 0,9. Qual a chance de o 1º dar positivo e o 2º dar negativo?",
+    "opcoes": [
+     "0,09",
+     "0,81",
+     "0,90",
+     "0,19"
+    ],
+    "certa": "0,09",
+    "resposta": "Negativo tem chance 1 − 0,9 = 0,1. Positivo e depois negativo: 0,9 · 0,1 = 0,09 (9 · 1 = 9, com 2 casas). 0,81 é positivo nos dois."
+   },
+   "seuErro": null
+  }
+ },
+ {
   "id": "d2-escada-mat-ita-com-00d",
   "nome": "mat-ita-com-00d",
   "enunciado": "Oito times disputaram um campeonato em turno único: todos contra todos, uma vez. Vitória vale 3 pontos; empate vale 1 ponto para cada time; derrota, nenhum. A tabela mostra a pontuação final. O jornal não publicou os resultados dos jogos. Três jogos distintos são sorteados ao acaso entre todos os do campeonato.\n\nTime | Pontos\nTigres | 17\nRaio | 15\nPelé | 13\nUnidos | 11\nEstrela | 9\nGarra | 6\nFuracão | 4\nCometa | 3\n\nSabendo que pelo menos um deles terminou empatado, a probabilidade de que exatamente um tenha terminado empatado é:",
@@ -445,688 +1075,6 @@
     ],
     "certa": "R$ 100",
     "resposta": "O custo é 80% da venda: 80 ÷ 0,8 = 100. R$ 96 é o lucro de 20% sobre o custo (80 · 1,2)."
-   },
-   "seuErro": null
-  }
- },
- {
-  "id": "d2-escada-mat-ita-equ-00b",
-  "nome": "mat-ita-equ-00b",
-  "enunciado": "Considere os sistemas lineares abaixo, nas incógnitas reais x, y e z, em que m, n e k são constantes reais.\n(I)  x + 2y + z = 4,  2x + 3y − z = 1,  3x + 5y = 5.\n(II)  x + 2y + z = 4,  x + my + nz = 11,  kx + y − z = m − n.\nSabendo que (I) e (II) têm exatamente o mesmo conjunto solução, o valor de k é:",
-  "A": "−2",
-  "B": "5/4",
-  "C": "2",
-  "D": "28/5",
-  "E": "4/5",
-  "resposta": "E",
-  "explicacao": {
-   "conferencia": "I é uma reta: (x, y, z) = ((5 − 5t)/3, t, (7 − t)/3). Em II: t = 0 dá n = 4, t = 1 dá m = 3, e a 3ª dá k · 5/3 − 7/3 = −1, então k = 4/5. Resposta: alternativa E. Erros: Alternativa A = Usou z = 7/3 com sinal de mais: 5k/3 + 7/3 = −1, que dá k = −2; Alternativa B = Inverteu a razão: de 5k = 4 escreveu k = 5/4; Alternativa C = Usou t = 0 com o lado direito trocado: 5k/3 − 7/3 = +1, em vez de −1; Alternativa D = Usou m + n = 7 no lado direito, em vez de m − n.",
-   "ideia": "Somando as duas primeiras equações de I sai a terceira: I não é um ponto, é uma reta de soluções. Para II ter a mesma reta, os pontos dela têm que servir em II, e isso fixa m, n e k.",
-   "pecas": [
-    {
-     "termo": "Sistema indeterminado",
-     "significado": "Tem infinitas soluções. Aqui são os pontos de uma reta, um para cada valor de t."
-    },
-    {
-     "termo": "Mesmo conjunto solução",
-     "significado": "Todo ponto de I serve em II. Como II não pode ter mais pontos, ela também é uma reta."
-    }
-   ],
-   "passos": [
-    {
-     "titulo": "As fórmulas desta questão",
-     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
-     "visual": {
-      "tipo": "formulas",
-      "itens": [
-       {
-        "figura": "texto",
-        "nome": "Dar nome a uma letra",
-        "formula": "y = t, e as outras ficam em função de t"
-       },
-       {
-        "figura": "texto",
-        "nome": "Conta do 1º grau em t",
-        "formula": "vale em 2 valores de t, vale em todos"
-       },
-       {
-        "figura": "porcentagem",
-        "nome": "Frações com o mesmo fundo",
-        "formula": "1/3 + 4/3 = 5/3"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "O que eu tenho",
-     "texto": "Primeiro, tire os dados do enunciado.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "O que eu tenho",
-      "cabecalho": [
-       "Informação",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "Sistema I",
-        "x + 2y + z = 4; 2x + 3y − z = 1; 3x + 5y = 5"
-       ],
-       [
-        "Sistema II",
-        "x + 2y + z = 4; x + my + nz = 11; kx + y − z = m − n"
-       ],
-       [
-        "Condição",
-        "I e II têm o mesmo conjunto solução"
-       ],
-       [
-        "Quero",
-        "k"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "A equação em letras",
-     "texto": "Todo ponto de I tem que servir em II. Escrevo a 3ª equação de II com x, y e z, que vêm da reta do sistema I: achamos nos passos seguintes (com y = t).\nt não tem um valor só: é o nome do y, e cada t dá um ponto da reta. Agora é só achar t, n e m, uma por vez, e voltar nesta equação para achar k.",
-     "visual": {
-      "tipo": "equacao",
-      "formula": "k · x + y − z = m − n",
-      "leitura": "a 3ª equação de II, com as soluções de I no lugar de x, y e z",
-      "letras": [
-       {
-        "letra": "k",
-        "oque": "constante da 3ª equação de II (o que a questão quer)"
-       },
-       {
-        "letra": "t",
-        "oque": "nome dado ao y: cada t dá uma solução de I"
-       },
-       {
-        "letra": "n",
-        "oque": "constante do z na 2ª equação de II"
-       },
-       {
-        "letra": "m",
-        "oque": "constante do y na 2ª equação de II"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "Achando t: as soluções do sistema I",
-     "texto": "t não tem um valor só: é o nome do y, e cada t dá um ponto da reta. Vamos achar x e z em função de t."
-    },
-    {
-     "titulo": "Achando t: as soluções do sistema I (2 de 3)",
-     "texto": "Some as duas primeiras equações de I: 3x + 5y + 0z = 5. É a 3ª equação. Uma equação também não traz nada novo quando é a soma de outras duas. Teste: x + y = 7 e x − y = 1 somam 2x = 8; uma 3ª equação 2x = 8 não diz nada além das duas."
-    },
-    {
-     "titulo": "Achando t: as soluções do sistema I (3 de 3)",
-     "texto": "Com 2 equações e 3 letras, sobra 1 letra livre. Exemplo menor: x + y = 5 tem 2 letras e 1 equação, e tem infinitas soluções (a aula Antes)."
-    },
-    {
-     "titulo": "Achando t: x e z em função de t",
-     "texto": "Dê nome a y: y = t. Com t = 1: 3x + 5 = 5, x = 0 e z = 4 − 0 − 2 = 2. Com t = 0: 3x + 0 = 5, x = 5/3 e z = 4 − 5/3 = 7/3. Com t = 4: 3x + 20 = 5, x = −5 e z = 4 + 5 − 8 = 1.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "Alguns pontos de I",
-      "cabecalho": [
-       "t = y",
-       "x",
-       "z"
-      ],
-      "linhas": [
-       [
-        "0",
-        "5/3",
-        "7/3"
-       ],
-       [
-        "1",
-        "0",
-        "2"
-       ],
-       [
-        "4",
-        "−5",
-        "1"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "Achando t: x e z em função de t (2 de 2)",
-     "texto": "Com t qualquer: 3x = 5 − 5t, x = (5 − 5t)/3. E z = 4 − x − 2t, com 4 = 12/3 e 2t = 6t/3: z = 12/3 − (5 − 5t)/3 − 6t/3 = (12 − 5 + 5t − 6t)/3 = (7 − t)/3. Teste com t = 1: (7 − 1)/3 = 2, igual ao z de cima."
-    },
-    {
-     "titulo": "Achando n: o ponto t = 0",
-     "texto": "A 1ª equação de II é igual à 1ª de I: já vale. A 2ª, x + my + nz = 11, tem que valer em todo ponto de I."
-    },
-    {
-     "titulo": "Achando n: o ponto t = 0 (2 de 2)",
-     "texto": "Em t = 0 (x = 5/3, y = 0, z = 7/3): 5/3 + n · 7/3 = 11. Para sumir os \"÷ 3\", multiplico os dois lados por 3 (o que faço de um lado faço do outro): 3 vezes 5/3 é 5, n · 7/3 vezes 3 é 7n e 11 · 3 = 33. Fica 5 + 7n = 33, então 7n = 28 (33 − 5) e n = 4."
-    },
-    {
-     "titulo": "Achando m: o ponto t = 1",
-     "texto": "Em t = 1 (x = 0, y = 1, z = 2): 0 + m · 1 + n · 2 = 11. Com n = 4: m + 8 = 11, m = 3.\nA conta em t é de 1º grau e vale em t = 0 e em t = 1, então vale em todo t."
-    },
-    {
-     "titulo": "Volta na equação",
-     "texto": "Agora a 3ª equação de II: kx + y − z = m − n = 3 − 4 = −1. Com x = (5 − 5t)/3 e z = (7 − t)/3 ela é k · (5 − 5t)/3 + t − (7 − t)/3 = −1.\nEm t = 0 (x = 5/3, y = 0, z = 7/3): k · 5/3 − 7/3 = −1. −1 + 7/3 = −3/3 + 7/3 = 4/3, então 5k/3 = 4/3. Vezes 3 nos dois lados: 5k = 4, k = 4/5.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "As letras",
-      "cabecalho": [
-       "Letra",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "k",
-        "4/5"
-       ],
-       [
-        "t",
-        "y = t"
-       ],
-       [
-        "n",
-        "4"
-       ],
-       [
-        "m",
-        "3"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "Volta na equação (2 de 2)",
-     "texto": "Conferindo em t = 3 (x = −10/3, y = 3, z = 4/3): 4/5 · (−10/3) = −40/15 (em cima com em cima, embaixo com embaixo) = −8/3 (÷ 5). Com 3 = 9/3: −8/3 + 9/3 − 4/3 = −3/3 = −1. Certo.\nResposta: alternativa E."
-    },
-    {
-     "titulo": "Questão parecida? Faça assim",
-     "texto": "Pista: \"mesmo conjunto solução\" e a 3ª equação de I é a soma das duas primeiras: I é uma reta. Dê nome a y e ponha os pontos da reta em II.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "A receita",
-      "cabecalho": [
-       "Passo",
-       "Nesta questão"
-      ],
-      "linhas": [
-       [
-        "1. Tabela do que eu tenho",
-        "I é uma reta; y = t; pontos (5/3, 0, 7/3) e (0, 1, 2)"
-       ],
-       [
-        "2. Equação em letras",
-        "k · x + y − z = m − n"
-       ],
-       [
-        "3. Uma letra por vez",
-        "t = 0 dá n = 4; t = 1 dá m = 3; 3ª de II dá k = 4/5"
-       ]
-      ]
-     }
-    }
-   ],
-   "checagem": {
-    "pergunta": "Os sistemas x + y = 7 e 3x + 3y = 21 têm as mesmas soluções. Com y = t, quanto vale x?",
-    "opcoes": [
-     "7 − t",
-     "7 + t",
-     "t − 7",
-     "21 − t"
-    ],
-    "certa": "7 − t",
-    "resposta": "x + y = 7 dá x = 7 − y = 7 − t. A 2ª equação é a 1ª vezes 3: não traz nada novo."
-   },
-   "seuErro": null
-  }
- },
- {
-  "id": "d2-escada-mat-ita-equ-00c",
-  "nome": "mat-ita-equ-00c",
-  "enunciado": "Uma pessoa está comparando dois planos de celular só pelo que gasta com ligações, porque a internet é igual nos dois. Plano 1: R$ 30 por mês, com 60 minutos de ligações incluídos; cada minuto além disso custa R$ 0,75. Plano 2: R$ 54 por mês, com 120 minutos incluídos; cada minuto além disso custa R$ 0,50. Ela fala t minutos por mês, com t inteiro, e quer saber a partir de quando o plano 2 compensa. O menor valor de t para o qual o plano 2 fica estritamente mais barato do que o plano 1 é:",
-  "A": "36",
-  "B": "92",
-  "C": "93",
-  "D": "120",
-  "E": "157",
-  "resposta": "C",
-  "explicacao": {
-   "conferencia": "O plano 2 fica em R$ 54 até 120 min. O plano 1 chega a 54 em t = 92 (empate) e passa disso a partir de 93: o menor t com o plano 2 estritamente mais barato é 93. Resposta: alternativa C. Erros: Alternativa A = Usou t > 36, que só vale depois dos 120 minutos; Alternativa B = Parou na igualdade (92): \"mais barato\" pede estritamente menor; Alternativa D = Pegou os 120 minutos incluídos do plano 2; Alternativa E = Contou os 60 minutos incluídos nos dois planos: o plano 2 só compensa com t > 156.",
-   "ideia": "Cada plano tem uma conta por partes. Compare onde elas se cruzam, e lembre que \"estritamente mais barato\" exclui o empate.",
-   "pecas": [
-    {
-     "termo": "Excedente",
-     "significado": "O que passa da franquia (dos minutos já incluídos no plano)."
-    },
-    {
-     "termo": "Estritamente",
-     "significado": "Estritamente mais barato: menor mesmo, sem contar o empate (igual)."
-    }
-   ],
-   "passos": [
-    {
-     "titulo": "As fórmulas desta questão",
-     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
-     "visual": {
-      "tipo": "formulas",
-      "itens": [
-       {
-        "figura": "grafico",
-        "nome": "Plano com franquia",
-        "formula": "R$ 30 + R$ 0,75 · (minutos − 60)"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "O que eu tenho",
-     "texto": "Primeiro, tire os dados do enunciado.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "O que eu tenho",
-      "cabecalho": [
-       "Informação",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "Plano 1",
-        "R$ 30 · 60 min · R$ 0,75"
-       ],
-       [
-        "Plano 2",
-        "R$ 54 · 120 min · R$ 0,50"
-       ],
-       [
-        "Quero",
-        "menor t com o plano 2 estritamente mais barato"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "A equação em letras",
-     "texto": "Cada plano tem um custo que depende de t. Procuro o menor t em que C2 é menor que C1, e não igual.\nAgora é só achar C1 e C2, uma por vez.",
-     "visual": {
-      "tipo": "equacao",
-      "formula": "C1 = 30 + 0,75 · (t − 60)  e  C2 = 54",
-      "leitura": "custo do plano 1 depois dos 60 minutos; custo do plano 2 até 120 minutos",
-      "letras": [
-       {
-        "letra": "t",
-        "oque": "minutos falados (o que a questão quer)"
-       },
-       {
-        "letra": "C1",
-        "oque": "custo do plano 1, em reais"
-       },
-       {
-        "letra": "C2",
-        "oque": "custo do plano 2, em reais"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "Achando C1: o excedente do plano 1",
-     "texto": "Até 60 min o plano 1 custa R$ 30. Depois dos 60, cobra R$ 0,75 por minuto além (o excedente). Com t = 70: 70 − 60 = 10 minutos além, e custa 30 + 0,75 · 10 = 37,50. Em letras, depois dos 60 min: C1 = 30 + 0,75 · (t − 60)."
-    },
-    {
-     "titulo": "Achando C2: o plano 2",
-     "texto": "Até 120 minutos, C2 = 54, o preço fixo. Com t = 70 o plano 2 custa 54, mais caro que o plano 1 (37,50). Até 60 min: C1 = 30 e C2 = 54, então o plano 2 não compensa."
-    },
-    {
-     "titulo": "Achando C1: quando passa de 54",
-     "texto": "Entre 60 e 120 min, C2 = 54. O plano 1 passa de 54 quando 0,75 · (t − 60) > 24 (24 = 54 − 30; \">\" lê-se \"maior que\"). Então t − 60 > 24 ÷ 0,75. Multiplicando os dois por 100: 2 400 ÷ 75 = 32 (conferindo: 0,75 · 32 = 24)."
-    },
-    {
-     "titulo": "Achando C1: quando passa de 54 (2 de 2)",
-     "texto": "Se 0,75 · 32 = 24, com t − 60 maior que 32 o plano 1 passa de 54. t − 60 > 32 quer dizer t > 32 + 60 = 92 (some 60 dos dois lados)."
-    },
-    {
-     "titulo": "Achando C1: t = 92 e t = 93",
-     "texto": "Em t = 92: C1 = 30 + 0,75 · 32 = 54 = C2. Empate: o plano 2 ainda não é mais barato.\nEm t = 93: C1 = 30 + 0,75 · 33 = 30 + 24,75 = 54,75 e C2 = 54. O plano 2 é mais barato."
-    },
-    {
-     "titulo": "Achando C2: acima de 120 min",
-     "texto": "Só para conferir: acima de 120 min a resposta não muda, porque já achamos t = 93, que é menor. Aqui os dois cobram excedente. 0,75 · (t − 60) é 0,75 vezes t menos 0,75 vezes 60. Teste com t = 70: 0,75 · 10 = 7,5 e 0,75 · 70 − 45 = 52,5 − 45 = 7,5."
-    },
-    {
-     "titulo": "Achando C2: acima de 120 min (2 de 2)",
-     "texto": "Então C1 = 30 + 0,75 · t − 45 = 0,75 · t − 15. C2 = 54 + 0,5 · (t − 120) = 54 + 0,5 · t − 60 = 0,5 · t − 6 (0,5 · 120 = 60)."
-    },
-    {
-     "titulo": "Achando C2: a diferença acima de 120",
-     "texto": "C1 − C2 = (0,75 · t − 15) − (0,5 · t − 6). Menos na frente do parêntese troca o sinal de cada termo de dentro: − (0,5 · t − 6) vira − 0,5 · t + 6 (teste: 10 − (3 − 1) = 8 e 10 − 3 + 1 = 8). Fica 0,75 · t − 15 − 0,5 · t + 6 = 0,25 · t − 9 (0,75 − 0,5 = 0,25 e −15 + 6 = −9)."
-    },
-    {
-     "titulo": "Achando C2: a diferença acima de 120 (2 de 2)",
-     "texto": "Com t = 36: 0,25 · 36 = 9 e 9 − 9 = 0; para t maior que 36 dá mais que 0, então o plano 2 continua mais barato."
-    },
-    {
-     "titulo": "Volta na equação",
-     "texto": "t = 93: C1 = 54,75 e C2 = 54, então o plano 2 é mais barato. Em t = 92 há empate (54 e 54). O menor t é 93.\nResposta: alternativa C.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "As letras",
-      "cabecalho": [
-       "Letra",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "t",
-        "93 minutos"
-       ],
-       [
-        "C1",
-        "R$ 54,75 com t = 93"
-       ],
-       [
-        "C2",
-        "R$ 54 com t = 93"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "Questão parecida? Faça assim",
-     "texto": "Pista: Cada plano tem uma conta por partes. Compare onde elas se cruzam e lembre que \"estritamente mais barato\" exclui o empate.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "A receita",
-      "cabecalho": [
-       "Passo",
-       "Nesta questão"
-      ],
-      "linhas": [
-       [
-        "1. Tabela do que eu tenho",
-        "plano 1: R$ 30, 60 min, R$ 0,75"
-       ],
-       [
-        "1. Tabela do que eu tenho (cont.)",
-        "plano 2: R$ 54, 120 min, R$ 0,50"
-       ],
-       [
-        "2. Equação em letras",
-        "C1 = 30 + 0,75 · (t − 60)  e  C2 = 54"
-       ],
-       [
-        "3. Uma letra por vez",
-        "C1 e C2 por partes; t > 92; menor t inteiro = 93"
-       ]
-      ]
-     }
-    }
-   ],
-   "checagem": {
-    "pergunta": "Plano M: R$ 20 com 50 min incluídos e R$ 1 por minuto extra. Plano N: R$ 35 fixos. A partir de quantos minutos N fica estritamente mais barato?",
-    "opcoes": [
-     "65",
-     "66",
-     "70",
-     "85"
-    ],
-    "certa": "66",
-    "resposta": "M = 20 + (t − 50) > 35, então t − 50 > 15 e t > 65. O menor inteiro é 66."
-   },
-   "seuErro": null
-  }
- },
- {
-  "id": "d2-escada-mat-ita-esp-00a",
-  "nome": "mat-ita-esp-00a",
-  "enunciado": "Numa lanchonete, o suco de laranja concentrado é guardado em garrafas de vidro cilíndricas que têm 10 cm de diâmetro interno e 24 cm de altura. No fim do dia, sobrou uma garrafa com o concentrado até 3/4 da altura. Para a degustação grátis do dia seguinte, o dono vai misturar esse concentrado com água, na proporção de 2 partes de concentrado para 1 parte de água, e servir em copos de papel em forma de cone com a ponta para baixo, com 10 cm de diâmetro na boca e 9 cm de altura, comprados a R$ 0,30 cada. Para o suco não derramar, cada copo é servido só até 80% da altura (e não até a borda), e não se servem copos pela metade. Na preparação, 10% da mistura fica agarrada na jarra e nas paredes e se perde. Considere que o suco não faz espuma. Quantos copos o dono consegue servir completamente?",
-  "A": "15",
-  "B": "10",
-  "C": "11",
-  "D": "16",
-  "E": "17",
-  "resposta": "A",
-  "explicacao": {
-   "conferencia": "Concentrado: π · 25 · 18 = 450π; mistura 2:1: 450π ÷ 2 · 3 = 675π; sem a perda de 10%: 675π · 0,9 = 607,5π. Copo a 80%: 75π · 0,512 = 38,4π. 607,5 ÷ 38,4 = 15,8: 15 copos. Resposta: alternativa A. Erros: Alternativa B = Tomou 80% da altura como 80% do volume do copo (60π): 607,5 ÷ 60 = 10,1; Alternativa C = Serviu o concentrado puro, sem água e sem perda: 450 ÷ 38,4 = 11,7; Alternativa D = Arredondou 15,8 para cima: o 16º copo não enche (614,4 é mais que 607,5); Alternativa E = Esqueceu a perda de 10%: 675 ÷ 38,4 = 17,6.",
-   "ideia": "Antes, ache quanto líquido existe de fato: concentrado, mais a água da mistura, menos a perda. Depois, o suco servido até 80% da altura forma um cone menor semelhante ao copo, e o volume vai com o cubo da razão; conte só os copos inteiros.",
-   "pecas": [
-    {
-     "termo": "Semelhante",
-     "significado": "Mesmo formato, tamanho diferente: tudo cresce na mesma razão."
-    },
-    {
-     "termo": "Partes",
-     "significado": "2 partes de concentrado e 1 de água: a mistura tem 3 partes, e o concentrado é 2 delas."
-    },
-    {
-     "termo": "Copos inteiros",
-     "significado": "Só conta o copo que enche: 15 copos e um pouco são 15."
-    }
-   ],
-   "passos": [
-    {
-     "titulo": "As fórmulas desta questão",
-     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
-     "visual": {
-      "tipo": "formulas",
-      "itens": [
-       {
-        "figura": "circulo",
-        "nome": "π (pi)",
-        "formula": "número fixo, cerca de 3,14"
-       },
-       {
-        "figura": "cilindro",
-        "nome": "Volume do cilindro",
-        "formula": "π · raio · raio · altura"
-       },
-       {
-        "figura": "cone",
-        "nome": "Volume do cone",
-        "formula": "⅓ · π · raio · raio · altura"
-       },
-       {
-        "figura": "cone",
-        "nome": "Por que ⅓",
-        "formula": "cilindro 225π; cone 225π ÷ 3 = 75π"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "O que eu tenho",
-     "texto": "Primeiro, tire os dados do enunciado.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "O que eu tenho",
-      "cabecalho": [
-       "Informação",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "Garrafa",
-        "diâmetro 10 cm, altura 24 cm, concentrado até 3/4"
-       ],
-       [
-        "Mistura",
-        "2 partes de concentrado para 1 de água"
-       ],
-       [
-        "Perda",
-        "10% da mistura"
-       ],
-       [
-        "Copo (cone)",
-        "diâmetro 10 cm, altura 9 cm"
-       ],
-       [
-        "Servir",
-        "até 80% da altura do copo"
-       ],
-       [
-        "Preço do copo",
-        "R$ 0,30: não entra na conta"
-       ],
-       [
-        "Quero",
-        "número de copos completos"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "O desenho",
-     "texto": "Veja o copo: um cone com a ponta para baixo, 10 cm de diâmetro e 9 cm de altura. O suco sobe só 80 de cada 100 partes da altura (80%) e forma um cone menor.",
-     "visual": {
-      "tipo": "diagrama",
-      "nome": "copo-cone-80",
-      "rotulos": []
-     }
-    },
-    {
-     "titulo": "A equação em letras",
-     "texto": "Cada copo leva uma porção P de mistura; a mistura útil é U. Dividindo, vê-se quantos copos. U nasce de G, o concentrado da garrafa: com a água dá M, e depois da perda dá U.\nAgora é só achar G, M, U e P, uma por vez.",
-     "visual": {
-      "tipo": "equacao",
-      "formula": "N = U ÷ P",
-      "leitura": "número de copos = mistura que sobrou depois da perda ÷ volume de um copo, só copos inteiros",
-      "letras": [
-       {
-        "letra": "N",
-        "oque": "número de copos (o que a questão quer)"
-       },
-       {
-        "letra": "G",
-        "oque": "concentrado da garrafa, em cm³"
-       },
-       {
-        "letra": "M",
-        "oque": "mistura pronta, com a água, em cm³"
-       },
-       {
-        "letra": "U",
-        "oque": "mistura útil, a que sobra depois da perda de 10%, em cm³"
-       },
-       {
-        "letra": "P",
-        "oque": "porção de suco de um copo servido a 80% da altura, em cm³"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "Achando G: o concentrado da garrafa",
-     "texto": "3/4 de 24: 24 ÷ 4 = 6 e 6 · 3 = 18 cm de altura. Raio = diâmetro ÷ 2 = 5 cm. Volume = π · raio · raio · altura = π · 5 · 5 · 18 = π · 25 · 18. 25 · 18 = 250 + 200 = 450. G = 450π cm³ (π é só um número fixo; vai se cortar no fim)."
-    },
-    {
-     "titulo": "Achando M: a mistura com água",
-     "texto": "2 partes de concentrado para 1 de água: 3 partes no total. O concentrado (450π) é 2 partes: 1 parte = 450π ÷ 2 = 225π (400 ÷ 2 = 200 e 50 ÷ 2 = 25). A mistura tem 3 partes: M = 3 · 225π = 675π cm³."
-    },
-    {
-     "titulo": "Achando U: depois da perda",
-     "texto": "Perde 10%, então fica 90% = 90 ÷ 100 = 0,9 da mistura. 675 · 0,9: 675 · 9 = 6 075 (675 · 10 = 6 750 menos 675) e uma casa depois da vírgula: 607,5. U = 607,5π cm³."
-    },
-    {
-     "titulo": "Achando P: o copo cheio",
-     "texto": "O sinal ⅓ se lê um terço: é dividir por 3. Volume do cone = ⅓ · π · raio · raio · altura = ⅓ · π · 5 · 5 · 9. 25 · 9 = 225 e 225 ÷ 3 = 75. O copo cheio tem 75π cm³."
-    },
-    {
-     "titulo": "Achando P: o copo a 80% (2 de 3)",
-     "texto": "80% = 80 ÷ 100 = 0,8. O suco é um cone menor, com o mesmo formato do copo: cada medida dele é 0,8 vez a do copo. O volume depende de 3 medidas, então vai com 0,8 · 0,8 · 0,8: 0,8 · 0,8 = 0,64 e 0,64 · 0,8 = 0,512.",
-     "visual": {
-      "tipo": "diagrama",
-      "nome": "copo-cone-80",
-      "rotulos": [
-       "7,2 cm",
-       "8 cm"
-      ]
-     }
-    },
-    {
-     "titulo": "Achando P: o copo a 80% (3 de 3)",
-     "texto": "75π · 0,512: 75 · 512 = 38 400 (75 · 500 = 37 500 e 75 · 12 = 900). 0,512 tem três casas depois da vírgula, então 38 400 vira 38,4. P = 38,4π cm³."
-    },
-    {
-     "titulo": "Volta na equação",
-     "texto": "N = 607,5π ÷ 38,4π. O π some: 6π ÷ 3π = 2, igual a 6 ÷ 3. Fica 607,5 ÷ 38,4 = 6 075 ÷ 384 (vezes 10 nos dois). 384 · 15 = 5 760 (10x: 3 840; 5x: 1 920) e sobram 315, menos que 384: dá 15 e pouco.\nSó os completos: 15 · 38,4 = 576 cabe em 607,5; 16 · 38,4 = 614,4 passa.\nResposta: alternativa A.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "As letras",
-      "cabecalho": [
-       "Letra",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "G",
-        "450π cm³"
-       ],
-       [
-        "M",
-        "675π cm³"
-       ],
-       [
-        "U",
-        "607,5π cm³"
-       ],
-       [
-        "P",
-        "38,4π cm³"
-       ],
-       [
-        "N",
-        "15 copos"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "Questão parecida? Faça assim",
-     "texto": "Pista: servir até 80% da altura forma um cone menor de mesmo formato: o volume vai com 0,8 · 0,8 · 0,8; antes de dividir, ache o líquido de verdade (mistura com água, menos a perda).",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "A receita",
-      "cabecalho": [
-       "Passo",
-       "Nesta questão"
-      ],
-      "linhas": [
-       [
-        "1. Tabela do que eu tenho",
-        "garrafa 10 × 24 até 3/4; mistura 2:1; perda 10%"
-       ],
-       [
-        "1. Tabela do que eu tenho (cont.)",
-        "copo cone a 80%"
-       ],
-       [
-        "2. Equação em letras",
-        "N = U ÷ P"
-       ],
-       [
-        "3. Uma letra por vez",
-        "G = 450π; M = 675π; U = 607,5π; P = 38,4π; N = 15"
-       ]
-      ]
-     }
-    }
-   ],
-   "checagem": {
-    "pergunta": "Sobraram 100π cm³ de suco, misturado com água na proporção de 1 parte de suco para 1 de água. Cada copo cônico cheio tem 20π cm³ e é servido até 50% da altura. Sem perdas, quantos copos?",
-    "opcoes": [
-     "20",
-     "40",
-     "80",
-     "160"
-    ],
-    "certa": "80",
-    "resposta": "Mistura: 100π é 1 parte, então 2 partes = 200π. A 50% da altura o volume é (1/2)³ = 1/8 de 20π = 2,5π. 200 ÷ 2,5 = 80."
    },
    "seuErro": null
   }

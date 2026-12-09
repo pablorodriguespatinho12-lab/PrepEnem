@@ -1,5 +1,662 @@
 [
  {
+  "id": "d2-acima-mat-09",
+  "nome": "acima-mat-09",
+  "enunciado": "Um terreno triangular tem lados de 13 m, 14 m e 15 m. Um jardineiro quer fazer nele um canteiro circular, o maior possível, que caiba inteiro dentro do terreno, encostando nos três lados. O raio desse canteiro é de",
+  "A": "4 m",
+  "B": "6 m",
+  "C": "2 m",
+  "D": "7 m",
+  "E": "8 m",
+  "resposta": "A",
+  "explicacao": {
+   "conferencia": "p = 21; S = raiz(21*8*7*6) = 84; R = 84/21 = 4. A. B = 84/14; C = 84/42; D = 14/2; E = 84/10,5.",
+   "ideia": "O círculo que encosta nos 3 lados liga ao centro 3 triângulos de altura R, e juntos eles formam o terreno: área = R × semiperímetro. Com área 84 e semiperímetro 21, R = 4.",
+   "pecas": [
+    {
+     "termo": "Semiperímetro",
+     "significado": "Metade da soma dos 3 lados: (13 + 14 + 15) ÷ 2 = 21."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Estas são as fórmulas que a questão usa. Já estão prontas: é só usar.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "triangulo",
+        "nome": "Área pelos 3 lados",
+        "formula": "raiz de p × (p − a) × (p − b) × (p − c)"
+       },
+       {
+        "figura": "circulo",
+        "nome": "Círculo que cabe no triângulo",
+        "formula": "área = raio × p"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os números do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Lados do terreno",
+        "13 m, 14 m e 15 m"
+       ],
+       [
+        "Canteiro",
+        "círculo que encosta nos 3 lados"
+       ],
+       [
+        "Pedido",
+        "raio do círculo"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "A questão quer o raio do maior círculo que cabe no terreno.\nPor que dividir? Ligue o centro às pontas: sobram 3 triângulos, todos de altura R, com bases 13, 14 e 15. A área vale R × 13 ÷ 2 + R × 14 ÷ 2 + R × 15 ÷ 2 = R × 21.\nAgora é só achar cada letra.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "R = S ÷ P",
+      "leitura": "raio = área do triângulo ÷ semiperímetro",
+      "letras": [
+       {
+        "letra": "R",
+        "oque": "raio do canteiro (o que a questão quer)"
+       },
+       {
+        "letra": "P",
+        "oque": "semiperímetro (metade da soma dos lados)"
+       },
+       {
+        "letra": "S",
+        "oque": "área do terreno"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando P (semiperímetro)",
+     "texto": "Some os lados e divida por 2.\nP = (13 + 14 + 15) ÷ 2 = 42 ÷ 2 = 21"
+    },
+    {
+     "titulo": "Achando S: o seu jeito",
+     "texto": "Parece certo fazer base × altura ÷ 2 com 14 e 13. Mas 13 não é a altura: a altura forma canto reto com a base, e o lado de 13 é inclinado.\nUse a fórmula dos 3 lados:\nS = raiz de 21 × 8 × 7 × 6\n21 × 8 × 7 × 6 = 7 056\nS = 84 m²"
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "R = 84 ÷ 21 = 4\nLetra A. O canteiro tem 4 m de raio.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "P",
+        "21"
+       ],
+       [
+        "S",
+        "84"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"maior círculo que cabe dentro do triângulo\" → raio = área ÷ semiperímetro; sem a altura, ache a área pelos 3 lados.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "lados 13, 14 e 15"
+       ],
+       [
+        "2. Equação em letras",
+        "R = S ÷ P"
+       ],
+       [
+        "3. Achar cada letra",
+        "P = 21; S = 84"
+       ],
+       [
+        "4. Substituir",
+        "84 ÷ 21 = 4"
+       ]
+      ]
+     }
+    }
+   ],
+   "seuErro": null,
+   "checagem": {
+    "pergunta": "Triângulo de lados 6, 8 e 10 e área 24. Qual o raio do círculo que cabe nele?",
+    "opcoes": [
+     "2",
+     "3",
+     "4",
+     "24"
+    ],
+    "certa": "2",
+    "resposta": "Semiperímetro = (6 + 8 + 10) ÷ 2 = 12. R = 24 ÷ 12 = 2."
+   }
+  }
+ },
+ {
+  "id": "d2-acima-mat-10",
+  "nome": "acima-mat-10",
+  "enunciado": "Uma folha de papel quadrada ABCD, com vértices em sequência, tem 12 cm de lado. A folha é dobrada de modo que o vértice A fique exatamente sobre M, o ponto médio do lado CD. A dobra cruza o lado AD no ponto P. A distância de A até P é de",
+  "A": "7,5 cm",
+  "B": "9 cm",
+  "C": "6 cm",
+  "D": "8 cm",
+  "E": "10 cm",
+  "resposta": "A",
+  "explicacao": {
+   "conferencia": "PA = X; PD = 12-X; DM = 6; X² = (12-X)² + 36 → 24X = 180 → X = 7,5. A. B = 9 (3/4 do lado); C = 6 (P no meio de AD); D = 8; E = 10.",
+   "ideia": "Ao dobrar, A cai em M, então o ponto P da dobra fica à mesma distância de A e de M: PM = PA. No triângulo com canto reto em D, X × X = (12 − X) × (12 − X) + 6 × 6 dá X = 7,5.",
+   "pecas": [
+    {
+     "termo": "Ponto médio",
+     "significado": "Ponto que divide o lado em duas partes iguais: DM = 12 ÷ 2 = 6."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Estas são as fórmulas que a questão usa. Já estão prontas: é só usar.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "triangulo-retangulo",
+        "nome": "Pitágoras",
+        "formula": "hipotenusa × hipotenusa = cateto × cateto + cateto × cateto"
+       },
+       {
+        "figura": "quadrado",
+        "nome": "Quadrado",
+        "formula": "4 lados iguais e 4 cantos retos"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os números do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Lado da folha",
+        "12 cm"
+       ],
+       [
+        "M",
+        "ponto médio de CD, então DM = 6 cm"
+       ],
+       [
+        "Dobra",
+        "A cai em M; P está no lado AD"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "A questão quer a distância de A até P.\nPor que PM vale X? A dobra faz o vértice A cair em M. O pedaço PA vira PM, com o mesmo tamanho. Então PM = PA = X.\nAgora é só achar cada letra.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "X × X = Q × Q + 6 × 6",
+      "leitura": "Pitágoras no triângulo P-D-M: a hipotenusa PM vale X",
+      "letras": [
+       {
+        "letra": "X",
+        "oque": "distância de A até P (o que a questão quer)"
+       },
+       {
+        "letra": "Q",
+        "oque": "distância de P até D"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando Q (distância de P até D)",
+     "texto": "O lado AD tem 12 cm. Se AP = X, o que sobra é PD.\nQ = 12 − X"
+    },
+    {
+     "titulo": "Achando X: o seu jeito",
+     "texto": "Parece certo pôr P no meio de AD: X = 6. Mas aí PM daria mais que 6, e a dobra só vale se PM = PA.\nTroque Q por 12 − X:\nX × X = (12 − X) × (12 − X) + 36\nX × X = 144 − 24 × X + X × X + 36\nOs X × X se cortam: 24 × X = 180\nX = 180 ÷ 24 = 7,5"
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "X = 180 ÷ 24 = 7,5\nLetra A. P fica a 7,5 cm de A e a 4,5 cm de D.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Q",
+        "12 − X = 4,5"
+       ],
+       [
+        "X",
+        "7,5"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: papel dobrado → o ponto da dobra fica à mesma distância dos 2 pontos que se encontram; ache o triângulo com canto reto e use Pitágoras.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "lado 12; DM = 6"
+       ],
+       [
+        "2. Equação em letras",
+        "X × X = Q × Q + 36"
+       ],
+       [
+        "3. Achar cada letra",
+        "Q = 12 − X; X = 7,5"
+       ],
+       [
+        "4. Substituir",
+        "56,25 = 20,25 + 36"
+       ]
+      ]
+     }
+    }
+   ],
+   "seuErro": null,
+   "checagem": {
+    "pergunta": "Triângulo com canto reto: catetos 3 e 4. Qual a hipotenusa?",
+    "opcoes": [
+     "5",
+     "7",
+     "6",
+     "12"
+    ],
+    "certa": "5",
+    "resposta": "3×3 + 4×4 = 25, e a raiz de 25 é 5."
+   }
+  }
+ },
+ {
+  "id": "d2-acima-mat-11",
+  "nome": "acima-mat-11",
+  "enunciado": "Um recipiente cilíndrico alto tem raio da base de 4 cm e água até 10 cm de altura. Dentro dele são colocadas 3 bolinhas de aço maciças, cada uma com raio de 2 cm. As bolinhas afundam, ficam totalmente cobertas pela água e nada transborda. Use π = 3. O novo nível da água é de",
+  "A": "10,7 cm",
+  "B": "13 cm",
+  "C": "16 cm",
+  "D": "11,3 cm",
+  "E": "12 cm",
+  "resposta": "E",
+  "explicacao": {
+   "conferencia": "V1 = 4*3*8/3 = 32; V = 96; base = 3*16 = 48; sobe 96/48 = 2; nível 12. E. A = 1 bola (32/48); B = área 4πr² no lugar do volume (3 de subida); C = sem ÷ 3 (6 de subida); D = 2 bolas.",
+   "ideia": "A água sobe porque as bolinhas ocupam lugar: a subida é o volume delas ÷ a área da base. As 3 bolinhas somam 96, a base é 48, e o nível sobe 2 cm.",
+   "pecas": [
+    {
+     "termo": "Volume da esfera",
+     "significado": "Quanto de espaço a bolinha ocupa: 4 × π × raio × raio × raio ÷ 3."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Estas são as fórmulas que a questão usa. Já estão prontas: é só usar.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "esfera",
+        "nome": "Volume da esfera",
+        "formula": "4 × π × raio × raio × raio ÷ 3"
+       },
+       {
+        "figura": "cilindro",
+        "nome": "Área da base do cilindro",
+        "formula": "π × raio × raio"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os números do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Raio do recipiente",
+        "4 cm"
+       ],
+       [
+        "Água no começo",
+        "10 cm de altura"
+       ],
+       [
+        "Bolinhas",
+        "3, cada uma com raio 2 cm"
+       ],
+       [
+        "π",
+        "3"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "A questão quer o novo nível da água.\nPor que dividir pela base? A água que as bolinhas empurram vira uma camada fina sobre a base toda. Altura da camada = volume ÷ área da base.\nAgora é só achar cada letra.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "N = 10 + V ÷ B",
+      "leitura": "nível novo = nível de antes + volume das bolinhas ÷ área da base",
+      "letras": [
+       {
+        "letra": "N",
+        "oque": "novo nível da água (o que a questão quer)"
+       },
+       {
+        "letra": "V",
+        "oque": "volume das 3 bolinhas"
+       },
+       {
+        "letra": "B",
+        "oque": "área da base do recipiente"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando V: o seu jeito",
+     "texto": "Parece certo usar 4 × π × raio × raio, a \"pele\" da bolinha. Mas a água sobe pelo VOLUME, o espaço que ela ocupa.\nVolume de 1 bolinha = 4 × 3 × 2 × 2 × 2 ÷ 3 = 96 ÷ 3 = 32\nV = 3 × 32 = 96 cm³"
+    },
+    {
+     "titulo": "Achando B (área da base)",
+     "texto": "A base é um círculo: π × raio × raio.\nB = 3 × 4 × 4 = 48 cm²"
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "N = 10 + 96 ÷ 48 = 10 + 2 = 12\nLetra E. A água sobe 2 cm e chega a 12 cm.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "V",
+        "96 cm³"
+       ],
+       [
+        "B",
+        "48 cm²"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: objeto afunda na água → a água sobe o volume do objeto ÷ área da base; some à altura de antes.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "raio 4; água 10; 3 bolinhas de raio 2"
+       ],
+       [
+        "2. Equação em letras",
+        "N = 10 + V ÷ B"
+       ],
+       [
+        "3. Achar cada letra",
+        "V = 96; B = 48"
+       ],
+       [
+        "4. Substituir",
+        "10 + 96 ÷ 48 = 12"
+       ]
+      ]
+     }
+    }
+   ],
+   "seuErro": null,
+   "checagem": {
+    "pergunta": "Cilindro com base de 48 cm². Um objeto de 24 cm³ afunda na água. Quanto o nível sobe?",
+    "opcoes": [
+     "0,5 cm",
+     "2 cm",
+     "1 cm",
+     "24 cm"
+    ],
+    "certa": "0,5 cm",
+    "resposta": "24 ÷ 48 = 0,5 cm."
+   }
+  }
+ },
+ {
+  "id": "d2-acima-mat-12",
+  "nome": "acima-mat-12",
+  "enunciado": "De um cubo maciço de aresta 10 cm, corta-se cada um dos 8 cantos com um plano, retirando de cada canto uma pequena pirâmide cujas 3 arestas que saem do canto medem 3 cm e formam cantos retos entre si. O volume do sólido que sobra, em cm³, é de",
+  "A": "784",
+  "B": "892",
+  "C": "928",
+  "D": "982",
+  "E": "964",
+  "resposta": "E",
+  "explicacao": {
+   "conferencia": "B = 3*3/2 = 4,5; P = 4,5*3/3 = 4,5; V = 1000-8*4,5 = 964. E. A = 1000-8*27 (cubinho); B = 1000-8*13,5 (sem ÷ 3); C = 1000-8*9 (base sem ÷ 2); D = só 4 cantos.",
+   "ideia": "Cada canto cortado é uma pirâmide de base triângulo com catetos 3 e 3 e altura 3, e não um cubinho. Seu volume é 4,5 × 3 ÷ 3 = 4,5, e 8 cantos tiram 36 do cubo de 1 000.",
+   "pecas": [
+    {
+     "termo": "Pirâmide",
+     "significado": "Sólido com uma base e pontas que se juntam num só ponto."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Estas são as fórmulas que a questão usa. Já estão prontas: é só usar.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "caixa",
+        "nome": "Volume do cubo",
+        "formula": "aresta × aresta × aresta"
+       },
+       {
+        "figura": "triangulo",
+        "nome": "Área do triângulo",
+        "formula": "base × altura ÷ 2"
+       },
+       {
+        "figura": "cone",
+        "nome": "Volume da pirâmide",
+        "formula": "área da base × altura ÷ 3"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os números do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Cubo",
+        "aresta 10 cm, volume 10 × 10 × 10 = 1 000"
+       ],
+       [
+        "Cantos cortados",
+        "8"
+       ],
+       [
+        "Cada canto",
+        "pirâmide com 3 arestas de 3 cm em canto reto"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "A questão quer o volume do sólido que sobra.\nPor que tirar? O sólido que sobra é o cubo sem os 8 cantos. Cada canto tirado diminui o volume do cubo.\nAgora é só achar cada letra.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "V = 1 000 − 8 × P",
+      "leitura": "sobra = cubo − 8 cantos cortados",
+      "letras": [
+       {
+        "letra": "V",
+        "oque": "volume que sobra (o que a questão quer)"
+       },
+       {
+        "letra": "B",
+        "oque": "área da base de cada canto cortado"
+       },
+       {
+        "letra": "P",
+        "oque": "volume de cada canto cortado"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando B (base do canto cortado)",
+     "texto": "Escolha 2 das 3 arestas do canto como base: um triângulo com canto reto e lados de 3 cm.\nB = 3 × 3 ÷ 2 = 4,5 cm²\nA 3ª aresta, de 3 cm, é a altura da pirâmide."
+    },
+    {
+     "titulo": "Achando P: o seu jeito",
+     "texto": "Parece certo tratar o canto como um cubinho: 3 × 3 × 3 = 27. Mas o canto cortado é só a ponta, uma pirâmide.\nPirâmide = base × altura ÷ 3\nP = 4,5 × 3 ÷ 3 = 4,5 cm³"
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "V = 1 000 − 8 × 4,5 = 1 000 − 36 = 964\nLetra E. O sólido que sobra tem 964 cm³.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "B",
+        "4,5"
+       ],
+       [
+        "P",
+        "4,5"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: canto de cubo cortado → é uma pirâmide (base × altura ÷ 3), não um cubinho; multiplique pela quantidade de cantos e tire do total.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "cubo 1 000; 8 cantos de 3 cm"
+       ],
+       [
+        "2. Equação em letras",
+        "V = 1 000 − 8 × P"
+       ],
+       [
+        "3. Achar cada letra",
+        "B = 4,5; P = 4,5"
+       ],
+       [
+        "4. Substituir",
+        "1 000 − 36 = 964"
+       ]
+      ]
+     }
+    }
+   ],
+   "seuErro": null,
+   "checagem": {
+    "pergunta": "Pirâmide com base de 12 cm² e altura de 5 cm. Qual o volume?",
+    "opcoes": [
+     "20 cm³",
+     "60 cm³",
+     "30 cm³",
+     "17 cm³"
+    ],
+    "certa": "20 cm³",
+    "resposta": "12 × 5 ÷ 3 = 60 ÷ 3 = 20."
+   }
+  }
+ },
+ {
   "id": "d2-escada-mat-ita-ari-00a",
   "nome": "mat-ita-ari-00a",
   "enunciado": "Uma farmácia de manipulação produz um suplemento em cápsulas, com três componentes. A tabela I mostra a massa de cada componente em uma cápsula e o preço de cada grama dele. A tabela II mostra como esses preços mudam no próximo mês. O ferro passará a ser comprado de dois fornecedores: o antigo, que mantém o preço, e um novo, que cobra 50% a mais por grama do que o antigo e fornecerá 40% de todo o ferro comprado. Os outros custos de produção não mudam.\n\nTabela I | Massa por cápsula | Preço por grama\nCálcio | 200 mg | R$ 600\nZinco | 150 mg | R$ 400\nFerro | 50 mg | R$ 2 000\n\nTabela II | Variação do preço por grama\nCálcio | aumenta 10%\nZinco | diminui 20%\nFerro | antigo fornecedor: 0%; novo fornecedor: aumenta 50% (60% do ferro vem do antigo e 40% do novo)\n\nCada frasco leva 30 cápsulas. Qual será o aumento, em reais, no custo dos componentes de um frasco?",
@@ -194,874 +851,6 @@
     ],
     "certa": "R$ 10",
     "resposta": "20 mg = 0,02 g; 0,02 · 500 = 10 por cápsula; 10% de 10 = 1; 10 cápsulas: R$ 10."
-   },
-   "seuErro": null
-  }
- },
- {
-  "id": "d2-escada-mat-ita-ari-00c",
-  "nome": "mat-ita-ari-00c",
-  "enunciado": "Uma loja anuncia uma máquina de lavar por R$ 3 310 à vista. Quem prefere parcelar segue o contrato abaixo, com juros de 10% ao mês, cobrados somente sobre o que ainda se deve depois de cada pagamento, mês a mês. A 1ª parcela é uma entrada e, por ser paga na hora, não rende juros. As três parcelas têm o mesmo valor, e a última deixa a dívida zerada.\n\nQuando | O que se paga\nHoje, na compra | 1ª parcela (entrada)\n30 dias depois | 2ª parcela\n60 dias depois | 3ª parcela, que quita a dívida\n\nUm cliente raciocinou: \"3 310 dividido por 3 é 1 103,33, e ainda vêm os juros\". Qual é o valor de cada parcela, em reais, para que a loja receba exatamente o equivalente ao preço à vista?",
-  "A": "1 210",
-  "B": "1 000",
-  "C": "1 103",
-  "D": "1 214",
-  "E": "1 335",
-  "resposta": "A",
-  "explicacao": {
-   "conferencia": "No dia 60: V = 3 310 · 1,21 = 4 005,1; K = 1,21 + 1,1 + 1 = 3,31; P = 4 005,1 ÷ 3,31 = 1 210. Conferindo: saldo 3 310 − 1 210 = 2 100; 2 100 · 1,1 − 1 210 = 1 100; 1 100 · 1,1 − 1 210 = 0. Resposta: alternativa A. Erros: Alternativa B = Deu o valor de hoje da última parcela (3 310 ÷ 3,31) e não levou ao dia 60; Alternativa C = Dividiu 3 310 por 3 e ignorou os juros; Alternativa D = Pôs 10% de juros no total e dividiu por 3: 3 310 · 1,1 ÷ 3 = 1 213,67; Alternativa E = Pôs 21% no total e dividiu por 3: 3 310 · 1,21 ÷ 3 = 1 335,03.",
-   "ideia": "A entrada não rende juros e a dívida cresce 10% por mês. Leve tudo para o dia 60: o preço à vista, parado até lá, tem de valer o mesmo que as três parcelas, cada uma levada com os juros do tempo que ficou na mão do cliente.",
-   "pecas": [
-    {
-     "termo": "Saldo devedor",
-     "significado": "O que ainda se deve depois de pagar a parcela. Só ele rende juros."
-    },
-    {
-     "termo": "Levar para o dia 60",
-     "significado": "Dinheiro de hoje cresce 10% por mês: ×1,1 em 30 dias e ×1,1 ×1,1 = ×1,21 em 60 dias."
-    }
-   ],
-   "passos": [
-    {
-     "titulo": "As fórmulas desta questão",
-     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. A porcentagem é o número antes do % (em 10%, é 10: 1 + 10 ÷ 100 = 1,1). O ponto · significa vezes.",
-     "visual": {
-      "tipo": "formulas",
-      "itens": [
-       {
-        "figura": "porcentagem",
-        "nome": "Acrescentar uma porcentagem",
-        "formula": "novo = antigo · (1 + porcentagem ÷ 100)"
-       },
-       {
-        "figura": "porcentagem",
-        "nome": "Levar ao dia 60",
-        "formula": "dia 60 = hoje · 1,1 · 1,1"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "O que eu tenho",
-     "texto": "Primeiro, tire os dados do enunciado.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "O que eu tenho",
-      "cabecalho": [
-       "Informação",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "Preço à vista",
-        "R$ 3 310"
-       ],
-       [
-        "Parcelas",
-        "3 iguais: hoje, em 30 e em 60 dias"
-       ],
-       [
-        "Juros",
-        "10% ao mês, só sobre o saldo devedor"
-       ],
-       [
-        "Entrada",
-        "paga na hora, sem juros"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "De onde vem cada fórmula (1 de 4)",
-     "texto": "Com juros de 10% ao mês, R$ 100 de hoje viram R$ 110 em 30 dias (100 · 1,1) e R$ 121 em 60 dias (110 · 1,1)."
-    },
-    {
-     "titulo": "De onde vem cada fórmula (2 de 4)",
-     "texto": "R$ 100 hoje e R$ 100 daqui a 60 dias não valem o mesmo: os de hoje viram R$ 121 em 60 dias. Só dá para somar dinheiro quando todos estão na MESMA data. Escolho o dia 60, o último: assim todo dinheiro só anda para a frente, multiplicando, e nenhum precisa voltar no tempo."
-    },
-    {
-     "titulo": "De onde vem cada fórmula (3 de 4)",
-     "texto": "Uma parcela paga hoje vale, no dia 60, P · 1,1 · 1,1. A do dia 30 vale P · 1,1. A do dia 60 vale P. E os R$ 3 310 à vista valem 3 310 · 1,1 · 1,1. As duas somas têm de ser iguais."
-    },
-    {
-     "titulo": "De onde vem cada fórmula (4 de 4)",
-     "texto": "A entrada não paga juros: a dívida começa em 3 310 − P. Mas, na comparação, dinheiro de hoje vale mais que o do dia 60 (R$ 100 hoje = R$ 121 no dia 60). Por isso a entrada, paga hoje, conta P · 1,21 no dia 60. É a regra do exemplo de R$ 100; não é juro cobrado sobre ela."
-    },
-    {
-     "titulo": "A equação em letras",
-     "texto": "No dia 60, as três parcelas valem P · 1,21 + P · 1,1 + P. P é o mesmo que 1 · P. Teste com P = 100: 121 + 110 + 100 = 331, e 100 · 3,31 = 331. Então a soma é P · K, com K = 1,21 + 1,1 + 1. Isso tem de ser igual a V, o preço à vista levado ao dia 60.\nAgora é só achar K e V.",
-     "visual": {
-      "tipo": "equacao",
-      "formula": "P · K = V",
-      "leitura": "parcela · (soma dos fatores) = preço à vista levado ao dia 60",
-      "letras": [
-       {
-        "letra": "P",
-        "oque": "valor de cada parcela, em R$ (o que a questão quer)"
-       },
-       {
-        "letra": "K",
-        "oque": "soma dos números pelos quais cada parcela é multiplicada até o dia 60 (1,21, 1,1 e 1)"
-       },
-       {
-        "letra": "V",
-        "oque": "preço à vista levado ao dia 60, em R$"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "Achando K: a soma dos fatores",
-     "texto": "1ª parcela (hoje): ×1,1 duas vezes, 1,1 · 1,1: sem vírgulas, 11 · 11 = 121; há 1 + 1 = 2 casas: 1,21.\n2ª parcela (30 dias): ×1,1.\n3ª parcela (60 dias): ×1.\nK = 1,21 + 1,1 + 1: 1,21 + 1,10 = 2,31 e 2,31 + 1 = 3,31."
-    },
-    {
-     "titulo": "Achando V: o preço à vista no dia 60",
-     "texto": "V = 3 310 · 1,21. Sem vírgulas: 3 310 · 121 = 331 000 + 66 200 + 3 310 = 400 510 (3 310 · 100, 3 310 · 20 e 3 310 · 1). Há 2 casas, então V = 4 005,10 = 4 005,1."
-    },
-    {
-     "titulo": "Volta na equação",
-     "texto": "P · 3,31 = 4 005,1. Quero P: desfaço o × 3,31 dividindo.\nP = 4 005,1 ÷ 3,31. Multiplico os dois por 100 (o resultado da divisão não muda) para sumir a vírgula: 400 510 ÷ 331.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "As letras",
-      "cabecalho": [
-       "Letra",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "K",
-        "3,31"
-       ],
-       [
-        "V",
-        "4 005,1"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "Volta na equação (2 de 3)",
-     "texto": "Divisão grande: vou tirando de 400 510 pedaços de 331 que sei calcular. 331 · 1 000 = 331 000; sobram 69 510. 331 · 200 = 66 200; sobram 3 310. 331 · 10 = 3 310; sobra 0. P = 1 000 + 200 + 10 = 1 210."
-    },
-    {
-     "titulo": "Volta na equação (3 de 3)",
-     "texto": "Conferindo: saldo 3 310 − 1 210 = 2 100; 2 100 · 1,1 = 2 310, menos 1 210 = 1 100; 1 100 · 1,1 = 1 210, menos 1 210 = 0.\nResposta: alternativa A."
-    },
-    {
-     "titulo": "Questão parecida? Faça assim",
-     "texto": "Pista: \"parcelas iguais, a 1ª na compra, juros só sobre o saldo\" → leve tudo para a última data: cada parcela ganha ×1,1 por mês que ficou antes dela, e o preço à vista também.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "A receita",
-      "cabecalho": [
-       "Passo",
-       "Nesta questão"
-      ],
-      "linhas": [
-       [
-        "1. Tabela do que eu tenho",
-        "3 310 à vista; 3 parcelas iguais; 10% ao mês"
-       ],
-       [
-        "1. Tabela do que eu tenho (cont.)",
-        "entrada sem juros"
-       ],
-       [
-        "2. Equação em letras",
-        "P · K = V"
-       ],
-       [
-        "3. Uma letra por vez",
-        "K = 3,31; V = 4 005,1; P = 1 210"
-       ]
-      ]
-     }
-    }
-   ],
-   "checagem": {
-    "pergunta": "À vista R$ 210, duas parcelas iguais (hoje e em 30 dias), juros de 10% ao mês. Qual a parcela?",
-    "opcoes": [
-     "R$ 110",
-     "R$ 105",
-     "R$ 115,50",
-     "R$ 100"
-    ],
-    "certa": "R$ 110",
-    "resposta": "No dia 30: V = 210 · 1,1 = 231 e K = 1,1 + 1 = 2,1; P = 231 ÷ 2,1 = 110. Conferindo: saldo 100, com 10%: 110."
-   },
-   "seuErro": null
-  }
- },
- {
-  "id": "d2-escada-mat-ita-com-00a",
-  "nome": "mat-ita-com-00a",
-  "enunciado": "Numa festa junina de bairro, o piso da quadra é coberto de ladrilhos quadrados de 1 dm de lado, separados por rejuntes finos. Na brincadeira da calçada, o participante lança duas fichas circulares, uma de cada vez, cada uma com 6 cm de diâmetro, e os pontos de cada ficha dependem de quantos rejuntes do ladrilho ela toca, como mostra a tabela. A organização garante que cada ficha cai com o centro dentro de um ladrilho, em qualquer ponto com a mesma chance, que o lançamento de uma ficha não influencia o da outra e que só os 4 rejuntes do ladrilho importam (os dos ladrilhos vizinhos ficam longe demais). O prêmio do dia é uma cesta que custa R$ 80 e cada par de fichas custa R$ 2, mas esses valores não entram na conta.\n\nRejuntes tocados | Pontos da ficha\n0 | 4\n1 | 2\n2 | 0\n\nSabendo que o total dos pontos das duas fichas foi exatamente 4, a probabilidade de que cada uma delas tenha tocado exatamente 1 rejunte é:",
-  "A": "144/625",
-  "B": "2/3",
-  "C": "1/3",
-  "D": "12/25",
-  "E": "4/5",
-  "resposta": "B",
-  "explicacao": {
-   "conferencia": "Pz = 4/25, Pd = 9/25, Pu = 12/25. Soma 4: dois 1 rejunte (144/625) ou 0 e 2 rejuntes em 2 ordens (72/625). Pq = 144 ÷ 216 = 2/3. Resposta: alternativa B. Erros: Alternativa A = Esqueceu a condição do total: Pu · Pu = 12/25 · 12/25, sem dividir pelos casos que dão 4 pontos; Alternativa C = Pôs no numerador o outro jeito de dar 4 pontos (0 e 2 rejuntes, 72) sobre 216; Alternativa D = Só a chance de UMA ficha tocar exatamente 1 rejunte (48 ÷ 100), sem a 2ª ficha nem a soma; Alternativa E = Contou o jeito 0 e 2 rejuntes uma vez só (36), sem as 2 ordens: 144 ÷ (144 + 36).",
-   "ideia": "Total 4 só sai de dois jeitos, e o segundo tem duas ordens; as fichas são independentes, então as chances se multiplicam. Cada chance é uma área do ladrilho ÷ 100, e a condição encolhe os casos aos que dão 4.",
-   "pecas": [
-    {
-     "termo": "Independentes",
-     "significado": "Uma ficha não muda a chance da outra: a chance das duas juntas é o produto."
-    },
-    {
-     "termo": "Condicional",
-     "significado": "Chance de algo sabendo que outra coisa já aconteceu: só contam os casos que cumprem a condição."
-    }
-   ],
-   "passos": [
-    {
-     "titulo": "As fórmulas desta questão",
-     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
-     "visual": {
-      "tipo": "formulas",
-      "itens": [
-       {
-        "figura": "contagem",
-        "nome": "Probabilidade por área",
-        "formula": "área da parte ÷ 100 cm²"
-       },
-       {
-        "figura": "contagem",
-        "nome": "Fichas independentes",
-        "formula": "chance da 1ª · chance da 2ª"
-       },
-       {
-        "figura": "contagem",
-        "nome": "Condicional",
-        "formula": "casos pedidos ÷ casos que cumprem a condição"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "O que eu tenho",
-     "texto": "Primeiro, tire os dados do enunciado.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "O que eu tenho",
-      "cabecalho": [
-       "Informação",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "Ladrilho",
-        "1 dm de lado = 10 cm, área 100 cm²"
-       ],
-       [
-        "Ficha",
-        "diâmetro 6 cm, ou seja, raio 3 cm"
-       ],
-       [
-        "Tocar 0 rejuntes",
-        "4 pontos"
-       ],
-       [
-        "Tocar 1 rejunte",
-        "2 pontos"
-       ],
-       [
-        "Tocar 2 rejuntes",
-        "0 ponto"
-       ],
-       [
-        "Duas fichas",
-        "uma não influencia a outra"
-       ],
-       [
-        "Cesta (R$ 80) e par de fichas (R$ 2)",
-        "não entra na conta"
-       ],
-       [
-        "Quero",
-        "total 4 pontos: cada ficha tocou 1 rejunte"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "O desenho",
-     "texto": "Veja o ladrilho de 1 dm = 10 cm, com o rejunte fino em volta, e uma ficha de diâmetro 6 cm (raio 3 cm). Exemplo: esta ficha passa por cima do rejunte de baixo (toca 1 rejunte). O tracejado embaixo é o ladrilho vizinho.",
-     "visual": {
-      "tipo": "diagrama",
-      "nome": "ladrilho-ficha",
-      "rotulos": []
-     }
-    },
-    {
-     "titulo": "A equação em letras",
-     "texto": "Cada ficha vale 4, 2 ou 0 pontos. Total 4 pontos só sai de 2 pontos + 2 pontos (as duas fichas tocam 1 rejunte) ou de 4 pontos + 0 ponto (uma toca 0 rejuntes e a outra toca 2, em 2 ordens). Fichas independentes: as chances se multiplicam.\nAgora é só achar Pz, Pd e Pu, uma letra por vez.",
-     "visual": {
-      "tipo": "equacao",
-      "formula": "Pq = Pu · Pu ÷ (Pu · Pu + 2 · Pz · Pd)",
-      "leitura": "chance = as duas tocam 1 rejunte ÷ (as duas tocam 1, ou uma toca 0 e a outra 2, em 2 ordens)",
-      "letras": [
-       {
-        "letra": "Pq",
-        "oque": "chance de cada ficha ter tocado 1 rejunte, sabendo que o total foi 4 (o que a questão quer)"
-       },
-       {
-        "letra": "Pz",
-        "oque": "chance de uma ficha tocar 0 rejuntes"
-       },
-       {
-        "letra": "Pu",
-        "oque": "chance de uma ficha tocar 1 rejunte"
-       },
-       {
-        "letra": "Pd",
-        "oque": "chance de uma ficha tocar 2 rejuntes"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "Achando Pz: a ficha vira um ponto",
-     "texto": "Só o centro da ficha importa: ele toca um rejunte quando está a 3 cm ou menos dele (6 ÷ 2 = 3). Todo ponto do ladrilho tem a mesma chance, então a chance de uma região é a área dela ÷ 100 (o ladrilho tem 10 · 10 = 100 cm²)."
-    },
-    {
-     "titulo": "Achando Pz: nenhum rejunte",
-     "texto": "O centro fica no quadrado de dentro, de lado 10 − 3 − 3 = 4 cm. Área: 4 · 4 = 16 cm².\nPz = 16/100. Dividindo em cima e embaixo por 4 (cabe em 16 e em 100): 16 ÷ 4 = 4 e 100 ÷ 4 = 25. Pz = 4/25."
-    },
-    {
-     "titulo": "Achando Pd: dois rejuntes",
-     "texto": "Perto de dois lados vizinhos, o centro cai num canto de 3 · 3 = 9 cm². São 4 cantos: 4 · 9 = 36 cm².\nDois lados opostos nunca: 3 + 3 = 6 cm e o ladrilho tem 10 cm, então o centro não chega perto dos dois.\nPd = 36/100 = 9/25 (÷ 4)."
-    },
-    {
-     "titulo": "Achando Pu: um rejunte",
-     "texto": "O que sobra toca só 1: 100 − 16 − 36 = 48 cm² (4 faixas de 3 · 4 = 12).\nPu = 48/100 = 12/25 (÷ 4).\nConfira: 4/25 + 12/25 + 9/25 = 25/25 = 1.",
-     "visual": {
-      "tipo": "diagrama",
-      "nome": "ladrilho-ficha",
-      "rotulos": [
-       "",
-       "",
-       "",
-       "",
-       "verde: nenhum rejunte (16)",
-       "amarelo: 1 rejunte (4 faixas de 12)",
-       "rosa: 2 rejuntes (4 cantos de 9)"
-      ]
-     }
-    },
-    {
-     "titulo": "Juntando as duas fichas",
-     "texto": "Fichas independentes: multiplique. 2 + 2: Pu · Pu = 12/25 · 12/25 = 144/625 (12 · 12 = 144 e 25 · 25 = 625).\n4 + 0: Pz · Pd = 4/25 · 9/25 = 36/625; são 2 ordens, então 2 · 36/625 = 72/625."
-    },
-    {
-     "titulo": "Volta na equação",
-     "texto": "Pq = (144/625) ÷ (144/625 + 72/625). Os dois somam 144 + 72 = 216 pedaços de 1/625. Dividir por pedaços do mesmo tamanho é só contar: 144 pedaços em 216, ou 144/216 (teste: (3/10) ÷ (6/10) = 3 de 6 = 1/2).\n144 = 2 · 72 e 216 = 3 · 72. Dividindo em cima e embaixo por 72: Pq = 2/3.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "As letras",
-      "cabecalho": [
-       "Letra",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "Pz",
-        "4/25"
-       ],
-       [
-        "Pd",
-        "9/25"
-       ],
-       [
-        "Pu",
-        "12/25"
-       ],
-       [
-        "Pq",
-        "2/3"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "Volta na equação (2 de 2)",
-     "texto": "Resposta: alternativa B. Conferindo: 2/3 é cerca de 0,67, mais que a metade, porque o jeito 2 + 2 tem o dobro de chances do outro (144 contra 72, em 625)."
-    },
-    {
-     "titulo": "Questão parecida? Faça assim",
-     "texto": "Pista: duas fichas e uma soma de pontos: liste os pares que dão a soma, multiplique as chances de cada par (as ordens contam) e divida pelo total dos pares.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "A receita",
-      "cabecalho": [
-       "Passo",
-       "Nesta questão"
-      ],
-      "linhas": [
-       [
-        "1. Tabela do que eu tenho",
-        "ladrilho 100 cm²; fichas independentes; total 4 pontos"
-       ],
-       [
-        "2. Equação em letras",
-        "Pq = Pu · Pu ÷ (Pu · Pu + 2 · Pz · Pd)"
-       ],
-       [
-        "3. Uma letra por vez",
-        "ache Pz, Pd e Pu, junte os pares e volte"
-       ]
-      ]
-     }
-    }
-   ],
-   "checagem": {
-    "pergunta": "Duas fichas independentes valem 1 ponto (chance 1/2) ou 0 ponto (chance 1/2). Sabendo que o total foi 1 ponto, qual a chance de a 1ª ter feito 1 ponto?",
-    "opcoes": [
-     "1/4",
-     "1/2",
-     "3/4",
-     "1/3"
-    ],
-    "certa": "1/2",
-    "resposta": "Total 1 só em 1 + 0 ou 0 + 1, e cada ordem vale 1/2 · 1/2 = 1/4. A 1ª fez 1 ponto numa das duas: (1/4) ÷ (1/4 + 1/4) = 1/2."
-   },
-   "seuErro": null
-  }
- },
- {
-  "id": "d2-escada-mat-ita-com-00b",
-  "nome": "mat-ita-com-00b",
-  "enunciado": "Um painel tem 12 lâmpadas em fila. No teste de fábrica, cada lâmpada fica acesa ou apagada ao acaso, com chance 1/2 e sem depender das outras. A máquina só aprova painéis que não têm duas lâmpadas acesas lado a lado. Entre os painéis aprovados, a probabilidade de que tenham exatamente 5 lâmpadas acesas é:",
-  "A": "7/512",
-  "B": "21/233",
-  "C": "56/377",
-  "D": "99/512",
-  "E": "56/233",
-  "resposta": "C",
-  "explicacao": {
-   "conferencia": "Aprovados: a(12) = 377, somando os dois anteriores. Com 5 acesas: 7 apagadas, 8 vãos, C(8, 5) = 56. P = 56/377. Resposta: alternativa C. Erros: Alternativa A = Ignorou a condição de aprovação: 56 ÷ 4 096, todos os painéis possíveis; Alternativa B = Contou 11 lâmpadas em vez de 12: C(7, 5) ÷ 233; Alternativa D = Ignorou a proibição de vizinhas acesas: C(12, 5) ÷ 4 096 = 792 ÷ 4 096; Alternativa E = Pôs o 56 certo sobre o total de 11 lâmpadas (233) e não 12 (377).",
-   "ideia": "O total de painéis aprovados é a soma dos dois anteriores, olhando a última lâmpada. Com 5 acesas, encaixe-as nos vãos entre as 7 apagadas; a chance 1/2 só faz todo painel valer igual.",
-   "pecas": [
-    {
-     "termo": "Recorrência",
-     "significado": "Uma regra que acha cada número a partir dos anteriores: a(n) = a(n−1) + a(n−2)."
-    },
-    {
-     "termo": "C(8, 5)",
-     "significado": "Quantos jeitos de escolher 5 entre 8, sem ligar para a ordem: 56."
-    }
-   ],
-   "passos": [
-    {
-     "titulo": "As fórmulas desta questão",
-     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
-     "visual": {
-      "tipo": "formulas",
-      "itens": [
-       {
-        "figura": "contagem",
-        "nome": "Probabilidade",
-        "formula": "favoráveis ÷ possíveis"
-       },
-       {
-        "figura": "contagem",
-        "nome": "Combinação",
-        "formula": "C(n, k): escolher k entre n"
-       },
-       {
-        "figura": "contagem",
-        "nome": "Recorrência",
-        "formula": "a(n) = a(n−1) + a(n−2)"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "O que eu tenho",
-     "texto": "Primeiro, tire os dados do enunciado.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "O que eu tenho",
-      "cabecalho": [
-       "Informação",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "Painel",
-        "12 lâmpadas em fila"
-       ],
-       [
-        "Cada lâmpada",
-        "acesa com chance 1/2, sem depender das outras"
-       ],
-       [
-        "Painel aprovado",
-        "sem 2 lâmpadas acesas lado a lado"
-       ],
-       [
-        "Quero",
-        "chance de exatamente 5 acesas, entre os aprovados"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "O desenho",
-     "texto": "Veja um painel aprovado de 6 lâmpadas: amarelo é acesa e branco é apagada, e nenhuma acesa fica ao lado de outra acesa.",
-     "visual": {
-      "tipo": "diagrama",
-      "nome": "painel-lampadas",
-      "rotulos": []
-     }
-    },
-    {
-     "titulo": "A equação em letras",
-     "texto": "Todos os painéis aprovados têm a mesma chance, então só é preciso contar: favoráveis ÷ possíveis.\nAgora é só achar T e N, uma letra por vez.",
-     "visual": {
-      "tipo": "equacao",
-      "formula": "P = N ÷ T",
-      "leitura": "chance = painéis aprovados com 5 acesas ÷ painéis aprovados",
-      "letras": [
-       {
-        "letra": "P",
-        "oque": "chance de ter exatamente 5 acesas (o que a questão quer)"
-       },
-       {
-        "letra": "N",
-        "oque": "painéis aprovados com exatamente 5 acesas"
-       },
-       {
-        "letra": "T",
-        "oque": "total de painéis aprovados"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "Achando T: contar os aprovados (1 de 4)",
-     "texto": "Cada lâmpada tem 2 jeitos (acesa ou apagada). Com 12 lâmpadas, 2 multiplicado 12 vezes: 2 · 2 = 4; 4 · 4 = 16; 16 · 16 = 256; 256 · 16 = 4 096 painéis, cada um com chance 1/4 096.\nOs aprovados têm todos a mesma chance: o 1/4 096 se corta e a chance é N ÷ T (teste: (3 · 5) ÷ (7 · 5) = 3/7)."
-    },
-    {
-     "titulo": "Achando T: contar os aprovados (2 de 4)",
-     "texto": "Olhe a última lâmpada. Apagada: as 11 de antes são um painel aprovado qualquer. Acesa: a anterior tem de ser apagada, e as 10 de antes são um aprovado qualquer.\nCom a(n) = painéis aprovados de n lâmpadas: a(12) = a(11) + a(10)."
-    },
-    {
-     "titulo": "Achando T: contar os aprovados (3 de 4)",
-     "texto": "Teste com 1 = acesa e 0 = apagada. a(1) = 2 (0 ou 1). a(2) = 3 (00, 01, 10; o 11 não vale). Com 3 lâmpadas, terminando em 0: 000, 010, 100, são 3 = a(2). Terminando em 1: 001 e 101, são 2 = a(1).\na(3) = 3 + 2 = 5. A regra confere."
-    },
-    {
-     "titulo": "Achando T: contar os aprovados (4 de 4)",
-     "texto": "a(4) = 5 + 3 = 8; a(5) = 8 + 5 = 13; a(6) = 13 + 8 = 21; a(7) = 21 + 13 = 34.\na(8) = 34 + 21 = 55; a(9) = 55 + 34 = 89; a(10) = 89 + 55 = 144; a(11) = 144 + 89 = 233.\na(12) = 233 + 144 = 377.\nT = 377 painéis aprovados."
-    },
-    {
-     "titulo": "Achando N: os vãos entre as apagadas (1 de 3)",
-     "texto": "Com 5 acesas, sobram 12 − 5 = 7 apagadas. Vão é o lugar onde uma acesa pode entrar: antes da 1ª apagada, entre duas apagadas vizinhas, ou depois da última.\nNo desenho, 3 apagadas dão 4 vãos. 7 apagadas dão 7 + 1 = 8 vãos.",
-     "visual": {
-      "tipo": "diagrama",
-      "nome": "painel-lampadas",
-      "rotulos": [
-       "",
-       "",
-       "exemplo: 3 apagadas deixam 4 vãos (1 a 4)",
-       "cada acesa entra num vão diferente"
-      ]
-     }
-    },
-    {
-     "titulo": "Achando N: os vãos entre as apagadas (2 de 3)",
-     "texto": "Cada acesa vai num vão diferente, e assim nenhuma fica colada em outra: entre duas acesas há sempre uma apagada.\nVale também a volta: num painel aprovado, as 5 acesas estão separadas por apagadas, então cada uma ocupa um vão diferente. Nenhum aprovado fica de fora."
-    },
-    {
-     "titulo": "Achando N: escolher os vãos (3 de 3)",
-     "texto": "Escolher 5 vãos entre 8 é o mesmo que escolher os 3 que ficam vazios: C(8, 5) = C(8, 3).\n8 · 7 · 6 = 336, e 3 · 2 · 1 = 6. 336 ÷ 6 = 56.\nN = 56 painéis."
-    },
-    {
-     "titulo": "Volta na equação",
-     "texto": "P = N ÷ T = 56 ÷ 377.\n56 = 2 · 2 · 2 · 7, então só o 2 e o 7 poderiam cortar. 377 é ímpar: o 2 não divide. 7 · 53 = 371 e 7 · 54 = 378: 377 não é múltiplo de 7.\nSem fator comum, a fração não simplifica: P = 56/377.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "As letras",
-      "cabecalho": [
-       "Letra",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "T",
-        "377 painéis"
-       ],
-       [
-        "N",
-        "56 painéis"
-       ],
-       [
-        "P",
-        "56/377"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "Volta na equação (2 de 2)",
-     "texto": "Resposta: alternativa C. Conferindo: 377 · 0,15 = 56,55 (377 · 15 = 5 655), que passa de 56. Logo 56 ÷ 377 é um pouco menos que 0,15."
-    },
-    {
-     "titulo": "Questão parecida? Faça assim",
-     "texto": "Pista: \"sem duas acesas vizinhas\" → olhe a última lâmpada (total = soma dos dois anteriores); para um número fixo de acesas, encaixe-as nos vãos entre as apagadas.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "A receita",
-      "cabecalho": [
-       "Passo",
-       "Nesta questão"
-      ],
-      "linhas": [
-       [
-        "1. Tabela do que eu tenho",
-        "12 lâmpadas; chance 1/2 cada"
-       ],
-       [
-        "1. Tabela do que eu tenho (cont.)",
-        "aprovado: sem 2 acesas vizinhas; 5 acesas"
-       ],
-       [
-        "2. Equação em letras",
-        "P = N ÷ T"
-       ],
-       [
-        "3. Uma letra por vez",
-        "T = 377; N = 56; P = 56/377"
-       ]
-      ]
-     }
-    }
-   ],
-   "checagem": {
-    "pergunta": "5 lâmpadas em fila, nenhuma acesa ao lado de outra acesa. Quantos painéis têm exatamente 2 acesas?",
-    "opcoes": [
-     "4",
-     "6",
-     "10",
-     "3"
-    ],
-    "certa": "6",
-    "resposta": "Sobram 3 apagadas e 4 vãos. Escolher 2 vãos entre 4: 4 · 3 ÷ 2 = 6. (C(5, 2) = 10 ignora a proibição.)"
-   },
-   "seuErro": null
-  }
- },
- {
-  "id": "d2-escada-mat-ita-com-00c",
-  "nome": "mat-ita-com-00c",
-  "enunciado": "Uma clínica aplicou um protocolo de exames em 10 000 pessoas, divididas por idade, com a porcentagem de doentes de cada faixa, como mostra a tabela. Cada exame dá positivo em 90% das pessoas doentes e, por engano, em 10% das sadias, e os resultados de exames repetidos na mesma pessoa não dependem uns dos outros. A regra da clínica é: faz-se o 1º e o 2º exame; se os dois derem o mesmo resultado, ele vale; se divergirem, faz-se um 3º exame, e o resultado dele decide. Cada exame custa R$ 120, mas esse valor não entra na conta.\n\nFaixa de idade | Pessoas | Com a doença\nMenos de 40 anos | 5 000 | 5%\n40 anos ou mais | 5 000 | 10%\n\nEntre as pessoas que a regra classifica como doentes, a porcentagem aproximada das que realmente têm a doença é:",
-  "A": "42%",
-  "B": "87%",
-  "C": "90%",
-  "D": "74%",
-  "E": "97%",
-  "resposta": "D",
-  "explicacao": {
-   "conferencia": "Doentes 750, sadias 9 250. A regra acusa um doente com 0,972 e uma sadia com 0,028: 729 e 259. 729 ÷ 988 é cerca de 74%. Resposta: alternativa D. Erros: Alternativa A = Parou no 1º exame: 675 ÷ (675 + 925), com 0,9 · 750 doentes e 0,1 · 9 250 sadias; Alternativa B = Só aceitou 2 positivos e ignorou o 3º exame: 607,5 ÷ (607,5 + 92,5); Alternativa C = Pegou a taxa de acerto do exame (90%) como se fosse a resposta; Alternativa E = Pegou a chance de a regra acusar um doente (0,972), sem olhar as sadias acusadas.",
-   "ideia": "Conte pessoas, não porcentagens: ache os doentes e as sadias e a chance de a regra dos exames acusar cada tipo, somando os caminhos da árvore. Depois compare os doentes acusados com todos os acusados.",
-   "pecas": [
-    {
-     "termo": "Caminho da árvore",
-     "significado": "Uma sequência de resultados dos exames: multiplique as chances dela. Caminhos que levam à mesma conclusão se somam."
-    },
-    {
-     "termo": "Desempate",
-     "significado": "O 3º exame só é feito se o 1º e o 2º divergem, e aí ele decide."
-    }
-   ],
-   "passos": [
-    {
-     "titulo": "As fórmulas desta questão",
-     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
-     "visual": {
-      "tipo": "formulas",
-      "itens": [
-       {
-        "figura": "porcentagem",
-        "nome": "Porcentagem de um valor",
-        "formula": "valor ÷ 100 · porcentagem"
-       },
-       {
-        "figura": "contagem",
-        "nome": "Caminho da árvore",
-        "formula": "multiplica as chances de cada etapa"
-       },
-       {
-        "figura": "contagem",
-        "nome": "Bayes por contagem",
-        "formula": "doentes acusados ÷ todos os acusados"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "O que eu tenho",
-     "texto": "Primeiro, tire os dados do enunciado.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "O que eu tenho",
-      "cabecalho": [
-       "Informação",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "Pessoas",
-        "10 000"
-       ],
-       [
-        "Menos de 40 anos",
-        "5 000 pessoas, 5% com a doença"
-       ],
-       [
-        "40 anos ou mais",
-        "5 000 pessoas, 10% com a doença"
-       ],
-       [
-        "Exame em doente",
-        "positivo em 90% (0,9)"
-       ],
-       [
-        "Exame em sadia",
-        "positivo em 10% (0,1), por engano"
-       ],
-       [
-        "Regra",
-        "2 resultados iguais valem; se divergem, o 3º decide"
-       ],
-       [
-        "Preço de cada exame",
-        "R$ 120: não entra na conta"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "A equação em letras",
-     "texto": "Conte pessoas em vez de porcentagens. \"Acusar\" aqui é a regra classificar a pessoa como doente. A regra acusa quem tem 2 positivos, ou 1 positivo e 1 negativo seguidos de um 3º positivo.",
-     "visual": {
-      "tipo": "equacao",
-      "formula": "Pq = Dc ÷ (Dc + Sc)",
-      "leitura": "porcentagem = doentes que a regra acusa ÷ todos que a regra acusa",
-      "letras": [
-       {
-        "letra": "Pq",
-        "oque": "porcentagem de doentes entre os acusados (o que a questão quer)"
-       },
-       {
-        "letra": "Dc",
-        "oque": "doentes que a regra classifica como doentes"
-       },
-       {
-        "letra": "Sc",
-        "oque": "sadias que a regra classifica como doentes"
-       }
-      ]
-     }
-    },
-    {
-     "titulo": "A equação em letras (2 de 2)",
-     "texto": "Agora é só achar Dc e Sc, uma letra por vez: quantos doentes e sadias existem, e a chance de a regra acusar cada um."
-    },
-    {
-     "titulo": "Achando Dc: quantos doentes (1 de 4)",
-     "texto": "Menos de 40 anos: 5% de 5 000 = 5 000 ÷ 100 · 5 = 250. 40 anos ou mais: 10% de 5 000 = 5 000 ÷ 10 = 500.\nDoentes ao todo: 250 + 500 = 750. Sadias: 10 000 − 750 = 9 250."
-    },
-    {
-     "titulo": "Achando Dc: a regra acusa um doente (2 de 4)",
-     "texto": "Doente: positivo com chance 0,9 e negativo com 0,1. Positivo, positivo: 0,9 · 0,9 = 0,81 (9 · 9 = 81, com 2 casas).\nExames diferentes: positivo, negativo 0,9 · 0,1 = 0,09; negativo, positivo 0,1 · 0,9 = 0,09. Soma: 0,18."
-    },
-    {
-     "titulo": "Achando Dc: a regra acusa um doente (3 de 4)",
-     "texto": "Quando os dois primeiros divergem (chance 0,18), faz-se o 3º exame, positivo com chance 0,9: 0,18 · 0,9 = 0,162 (18 · 9 = 162, com 3 casas).\nA regra acusa o doente com chance 0,81 + 0,162 = 0,972."
-    },
-    {
-     "titulo": "Achando Dc: doentes acusados (4 de 4)",
-     "texto": "Dc = 750 · 0,972. Sem vírgula: 750 · 972. 972 · 75 = 972 · 70 + 972 · 5 = 68 040 + 4 860 = 72 900, e vezes 10: 729 000. 0,972 tem 3 casas: tire 3 zeros, 729.\nDc = 729 doentes acusados."
-    },
-    {
-     "titulo": "Achando Sc: a regra acusa uma sadia (1 de 2)",
-     "texto": "Sadia: positivo com chance 0,1 e negativo com 0,9. Positivo, positivo: 0,1 · 0,1 = 0,01.\nExames diferentes: 0,1 · 0,9 = 0,09, duas vezes: 0,18. O 3º positivo tem chance 0,1: 0,18 · 0,1 = 0,018. A regra acusa a sadia com chance 0,01 + 0,018 = 0,028."
-    },
-    {
-     "titulo": "Achando Sc: sadias acusadas (2 de 2)",
-     "texto": "Sc = 9 250 · 0,028. Sem vírgula: 9 250 · 28 = 9 000 · 28 + 250 · 28 = 252 000 + 7 000 = 259 000.\n0,028 tem 3 casas, então tire 3 zeros: Sc = 259 sadias acusadas."
-    },
-    {
-     "titulo": "Volta na equação",
-     "texto": "Pq = 729 ÷ (729 + 259) = 729 ÷ 988.\nSem calculadora: 988 · 74 = 73 112, então 988 · 0,74 = 731,12; e 988 · 0,73 = 721,24. O 729 fica entre os dois, bem perto do 731,12: Pq é cerca de 0,74.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "As letras",
-      "cabecalho": [
-       "Letra",
-       "Valor"
-      ],
-      "linhas": [
-       [
-        "Dc",
-        "729 pessoas"
-       ],
-       [
-        "Sc",
-        "259 pessoas"
-       ],
-       [
-        "Pq",
-        "cerca de 74%"
-       ]
-      ]
-     }
-    },
-    {
-     "titulo": "Volta na equação (2 de 2)",
-     "texto": "Resposta: alternativa D. Conferindo: 0,74 = 74%, menos que os 90% do exame, porque as sadias são 9 250 de 10 000."
-    },
-    {
-     "titulo": "Questão parecida? Faça assim",
-     "texto": "Pista: conte pessoas: doentes e sadias, a chance de a regra acusar cada tipo (multiplique no caminho, some os caminhos) e divida doentes acusados por todos os acusados.",
-     "visual": {
-      "tipo": "tabela",
-      "titulo": "A receita",
-      "cabecalho": [
-       "Passo",
-       "Nesta questão"
-      ],
-      "linhas": [
-       [
-        "1. Tabela do que eu tenho",
-        "10 000 pessoas, 750 doentes; regra dos exames"
-       ],
-       [
-        "2. Equação em letras",
-        "Pq = Dc ÷ (Dc + Sc)"
-       ],
-       [
-        "3. Uma letra por vez",
-        "ache Dc e Sc e volte"
-       ]
-      ]
-     }
-    }
-   ],
-   "checagem": {
-    "pergunta": "Uma pessoa doente faz 2 exames independentes, cada um positivo com chance 0,9. Qual a chance de o 1º dar positivo e o 2º dar negativo?",
-    "opcoes": [
-     "0,09",
-     "0,81",
-     "0,90",
-     "0,19"
-    ],
-    "certa": "0,09",
-    "resposta": "Negativo tem chance 1 − 0,9 = 0,1. Positivo e depois negativo: 0,9 · 0,1 = 0,09 (9 · 1 = 9, com 2 casas). 0,81 é positivo nos dois."
    },
    "seuErro": null
   }

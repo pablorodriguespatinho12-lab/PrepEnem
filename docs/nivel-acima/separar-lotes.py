@@ -1,4 +1,4 @@
-"""Refaz docs/nivel-acima/lotes/lote-NN.json (05 a 18) a partir de data/revisao-final.
+"""Refaz docs/nivel-acima/lotes/lote-NN.json (11 em diante) com as questões ainda sem aula.
 
 A pasta temporária some quando o computador reinicia (08/12/2026), por isso mora no projeto.
 `nome` = id sem "d2-escada-" ou "d2-". Uso: python3 docs/nivel-acima/separar-lotes.py
@@ -27,10 +27,14 @@ for arquivo in sorted(glob.glob(str(RAIZ / 'data/revisao-final/**/*.json'), recu
         if exata and acima:
             questoes[q['id']] = q
 
-faltam = sorted((i for i in questoes if i not in JA_NO_SITE), key=lambda i: (questoes[i]['materia'] != 'Física', i))
+for q in json.loads((AQUI / 'questoes-so-no-banco.json').read_text()):
+    questoes[q['id']] = {**q, 'materia': 'Matemática'}
+
+com_aula = {p.stem.removeprefix('amostra-') for p in AQUI.glob('amostra-*.html')}
+faltam = sorted((i for i in questoes if i not in JA_NO_SITE and re.sub(r'^d2-(escada-)?', '', i) not in com_aula), key=lambda i: (questoes[i]['materia'] != 'Física', i))
 campos = ('enunciado', 'A', 'B', 'C', 'D', 'E', 'resposta', 'explicacao')
 (AQUI / 'lotes').mkdir(exist_ok=True)
-for n, inicio in enumerate(range(0, len(faltam), 5), start=5):
+for n, inicio in enumerate(range(0, len(faltam), 5), start=11):
     lote = [
         {'id': i, 'nome': re.sub(r'^d2-(escada-)?', '', i), **{c: questoes[i].get(c) for c in campos}}
         for i in faltam[inicio:inicio + 5]
