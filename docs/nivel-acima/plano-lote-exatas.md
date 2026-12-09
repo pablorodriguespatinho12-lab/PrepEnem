@@ -69,3 +69,13 @@ Na 1ª leva, antes de tudo: fazer o programa que transforma o texto da aula nas 
 - Lotes 05 a 18 (5 cada, o 18 com 4), dados em `<scratchpad>/lotes/lote-NN.json`; pedido em `pedido-escritor-lote.md`.
 - Ondas de 4 escritores (05-08, 09-12, 13-16, 17-18). Por onda: converter, revisor-de-fatos, aluno-do-zero, conserto,
   fotos, somar pares em `regravar-copiadas.sh`, commit. Ele grava com 1 comando.
+
+## FECHADO em 09/12/2026: 92 de 92
+- As 69 restantes: lotes 05-10 (Física) e 11-18 (Matemática; os 3 `cmwz...` só existem no banco, ver `questoes-so-no-banco.json`).
+  Pacotes de questões: `separar-lotes.py` → `lotes/`. Lista gravada: `pares-novas-69.txt`; comando: `gravar-novas-69.sh --gravar`.
+- Conferência: revisor-de-fatos 69 de 69 gabaritos; aluno-do-zero ~87 travas, todas devolvidas e consertadas; 778 telas
+  olhadas por programa (texto encavalado); depois de gravar, rota real do site leu 92 de 92 (`scripts/_ler-aula-real.mts`).
+- Gravadas em 09/12 12h21 (cópia `lousa-amostra-antes-2026-12-09T12h21.json`); as 3 sem ficha ganharam ficha nova.
+- Achados no caminho: conversor pintava cor clara de preto (16 aulas, corrigido); "Mostrar tudo" sumia o amarelo com
+  "reduzir movimento" (CSS, corrigido); `texto-amostra.cjs` achatava fração riscada ("73").
+- Enunciados com furo (não mexidos, precisam do ok dele): pneu `d2-escada-fis-ter-02`, campanha `cmwz9ebf9000p12thg3zd8fad`.
