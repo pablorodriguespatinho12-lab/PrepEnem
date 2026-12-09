@@ -1,0 +1,1134 @@
+[
+ {
+  "id": "d2-escada-mat-ita-com-00d",
+  "nome": "mat-ita-com-00d",
+  "enunciado": "Oito times disputaram um campeonato em turno único: todos contra todos, uma vez. Vitória vale 3 pontos; empate vale 1 ponto para cada time; derrota, nenhum. A tabela mostra a pontuação final. O jornal não publicou os resultados dos jogos. Três jogos distintos são sorteados ao acaso entre todos os do campeonato.\n\nTime | Pontos\nTigres | 17\nRaio | 15\nPelé | 13\nUnidos | 11\nEstrela | 9\nGarra | 6\nFuracão | 4\nCometa | 3\n\nSabendo que pelo menos um deles terminou empatado, a probabilidade de que exatamente um tenha terminado empatado é:",
+  "A": "11/26",
+  "B": "62/117",
+  "C": "121/157",
+  "D": "225/244",
+  "E": "99/124",
+  "resposta": "E",
+  "explicacao": {
+   "conferencia": "28 jogos, 84 − 78 = 6 empates. Sorteios de 3: 3 276. Exatamente 1 empate: 6 · 231 = 1 386. Pelo menos 1: 3 276 − 1 540 = 1 736. 1 386 ÷ 1 736 = 99/124. Resposta: alternativa E. Erros: Alternativa A = Esqueceu a condição: 1 386 ÷ 3 276, todos os sorteios possíveis; Alternativa B = Achou a chance de pelo menos um empate (1 736 ÷ 3 276) e parou; Alternativa C = Sorteou com reposição (o mesmo jogo podia sair 2 vezes): 3 · (3/14) · (11/14)² dividido por 1 − (11/14)³; Alternativa D = Achou que cada empate tira 2 pontos: 3 empates em vez de 6.",
+   "ideia": "Cada empate tira 1 ponto do total possível, então os pontos dizem quantos empates houve sem saber quais. Depois conte os sorteios de 3 jogos: a condição encolhe o total aos que têm pelo menos 1 empate.",
+   "pecas": [
+    {
+     "termo": "Combinação",
+     "significado": "Quantos jeitos de escolher k entre n, sem ligar para a ordem. Escolher 3 de 28: 28 · 27 · 26 ÷ (3 · 2 · 1)."
+    },
+    {
+     "termo": "Pelo menos 1",
+     "significado": "É todos os casos menos os casos de nenhum."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "contagem",
+        "nome": "Probabilidade",
+        "formula": "quero ÷ tudo"
+       },
+       {
+        "figura": "contagem",
+        "nome": "Condicional",
+        "formula": "casos pedidos ÷ casos que cumprem a condição"
+       },
+       {
+        "figura": "contagem",
+        "nome": "Combinação",
+        "formula": "escolher 3 de 28: 28 · 27 · 26 ÷ (3 · 2 · 1)"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Tigres",
+        "17"
+       ],
+       [
+        "Raio",
+        "15"
+       ],
+       [
+        "Pelé",
+        "13"
+       ],
+       [
+        "Unidos",
+        "11"
+       ],
+       [
+        "Estrela",
+        "9"
+       ],
+       [
+        "Garra",
+        "6"
+       ],
+       [
+        "Furacão",
+        "4"
+       ],
+       [
+        "Cometa",
+        "3"
+       ],
+       [
+        "Público total do campeonato",
+        "9 200 pessoas: não entra na conta"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Sabendo que há pelo menos 1 empate, o grupo possível encolhe para os sorteios que têm pelo menos 1. A chance é então os sorteios com exatamente 1 ÷ os com pelo menos 1.\nAntes de achar U e M, é preciso saber quantos jogos e quantos empates houve.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "P = U ÷ M",
+      "leitura": "chance = sorteios com exatamente 1 empate ÷ sorteios com pelo menos 1 empate",
+      "letras": [
+       {
+        "letra": "P",
+        "oque": "chance de exatamente 1 empate, sabendo que há pelo menos 1 (o que a questão quer)"
+       },
+       {
+        "letra": "U",
+        "oque": "sorteios de 3 jogos com exatamente 1 empate"
+       },
+       {
+        "letra": "M",
+        "oque": "sorteios de 3 jogos com pelo menos 1 empate"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Quantos jogos",
+     "texto": "Cada time joga contra 7 outros: 8 · 7 = 56, mas cada jogo foi contado duas vezes (uma por time), então 56 ÷ 2 = 28 jogos.\n(Com 3 times: 3 · 2 ÷ 2 = 3 jogos.)"
+    },
+    {
+     "titulo": "Pontos se ninguém empatasse",
+     "texto": "28 · 3 = 84. Um empate dá 1 + 1 = 2 pontos, e não os 3 de uma vitória: cada empate tira 1 ponto do total."
+    },
+    {
+     "titulo": "Quantos empates",
+     "texto": "A tabela soma 17 + 15 = 32; 32 + 13 = 45; 45 + 11 = 56; 56 + 9 = 65; 65 + 6 = 71; 71 + 4 = 75; 75 + 3 = 78.\nFaltam 84 − 78 = 6 empates, e 28 − 6 = 22 jogos com vencedor. Nem precisa saber quais empataram."
+    },
+    {
+     "titulo": "Quantos sorteios existem",
+     "texto": "Escolher 3 jogos entre 28, sem ordem: 28 · 27 · 26 = 19 656 (28 · 27 = 756 e 756 · 26 = 19 656), dividido por 3 · 2 · 1 = 6: 19 656 ÷ 6 = 3 276 sorteios no total."
+    },
+    {
+     "titulo": "Achando U: exatamente 1 empate",
+     "texto": "Escolher o 1 empate entre os 6: 6 jeitos. Escolher os outros 2 jogos entre os 22 com vencedor: 22 · 21 = 462, e 462 ÷ 2 = 231 jeitos.\nAs duas escolhas se multiplicam: U = 6 · 231 = 1 386."
+    },
+    {
+     "titulo": "Achando M: pelo menos 1 empate",
+     "texto": "\"Pelo menos 1\" é todos menos \"nenhum\". Nenhum empate: os 3 jogos saem dos 22 com vencedor: 22 · 21 · 20 = 9 240 (462 · 20), e 9 240 ÷ 6 = 1 540.\nMu = 3 276 − 1 540 = 1 736."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "P = U ÷ M = 1 386 ÷ 1 736.\nDividindo em cima e embaixo por 2: 693/868. Depois por 7 (7 · 99 = 693 e 7 · 124 = 868): 99/124.\n99 = 9 · 11 e 124 = 4 · 31: não há fator comum.\nResposta: alternativa E. Conferindo: 124 · 0,8 = 99,2, então 99/124 é cerca de 0,8.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "U",
+        "1 386 sorteios"
+       ],
+       [
+        "M",
+        "1 736 sorteios"
+       ],
+       [
+        "P",
+        "99/124"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: cada empate tira 1 ponto do total (3 por jogo): os pontos dizem quantos empates houve. Exatamente 1 = escolhas que se multiplicam; pelo menos 1 = todos menos nenhum; a condição troca o total.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "8 times, 28 jogos, 6 empates; sorteio de 3 jogos"
+       ],
+       [
+        "2. Equação em letras",
+        "P = U ÷ M"
+       ],
+       [
+        "3. Uma letra por vez",
+        "ache U e M e volte"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "5 times jogam todos contra todos (10 jogos) e 2 foram empates. Sorteando 2 jogos distintos, sabendo que pelo menos um foi empate, qual a chance de exatamente um ter sido empate?",
+    "opcoes": [
+     "16/17",
+     "1/2",
+     "16/45",
+     "28/45"
+    ],
+    "certa": "16/17",
+    "resposta": "Exatamente 1: 2 · 8 = 16. Pelo menos 1: 10 · 9 ÷ 2 = 45 sorteios, menos 8 · 7 ÷ 2 = 28 sem empate, dá 17. Então 16/17. (16/45 esquece a condição.)"
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-equ-00a",
+  "nome": "mat-ita-equ-00a",
+  "enunciado": "Uma torrefação artesanal prepara, a cada lote, 100 kg de grãos crus de café, misturando dois tipos. Na torra o grão perde massa porque a água evapora, e essa perda, chamada quebra, é diferente em cada tipo, como mostra a tabela. Depois da torra, todo o café do lote é embalado em pacotes de 250 g, vendidos a R$ 12,50 cada um. O dono quer que o lucro do lote seja de 20% da receita, isto é, de 20% de tudo que entra com a venda dos pacotes (e não 20% do custo dos grãos). O frete de R$ 150 da entrega dos pacotes foi pago pelo comprador e não entra nas contas da torrefação. O único custo do lote é o dos grãos crus.\n\nTipo | Preço do kg cru | Quebra na torra\n1 | R$ 36,00 | 20%\n2 | R$ 24,00 | 25%\n\nQuantos quilogramas do café tipo 1 devem entrar no lote de 100 kg de grãos crus?",
+  "A": "40 kg",
+  "B": "67 kg",
+  "C": "73 kg",
+  "D": "60 kg",
+  "E": "78 kg",
+  "resposta": "D",
+  "explicacao": {
+   "conferencia": "Custo = 36x + 24 · (100 − x) = 2 400 + 12x. Torrado = 75 + 0,05x kg = 300 + 0,2x pacotes. Receita = 3 750 + 2,5x. Custo = 0,8 · receita: x = 60. Resposta: alternativa D. Erros: Alternativa A = Respondeu os kg do café tipo 2: 100 − 60; Alternativa B = Usou quebra de 20% nos dois tipos: receita fixa de 4 000 e 0,8 · 4 000 = 2 400 + 12x; Alternativa C = Fez o lucro de 20% sobre o custo: receita = 1,2 · custo; Alternativa E = Respondeu a massa torrada (75 + 0,05 · 60), que não foi pedida.",
+   "ideia": "A margem de 20% é sobre a venda, então o custo é 80% da receita. Como a quantidade de pacotes também depende de x, ele aparece nos dois lados da equação.",
+   "pecas": [
+    {
+     "termo": "Quebra",
+     "significado": "Massa que o grão perde na torra. Quebra de 20% deixa 80% da massa."
+    },
+    {
+     "termo": "Margem sobre a venda",
+     "significado": "Lucro de 20% da receita: sobra 80% da receita para pagar o custo."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "porcentagem",
+        "nome": "Margem sobre a venda",
+        "formula": "custo = 0,8 · receita"
+       },
+       {
+        "figura": "media",
+        "nome": "Custo da mistura",
+        "formula": "soma de preço · kg de cada tipo"
+       },
+       {
+        "figura": "texto",
+        "nome": "Gramas em quilos",
+        "formula": "1 000 g ÷ 250 g = 4 pacotes por kg"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Lote",
+        "100 kg de grão cru, x kg do café tipo 1 e o resto do tipo 2"
+       ],
+       [
+        "Café tipo 1",
+        "R$ 36 por kg cru, perde 20% na torra"
+       ],
+       [
+        "Café tipo 2",
+        "R$ 24 por kg cru, perde 25% na torra"
+       ],
+       [
+        "Venda",
+        "pacotes de 250 g a R$ 12,50"
+       ],
+       [
+        "Lucro",
+        "20% da receita (da venda)"
+       ],
+       [
+        "Quero",
+        "kg do café tipo 1 no lote"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "O lucro é 20% da receita, então o gasto é os outros 80%. G e V dependem de x. As letras x e P não estão nesta equação: entram nos passos seguintes.\nAgora é só achar G, P e V, uma por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "G = 0,8 · V",
+      "leitura": "custo dos grãos = 80% da receita (os outros 20% são o lucro)",
+      "letras": [
+       {
+        "letra": "x",
+        "oque": "kg do café tipo 1 no lote (o que a questão quer; não está nesta equação)"
+       },
+       {
+        "letra": "G",
+        "oque": "gasto com os grãos do lote, em reais"
+       },
+       {
+        "letra": "P",
+        "oque": "pacotes de 250 g vendidos (não está nesta equação)"
+       },
+       {
+        "letra": "V",
+        "oque": "receita da venda, em reais"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando G: o gasto com os grãos",
+     "texto": "Com 10 kg do tipo 1 e 90 kg do tipo 2: 36 · 10 = 360 e 24 · 90 = 2 160, total 2 520. É a soma de preço vezes quilos de cada tipo: 36 · 10 + 24 · 90. Com x kg do tipo 1 sobram 100 − x kg do tipo 2. G = 36x + 24 · (100 − x).",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "Gasto com o lote",
+      "cabecalho": [
+       "Kg do tipo 1",
+       "Kg do tipo 2",
+       "Gasto (R$)"
+      ],
+      "linhas": [
+       [
+        "10",
+        "90",
+        "2 520"
+       ],
+       [
+        "20",
+        "80",
+        "2 640"
+       ],
+       [
+        "x",
+        "100 − x",
+        "36x + 24 · (100 − x)"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Achando G: o gasto com os grãos (2 de 2)",
+     "texto": "24 · (100 − x) é 24 vezes 100 e 24 vezes x, com o sinal de menos: 2 400 − 24x. Teste com x = 10: 24 · 90 = 2 160 e 2 400 − 240 = 2 160.\nEntão G = 36x + 2 400 − 24x = 2 400 + 12x."
+    },
+    {
+     "titulo": "Achando P: os pacotes",
+     "texto": "Com 10 kg do tipo 1 e 90 kg do tipo 2: o tipo 1 perde 20%, sobra 0,8 · 10 = 8 kg; o tipo 2 perde 25%, sobra 0,75 · 90 = 67,5 kg; juntos 75,5 kg. Com x: 0,8x + 0,75 · (100 − x). Abrindo, 0,75 · (100 − x) é 0,75 vezes 100 e 0,75 vezes x, com o sinal de menos: 75 − 0,75x."
+    },
+    {
+     "titulo": "Achando P: os pacotes (2 de 2)",
+     "texto": "Junte os x: 0,8x − 0,75x = 0,05x (80 centésimos menos 75 centésimos). Sobra 75 + 0,05x kg.\n1 kg = 1 000 g. Cabem 1 000 ÷ 250 = 4 pacotes de 250 g em 1 kg (4 · 250 = 1 000). P = 4 · (75 + 0,05x) = 300 + 0,2x."
+    },
+    {
+     "titulo": "Achando V: a receita",
+     "texto": "Cada pacote rende R$ 12,50. Com x = 10: P = 302 pacotes e V = 12,5 · 302 = 3 775. Com x: V = 12,5 · (300 + 0,2x) = 3 750 + 2,5x (12,5 · 300 = 3 750 e 12,5 · 0,2 = 2,5). O frete de R$ 150 não entra: quem pagou foi o comprador."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "Daqui a pouco confiro G, P e V com x = 60 (a tabela mostra os valores).\nO lucro é 20% da receita, então o gasto é 80%: G = 0,8 · V.\n2 400 + 12x = 0,8 · (3 750 + 2,5x) = 3 000 + 2x (0,8 · 3 750 = 3 000 e 0,8 · 2,5 = 2).\nTire 2x e 2 400 dos dois lados: 12x − 2x = 3 000 − 2 400, 10x = 600, x = 60 kg.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "x",
+        "60 kg"
+       ],
+       [
+        "G",
+        "R$ 3 120 com x = 60"
+       ],
+       [
+        "P",
+        "312 pacotes com x = 60"
+       ],
+       [
+        "V",
+        "R$ 3 900 com x = 60"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Volta na equação (2 de 2)",
+     "texto": "Conferindo: G = 2 400 + 720 = 3 120; 78 kg torrados são 312 pacotes; V = 3 900; lucro 780 = 20% de 3 900.\nResposta: alternativa D."
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"20% da receita\" é lucro sobre a venda: custo = 80% da receita. Ache custo, pacotes e receita em função de x e iguale.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "lote de 100 kg: tipos 1 e 2; quebras 20% e 25%"
+       ],
+       [
+        "1. Tabela do que eu tenho (cont.)",
+        "pacote de 250 g a R$ 12,50"
+       ],
+       [
+        "2. Equação em letras",
+        "G = 0,8 · V"
+       ],
+       [
+        "3. Uma letra por vez",
+        "G = 2 400 + 12x; P = 300 + 0,2x; V = 3 750 + 2,5x; x = 60"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Um produto custa R$ 80. Para ter lucro de 20% da venda, por quanto deve ser vendido?",
+    "opcoes": [
+     "R$ 100",
+     "R$ 96",
+     "R$ 64",
+     "R$ 120"
+    ],
+    "certa": "R$ 100",
+    "resposta": "O custo é 80% da venda: 80 ÷ 0,8 = 100. R$ 96 é o lucro de 20% sobre o custo (80 · 1,2)."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-equ-00b",
+  "nome": "mat-ita-equ-00b",
+  "enunciado": "Considere os sistemas lineares abaixo, nas incógnitas reais x, y e z, em que m, n e k são constantes reais.\n(I)  x + 2y + z = 4,  2x + 3y − z = 1,  3x + 5y = 5.\n(II)  x + 2y + z = 4,  x + my + nz = 11,  kx + y − z = m − n.\nSabendo que (I) e (II) têm exatamente o mesmo conjunto solução, o valor de k é:",
+  "A": "−2",
+  "B": "5/4",
+  "C": "2",
+  "D": "28/5",
+  "E": "4/5",
+  "resposta": "E",
+  "explicacao": {
+   "conferencia": "I é uma reta: (x, y, z) = ((5 − 5t)/3, t, (7 − t)/3). Em II: t = 0 dá n = 4, t = 1 dá m = 3, e a 3ª dá k · 5/3 − 7/3 = −1, então k = 4/5. Resposta: alternativa E. Erros: Alternativa A = Usou z = 7/3 com sinal de mais: 5k/3 + 7/3 = −1, que dá k = −2; Alternativa B = Inverteu a razão: de 5k = 4 escreveu k = 5/4; Alternativa C = Usou t = 0 com o lado direito trocado: 5k/3 − 7/3 = +1, em vez de −1; Alternativa D = Usou m + n = 7 no lado direito, em vez de m − n.",
+   "ideia": "Somando as duas primeiras equações de I sai a terceira: I não é um ponto, é uma reta de soluções. Para II ter a mesma reta, os pontos dela têm que servir em II, e isso fixa m, n e k.",
+   "pecas": [
+    {
+     "termo": "Sistema indeterminado",
+     "significado": "Tem infinitas soluções. Aqui são os pontos de uma reta, um para cada valor de t."
+    },
+    {
+     "termo": "Mesmo conjunto solução",
+     "significado": "Todo ponto de I serve em II. Como II não pode ter mais pontos, ela também é uma reta."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "texto",
+        "nome": "Dar nome a uma letra",
+        "formula": "y = t, e as outras ficam em função de t"
+       },
+       {
+        "figura": "texto",
+        "nome": "Conta do 1º grau em t",
+        "formula": "vale em 2 valores de t, vale em todos"
+       },
+       {
+        "figura": "porcentagem",
+        "nome": "Frações com o mesmo fundo",
+        "formula": "1/3 + 4/3 = 5/3"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Sistema I",
+        "x + 2y + z = 4; 2x + 3y − z = 1; 3x + 5y = 5"
+       ],
+       [
+        "Sistema II",
+        "x + 2y + z = 4; x + my + nz = 11; kx + y − z = m − n"
+       ],
+       [
+        "Condição",
+        "I e II têm o mesmo conjunto solução"
+       ],
+       [
+        "Quero",
+        "k"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Todo ponto de I tem que servir em II. Escrevo a 3ª equação de II com x, y e z, que vêm da reta do sistema I: achamos nos passos seguintes (com y = t).\nt não tem um valor só: é o nome do y, e cada t dá um ponto da reta. Agora é só achar t, n e m, uma por vez, e voltar nesta equação para achar k.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "k · x + y − z = m − n",
+      "leitura": "a 3ª equação de II, com as soluções de I no lugar de x, y e z",
+      "letras": [
+       {
+        "letra": "k",
+        "oque": "constante da 3ª equação de II (o que a questão quer)"
+       },
+       {
+        "letra": "t",
+        "oque": "nome dado ao y: cada t dá uma solução de I"
+       },
+       {
+        "letra": "n",
+        "oque": "constante do z na 2ª equação de II"
+       },
+       {
+        "letra": "m",
+        "oque": "constante do y na 2ª equação de II"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando t: as soluções do sistema I",
+     "texto": "t não tem um valor só: é o nome do y, e cada t dá um ponto da reta. Vamos achar x e z em função de t."
+    },
+    {
+     "titulo": "Achando t: as soluções do sistema I (2 de 3)",
+     "texto": "Some as duas primeiras equações de I: 3x + 5y + 0z = 5. É a 3ª equação. Uma equação também não traz nada novo quando é a soma de outras duas. Teste: x + y = 7 e x − y = 1 somam 2x = 8; uma 3ª equação 2x = 8 não diz nada além das duas."
+    },
+    {
+     "titulo": "Achando t: as soluções do sistema I (3 de 3)",
+     "texto": "Com 2 equações e 3 letras, sobra 1 letra livre. Exemplo menor: x + y = 5 tem 2 letras e 1 equação, e tem infinitas soluções (a aula Antes)."
+    },
+    {
+     "titulo": "Achando t: x e z em função de t",
+     "texto": "Dê nome a y: y = t. Com t = 1: 3x + 5 = 5, x = 0 e z = 4 − 0 − 2 = 2. Com t = 0: 3x + 0 = 5, x = 5/3 e z = 4 − 5/3 = 7/3. Com t = 4: 3x + 20 = 5, x = −5 e z = 4 + 5 − 8 = 1.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "Alguns pontos de I",
+      "cabecalho": [
+       "t = y",
+       "x",
+       "z"
+      ],
+      "linhas": [
+       [
+        "0",
+        "5/3",
+        "7/3"
+       ],
+       [
+        "1",
+        "0",
+        "2"
+       ],
+       [
+        "4",
+        "−5",
+        "1"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Achando t: x e z em função de t (2 de 2)",
+     "texto": "Com t qualquer: 3x = 5 − 5t, x = (5 − 5t)/3. E z = 4 − x − 2t, com 4 = 12/3 e 2t = 6t/3: z = 12/3 − (5 − 5t)/3 − 6t/3 = (12 − 5 + 5t − 6t)/3 = (7 − t)/3. Teste com t = 1: (7 − 1)/3 = 2, igual ao z de cima."
+    },
+    {
+     "titulo": "Achando n: o ponto t = 0",
+     "texto": "A 1ª equação de II é igual à 1ª de I: já vale. A 2ª, x + my + nz = 11, tem que valer em todo ponto de I."
+    },
+    {
+     "titulo": "Achando n: o ponto t = 0 (2 de 2)",
+     "texto": "Em t = 0 (x = 5/3, y = 0, z = 7/3): 5/3 + n · 7/3 = 11. Para sumir os \"÷ 3\", multiplico os dois lados por 3 (o que faço de um lado faço do outro): 3 vezes 5/3 é 5, n · 7/3 vezes 3 é 7n e 11 · 3 = 33. Fica 5 + 7n = 33, então 7n = 28 (33 − 5) e n = 4."
+    },
+    {
+     "titulo": "Achando m: o ponto t = 1",
+     "texto": "Em t = 1 (x = 0, y = 1, z = 2): 0 + m · 1 + n · 2 = 11. Com n = 4: m + 8 = 11, m = 3.\nA conta em t é de 1º grau e vale em t = 0 e em t = 1, então vale em todo t."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "Agora a 3ª equação de II: kx + y − z = m − n = 3 − 4 = −1. Com x = (5 − 5t)/3 e z = (7 − t)/3 ela é k · (5 − 5t)/3 + t − (7 − t)/3 = −1.\nEm t = 0 (x = 5/3, y = 0, z = 7/3): k · 5/3 − 7/3 = −1. −1 + 7/3 = −3/3 + 7/3 = 4/3, então 5k/3 = 4/3. Vezes 3 nos dois lados: 5k = 4, k = 4/5.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "k",
+        "4/5"
+       ],
+       [
+        "t",
+        "y = t"
+       ],
+       [
+        "n",
+        "4"
+       ],
+       [
+        "m",
+        "3"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Volta na equação (2 de 2)",
+     "texto": "Conferindo em t = 3 (x = −10/3, y = 3, z = 4/3): 4/5 · (−10/3) = −40/15 (em cima com em cima, embaixo com embaixo) = −8/3 (÷ 5). Com 3 = 9/3: −8/3 + 9/3 − 4/3 = −3/3 = −1. Certo.\nResposta: alternativa E."
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"mesmo conjunto solução\" e a 3ª equação de I é a soma das duas primeiras: I é uma reta. Dê nome a y e ponha os pontos da reta em II.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "I é uma reta; y = t; pontos (5/3, 0, 7/3) e (0, 1, 2)"
+       ],
+       [
+        "2. Equação em letras",
+        "k · x + y − z = m − n"
+       ],
+       [
+        "3. Uma letra por vez",
+        "t = 0 dá n = 4; t = 1 dá m = 3; 3ª de II dá k = 4/5"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Os sistemas x + y = 7 e 3x + 3y = 21 têm as mesmas soluções. Com y = t, quanto vale x?",
+    "opcoes": [
+     "7 − t",
+     "7 + t",
+     "t − 7",
+     "21 − t"
+    ],
+    "certa": "7 − t",
+    "resposta": "x + y = 7 dá x = 7 − y = 7 − t. A 2ª equação é a 1ª vezes 3: não traz nada novo."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-equ-00c",
+  "nome": "mat-ita-equ-00c",
+  "enunciado": "Uma pessoa está comparando dois planos de celular só pelo que gasta com ligações, porque a internet é igual nos dois. Plano 1: R$ 30 por mês, com 60 minutos de ligações incluídos; cada minuto além disso custa R$ 0,75. Plano 2: R$ 54 por mês, com 120 minutos incluídos; cada minuto além disso custa R$ 0,50. Ela fala t minutos por mês, com t inteiro, e quer saber a partir de quando o plano 2 compensa. O menor valor de t para o qual o plano 2 fica estritamente mais barato do que o plano 1 é:",
+  "A": "36",
+  "B": "92",
+  "C": "93",
+  "D": "120",
+  "E": "157",
+  "resposta": "C",
+  "explicacao": {
+   "conferencia": "O plano 2 fica em R$ 54 até 120 min. O plano 1 chega a 54 em t = 92 (empate) e passa disso a partir de 93: o menor t com o plano 2 estritamente mais barato é 93. Resposta: alternativa C. Erros: Alternativa A = Usou t > 36, que só vale depois dos 120 minutos; Alternativa B = Parou na igualdade (92): \"mais barato\" pede estritamente menor; Alternativa D = Pegou os 120 minutos incluídos do plano 2; Alternativa E = Contou os 60 minutos incluídos nos dois planos: o plano 2 só compensa com t > 156.",
+   "ideia": "Cada plano tem uma conta por partes. Compare onde elas se cruzam, e lembre que \"estritamente mais barato\" exclui o empate.",
+   "pecas": [
+    {
+     "termo": "Excedente",
+     "significado": "O que passa da franquia (dos minutos já incluídos no plano)."
+    },
+    {
+     "termo": "Estritamente",
+     "significado": "Estritamente mais barato: menor mesmo, sem contar o empate (igual)."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "grafico",
+        "nome": "Plano com franquia",
+        "formula": "R$ 30 + R$ 0,75 · (minutos − 60)"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Plano 1",
+        "R$ 30 · 60 min · R$ 0,75"
+       ],
+       [
+        "Plano 2",
+        "R$ 54 · 120 min · R$ 0,50"
+       ],
+       [
+        "Quero",
+        "menor t com o plano 2 estritamente mais barato"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Cada plano tem um custo que depende de t. Procuro o menor t em que C2 é menor que C1, e não igual.\nAgora é só achar C1 e C2, uma por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "C1 = 30 + 0,75 · (t − 60)  e  C2 = 54",
+      "leitura": "custo do plano 1 depois dos 60 minutos; custo do plano 2 até 120 minutos",
+      "letras": [
+       {
+        "letra": "t",
+        "oque": "minutos falados (o que a questão quer)"
+       },
+       {
+        "letra": "C1",
+        "oque": "custo do plano 1, em reais"
+       },
+       {
+        "letra": "C2",
+        "oque": "custo do plano 2, em reais"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando C1: o excedente do plano 1",
+     "texto": "Até 60 min o plano 1 custa R$ 30. Depois dos 60, cobra R$ 0,75 por minuto além (o excedente). Com t = 70: 70 − 60 = 10 minutos além, e custa 30 + 0,75 · 10 = 37,50. Em letras, depois dos 60 min: C1 = 30 + 0,75 · (t − 60)."
+    },
+    {
+     "titulo": "Achando C2: o plano 2",
+     "texto": "Até 120 minutos, C2 = 54, o preço fixo. Com t = 70 o plano 2 custa 54, mais caro que o plano 1 (37,50). Até 60 min: C1 = 30 e C2 = 54, então o plano 2 não compensa."
+    },
+    {
+     "titulo": "Achando C1: quando passa de 54",
+     "texto": "Entre 60 e 120 min, C2 = 54. O plano 1 passa de 54 quando 0,75 · (t − 60) > 24 (24 = 54 − 30; \">\" lê-se \"maior que\"). Então t − 60 > 24 ÷ 0,75. Multiplicando os dois por 100: 2 400 ÷ 75 = 32 (conferindo: 0,75 · 32 = 24)."
+    },
+    {
+     "titulo": "Achando C1: quando passa de 54 (2 de 2)",
+     "texto": "Se 0,75 · 32 = 24, com t − 60 maior que 32 o plano 1 passa de 54. t − 60 > 32 quer dizer t > 32 + 60 = 92 (some 60 dos dois lados)."
+    },
+    {
+     "titulo": "Achando C1: t = 92 e t = 93",
+     "texto": "Em t = 92: C1 = 30 + 0,75 · 32 = 54 = C2. Empate: o plano 2 ainda não é mais barato.\nEm t = 93: C1 = 30 + 0,75 · 33 = 30 + 24,75 = 54,75 e C2 = 54. O plano 2 é mais barato."
+    },
+    {
+     "titulo": "Achando C2: acima de 120 min",
+     "texto": "Só para conferir: acima de 120 min a resposta não muda, porque já achamos t = 93, que é menor. Aqui os dois cobram excedente. 0,75 · (t − 60) é 0,75 vezes t menos 0,75 vezes 60. Teste com t = 70: 0,75 · 10 = 7,5 e 0,75 · 70 − 45 = 52,5 − 45 = 7,5."
+    },
+    {
+     "titulo": "Achando C2: acima de 120 min (2 de 2)",
+     "texto": "Então C1 = 30 + 0,75 · t − 45 = 0,75 · t − 15. C2 = 54 + 0,5 · (t − 120) = 54 + 0,5 · t − 60 = 0,5 · t − 6 (0,5 · 120 = 60)."
+    },
+    {
+     "titulo": "Achando C2: a diferença acima de 120",
+     "texto": "C1 − C2 = (0,75 · t − 15) − (0,5 · t − 6). Menos na frente do parêntese troca o sinal de cada termo de dentro: − (0,5 · t − 6) vira − 0,5 · t + 6 (teste: 10 − (3 − 1) = 8 e 10 − 3 + 1 = 8). Fica 0,75 · t − 15 − 0,5 · t + 6 = 0,25 · t − 9 (0,75 − 0,5 = 0,25 e −15 + 6 = −9)."
+    },
+    {
+     "titulo": "Achando C2: a diferença acima de 120 (2 de 2)",
+     "texto": "Com t = 36: 0,25 · 36 = 9 e 9 − 9 = 0; para t maior que 36 dá mais que 0, então o plano 2 continua mais barato."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "t = 93: C1 = 54,75 e C2 = 54, então o plano 2 é mais barato. Em t = 92 há empate (54 e 54). O menor t é 93.\nResposta: alternativa C.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "t",
+        "93 minutos"
+       ],
+       [
+        "C1",
+        "R$ 54,75 com t = 93"
+       ],
+       [
+        "C2",
+        "R$ 54 com t = 93"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: Cada plano tem uma conta por partes. Compare onde elas se cruzam e lembre que \"estritamente mais barato\" exclui o empate.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "plano 1: R$ 30, 60 min, R$ 0,75"
+       ],
+       [
+        "1. Tabela do que eu tenho (cont.)",
+        "plano 2: R$ 54, 120 min, R$ 0,50"
+       ],
+       [
+        "2. Equação em letras",
+        "C1 = 30 + 0,75 · (t − 60)  e  C2 = 54"
+       ],
+       [
+        "3. Uma letra por vez",
+        "C1 e C2 por partes; t > 92; menor t inteiro = 93"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Plano M: R$ 20 com 50 min incluídos e R$ 1 por minuto extra. Plano N: R$ 35 fixos. A partir de quantos minutos N fica estritamente mais barato?",
+    "opcoes": [
+     "65",
+     "66",
+     "70",
+     "85"
+    ],
+    "certa": "66",
+    "resposta": "M = 20 + (t − 50) > 35, então t − 50 > 15 e t > 65. O menor inteiro é 66."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-esp-00a",
+  "nome": "mat-ita-esp-00a",
+  "enunciado": "Numa lanchonete, o suco de laranja concentrado é guardado em garrafas de vidro cilíndricas que têm 10 cm de diâmetro interno e 24 cm de altura. No fim do dia, sobrou uma garrafa com o concentrado até 3/4 da altura. Para a degustação grátis do dia seguinte, o dono vai misturar esse concentrado com água, na proporção de 2 partes de concentrado para 1 parte de água, e servir em copos de papel em forma de cone com a ponta para baixo, com 10 cm de diâmetro na boca e 9 cm de altura, comprados a R$ 0,30 cada. Para o suco não derramar, cada copo é servido só até 80% da altura (e não até a borda), e não se servem copos pela metade. Na preparação, 10% da mistura fica agarrada na jarra e nas paredes e se perde. Considere que o suco não faz espuma. Quantos copos o dono consegue servir completamente?",
+  "A": "15",
+  "B": "10",
+  "C": "11",
+  "D": "16",
+  "E": "17",
+  "resposta": "A",
+  "explicacao": {
+   "conferencia": "Concentrado: π · 25 · 18 = 450π; mistura 2:1: 450π ÷ 2 · 3 = 675π; sem a perda de 10%: 675π · 0,9 = 607,5π. Copo a 80%: 75π · 0,512 = 38,4π. 607,5 ÷ 38,4 = 15,8: 15 copos. Resposta: alternativa A. Erros: Alternativa B = Tomou 80% da altura como 80% do volume do copo (60π): 607,5 ÷ 60 = 10,1; Alternativa C = Serviu o concentrado puro, sem água e sem perda: 450 ÷ 38,4 = 11,7; Alternativa D = Arredondou 15,8 para cima: o 16º copo não enche (614,4 é mais que 607,5); Alternativa E = Esqueceu a perda de 10%: 675 ÷ 38,4 = 17,6.",
+   "ideia": "Antes, ache quanto líquido existe de fato: concentrado, mais a água da mistura, menos a perda. Depois, o suco servido até 80% da altura forma um cone menor semelhante ao copo, e o volume vai com o cubo da razão; conte só os copos inteiros.",
+   "pecas": [
+    {
+     "termo": "Semelhante",
+     "significado": "Mesmo formato, tamanho diferente: tudo cresce na mesma razão."
+    },
+    {
+     "termo": "Partes",
+     "significado": "2 partes de concentrado e 1 de água: a mistura tem 3 partes, e o concentrado é 2 delas."
+    },
+    {
+     "termo": "Copos inteiros",
+     "significado": "Só conta o copo que enche: 15 copos e um pouco são 15."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "circulo",
+        "nome": "π (pi)",
+        "formula": "número fixo, cerca de 3,14"
+       },
+       {
+        "figura": "cilindro",
+        "nome": "Volume do cilindro",
+        "formula": "π · raio · raio · altura"
+       },
+       {
+        "figura": "cone",
+        "nome": "Volume do cone",
+        "formula": "⅓ · π · raio · raio · altura"
+       },
+       {
+        "figura": "cone",
+        "nome": "Por que ⅓",
+        "formula": "cilindro 225π; cone 225π ÷ 3 = 75π"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Garrafa",
+        "diâmetro 10 cm, altura 24 cm, concentrado até 3/4"
+       ],
+       [
+        "Mistura",
+        "2 partes de concentrado para 1 de água"
+       ],
+       [
+        "Perda",
+        "10% da mistura"
+       ],
+       [
+        "Copo (cone)",
+        "diâmetro 10 cm, altura 9 cm"
+       ],
+       [
+        "Servir",
+        "até 80% da altura do copo"
+       ],
+       [
+        "Preço do copo",
+        "R$ 0,30: não entra na conta"
+       ],
+       [
+        "Quero",
+        "número de copos completos"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "O desenho",
+     "texto": "Veja o copo: um cone com a ponta para baixo, 10 cm de diâmetro e 9 cm de altura. O suco sobe só 80 de cada 100 partes da altura (80%) e forma um cone menor.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "copo-cone-80",
+      "rotulos": []
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Cada copo leva uma porção P de mistura; a mistura útil é U. Dividindo, vê-se quantos copos. U nasce de G, o concentrado da garrafa: com a água dá M, e depois da perda dá U.\nAgora é só achar G, M, U e P, uma por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "N = U ÷ P",
+      "leitura": "número de copos = mistura que sobrou depois da perda ÷ volume de um copo, só copos inteiros",
+      "letras": [
+       {
+        "letra": "N",
+        "oque": "número de copos (o que a questão quer)"
+       },
+       {
+        "letra": "G",
+        "oque": "concentrado da garrafa, em cm³"
+       },
+       {
+        "letra": "M",
+        "oque": "mistura pronta, com a água, em cm³"
+       },
+       {
+        "letra": "U",
+        "oque": "mistura útil, a que sobra depois da perda de 10%, em cm³"
+       },
+       {
+        "letra": "P",
+        "oque": "porção de suco de um copo servido a 80% da altura, em cm³"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando G: o concentrado da garrafa",
+     "texto": "3/4 de 24: 24 ÷ 4 = 6 e 6 · 3 = 18 cm de altura. Raio = diâmetro ÷ 2 = 5 cm. Volume = π · raio · raio · altura = π · 5 · 5 · 18 = π · 25 · 18. 25 · 18 = 250 + 200 = 450. G = 450π cm³ (π é só um número fixo; vai se cortar no fim)."
+    },
+    {
+     "titulo": "Achando M: a mistura com água",
+     "texto": "2 partes de concentrado para 1 de água: 3 partes no total. O concentrado (450π) é 2 partes: 1 parte = 450π ÷ 2 = 225π (400 ÷ 2 = 200 e 50 ÷ 2 = 25). A mistura tem 3 partes: M = 3 · 225π = 675π cm³."
+    },
+    {
+     "titulo": "Achando U: depois da perda",
+     "texto": "Perde 10%, então fica 90% = 90 ÷ 100 = 0,9 da mistura. 675 · 0,9: 675 · 9 = 6 075 (675 · 10 = 6 750 menos 675) e uma casa depois da vírgula: 607,5. U = 607,5π cm³."
+    },
+    {
+     "titulo": "Achando P: o copo cheio",
+     "texto": "O sinal ⅓ se lê um terço: é dividir por 3. Volume do cone = ⅓ · π · raio · raio · altura = ⅓ · π · 5 · 5 · 9. 25 · 9 = 225 e 225 ÷ 3 = 75. O copo cheio tem 75π cm³."
+    },
+    {
+     "titulo": "Achando P: o copo a 80% (2 de 3)",
+     "texto": "80% = 80 ÷ 100 = 0,8. O suco é um cone menor, com o mesmo formato do copo: cada medida dele é 0,8 vez a do copo. O volume depende de 3 medidas, então vai com 0,8 · 0,8 · 0,8: 0,8 · 0,8 = 0,64 e 0,64 · 0,8 = 0,512.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "copo-cone-80",
+      "rotulos": [
+       "7,2 cm",
+       "8 cm"
+      ]
+     }
+    },
+    {
+     "titulo": "Achando P: o copo a 80% (3 de 3)",
+     "texto": "75π · 0,512: 75 · 512 = 38 400 (75 · 500 = 37 500 e 75 · 12 = 900). 0,512 tem três casas depois da vírgula, então 38 400 vira 38,4. P = 38,4π cm³."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "N = 607,5π ÷ 38,4π. O π some: 6π ÷ 3π = 2, igual a 6 ÷ 3. Fica 607,5 ÷ 38,4 = 6 075 ÷ 384 (vezes 10 nos dois). 384 · 15 = 5 760 (10x: 3 840; 5x: 1 920) e sobram 315, menos que 384: dá 15 e pouco.\nSó os completos: 15 · 38,4 = 576 cabe em 607,5; 16 · 38,4 = 614,4 passa.\nResposta: alternativa A.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "G",
+        "450π cm³"
+       ],
+       [
+        "M",
+        "675π cm³"
+       ],
+       [
+        "U",
+        "607,5π cm³"
+       ],
+       [
+        "P",
+        "38,4π cm³"
+       ],
+       [
+        "N",
+        "15 copos"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: servir até 80% da altura forma um cone menor de mesmo formato: o volume vai com 0,8 · 0,8 · 0,8; antes de dividir, ache o líquido de verdade (mistura com água, menos a perda).",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "garrafa 10 × 24 até 3/4; mistura 2:1; perda 10%"
+       ],
+       [
+        "1. Tabela do que eu tenho (cont.)",
+        "copo cone a 80%"
+       ],
+       [
+        "2. Equação em letras",
+        "N = U ÷ P"
+       ],
+       [
+        "3. Uma letra por vez",
+        "G = 450π; M = 675π; U = 607,5π; P = 38,4π; N = 15"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Sobraram 100π cm³ de suco, misturado com água na proporção de 1 parte de suco para 1 de água. Cada copo cônico cheio tem 20π cm³ e é servido até 50% da altura. Sem perdas, quantos copos?",
+    "opcoes": [
+     "20",
+     "40",
+     "80",
+     "160"
+    ],
+    "certa": "80",
+    "resposta": "Mistura: 100π é 1 parte, então 2 partes = 200π. A 50% da altura o volume é (1/2)³ = 1/8 de 20π = 2,5π. 200 ÷ 2,5 = 80."
+   },
+   "seuErro": null
+  }
+ }
+]

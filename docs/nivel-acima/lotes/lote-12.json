@@ -1,0 +1,826 @@
+[
+ {
+  "id": "d2-acima-mat-08",
+  "nome": "acima-mat-08",
+  "enunciado": "Uma cultura começa com 500 bactérias, e o número de bactérias dobra a cada 20 minutos. A contagem é feita só a cada 20 minutos, logo depois de cada dobra. Use log 2 = 0,3 (logaritmo na base 10). O tempo mínimo para a contagem passar de 400 000 bactérias é de",
+  "A": "58 min",
+  "B": "180 min",
+  "C": "194 min",
+  "D": "200 min",
+  "E": "800 min",
+  "resposta": "D",
+  "explicacao": {
+   "conferencia": "400000/500 = 800; log 800 = 3*0,3+2 = 2,9; N*0,3 > 2,9 → N > 9,67 → N = 10; T = 20*10 = 200. D. A = 2,9*20; B = 9 dobras (512 < 800); C = 9,67*20; E = 800 lido como minutos.",
+   "ideia": "O número precisa ficar 800 vezes maior, ou seja, 2 elevado a N maior que 800. Com log 2 = 0,3, N passa de 9,67; como só se conta a cada dobra, N é inteiro e vale 10.",
+   "pecas": [
+    {
+     "termo": "Logaritmo de potência",
+     "significado": "log de 2 elevado a N é N × log 2. Serve para achar N."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Estas são as fórmulas que a questão usa. Já estão prontas: é só usar.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "grafico",
+        "nome": "Dobrar N vezes",
+        "formula": "final = inicial × 2 elevado a N"
+       },
+       {
+        "figura": "grafico",
+        "nome": "Log de potência de 2",
+        "formula": "log (2 elevado a N) = N × log 2"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os números do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Começo",
+        "500 bactérias"
+       ],
+       [
+        "Dobra a cada",
+        "20 minutos"
+       ],
+       [
+        "Meta",
+        "passar de 400 000"
+       ],
+       [
+        "log 2",
+        "0,3 (base 10)"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "A questão quer o tempo mínimo para passar de 400 000 bactérias.\nPor que 20 × N? Cada dobra leva 20 minutos. Com 3 dobras são 3 × 20 = 60 minutos.\nAgora é só achar cada letra.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "T = 20 × N",
+      "leitura": "tempo = 20 minutos × número de dobras",
+      "letras": [
+       {
+        "letra": "T",
+        "oque": "tempo em minutos (o que a questão quer)"
+       },
+       {
+        "letra": "R",
+        "oque": "quantas vezes o número precisa crescer"
+       },
+       {
+        "letra": "N",
+        "oque": "menor número inteiro de dobras"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando R (quantas vezes cresce)",
+     "texto": "Meta ÷ começo = 400 000 ÷ 500\nR = 800 vezes"
+    },
+    {
+     "titulo": "Achando N: o seu jeito",
+     "texto": "Precisamos de 2 elevado a N maior que 800.\nlog 800 = log 8 + log 100 = 3 × 0,3 + 2 = 2,9\nN × 0,3 > 2,9, então N > 9,67.\nParece certo usar 9,67 (194 min) ou 9. Mas a contagem só vem a cada dobra, então N é inteiro.\n9 dobras: 500 × 512 = 256 000 (não passou).\n10 dobras: 500 × 1 024 = 512 000 (passou).\nN = 10"
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "T = 20 × 10 = 200\nLetra D. Em 200 minutos a contagem chega a 512 000.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "R",
+        "800"
+       ],
+       [
+        "N",
+        "10"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"dobra a cada...\" e pede quando passa de uma meta → ache quantas vezes cresce, use log para achar N e arredonde PARA CIMA se só conta a cada dobra.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "500; dobra em 20 min; 400 000"
+       ],
+       [
+        "2. Equação em letras",
+        "T = 20 × N"
+       ],
+       [
+        "3. Achar cada letra",
+        "R = 800; N = 10"
+       ],
+       [
+        "4. Substituir",
+        "20 × 10 = 200"
+       ]
+      ]
+     }
+    }
+   ],
+   "seuErro": null,
+   "checagem": {
+    "pergunta": "2 elevado a N passa de 100. Qual o menor N inteiro? (2^6 = 64 e 2^7 = 128)",
+    "opcoes": [
+     "7",
+     "6",
+     "5",
+     "8"
+    ],
+    "certa": "7",
+    "resposta": "2^6 = 64 ainda não passa de 100. 2^7 = 128 passa."
+   }
+  }
+ },
+ {
+  "id": "d2-acima-mat-09",
+  "nome": "acima-mat-09",
+  "enunciado": "Um terreno triangular tem lados de 13 m, 14 m e 15 m. Um jardineiro quer fazer nele um canteiro circular, o maior possível, que caiba inteiro dentro do terreno, encostando nos três lados. O raio desse canteiro é de",
+  "A": "4 m",
+  "B": "6 m",
+  "C": "2 m",
+  "D": "7 m",
+  "E": "8 m",
+  "resposta": "A",
+  "explicacao": {
+   "conferencia": "p = 21; S = raiz(21*8*7*6) = 84; R = 84/21 = 4. A. B = 84/14; C = 84/42; D = 14/2; E = 84/10,5.",
+   "ideia": "O círculo que encosta nos 3 lados liga ao centro 3 triângulos de altura R, e juntos eles formam o terreno: área = R × semiperímetro. Com área 84 e semiperímetro 21, R = 4.",
+   "pecas": [
+    {
+     "termo": "Semiperímetro",
+     "significado": "Metade da soma dos 3 lados: (13 + 14 + 15) ÷ 2 = 21."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Estas são as fórmulas que a questão usa. Já estão prontas: é só usar.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "triangulo",
+        "nome": "Área pelos 3 lados",
+        "formula": "raiz de p × (p − a) × (p − b) × (p − c)"
+       },
+       {
+        "figura": "circulo",
+        "nome": "Círculo que cabe no triângulo",
+        "formula": "área = raio × p"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os números do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Lados do terreno",
+        "13 m, 14 m e 15 m"
+       ],
+       [
+        "Canteiro",
+        "círculo que encosta nos 3 lados"
+       ],
+       [
+        "Pedido",
+        "raio do círculo"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "A questão quer o raio do maior círculo que cabe no terreno.\nPor que dividir? Ligue o centro às pontas: sobram 3 triângulos, todos de altura R, com bases 13, 14 e 15. A área vale R × 13 ÷ 2 + R × 14 ÷ 2 + R × 15 ÷ 2 = R × 21.\nAgora é só achar cada letra.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "R = S ÷ P",
+      "leitura": "raio = área do triângulo ÷ semiperímetro",
+      "letras": [
+       {
+        "letra": "R",
+        "oque": "raio do canteiro (o que a questão quer)"
+       },
+       {
+        "letra": "P",
+        "oque": "semiperímetro (metade da soma dos lados)"
+       },
+       {
+        "letra": "S",
+        "oque": "área do terreno"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando P (semiperímetro)",
+     "texto": "Some os lados e divida por 2.\nP = (13 + 14 + 15) ÷ 2 = 42 ÷ 2 = 21"
+    },
+    {
+     "titulo": "Achando S: o seu jeito",
+     "texto": "Parece certo fazer base × altura ÷ 2 com 14 e 13. Mas 13 não é a altura: a altura forma canto reto com a base, e o lado de 13 é inclinado.\nUse a fórmula dos 3 lados:\nS = raiz de 21 × 8 × 7 × 6\n21 × 8 × 7 × 6 = 7 056\nS = 84 m²"
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "R = 84 ÷ 21 = 4\nLetra A. O canteiro tem 4 m de raio.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "P",
+        "21"
+       ],
+       [
+        "S",
+        "84"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"maior círculo que cabe dentro do triângulo\" → raio = área ÷ semiperímetro; sem a altura, ache a área pelos 3 lados.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "lados 13, 14 e 15"
+       ],
+       [
+        "2. Equação em letras",
+        "R = S ÷ P"
+       ],
+       [
+        "3. Achar cada letra",
+        "P = 21; S = 84"
+       ],
+       [
+        "4. Substituir",
+        "84 ÷ 21 = 4"
+       ]
+      ]
+     }
+    }
+   ],
+   "seuErro": null,
+   "checagem": {
+    "pergunta": "Triângulo de lados 6, 8 e 10 e área 24. Qual o raio do círculo que cabe nele?",
+    "opcoes": [
+     "2",
+     "3",
+     "4",
+     "24"
+    ],
+    "certa": "2",
+    "resposta": "Semiperímetro = (6 + 8 + 10) ÷ 2 = 12. R = 24 ÷ 12 = 2."
+   }
+  }
+ },
+ {
+  "id": "d2-acima-mat-10",
+  "nome": "acima-mat-10",
+  "enunciado": "Uma folha de papel quadrada ABCD, com vértices em sequência, tem 12 cm de lado. A folha é dobrada de modo que o vértice A fique exatamente sobre M, o ponto médio do lado CD. A dobra cruza o lado AD no ponto P. A distância de A até P é de",
+  "A": "7,5 cm",
+  "B": "9 cm",
+  "C": "6 cm",
+  "D": "8 cm",
+  "E": "10 cm",
+  "resposta": "A",
+  "explicacao": {
+   "conferencia": "PA = X; PD = 12-X; DM = 6; X² = (12-X)² + 36 → 24X = 180 → X = 7,5. A. B = 9 (3/4 do lado); C = 6 (P no meio de AD); D = 8; E = 10.",
+   "ideia": "Ao dobrar, A cai em M, então o ponto P da dobra fica à mesma distância de A e de M: PM = PA. No triângulo com canto reto em D, X × X = (12 − X) × (12 − X) + 6 × 6 dá X = 7,5.",
+   "pecas": [
+    {
+     "termo": "Ponto médio",
+     "significado": "Ponto que divide o lado em duas partes iguais: DM = 12 ÷ 2 = 6."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Estas são as fórmulas que a questão usa. Já estão prontas: é só usar.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "triangulo-retangulo",
+        "nome": "Pitágoras",
+        "formula": "hipotenusa × hipotenusa = cateto × cateto + cateto × cateto"
+       },
+       {
+        "figura": "quadrado",
+        "nome": "Quadrado",
+        "formula": "4 lados iguais e 4 cantos retos"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os números do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Lado da folha",
+        "12 cm"
+       ],
+       [
+        "M",
+        "ponto médio de CD, então DM = 6 cm"
+       ],
+       [
+        "Dobra",
+        "A cai em M; P está no lado AD"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "A questão quer a distância de A até P.\nPor que PM vale X? A dobra faz o vértice A cair em M. O pedaço PA vira PM, com o mesmo tamanho. Então PM = PA = X.\nAgora é só achar cada letra.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "X × X = Q × Q + 6 × 6",
+      "leitura": "Pitágoras no triângulo P-D-M: a hipotenusa PM vale X",
+      "letras": [
+       {
+        "letra": "X",
+        "oque": "distância de A até P (o que a questão quer)"
+       },
+       {
+        "letra": "Q",
+        "oque": "distância de P até D"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando Q (distância de P até D)",
+     "texto": "O lado AD tem 12 cm. Se AP = X, o que sobra é PD.\nQ = 12 − X"
+    },
+    {
+     "titulo": "Achando X: o seu jeito",
+     "texto": "Parece certo pôr P no meio de AD: X = 6. Mas aí PM daria mais que 6, e a dobra só vale se PM = PA.\nTroque Q por 12 − X:\nX × X = (12 − X) × (12 − X) + 36\nX × X = 144 − 24 × X + X × X + 36\nOs X × X se cortam: 24 × X = 180\nX = 180 ÷ 24 = 7,5"
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "X = 180 ÷ 24 = 7,5\nLetra A. P fica a 7,5 cm de A e a 4,5 cm de D.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Q",
+        "12 − X = 4,5"
+       ],
+       [
+        "X",
+        "7,5"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: papel dobrado → o ponto da dobra fica à mesma distância dos 2 pontos que se encontram; ache o triângulo com canto reto e use Pitágoras.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "lado 12; DM = 6"
+       ],
+       [
+        "2. Equação em letras",
+        "X × X = Q × Q + 36"
+       ],
+       [
+        "3. Achar cada letra",
+        "Q = 12 − X; X = 7,5"
+       ],
+       [
+        "4. Substituir",
+        "56,25 = 20,25 + 36"
+       ]
+      ]
+     }
+    }
+   ],
+   "seuErro": null,
+   "checagem": {
+    "pergunta": "Triângulo com canto reto: catetos 3 e 4. Qual a hipotenusa?",
+    "opcoes": [
+     "5",
+     "7",
+     "6",
+     "12"
+    ],
+    "certa": "5",
+    "resposta": "3×3 + 4×4 = 25, e a raiz de 25 é 5."
+   }
+  }
+ },
+ {
+  "id": "d2-acima-mat-11",
+  "nome": "acima-mat-11",
+  "enunciado": "Um recipiente cilíndrico alto tem raio da base de 4 cm e água até 10 cm de altura. Dentro dele são colocadas 3 bolinhas de aço maciças, cada uma com raio de 2 cm. As bolinhas afundam, ficam totalmente cobertas pela água e nada transborda. Use π = 3. O novo nível da água é de",
+  "A": "10,7 cm",
+  "B": "13 cm",
+  "C": "16 cm",
+  "D": "11,3 cm",
+  "E": "12 cm",
+  "resposta": "E",
+  "explicacao": {
+   "conferencia": "V1 = 4*3*8/3 = 32; V = 96; base = 3*16 = 48; sobe 96/48 = 2; nível 12. E. A = 1 bola (32/48); B = área 4πr² no lugar do volume (3 de subida); C = sem ÷ 3 (6 de subida); D = 2 bolas.",
+   "ideia": "A água sobe porque as bolinhas ocupam lugar: a subida é o volume delas ÷ a área da base. As 3 bolinhas somam 96, a base é 48, e o nível sobe 2 cm.",
+   "pecas": [
+    {
+     "termo": "Volume da esfera",
+     "significado": "Quanto de espaço a bolinha ocupa: 4 × π × raio × raio × raio ÷ 3."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Estas são as fórmulas que a questão usa. Já estão prontas: é só usar.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "esfera",
+        "nome": "Volume da esfera",
+        "formula": "4 × π × raio × raio × raio ÷ 3"
+       },
+       {
+        "figura": "cilindro",
+        "nome": "Área da base do cilindro",
+        "formula": "π × raio × raio"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os números do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Raio do recipiente",
+        "4 cm"
+       ],
+       [
+        "Água no começo",
+        "10 cm de altura"
+       ],
+       [
+        "Bolinhas",
+        "3, cada uma com raio 2 cm"
+       ],
+       [
+        "π",
+        "3"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "A questão quer o novo nível da água.\nPor que dividir pela base? A água que as bolinhas empurram vira uma camada fina sobre a base toda. Altura da camada = volume ÷ área da base.\nAgora é só achar cada letra.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "N = 10 + V ÷ B",
+      "leitura": "nível novo = nível de antes + volume das bolinhas ÷ área da base",
+      "letras": [
+       {
+        "letra": "N",
+        "oque": "novo nível da água (o que a questão quer)"
+       },
+       {
+        "letra": "V",
+        "oque": "volume das 3 bolinhas"
+       },
+       {
+        "letra": "B",
+        "oque": "área da base do recipiente"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando V: o seu jeito",
+     "texto": "Parece certo usar 4 × π × raio × raio, a \"pele\" da bolinha. Mas a água sobe pelo VOLUME, o espaço que ela ocupa.\nVolume de 1 bolinha = 4 × 3 × 2 × 2 × 2 ÷ 3 = 96 ÷ 3 = 32\nV = 3 × 32 = 96 cm³"
+    },
+    {
+     "titulo": "Achando B (área da base)",
+     "texto": "A base é um círculo: π × raio × raio.\nB = 3 × 4 × 4 = 48 cm²"
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "N = 10 + 96 ÷ 48 = 10 + 2 = 12\nLetra E. A água sobe 2 cm e chega a 12 cm.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "V",
+        "96 cm³"
+       ],
+       [
+        "B",
+        "48 cm²"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: objeto afunda na água → a água sobe o volume do objeto ÷ área da base; some à altura de antes.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "raio 4; água 10; 3 bolinhas de raio 2"
+       ],
+       [
+        "2. Equação em letras",
+        "N = 10 + V ÷ B"
+       ],
+       [
+        "3. Achar cada letra",
+        "V = 96; B = 48"
+       ],
+       [
+        "4. Substituir",
+        "10 + 96 ÷ 48 = 12"
+       ]
+      ]
+     }
+    }
+   ],
+   "seuErro": null,
+   "checagem": {
+    "pergunta": "Cilindro com base de 48 cm². Um objeto de 24 cm³ afunda na água. Quanto o nível sobe?",
+    "opcoes": [
+     "0,5 cm",
+     "2 cm",
+     "1 cm",
+     "24 cm"
+    ],
+    "certa": "0,5 cm",
+    "resposta": "24 ÷ 48 = 0,5 cm."
+   }
+  }
+ },
+ {
+  "id": "d2-acima-mat-12",
+  "nome": "acima-mat-12",
+  "enunciado": "De um cubo maciço de aresta 10 cm, corta-se cada um dos 8 cantos com um plano, retirando de cada canto uma pequena pirâmide cujas 3 arestas que saem do canto medem 3 cm e formam cantos retos entre si. O volume do sólido que sobra, em cm³, é de",
+  "A": "784",
+  "B": "892",
+  "C": "928",
+  "D": "982",
+  "E": "964",
+  "resposta": "E",
+  "explicacao": {
+   "conferencia": "B = 3*3/2 = 4,5; P = 4,5*3/3 = 4,5; V = 1000-8*4,5 = 964. E. A = 1000-8*27 (cubinho); B = 1000-8*13,5 (sem ÷ 3); C = 1000-8*9 (base sem ÷ 2); D = só 4 cantos.",
+   "ideia": "Cada canto cortado é uma pirâmide de base triângulo com catetos 3 e 3 e altura 3, e não um cubinho. Seu volume é 4,5 × 3 ÷ 3 = 4,5, e 8 cantos tiram 36 do cubo de 1 000.",
+   "pecas": [
+    {
+     "termo": "Pirâmide",
+     "significado": "Sólido com uma base e pontas que se juntam num só ponto."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Estas são as fórmulas que a questão usa. Já estão prontas: é só usar.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "caixa",
+        "nome": "Volume do cubo",
+        "formula": "aresta × aresta × aresta"
+       },
+       {
+        "figura": "triangulo",
+        "nome": "Área do triângulo",
+        "formula": "base × altura ÷ 2"
+       },
+       {
+        "figura": "cone",
+        "nome": "Volume da pirâmide",
+        "formula": "área da base × altura ÷ 3"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os números do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Cubo",
+        "aresta 10 cm, volume 10 × 10 × 10 = 1 000"
+       ],
+       [
+        "Cantos cortados",
+        "8"
+       ],
+       [
+        "Cada canto",
+        "pirâmide com 3 arestas de 3 cm em canto reto"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "A questão quer o volume do sólido que sobra.\nPor que tirar? O sólido que sobra é o cubo sem os 8 cantos. Cada canto tirado diminui o volume do cubo.\nAgora é só achar cada letra.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "V = 1 000 − 8 × P",
+      "leitura": "sobra = cubo − 8 cantos cortados",
+      "letras": [
+       {
+        "letra": "V",
+        "oque": "volume que sobra (o que a questão quer)"
+       },
+       {
+        "letra": "B",
+        "oque": "área da base de cada canto cortado"
+       },
+       {
+        "letra": "P",
+        "oque": "volume de cada canto cortado"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando B (base do canto cortado)",
+     "texto": "Escolha 2 das 3 arestas do canto como base: um triângulo com canto reto e lados de 3 cm.\nB = 3 × 3 ÷ 2 = 4,5 cm²\nA 3ª aresta, de 3 cm, é a altura da pirâmide."
+    },
+    {
+     "titulo": "Achando P: o seu jeito",
+     "texto": "Parece certo tratar o canto como um cubinho: 3 × 3 × 3 = 27. Mas o canto cortado é só a ponta, uma pirâmide.\nPirâmide = base × altura ÷ 3\nP = 4,5 × 3 ÷ 3 = 4,5 cm³"
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "V = 1 000 − 8 × 4,5 = 1 000 − 36 = 964\nLetra E. O sólido que sobra tem 964 cm³.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "B",
+        "4,5"
+       ],
+       [
+        "P",
+        "4,5"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: canto de cubo cortado → é uma pirâmide (base × altura ÷ 3), não um cubinho; multiplique pela quantidade de cantos e tire do total.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "cubo 1 000; 8 cantos de 3 cm"
+       ],
+       [
+        "2. Equação em letras",
+        "V = 1 000 − 8 × P"
+       ],
+       [
+        "3. Achar cada letra",
+        "B = 4,5; P = 4,5"
+       ],
+       [
+        "4. Substituir",
+        "1 000 − 36 = 964"
+       ]
+      ]
+     }
+    }
+   ],
+   "seuErro": null,
+   "checagem": {
+    "pergunta": "Pirâmide com base de 12 cm² e altura de 5 cm. Qual o volume?",
+    "opcoes": [
+     "20 cm³",
+     "60 cm³",
+     "30 cm³",
+     "17 cm³"
+    ],
+    "certa": "20 cm³",
+    "resposta": "12 × 5 ÷ 3 = 60 ÷ 3 = 20."
+   }
+  }
+ }
+]

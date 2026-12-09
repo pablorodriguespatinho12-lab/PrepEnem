@@ -1,0 +1,258 @@
+[
+ {
+  "id": "d2-escada-mat-ita-pla-00d",
+  "nome": "mat-ita-pla-00d",
+  "enunciado": "Uma praça tem o formato de um retângulo ABCD, com os vértices nessa ordem em volta da praça (AB e CD são lados opostos, e AD e BC também). O perímetro da praça é 64 m, e o lado AB mede 8 m a mais que o lado AD. Um ponto P, dentro da praça, em um lugar que o projeto não informa, é ligado aos quatro vértices e divide a praça em quatro triângulos: PAB, PBC, PCD e PDA. A prefeitura plantou flores em PAB (R$ 40 por m²), grama em PCD (R$ 10 por m²) e colocou pedras decorativas em PBC e em PDA (R$ 25 por m²). O custo total foi de R$ 5 700. A que distância do lado CD está o ponto P?",
+  "A": "2 m",
+  "B": "5 m",
+  "C": "7 m",
+  "D": "6,75 m",
+  "E": "8 m",
+  "resposta": "C",
+  "explicacao": {
+   "conferencia": "Lados: AD = 12 e AB = 20 (perímetro 64, AB = AD + 8). Pedras: PDA + PBC = 120 m² onde P estiver, 25 · 120 = 3 000. Flores 400y; grama 100 · (12 − y). 5 700 = 300y + 4 200, y = 5; até CD: 12 − 5 = 7 m. Resposta: alternativa C. Erros: Alternativa A = Contou as pedras em só 60 m² (y = 10) e deu 12 − 10; Alternativa B = Deu a distância até AB (y) e não até CD; Alternativa D = Esqueceu a grama: 400 · y + 3 000 = 5 700; Alternativa E = Deu o \"8 m a mais\" do enunciado, que só serve para achar os lados.",
+   "ideia": "O perímetro e a diferença dão os lados; os dois triângulos sobre AD e BC têm o mesmo preço e somam sempre metade da praça, onde P estiver, e a posição ao longo de AD some. Só flores e grama dependem de y, e a pergunta é 12 − y.",
+   "pecas": [
+    {
+     "termo": "Altura do triângulo",
+     "significado": "A distância da ponta P até o lado que é a base. Se P está a y do lado AB, a altura de PAB é y."
+    },
+    {
+     "termo": "Lados opostos",
+     "significado": "AB e CD estão sempre à mesma distância um do outro, h (o lado AD): P a y de AB está a h − y de CD."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "retangulo",
+        "nome": "Perímetro do retângulo",
+        "formula": "2 · (base + altura)"
+       },
+       {
+        "figura": "triangulo",
+        "nome": "Área do triângulo",
+        "formula": "base · altura ÷ 2"
+       },
+       {
+        "figura": "texto",
+        "nome": "Custo de um canteiro",
+        "formula": "preço por m² · área"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Praça ABCD",
+        "retângulo; perímetro 64 m; AB = AD + 8"
+       ],
+       [
+        "Ponto P",
+        "dentro da praça, em lugar que o projeto não informa"
+       ],
+       [
+        "PAB: flores",
+        "R$ 40 por m²"
+       ],
+       [
+        "PCD: grama",
+        "R$ 10 por m²"
+       ],
+       [
+        "PBC e PDA: pedras",
+        "R$ 25 por m²"
+       ],
+       [
+        "Custo total",
+        "R$ 5 700"
+       ],
+       [
+        "Quero",
+        "distância de P ao lado CD, em m"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "O desenho",
+     "texto": "Veja a praça: P está em algum lugar dentro dela e é ligado aos 4 vértices. As cores mostram o que foi feito em cada triângulo.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "praca-quatro-triangulos",
+      "rotulos": []
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "A distância pedida é h menos y (h é o lado AD, a distância entre AB e CD). O custo total soma flores, grama e pedras: as pedras eu acho à parte, e os lados da praça saem do perímetro.\nAgora é só achar h, b, g e y, uma por vez, e depois d.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "d = h − y  e  5 700 = 40 · fl + 10 · gr + g",
+      "leitura": "d é a distância de P a CD; o custo total soma as flores (R$ 40 vezes a área fl de PAB), a grama (R$ 10 vezes a área gr de PCD) e as pedras (g)",
+      "letras": [
+       {
+        "letra": "d",
+        "oque": "distância de P ao lado CD, em m (o que a questão quer)"
+       },
+       {
+        "letra": "h",
+        "oque": "lado AD da praça, em m (a distância entre AB e CD)"
+       },
+       {
+        "letra": "b",
+        "oque": "lado AB da praça, em m"
+       },
+       {
+        "letra": "g",
+        "oque": "gasto com as pedras, em reais"
+       },
+       {
+        "letra": "y",
+        "oque": "distância de P ao lado AB, em m"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando h: o lado AD",
+     "texto": "O perímetro é 2 · (b + h) = 64, então b + h = 32. O lado AB mede 8 m a mais: b = h + 8. Troque: (h + 8) + h = 32, ou 2h + 8 = 32. Tire 8 dos dois lados: 2h = 24, h = 12 m."
+    },
+    {
+     "titulo": "Achando b: o lado AB",
+     "texto": "b = h + 8 = 12 + 8 = 20 m. Conferindo: 2 · (20 + 12) = 64 e 20 − 12 = 8.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "praca-quatro-triangulos",
+      "rotulos": [
+       "AB = 20 m",
+       "AD = 12 m"
+      ]
+     }
+    },
+    {
+     "titulo": "Achando g: as pedras (1 de 2)",
+     "texto": "Para achar g, chame de x a distância de P ao lado AD (a questão não dá x; ele some da conta). PDA tem base AD = 12 e altura x: área 12 · x ÷ 2 = 6 · x. PBC tem base BC = 12 e altura 20 − x (AD e BC estão a 20 m um do outro; se P está a x de AD, está a 20 − x de BC): área 6 · (20 − x) = 120 − 6 · x."
+    },
+    {
+     "titulo": "Achando g: as pedras (2 de 2)",
+     "texto": "Juntas: 6 · x + 120 − 6 · x = 120 m², onde quer que P esteja. Teste: x = 3 dá 18 + 102 = 120; x = 8 dá 48 + 72 = 120. É metade da praça (20 · 12 ÷ 2). g = 25 · 120 = 3 000 reais.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "praca-quatro-triangulos",
+      "rotulos": [
+       "AB = 20 m",
+       "AD = 12 m",
+       "pedras juntas: 120 m², metade da praça",
+       "",
+       "25 · 120 = R$ 3 000"
+      ]
+     }
+    },
+    {
+     "titulo": "Achando y: as flores",
+     "texto": "PAB tem base AB = 20 e altura y. Área = 20 · y ÷ 2 = 10 · y (10y quer dizer 10 · y). Custo = 40 · 10 · y = 400 · y. Com y = 5: área 20 · 5 ÷ 2 = 50 e custo 40 · 50 = 2 000."
+    },
+    {
+     "titulo": "Achando y: a grama",
+     "texto": "PCD tem base CD = 20 e altura 12 − y (AB e CD estão a 12 m um do outro; se P está a y de AB, está a 12 − y de CD). Área = 20 · (12 − y) ÷ 2 = 10 · (12 − y). Custo = 10 reais por m² · 10 · (12 − y) = 100 · (12 − y)."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "O custo total é 400 · y + 100 · (12 − y) + 3 000 = 5 700.\n100 · (12 − y) é 100 vezes 12 menos 100 vezes y. Teste com y = 5: 100 · 7 = 700 e 1 200 − 500 = 700. Então 100 · (12 − y) = 1 200 − 100 · y.\nO custo é 300 · y + 4 200 = 5 700. Tire 4 200: 300 · y = 1 500, y = 5 m.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "h",
+        "12 m"
+       ],
+       [
+        "b",
+        "20 m"
+       ],
+       [
+        "g",
+        "3 000 reais"
+       ],
+       [
+        "y",
+        "5 m"
+       ],
+       [
+        "d",
+        "7 m"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Volta na equação (2 de 2)",
+     "texto": "A pergunta é a distância até CD: d = 12 − 5 = 7 m.\nResposta: alternativa C. Conferindo: 300 · 5 + 4 200 = 5 700."
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"ponto livre dentro do retângulo, ligado aos vértices\" → ache os lados pelo perímetro; os triângulos de lados opostos com o mesmo preço somam metade da área; só o par de preços diferentes depende da distância.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "perímetro 64; AB = AD + 8; P livre; R$ 40, 10 e 25 por m²"
+       ],
+       [
+        "1. Tabela do que eu tenho (cont.)",
+        "total 5 700"
+       ],
+       [
+        "2. Equação em letras",
+        "d = h − y  e  5 700 = 40 · fl + 10 · gr + g"
+       ],
+       [
+        "3. Uma letra por vez",
+        "h = 12; b = 20; g = 3 000; y = 5; d = 7"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Retângulo de 10 m por 6 m e um ponto P dentro dele, a 4 m de um lado menor. Quanto valem juntas as áreas dos dois triângulos que têm os lados de 6 m como base?",
+    "opcoes": [
+     "30 m²",
+     "60 m²",
+     "15 m²",
+     "24 m²"
+    ],
+    "certa": "30 m²",
+    "resposta": "Alturas 4 e 10 − 4 = 6. Áreas 6 · 4 ÷ 2 = 12 e 6 · 6 ÷ 2 = 18. Juntas 30 m², metade de 60."
+   },
+   "seuErro": null
+  }
+ }
+]

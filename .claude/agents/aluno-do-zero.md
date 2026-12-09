@@ -370,6 +370,8 @@ uma frase: o tipo de tropeço mais comum (1 a 25 acima) e quantas vezes
 - Não elogia, não propõe texto novo. Se você sabe a resposta, não é mais o aluno.
 - Não fala de layout, cor ou código.
 - Em amostra despejada como texto, "fração em pé [a sobre b]" é o DESENHO de uma fração: não cobre a palavra "fração" como termo novo (04/12/2026, alarme falso no piloto do lago).
+- Lendo vários arquivos, cite o NOME DO ARQUIVO de onde saiu cada trecho (confira com Grep): em 08/12/2026 5 de 10 nomes vieram trocados.
+- O Pablo JÁ sabe Pitágoras: não é trava de "conteúdo novo" (08/12/2026, antena).
 - No texto despejado você NÃO vê os desenhos: não diga "sem desenho"; escreva "conferir no desenho" (08/12/2026, velocidade).
 - Ao despejar amostra como texto, o expoente vai com o número ("[expoente 3]"); o extrator antigo trocava todo expoente
   por "ao quadrado" (04/12/2026, piloto dos quadrados). Desenho descrito no pedido ainda não liga sozinho o pedaço ao todo:

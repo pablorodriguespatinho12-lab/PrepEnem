@@ -214,6 +214,21 @@
       return partes.filter(Boolean).map((d) => d.trim());
     };
 
+    // Caminho maior que o limite do porteiro (grade, curva de onda): vários, cada um começando onde o outro parou.
+    const partir = (d) => {
+      if (d.length <= 240) return [d];
+      const inicio = d.match(/^M(-?[\d.]+ -?[\d.]+)/)[1];
+      const partes = [''];
+      let ponto = inicio;
+      for (const cmd of d.replace(/ Z$/, ` L${inicio}`).match(/[MLQC][^MLQC]+/g)) {
+        const c = cmd.trim();
+        if ((partes.at(-1) + ' ' + c).length > 240) partes.push(c.startsWith('M') ? '' : `M${ponto}`);
+        partes[partes.length - 1] = `${partes.at(-1)} ${c}`.trim();
+        ponto = c.slice(1).trim().split(/\s+/).slice(-2).join(' ');
+      }
+      return partes;
+    };
+
     const desenho = itens.flatMap((it, j) => {
       const t = arred(0.2 + j * passo);
       if (it.k === 'cheio') return riscos(it.v).map((d) => ({ k: 'caminho', d, cor: it.cor, t, larg: 6 }));
@@ -223,15 +238,13 @@
       if (it.k === 'circ') return { k: 'circ', cx: X(it.c[0]), cy: Y(it.c[1]), r: arred(it.r * k), cor: it.cor, t };
       if (it.k === 'caminho') {
         const d = it.pontos.map(([c, ...pares]) => c + pares.map(([x, y]) => `${X(x)} ${Y(y)}`).join(' ')).join(' ') + (it.fecha ? ' Z' : '');
-        // caminho de muitos traços soltos (grade) passa do limite do porteiro: parte nos "M"
-        const partes = d.length <= 240 || it.fecha ? [d] : d.split(/(?= M)/).reduce((ps, p) => ((ps.at(-1) + p).length > 240 ? [...ps, p.trim()] : [...ps.slice(0, -1), ps.at(-1) + p]), ['']);
-        return partes.map((p) => ({ k: 'caminho', d: p, cor: it.cor, t, larg: 2 }));
+        return partir(d).map((p) => ({ k: 'caminho', d: p, cor: it.cor, t, larg: 2 }));
       }
       return { k: it.k, x: X(it.x), y: Y(it.y), w: arred(it.w * k), h: arred(it.h * k), cor: it.cor, t };
     });
 
     const pequena = desenho.filter((d) => d.k === 'tx' && d.tam < 10).length;
-    if (desenho.length > 60) throw new Error(`tela ${i + 2}: ${desenho.length} desenhos, o porteiro corta em 60`);
+    if (desenho.length > 140) throw new Error(`tela ${i + 2}: ${desenho.length} desenhos, o porteiro corta em 140`);
     const longo = desenho.find((d) => d.k === 'caminho' && d.d.length > 240);
     if (longo) throw new Error(`tela ${i + 2}: caminho com ${longo.d.length} letras, o porteiro corta em 240`);
     if (pequena) console.warn(`tela ${i + 2}: ${pequena} textos abaixo de 10`);

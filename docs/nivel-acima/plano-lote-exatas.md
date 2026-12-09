@@ -64,3 +64,8 @@ Na 1ª leva, antes de tudo: fazer o programa que transforma o texto da aula nas 
   aluno-do-zero: 19 pontos, devolvidos aos mesmos escritores. 103 telas fotografadas.
 - Conversor: parte caminho de grade, junta pintura em faixas e não gruda linha de mais de 80 letras.
 - GRAVADAS as 23 em 08/12 16h40 (cópia `lousa-amostra-antes-2026-12-08T19h39.json`). **23 de 92; faltam 69.** Próxima: leva 5.
+
+## Todas as 69 restantes (pedido dele, 08/12: "já faz tudo as de exatas")
+- Lotes 05 a 18 (5 cada, o 18 com 4), dados em `<scratchpad>/lotes/lote-NN.json`; pedido em `pedido-escritor-lote.md`.
+- Ondas de 4 escritores (05-08, 09-12, 13-16, 17-18). Por onda: converter, revisor-de-fatos, aluno-do-zero, conserto,
+  fotos, somar pares em `regravar-copiadas.sh`, commit. Ele grava com 1 comando.

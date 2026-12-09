@@ -1,0 +1,1142 @@
+[
+ {
+  "id": "d2-escada-mat-ita-gra-00c",
+  "nome": "mat-ita-gra-00c",
+  "enunciado": "Um abrigo de animais tem 60 cães e comprou ração para 15 dias, com cada cão comendo 200 g por dia. Cinco dias depois, o abrigo recebeu uma doação de ração igual a 50% do estoque que tinha sido comprado e, nesse mesmo dia, 20 cães foram adotados. Os 40 cães que ficaram passaram a comer 250 g por dia, porque o veterinário aumentou a dieta. A tabela resume a situação.\n\nSituação | Cães | Ração por cão (g/dia) | Ração (kg) | Dias\nComprado | 60 | 200 | o estoque comprado | 15\nA partir do 6º dia | 40 | 250 | o que ainda há | ?\n\nNos 5 primeiros dias todos os cães comeram a quantidade prevista. A partir do 6º dia, durante quantos dias a ração ainda dura?",
+  "A": "12",
+  "B": "14",
+  "C": "18",
+  "D": "21",
+  "E": "27",
+  "resposta": "D",
+  "explicacao": {
+   "conferencia": "Comprou 60 · 0,2 · 15 = 180 kg; com a doação, 270 kg; em 5 dias comeram 60 kg; sobram 210 kg. Fica 15/Z · 60/40 · 200/250 = 180/210, e Z = 21. Resposta: alternativa D. Erros: Alternativa A = Esqueceu a doação: 120 kg ÷ 10 kg por dia; Alternativa B = Esqueceu a adoção e usou 60 cães a 250 g: 210 ÷ 15; Alternativa C = Calculou os 50% sobre o que sobrava (120 kg) e não sobre o comprado: 180 ÷ 10; Alternativa E = Esqueceu o que já foi comido: 270 ÷ 10.",
+   "ideia": "Primeiro ache a ração que ainda há: comprada mais doada, menos a já comida (gramas em quilos). Depois monte a regra de três composta, antes ÷ agora em cada coluna: cães e gramas por cão andam ao contrário dos dias; a ração anda junto.",
+   "pecas": [
+    {
+     "termo": "Grandezas inversas",
+     "significado": "Mais cães, menos dias. Mais gramas por cão, menos dias. Elas andam ao contrário dos dias."
+    },
+    {
+     "termo": "Grandezas diretas",
+     "significado": "Mais ração, mais dias. Ela anda junto com os dias."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "porcentagem",
+        "nome": "Doação de 50%",
+        "formula": "total = estoque + 50% do estoque = 180 + 90"
+       },
+       {
+        "figura": "texto",
+        "nome": "Regra de três composta",
+        "formula": "antes ÷ agora, uma coluna por grandeza"
+       },
+       {
+        "figura": "texto",
+        "nome": "Gramas e quilos",
+        "formula": "1 kg = 1 000 g; 200 g = 0,2 kg"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Comprado",
+        "ração para 15 dias, 60 cães, 200 g por cão por dia"
+       ],
+       [
+        "Doação, no 6º dia",
+        "50% do estoque comprado"
+       ],
+       [
+        "Adoção, no 6º dia",
+        "20 dos 60 cães"
+       ],
+       [
+        "Depois",
+        "40 cães, 250 g por cão por dia"
+       ],
+       [
+        "Quero",
+        "dias que a ração dura, a partir do 6º dia"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "De onde vem cada fórmula (1 de 2)",
+     "texto": "Cada coluna da tabela é uma grandeza. Compare cada uma com os dias. Cães: com o DOBRO de cães, a ração dura a METADE dos dias; elas andam ao contrário (inversas). Gramas por cão: com o dobro de gramas por cão, metade dos dias; ao contrário também."
+    },
+    {
+     "titulo": "De onde vem cada fórmula (2 de 2)",
+     "texto": "Ração: com o dobro de ração, o dobro de dias; elas andam junto (diretas). Em cada coluna escreva antes ÷ agora. Cães e gramas (ao contrário dos dias) ficam do lado dos dias; a ração (junto) vai para o outro lado do igual."
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "É a tabela antes e agora, uma coluna por grandeza. Cada parêntese \"a ÷ b\" é uma fração, a em cima e b embaixo, e o × liga as frações. Os dias, 15 antes e Z agora, ficam de um lado; as outras colunas entram uma a uma.\nAgora é só achar R e F, uma por vez; depois a conta com as frações.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "(15 ÷ Z) × (60 ÷ 40) × (200 ÷ 250) = R ÷ F",
+      "leitura": "em cada coluna, antes ÷ agora; cães e gramas (ao contrário dos dias) ficam do lado dos dias, a ração do outro lado",
+      "letras": [
+       {
+        "letra": "Z",
+        "oque": "dias que a ração ainda dura, a partir do 6º dia (o que a questão quer)"
+       },
+       {
+        "letra": "R",
+        "oque": "ração comprada no começo, em kg"
+       },
+       {
+        "letra": "F",
+        "oque": "ração que ainda há no 6º dia, em kg"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando R: a ração comprada",
+     "texto": "200 g = 0,2 kg (200 ÷ 1 000). Os 60 cães comem 60 · 0,2 = 12 kg por dia (6 · 2 = 12).\nPara 15 dias: R = 12 · 15 = 180 kg (12 · 10 = 120 e 12 · 5 = 60; 120 + 60 = 180)."
+    },
+    {
+     "titulo": "Achando F: a ração que ainda há",
+     "texto": "Doação de 50% é a metade do estoque: 180 ÷ 2 = 90 kg. Total: 180 + 90 = 270 kg. Em 5 dias comeram 12 · 5 = 60 kg.\nF = 270 − 60 = 210 kg.\nTabela, antes em cima e agora embaixo.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "Antes e agora",
+      "cabecalho": [
+       "",
+       "Cães",
+       "g por cão",
+       "Ração (kg)",
+       "Dias"
+      ],
+      "linhas": [
+       [
+        "Antes",
+        "60",
+        "200",
+        "180",
+        "15"
+       ],
+       [
+        "Agora",
+        "40",
+        "250",
+        "210",
+        "Z"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Achando Z: montando as frações",
+     "texto": "Cada coluna vira uma fração, antes em cima e agora embaixo. Dias, cães e gramas ficam de um lado; a ração do outro.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A equação em frações",
+      "cabecalho": [
+       "",
+       "Dias",
+       "Cães",
+       "g por cão",
+       "Ração"
+      ],
+      "linhas": [
+       [
+        "em cima (antes)",
+        "15",
+        "× 60",
+        "× 200",
+        "= 180"
+       ],
+       [
+        "embaixo (agora)",
+        "Z",
+        "40",
+        "250",
+        "210"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Achando Z: simplificando as frações",
+     "texto": "Simplificar é dividir em cima e embaixo pelo mesmo número: 60/40 ÷ 20 = 3/2; 200/250 ÷ 50 = 4/5; 180/210 ÷ 30 = 6/7.\nMultiplicando 3/2 por 4/5: 12/10, e ÷ 2 dá 6/5.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "Depois de simplificar",
+      "cabecalho": [
+       "",
+       "Dias",
+       "Cães e gramas",
+       "Ração"
+      ],
+      "linhas": [
+       [
+        "em cima",
+        "15",
+        "× 6",
+        "= 6"
+       ],
+       [
+        "embaixo",
+        "Z",
+        "5",
+        "7"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "Fica 15/Z × 6/5 = 6/7. Em cima, 15 · 6 = 90; embaixo, Z · 5 (Z vezes 5). Posso dividir em cima e embaixo por 5 sem mudar a fração: 90 ÷ 5 = 18, e embaixo sobra só Z. Fica 18/Z = 6/7.\nCruzado: 18 · 7 = 6 · Z, isto é, 126 = 6 · Z. Então Z = 126 ÷ 6 = 21 (6 · 21 = 126).\nResposta: alternativa D.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "R",
+        "180 kg"
+       ],
+       [
+        "F",
+        "210 kg"
+       ],
+       [
+        "Z",
+        "21 dias"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"comprado\" e \"mudou no meio\" → ache o que ainda há (gramas em quilos) e monte a tabela antes e agora, uma coluna por grandeza.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "tabela antes e agora: 60 e 40 cães; 200 e 250 g"
+       ],
+       [
+        "1. Tabela do que eu tenho (cont.)",
+        "180 e 210 kg; 15 e Z"
+       ],
+       [
+        "2. Equação em letras",
+        "(15 ÷ Z) × (60 ÷ 40) × (200 ÷ 250) = R ÷ F"
+       ],
+       [
+        "3. Uma letra por vez",
+        "R = 180 kg; F = 210 kg; Z = 21 dias"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "8 galinhas comem 12 kg de ração em 5 dias. Com 10 galinhas, 18 kg duram quantos dias?",
+    "opcoes": [
+     "6 dias",
+     "4 dias",
+     "7,5 dias",
+     "9 dias"
+    ],
+    "certa": "6 dias",
+    "resposta": "Galinhas andam ao contrário dos dias: 5 · 8/10 = 4. A ração anda junto: 4 · 18/12 = 4 · 3/2 = 6 dias."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-gra-00d",
+  "nome": "mat-ita-gra-00d",
+  "enunciado": "Um relógio de ponteiros gira sem parar (sem tique, isto é, sem saltos de segundo em segundo) e anda para trás, 3 vezes mais depressa que um relógio certo: a cada hora que passa, ele volta 3 horas. Os dois ponteiros dele combinam entre si como num relógio normal (o dos minutos dá 12 voltas enquanto o das horas dá 1), só que a hora que ele mostra agora está errada. O mostrador tem só as 12 horas, sem distinguir manhã de tarde. Quantas vezes, nas próximas 24 horas, esse relógio vai mostrar a mesma hora de um relógio certo?",
+  "A": "2",
+  "B": "4",
+  "C": "6",
+  "D": "12",
+  "E": "8",
+  "resposta": "E",
+  "explicacao": {
+   "conferencia": "Os dois se afastam 1 + 3 = 4 h a cada hora e voltam a mostrar o mesmo quando a diferença completa 12 h: a cada 12 ÷ 4 = 3 h. Em 24 h: 24 ÷ 3 = 8. Resposta: alternativa E. Erros: Alternativa A = Achou que só coincidem a cada 12 h: 24 ÷ 12; Alternativa B = Subtraiu as velocidades, 3 − 1 = 2, e achou período de 12 ÷ 2 = 6 h: 24 ÷ 6; Alternativa C = Esqueceu que o relógio certo também anda: usou 3, período de 12 ÷ 3 = 4 h: 24 ÷ 4; Alternativa D = Fez 24 ÷ (3 − 1), sem usar o mostrador de 12 h.",
+   "ideia": "Um relógio vai para frente e o outro para trás, então a diferença entre eles muda 4 horas a cada hora. O mostrador repete a cada 12 horas, por isso eles coincidem de 3 em 3 horas, qualquer que seja a hora errada de agora.",
+   "pecas": [
+    {
+     "termo": "Diferença entre os dois",
+     "significado": "Se um vai para frente e o outro para trás, a diferença entre eles muda, a cada hora, a soma dos dois movimentos. O exemplo do passo \"Achando R\" mostra."
+    },
+    {
+     "termo": "Mostrador de 12 h",
+     "significado": "Horas que diferem de 12, 24, 36... mostram o mesmo no mostrador."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "texto",
+        "nome": "Quanto a diferença muda",
+        "formula": "R = 1 + quantas vezes anda para trás"
+       },
+       {
+        "figura": "texto",
+        "nome": "Intervalo entre acertos",
+        "formula": "intervalo = 12 ÷ R"
+       },
+       {
+        "figura": "contagem",
+        "nome": "Quantas vezes",
+        "formula": "N = 24 ÷ intervalo"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Relógio errado",
+        "anda para trás, a 3 vezes a velocidade do certo"
+       ],
+       [
+        "Mostrador",
+        "só 12 horas, sem manhã nem tarde"
+       ],
+       [
+        "Tempo olhado",
+        "24 horas"
+       ],
+       [
+        "Quero",
+        "quantas vezes mostra a hora certa"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Dois relógios mostram a mesma hora quando a diferença entre eles é 0, 12, 24... h. De um acerto ao próximo a diferença anda 12 h. Se ela muda R horas a cada hora, isso leva 12 ÷ R horas, e cabem 24 ÷ (12 ÷ R) vezes em 24 h.\nAgora é só achar R.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "N = 24 ÷ (12 ÷ R)",
+      "leitura": "número de vezes = 24 horas ÷ intervalo entre acertos; intervalo = 12 horas ÷ R",
+      "letras": [
+       {
+        "letra": "N",
+        "oque": "quantas vezes mostra a hora certa em 24 h (o que a questão quer)"
+       },
+       {
+        "letra": "R",
+        "oque": "quantas horas por hora a diferença entre os dois relógios muda"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando R: como a diferença muda",
+     "texto": "Exemplo: agora o certo mostra 3 h e o errado 5 h. Daqui a 1 h: certo 4 h, errado 2 h (5 − 3). Daqui a 2 h: 5 h e 11 h (2 − 3 dá −1, que no mostrador é 11). Daqui a 3 h: 6 h e 8 h.\nO certo anda 1 h para frente e o errado 3 h para trás: a diferença muda 1 + 3 = 4 h a cada hora. R = 4.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O exemplo, hora a hora",
+      "cabecalho": [
+       "Daqui a",
+       "Relógio certo",
+       "Relógio errado"
+      ],
+      "linhas": [
+       [
+        "0 h",
+        "3 h",
+        "5 h"
+       ],
+       [
+        "1 h",
+        "4 h",
+        "2 h"
+       ],
+       [
+        "2 h",
+        "5 h",
+        "11 h"
+       ],
+       [
+        "3 h",
+        "6 h",
+        "8 h"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Achando R: quando eles acertam",
+     "texto": "No exemplo, o errado está 5 − 3 = 2 h à frente do certo. A diferença cai 4 h a cada hora, então zerar os 2 h leva 2 ÷ 4 = 0,5 h. Daqui a 0,5 h (meia hora) o certo mostra 3 h 30 min e o errado 5 − 1,5 = 3 h 30 min: acertou."
+    },
+    {
+     "titulo": "Achando R: quando eles acertam (2 de 2)",
+     "texto": "Depois disso a situação se repete a cada 12 ÷ 4 = 3 h: acertos em 0,5; 3,5; 6,5; 9,5; 12,5; 15,5; 18,5 e 21,5 h. O próximo, 24,5 h, já passou de 24."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "N = 24 ÷ (12 ÷ 4) = 24 ÷ 3 = 8.\nTeste com outra hora errada: certo 3 h, errado 8 h. A diferença é 5 h e cai 4 por hora: acerta em 5 ÷ 4 = 1,25 h (os dois em 4 h 15 min). Depois, de 3 em 3 h: 1,25; 4,25; 7,25; 10,25; 13,25; 16,25; 19,25; 22,25. São 8, e o próximo (25,25) passa de 24.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "R",
+        "4 horas a cada hora"
+       ],
+       [
+        "N",
+        "8 vezes"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Volta na equação (2 de 2)",
+     "texto": "Os acertos vêm de 3 em 3 h, então o 1º cai nas 3 primeiras horas, qualquer que seja a hora errada.\nResposta: alternativa E."
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"para trás\" a várias vezes a velocidade → some as velocidades, veja em quanto tempo a diferença completa 12 h e conte quantos intervalos cabem em 24 h.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "3 vezes para trás; mostrador de 12 h; 24 h"
+       ],
+       [
+        "2. Equação em letras",
+        "N = 24 ÷ (12 ÷ R)"
+       ],
+       [
+        "3. Uma letra por vez",
+        "R = 4 h a cada hora; intervalo 3 h; N = 8"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Um relógio de ponteiros anda para trás a 2 vezes a velocidade de um certo, com hora errada agora. Quantas vezes mostra a hora certa em 24 h?",
+    "opcoes": [
+     "6",
+     "4",
+     "8",
+     "12"
+    ],
+    "certa": "6",
+    "resposta": "A diferença muda 1 + 2 = 3 h a cada hora. Intervalo: 12 ÷ 3 = 4 h. Em 24 h: 24 ÷ 4 = 6."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-pla-00a",
+  "nome": "mat-ita-pla-00a",
+  "enunciado": "Um sítio de lazer tem um gramado em formato de L: ele é um retângulo de 40 m por 30 m do qual foi retirado, em um dos cantos, um retângulo de 15 m por 10 m, onde fica a casa do caseiro. Todo o terreno que sobrou será coberto com grama em placas. O fornecedor vende a grama em pacotes com 6 placas, e cada placa cobre 1,5 m². Como sempre quebram placas no transporte e no corte das bordas, o engenheiro pediu que o orçamento considere 10% de área a mais do que a área do gramado. Cada pacote custa R$ 54, mas o desconto de 5% para compras acima de 100 pacotes só vale no pagamento à vista, e o cliente vai pagar a prazo. Quantos pacotes devem ser comprados?",
+  "A": "117",
+  "B": "128",
+  "C": "129",
+  "D": "193",
+  "E": "700",
+  "resposta": "C",
+  "explicacao": {
+   "conferencia": "A área do L é 1 200 − 150 = 1 050 m²; com 10% a mais, 1 155 m². Um pacote cobre 6 · 1,5 = 9 m²: 1 155 ÷ 9 = 128 e sobram 3 m², que pedem mais 1 pacote: 129. O preço de R$ 54, o desconto de 5% e o pagamento a prazo não entram. Resposta: alternativa C. Erros: Alternativa A = Esqueceu os 10% (1 050 ÷ 9 = 116,7); Alternativa B = Arredondou para baixo: sobra uma parte sem cobrir; Alternativa D = Esqueceu que cada placa cobre 1,5 m² (1 155 ÷ 6); Alternativa E = Parou nas placas, sem os 10% (1 050 ÷ 1,5).",
+   "ideia": "A área do L é o retângulo grande menos o canto. Some a folga de 10%, veja quanto um pacote cobre e arredonde para cima.",
+   "pecas": [],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "retangulo",
+        "nome": "Área do retângulo",
+        "formula": "base × altura"
+       },
+       {
+        "figura": "porcentagem",
+        "nome": "10% a mais",
+        "formula": "valor + valor ÷ 10"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Retângulo grande",
+        "40 m × 30 m"
+       ],
+       [
+        "Casa (canto retirado)",
+        "15 m × 10 m"
+       ],
+       [
+        "Cada placa",
+        "1,5 m²"
+       ],
+       [
+        "Cada pacote",
+        "6 placas"
+       ],
+       [
+        "Folga pedida",
+        "10% a mais"
+       ],
+       [
+        "Não entra na conta",
+        "R$ 54, desconto de 5% e pagamento a prazo"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "O desenho",
+     "texto": "Veja o terreno: um retângulo de 40 m por 30 m, e o canto da casa (tracejado, 15 m por 10 m) fica de fora.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "gramado-em-l",
+      "rotulos": []
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Uma letra por coisa, pela inicial. Os números que ainda não aparecem aqui nascem nos passos seguintes: agora só damos nome às coisas e dizemos o que a questão quer. Agora é só achar G e R, uma por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "P = (G + G ÷ 10) ÷ R",
+      "leitura": "área com folga (a área G mais um décimo dela) ÷ R, a área que um pacote rende (cobre); se sobrar um pedaço, precisa de mais um pacote inteiro",
+      "letras": [
+       {
+        "letra": "P",
+        "oque": "pacotes (o que a questão quer)"
+       },
+       {
+        "letra": "G",
+        "oque": "área do gramado"
+       },
+       {
+        "letra": "R",
+        "oque": "área que um pacote rende (cobre), em m²"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando G: área do gramado",
+     "texto": "Retângulo grande: 40 · 30 = 1 200 m². Canto da casa: 15 · 10 = 150 m². 1 200 − 150 = 1 050 m².\nO mesmo desenho, agora com a conta.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "gramado-em-l",
+      "rotulos": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "grama: 1 200 − 150",
+       "= 1 050 m²"
+      ]
+     }
+    },
+    {
+     "titulo": "Achando G: com 10% a mais",
+     "texto": "10% é 10 ÷ 100 = 1/10, então 10% de 1 050 = 1 050 ÷ 10 = 105. Então 1 050 + 105 = 1 155 m² de área com folga."
+    },
+    {
+     "titulo": "Achando R: quanto um pacote rende",
+     "texto": "6 placas · 1,5 m² = 9 m²."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "1 155 ÷ 9: 9 · 100 = 900, restam 255. 255 ÷ 9: 9 · 20 = 180, restam 75; 9 · 8 = 72, resta 3. Então 100 + 20 + 8 = 128 pacotes e sobram 3 m².\nSobrou área sem cobrir: falta 1 pacote, 129.\nResposta: alternativa C.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "G",
+        "1 050 m²"
+       ],
+       [
+        "R",
+        "9 m²"
+       ],
+       [
+        "P",
+        "129 pacotes"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Arredondar",
+     "texto": "Sobrou um pedaço (3 m²) sem cobrir: precisa de mais 1 pacote inteiro, então 129 e não 128. O preço de R$ 54, o desconto de 5% e o pagamento a prazo não entram."
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: A área do L é o retângulo grande menos o canto.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "retângulo 40 × 30 menos canto 15 × 10; 10% a mais"
+       ],
+       [
+        "1. Tabela do que eu tenho (cont.)",
+        "pacote de 9 m²"
+       ],
+       [
+        "2. Equação em letras",
+        "P = (G + G ÷ 10) ÷ R"
+       ],
+       [
+        "3. Uma letra por vez",
+        "G = 1 050; com folga 1 155; 128 e sobram 3; P = 129"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Terreno de 60 m², com 10% de folga. Cada pacote cobre 5 m². Quantos pacotes?",
+    "opcoes": [
+     "12",
+     "13",
+     "14"
+    ],
+    "certa": "14",
+    "resposta": "60 · 1,1 = 66 m². 66 ÷ 5 = 13 e sobra 1 m², então 14 pacotes."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-pla-00b",
+  "nome": "mat-ita-pla-00b",
+  "enunciado": "Seja XYZ um triângulo retângulo em X, com XY = 8 cm e YZ = 17 cm. Sobre os catetos XY e XZ, para fora do triângulo, constroem-se dois semicírculos, cada um com um cateto como diâmetro. Seja Γ a circunferência de diâmetro YZ. Qual é, em cm², a área da região formada pelos pontos desses dois semicírculos que ficam fora de Γ? Se precisar, use π = 3,14.",
+  "A": "60 cm²",
+  "B": "30 cm²",
+  "C": "68 cm²",
+  "D": "113,43 cm²",
+  "E": "120 cm²",
+  "resposta": "A",
+  "explicacao": {
+   "conferencia": "XZ = 15 por Pitágoras. Semicírculos: 8π, 28,125π e 36,125π (o da hipotenusa). Fora de Γ: 8π + 28,125π − (36,125π − 60) = 60 cm². Resposta: alternativa A. Erros: Alternativa B = Dividiu a área do triângulo por 2 duas vezes: 8 · 15 ÷ 2 ÷ 2; Alternativa C = Usou a hipotenusa como cateto: 8 · 17 ÷ 2; Alternativa D = Somou só os dois semicírculos dos catetos: 3,14 · (8 + 28,125); Alternativa E = Esqueceu o ÷ 2 da área do triângulo: 8 · 15.",
+   "ideia": "Pitágoras vale também para áreas de semicírculos: os dois dos catetos somam o da hipotenusa, e a parte deles dentro de Γ é o semicírculo de YZ menos o triângulo. Os π se cancelam e sobra a área do triângulo.",
+   "pecas": [
+    {
+     "termo": "Triângulo retângulo",
+     "significado": "Triângulo com um canto reto. O lado oposto ao canto reto é a hipotenusa; os outros dois são os catetos."
+    },
+    {
+     "termo": "Semicírculo e Γ",
+     "significado": "Semicírculo: metade de um círculo, área π · r · r ÷ 2. Γ (gama) é a linha do círculo de diâmetro YZ."
+    },
+    {
+     "termo": "Parte fora de Γ",
+     "significado": "O que sobra dos semicírculos dos catetos depois de tirar a parte que cai dentro da circunferência Γ."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "circulo",
+        "nome": "Semicírculo",
+        "formula": "π · r · r ÷ 2"
+       },
+       {
+        "figura": "triangulo-retangulo",
+        "nome": "Pitágoras",
+        "formula": "hipotenusa · hipotenusa = cateto · cateto + cateto · cateto"
+       },
+       {
+        "figura": "triangulo",
+        "nome": "Área do triângulo",
+        "formula": "base · altura ÷ 2"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Triângulo XYZ",
+        "reto em X; XY = 8 cm; YZ = 17 cm"
+       ],
+       [
+        "Semicírculos",
+        "diâmetros XY e XZ, para fora do triângulo"
+       ],
+       [
+        "Circunferência Γ",
+        "diâmetro YZ"
+       ],
+       [
+        "Valor de π",
+        "só se precisar: 3,14"
+       ],
+       [
+        "Quero",
+        "área dos semicírculos que fica fora de Γ, em cm²"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "O desenho",
+     "texto": "Veja o triângulo XYZ, reto em X, com um semicírculo sobre cada cateto (XY e XZ) e a circunferência Γ de diâmetro YZ. Em rosa está o que a questão pede: a parte dos dois semicírculos que fica fora de Γ. A metade de Γ do lado do triângulo é o triângulo mais dois pedaços finos, um junto de cada cateto.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "lunulas",
+      "rotulos": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "metade de Γ do lado do triângulo = triângulo + 2 pedaços finos"
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "A parte fora é tudo dos dois semicírculos menos a parte que cai dentro de Γ. Deixe o π escrito, sem trocar por 3,14.\nAgora é só achar T, P, M e H, uma letra por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "L = P + M − (H − T)",
+      "leitura": "área pedida = semicírculo de XY (P) + semicírculo de XZ (M) − o que cai dentro de Γ (semicírculo de YZ menos o triângulo)",
+      "letras": [
+       {
+        "letra": "L",
+        "oque": "área dos semicírculos que fica fora de Γ (o que a questão quer)"
+       },
+       {
+        "letra": "P",
+        "oque": "semicírculo de diâmetro XY (cateto pequeno)"
+       },
+       {
+        "letra": "M",
+        "oque": "semicírculo de diâmetro XZ (cateto maior)"
+       },
+       {
+        "letra": "H",
+        "oque": "semicírculo de diâmetro YZ"
+       },
+       {
+        "letra": "T",
+        "oque": "área do triângulo XYZ"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando T: a área do triângulo",
+     "texto": "Falta o cateto XZ. Pitágoras ao contrário: XZ · XZ = 17 · 17 − 8 · 8 = 289 − 64 = 225, e 15 · 15 = 225. XZ = 15.\nT = 8 · 15 ÷ 2 = 120 ÷ 2 = 60 cm².",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "lunulas",
+      "rotulos": [
+       "",
+       "",
+       "15 cm"
+      ]
+     }
+    },
+    {
+     "titulo": "Achando P: semicírculo de XY",
+     "texto": "Diâmetro 8, raio 4. P = π · 4 · 4 ÷ 2 = 16π ÷ 2 = 8π."
+    },
+    {
+     "titulo": "Achando M: semicírculo de XZ",
+     "texto": "Diâmetro 15, raio 7,5. 7,5 · 7,5 = 56,25 (75 · 75 = 75 · 70 + 75 · 5 = 5 250 + 375 = 5 625, com duas casas).\nM = 56,25π ÷ 2 = 28,125π (metade de 56,25: metade de 56 é 28 e metade de 0,25 é 0,125)."
+    },
+    {
+     "titulo": "Achando H: semicírculo de YZ",
+     "texto": "Diâmetro 17, raio 8,5. 8,5 · 8,5 = 72,25 (85 · 85 = 7 225, com duas casas).\nH = 72,25π ÷ 2 = 36,125π.\nOlhe: P + M = 8π + 28,125π = 36,125π, o mesmo que H."
+    },
+    {
+     "titulo": "Achando H: semicírculo de YZ (2 de 2)",
+     "texto": "Não é coincidência: os raios ao quadrado seguem Pitágoras. 4 · 4 + 7,5 · 7,5 = 16 + 56,25 = 72,25 = 8,5 · 8,5. Como cada semicírculo é π · (raio · raio) ÷ 2, as áreas somam do mesmo jeito."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "L = 8π + 28,125π − (36,125π − 60).\nTirar (36,125π − 60) é tirar 36,125π e somar 60. Teste: 10 − (7 − 2) = 5 e 10 − 7 + 2 = 5.\nOs semicírculos dos catetos somam 36,125π, igual a H. Então os π se cancelam: L = 36,125π − 36,125π + 60 = 60.\nL = 60 cm².",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "T",
+        "60 cm²"
+       ],
+       [
+        "P",
+        "8π"
+       ],
+       [
+        "M",
+        "28,125π"
+       ],
+       [
+        "H",
+        "36,125π"
+       ],
+       [
+        "L",
+        "60 cm²"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Volta na equação (2 de 2)",
+     "texto": "Resposta: alternativa A. Conferindo: é a área do triângulo, 8 · 15 ÷ 2."
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"área pedida entre círculos e um triângulo retângulo\" → deixe o π escrito, ache o outro cateto por Pitágoras, escreva cada semicírculo em π e veja o que se cancela.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "XY = 8; YZ = 17; semicírculos nos catetos; Γ de diâmetro YZ"
+       ],
+       [
+        "2. Equação em letras",
+        "L = P + M − (H − T)"
+       ],
+       [
+        "3. Uma letra por vez",
+        "T = 60; P = 8π; M = 28,125π; H = 36,125π; L = 60"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Triângulo retângulo de catetos 6 cm e 8 cm. Com a mesma construção (semicírculos nos catetos e Γ de diâmetro igual à hipotenusa), qual é a área fora de Γ?",
+    "opcoes": [
+     "24 cm²",
+     "48 cm²",
+     "12 cm²",
+     "30 cm²"
+    ],
+    "certa": "24 cm²",
+    "resposta": "Os dois semicírculos dos catetos somam o da hipotenusa, então a área fora é a do triângulo: 6 · 8 ÷ 2 = 24 cm²."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-pla-00c",
+  "nome": "mat-ita-pla-00c",
+  "enunciado": "Um artesão corta painéis de madeira no formato de triângulo retângulo. Em cada painel ele pinta o maior círculo que cabe dentro do triângulo, encostando nos três lados, e o resto da madeira fica sem pintura, para receber verniz. Para um pedido, ele só anotou estas medidas:\n\nMedida | Valor\nHipotenusa do painel | 29 cm\nSoma dos três lados | 70 cm\nValor de π usado | 3,14\n\nQual é, em cm², a área de cada painel que fica sem pintura, isto é, fora do círculo?",
+  "A": "113,04 cm²",
+  "B": "96,96 cm²",
+  "C": "181,74 cm²",
+  "D": "191,16 cm²",
+  "E": "210 cm²",
+  "resposta": "B",
+  "explicacao": {
+   "conferencia": "Soma dos catetos 41; 41 · 41 = 1 681 = 841 + 2 · produto, produto 420, área 210. Semiperímetro 35, r = 210 ÷ 35 = 6. Fora: 210 − 3,14 · 36 = 96,96 cm². Resposta: alternativa B. Erros: Alternativa A = Deu a área do círculo, não a que sobra: 3,14 · 6 · 6; Alternativa C = Raio 3 (área ÷ perímetro 70, em vez do semiperímetro 35): 210 − 3,14 · 3 · 3; Alternativa D = Esqueceu de elevar o raio ao quadrado: 210 − 3,14 · 6; Alternativa E = Deu só a área do triângulo, sem tirar o círculo.",
+   "ideia": "Os catetos não são pedidos: só a soma deles (70 − 29) e a hipotenusa dão o produto, e com ele a área. O raio inscrito é a área ÷ semiperímetro (35, não 70), e por fim se tira a área do círculo.",
+   "pecas": [
+    {
+     "termo": "Triângulo retângulo",
+     "significado": "Triângulo com um canto reto. O lado oposto ao canto reto é a hipotenusa; os outros dois são os catetos."
+    },
+    {
+     "termo": "Semiperímetro",
+     "significado": "A metade da soma dos três lados: 70 ÷ 2 = 35."
+    },
+    {
+     "termo": "Círculo inscrito",
+     "significado": "Encosta nos três lados por dentro. O raio dele é a área do triângulo ÷ semiperímetro."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "triangulo-retangulo",
+        "nome": "Pitágoras",
+        "formula": "hipotenusa · hipotenusa = cateto · cateto + cateto · cateto"
+       },
+       {
+        "figura": "triangulo",
+        "nome": "Raio do inscrito",
+        "formula": "r = área ÷ semiperímetro"
+       },
+       {
+        "figura": "circulo",
+        "nome": "Área do círculo",
+        "formula": "π · r · r"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Painel",
+        "triângulo retângulo; hipotenusa 29 cm"
+       ],
+       [
+        "Soma dos três lados",
+        "70 cm"
+       ],
+       [
+        "Círculo pintado",
+        "encosta nos três lados (inscrito)"
+       ],
+       [
+        "Valor de π",
+        "3,14"
+       ],
+       [
+        "Quero",
+        "área sem pintura (fora do círculo), em cm²"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "O desenho",
+     "texto": "Veja o painel: os catetos não são conhecidos, a hipotenusa mede 29 cm e o círculo encosta nos três lados.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "circulo-no-triangulo",
+      "rotulos": [
+       "?",
+       "?",
+       "29 cm",
+       "r"
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "O que fica sem pintura é o painel inteiro menos o círculo.\nAgora é só achar T e r, uma letra por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "F = T − 3,14 · r · r",
+      "leitura": "área sem pintura = área do triângulo (T) − área do círculo (3,14 vezes o raio r vezes ele mesmo)",
+      "letras": [
+       {
+        "letra": "F",
+        "oque": "área do painel fora do círculo (o que a questão quer)"
+       },
+       {
+        "letra": "T",
+        "oque": "área do painel, que é um triângulo retângulo"
+       },
+       {
+        "letra": "r",
+        "oque": "raio do círculo inscrito"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando T: a área do painel",
+     "texto": "Os catetos não foram dados. Os três lados somam 70 e a hipotenusa é 29. Então os dois catetos juntos somam 70 − 29 = 41. O produto dos catetos (um cateto vezes o outro) vem de (soma) · (soma) = cateto · cateto + cateto · cateto + 2 · produto."
+    },
+    {
+     "titulo": "Achando T: a área do painel (2 de 3)",
+     "texto": "Teste com 3 e 4: 7 · 7 = 49 = 9 + 16 + 2 · 12 (12 = 3 · 4). Com 2 e 5: 7 · 7 = 49 = 4 + 25 + 2 · 10 (10 = 2 · 5): também fecha."
+    },
+    {
+     "titulo": "Achando T: a área do painel (3 de 3)",
+     "texto": "Aqui: 41 · 41 = 40 · 41 + 41 = 1 640 + 41 = 1 681. A soma dos quadrados dos catetos é 29 · 29 = 30 · 29 − 29 = 870 − 29 = 841 (Pitágoras). 1 681 − 841 = 840 = 2 · produto, então produto = 420.\nT = produto ÷ 2 = 420 ÷ 2 = 210 cm²."
+    },
+    {
+     "titulo": "Achando r: o raio do círculo",
+     "texto": "Ligue o centro aos três vértices: o painel vira 3 triângulos de altura r, e a área vale r · (soma dos lados) ÷ 2 = r · semiperímetro.\nSemiperímetro = 70 ÷ 2 = 35 (não 70). r = 210 ÷ 35 = 6 cm, porque 35 · 6 = 210."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "3,14 · 6 · 6 = 3,14 · 36 = 3 · 36 + 0,14 · 36 = 108 + 5,04 = 113,04 (0,14 · 36: 14 · 36 = 504, e duas casas depois da vírgula dá 5,04).\nF = 210 − 113,04 = 96,96 cm².\nResposta: alternativa B. Conferindo: círculo 113,04 + parte de fora 96,96 = 210, a área do painel.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "T",
+        "210 cm²"
+       ],
+       [
+        "r",
+        "6 cm"
+       ],
+       [
+        "círculo",
+        "113,04 cm²"
+       ],
+       [
+        "F",
+        "96,96 cm²"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"círculo inscrito\" com hipotenusa e perímetro → a soma dos catetos é perímetro − hipotenusa; (soma)² − hipotenusa² = 2 · produto; área = produto ÷ 2; r = área ÷ semiperímetro.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "hipotenusa 29; perímetro 70; círculo inscrito; π = 3,14"
+       ],
+       [
+        "2. Equação em letras",
+        "F = T − 3,14 · r · r"
+       ],
+       [
+        "3. Uma letra por vez",
+        "T = 210; r = 6; F = 96,96"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Triângulo retângulo de hipotenusa 5 cm e soma dos três lados 12 cm. Qual é o raio do círculo inscrito?",
+    "opcoes": [
+     "1 cm",
+     "2 cm",
+     "1,5 cm",
+     "0,5 cm"
+    ],
+    "certa": "1 cm",
+    "resposta": "Soma dos catetos 12 − 5 = 7; 49 − 25 = 24 = 2 · produto, produto 12, área 6. Semiperímetro 12 ÷ 2 = 6. r = 6 ÷ 6 = 1 cm."
+   },
+   "seuErro": null
+  }
+ }
+]

@@ -1,0 +1,1144 @@
+[
+ {
+  "id": "d2-escada-mat-ita-est-00c",
+  "nome": "mat-ita-est-00c",
+  "enunciado": "Uma empresa tem 8 funcionários. Hoje o salário médio deles é R$ 2 500,00 e o desvio-padrão é R$ 300,00. O coeficiente de variação (CV) de um grupo é o desvio-padrão dividido pela média, e a empresa só divulga a folha de pagamento se o CV for menor que 10%. Hoje o CV é 12%, e a folha não pode ser divulgada. A diretoria decidiu dar a todos um reajuste de 10% sobre o salário e, depois do reajuste, um abono mensal do mesmo valor para cada funcionário, em reais inteiros. O quadro resume a situação.\n\nSituação | Média (R$) | Desvio-padrão (R$) | CV\nHoje | 2 500 | 300 | 12%\nDepois do reajuste e do abono | ? | ? | menor que 10%\n\nQual é o menor valor inteiro do abono, em reais, que permite à empresa divulgar a folha?",
+  "A": "R$ 251",
+  "B": "R$ 551",
+  "C": "R$ 501",
+  "D": "R$ 550",
+  "E": "R$ 801",
+  "resposta": "B",
+  "explicacao": {
+   "conferencia": "Depois do reajuste: média 2 750 e desvio 330. O abono soma na média e não muda o desvio. CV < 0,10 pede 330 < 0,10 · (2 750 + G), ou seja 2 750 + G > 3 300 e G > 550. Menor inteiro: 551. Resposta: alternativa B. Erros: Alternativa A = Não reajustou o desvio (ficou 300): 300 ÷ (2 750 + G) < 0,10 dá G > 250; Alternativa C = Pôs o abono antes do reajuste: 330 ÷ (1,10 · (2 500 + G)) < 0,10 dá G > 500; Alternativa D = Aceitou CV igual a 10%: 330 ÷ 3 300 = 0,10 não é menor que 0,10; Alternativa E = Não reajustou a média (ficou 2 500): 330 ÷ (2 500 + G) < 0,10 dá G > 800.",
+   "ideia": "O reajuste de 10% multiplica a média e o desvio por 1,10; o abono fixo soma só na média, o desvio não muda. O desvio tem de ficar abaixo de 1/10 da média nova.",
+   "pecas": [
+    {
+     "termo": "Desvio-padrão",
+     "significado": "Quanto os valores se afastam da média, em geral. Quanto maior, mais espalhados."
+    },
+    {
+     "termo": "Coeficiente de variação",
+     "significado": "Desvio-padrão ÷ média. Compara o tamanho do desvio com o da média, sem unidade."
+    },
+    {
+     "termo": "Abono fixo",
+     "significado": "Soma o mesmo valor a todos: a média sobe esse valor e o desvio fica igual."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "media",
+        "nome": "Coeficiente de variação",
+        "formula": "CV = desvio ÷ média"
+       },
+       {
+        "figura": "porcentagem",
+        "nome": "Reajuste de 10%",
+        "formula": "novo = antigo · 1,10"
+       },
+       {
+        "figura": "texto",
+        "nome": "Abono fixo",
+        "formula": "média + abono; o desvio não muda"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Hoje",
+        "média R$ 2 500 e desvio-padrão R$ 300"
+       ],
+       [
+        "Reajuste",
+        "10% sobre o salário de todos"
+       ],
+       [
+        "Abono",
+        "mesmo valor para todos, depois do reajuste"
+       ],
+       [
+        "Divulga se",
+        "CV menor que 10%"
+       ],
+       [
+        "Quero",
+        "menor abono inteiro, em reais"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "CV menor que 10% quer dizer desvio menor que 1/10 da média, ou média maior que 10 vezes o desvio. Teste: média 1 000 e desvio 90; 90 é menos que 1/10 de 1 000 (100), e 1 000 é mais que 10 · 90 = 900. A média nova é M + G; o desvio novo é S.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "G > 10 · S − M",
+      "leitura": "o abono precisa levar a média nova a mais de 10 vezes o desvio novo",
+      "letras": [
+       {
+        "letra": "G",
+        "oque": "abono, em reais (o que a questão quer)"
+       },
+       {
+        "letra": "S",
+        "oque": "desvio-padrão depois do reajuste"
+       },
+       {
+        "letra": "M",
+        "oque": "média depois do reajuste, antes do abono"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras (2 de 2)",
+     "texto": "Os 8 funcionários e o CV de 12% de hoje estão no enunciado, mas não entram na conta.\nAgora é só achar S e M, uma por vez."
+    },
+    {
+     "titulo": "Achando S: o desvio depois do reajuste",
+     "texto": "Desvio-padrão é o quanto os salários se afastam da média. Exemplo: 2 000 e 3 000, média 2 500, afastamento 500. Com reajuste de 10%: 2 200 e 3 300, média 2 750, afastamento 550 (500 · 1,1). Com abono de 100: 2 300 e 3 400, os dois sobem 100 e o afastamento segue 550."
+    },
+    {
+     "titulo": "Achando S: o desvio depois do reajuste (2 de 2)",
+     "texto": "Aqui: 300 · 1,10 = 300 + 30 = 330. O abono não muda o desvio. S = 330."
+    },
+    {
+     "titulo": "Achando M: a média depois do reajuste",
+     "texto": "A média também é multiplicada por 1,10.\n2 500 · 1,10 = 2 500 + 250 = 2 750. M = 2 750 (o abono entra depois)."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "O CV novo é 330 ÷ (2 750 + G) e tem de ser menor que 0,10.\n330 ÷ (algo) < 0,10 quer dizer que \"algo\" tem de ser maior que 330 ÷ 0,10 = 3 300. Teste do sentido: 330 ÷ 4 000 = 0,0825 (menor que 0,10) e 330 ÷ 3 000 = 0,11 (maior): quanto maior o \"algo\", menor a fração.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "S",
+        "R$ 330"
+       ],
+       [
+        "M",
+        "R$ 2 750"
+       ],
+       [
+        "G",
+        "mais de R$ 550, logo R$ 551"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Volta na equação (2 de 2)",
+     "texto": "2 750 + G > 3 300, então G > 3 300 − 2 750 = 550. O menor inteiro é 551.\nResposta: alternativa B. Conferindo: 2 750 + 551 = 3 301, e 330 ÷ 3 301 é um pouco menos que 330 ÷ 3 300 = 0,1, então é menor que 0,10. Com 550 dá exatamente 0,10, que não é menor."
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: reajuste de % multiplica média e desvio; abono fixo só soma na média → o CV novo é o desvio novo ÷ (média nova + abono); precisa ser menor que 10%.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "média 2 500; desvio 300; reajuste 10%; abono fixo; CV < 10%"
+       ],
+       [
+        "2. Equação em letras",
+        "G > 10 · S − M"
+       ],
+       [
+        "3. Uma letra por vez",
+        "S = 330; M = 2 750; G > 550, logo 551"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "5 salários: média R$ 1 000 e desvio R$ 100. Reajuste de 10% e depois um abono de R$ 50 para todos. Qual é o desvio novo?",
+    "opcoes": [
+     "R$ 110",
+     "R$ 150",
+     "R$ 100",
+     "R$ 160"
+    ],
+    "certa": "R$ 110",
+    "resposta": "O reajuste multiplica o desvio: 100 · 1,10 = 110. O abono não muda o desvio."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-fun-00c",
+  "nome": "mat-ita-fun-00c",
+  "enunciado": "Para cada número inteiro k, com −10 ≤ k ≤ 20 (k vai de −10 a 20, e \"≤\" lê-se \"menor ou igual\"), considere a equação t⁴ − 6t² + k = 0, na incógnita real t. A tabela mostra alguns valores da função h(u) = u² − 6u, que ajuda a estudar essa equação. Em quantos valores de k a equação tem exatamente duas soluções reais distintas?\n\nu | −1 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7\nh(u) | 7 | 0 | −5 | −8 | −9 | −8 | −5 | 0 | 7",
+  "A": "8",
+  "B": "9",
+  "C": "10",
+  "D": "11",
+  "E": "12",
+  "resposta": "D",
+  "explicacao": {
+   "conferencia": "Com u = t², h(u) = −k. Cada u positivo dá 2 valores de t, u = 0 dá 1 e u negativo dá 0. Os k de −10 a −1 dão um u negativo e um u maior que 6 (2 soluções), e k = 9 dá só u = 3 (2 soluções). Total 10 + 1 = 11. Resposta: alternativa D. Erros: Alternativa A = Contou os k de 1 a 8: duas raízes positivas em u, mas 4 soluções em t; Alternativa B = Contou os k de 1 a 9, tratando todos como se dessem 2 soluções; Alternativa C = Contou só os k negativos e esqueceu o k = 9; Alternativa E = Incluiu o k = 0, que parece dar 2 soluções mas dá 3.",
+   "ideia": "Troque t² por u: cada u positivo vira dois valores de t. Na tabela de h(u) = u² − 6u, veja quais valores de −k dão exatamente um u positivo.",
+   "pecas": [
+    {
+     "termo": "Troca de variável",
+     "significado": "Chamar t² de u: a equação de grau 4 vira de grau 2."
+    },
+    {
+     "termo": "Fundo da curva",
+     "significado": "O ponto mais baixo da curva de h (a curva em U): aqui é −9, em u = 3."
+    },
+    {
+     "termo": "Contar soluções",
+     "significado": "Cada u positivo dá 2 valores de t."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "grafico",
+        "nome": "Troca de variável",
+        "formula": "u = t²  (t⁴ = u²)"
+       },
+       {
+        "figura": "contagem",
+        "nome": "Quantos t por u",
+        "formula": "u > 0: 2;  u = 0: 1;  u < 0: 0"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Equação",
+        "t⁴ − 6t² + k = 0, t real"
+       ],
+       [
+        "k",
+        "inteiro de −10 a 20 (31 valores)"
+       ],
+       [
+        "h(u)",
+        "u² − 6u (tabela do enunciado)"
+       ],
+       [
+        "Quero",
+        "k com exatamente 2 soluções reais distintas"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Separo os 31 valores de k em dois grupos, os negativos e os de 0 a 20, e conto os que servem em cada um.\nAgora é só achar P e Q, uma por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "N = P + Q",
+      "leitura": "k que servem = k negativos que servem + k de 0 a 20 que servem",
+      "letras": [
+       {
+        "letra": "N",
+        "oque": "quantos valores de k servem (o que a questão quer)"
+       },
+       {
+        "letra": "P",
+        "oque": "quantos k negativos servem"
+       },
+       {
+        "letra": "Q",
+        "oque": "quantos k de 0 a 20 servem"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando P: troque t² por u",
+     "texto": "Chame t² de u. Como t⁴ = t² · t², a equação vira u² − 6u + k = 0.\nPasse k para o outro lado, trocando o sinal: u² − 6u = −k, ou h(u) = −k. Teste com k = 5: u² − 6u + 5 = 0 e u² − 6u = −5."
+    },
+    {
+     "titulo": "Achando P: quantos t dá cada u",
+     "texto": "Cada u gera valores de t por t² = u: u positivo dá 2 (t e −t), u = 0 dá 1 (t = 0) e u negativo não dá nenhum."
+    },
+    {
+     "titulo": "Achando P: ler o gráfico de h",
+     "texto": "h(0) = 0 e h(6) = 0. Entre 0 e 6, h fica abaixo de zero, com fundo −9 em u = 3. Fora de 0 a 6, h fica acima de zero: h(−1) = 7 e h(7) = 7.",
+     "visual": {
+      "tipo": "grafico",
+      "titulo": "h(u) = u² − 6u (o eixo horizontal é u)",
+      "funcoes": [
+       {
+        "expr": "x^2-6*x",
+        "rotulo": "h",
+        "cor": "a"
+       }
+      ],
+      "pontos": [
+       {
+        "x": 3,
+        "y": -9,
+        "rotulo": "fundo"
+       },
+       {
+        "x": 0,
+        "y": 0,
+        "rotulo": "0"
+       },
+       {
+        "x": 6,
+        "y": 0,
+        "rotulo": "6"
+       }
+      ],
+      "x": [
+       -2,
+       8
+      ],
+      "y": [
+       -10,
+       10
+      ]
+     }
+    },
+    {
+     "titulo": "Achando P: k negativo",
+     "texto": "Com k negativo, −k é positivo (k = −7 pede h(u) = 7). Então há um u menor que 0 (sem t) e um u maior que 6 (2 valores de t): 2 soluções."
+    },
+    {
+     "titulo": "Achando P: testando k = −1",
+     "texto": "Teste com k = −1: h(u) = 1. A curva não pula valores: h(−1) = 7 e h(0) = 0, então no caminho ela passa pelo 1, e um u está entre −1 e 0 (negativo). Do mesmo jeito h(6) = 0 e h(7) = 7: outro u entre 6 e 7."
+    },
+    {
+     "titulo": "Achando P: contando os k negativos",
+     "texto": "Com k = −10: h(u) = 10, ainda mais longe: u menor que −1 e maior que 7. Sempre um u negativo e um maior que 6. Isso vale para k = −10, −9, ..., −1: são 10 valores, P = 10."
+    },
+    {
+     "titulo": "Achando Q: o fundo de h",
+     "texto": "O menor valor de h é −9. Então h(u) = −k só tem solução se −k ≥ −9 (≥ lê-se \"maior ou igual\"). Teste: k = 10 dá −k = −10, menor que −9, não serve; k = 9 dá −9, serve. Então k tem que ser 9 ou menos. Com k = 10, 11, ..., 20 não existe u."
+    },
+    {
+     "titulo": "Achando Q: o caso k = 9",
+     "texto": "Com k = 9: h(u) = −9 só em u = 3, um u positivo. t² = 3: t é o número que vezes ele mesmo dá 3 (√3, um pouco mais de 1,7 porque 1,7 · 1,7 = 2,89), e o oposto, −√3. Não precisa do valor: só importa que são 2 soluções."
+    },
+    {
+     "titulo": "Achando Q: os k de 0 a 8",
+     "texto": "Com k de 1 a 8, −k fica entre −8 e −1: há dois u, entre 0 e 6, ambos positivos: 4 soluções. Com k = 0: u = 0 (1 solução) e u = 6 (2 soluções): 3 soluções. Nenhum desses serve.\nEntre 0 e 20 só o k = 9 serve: Q = 1."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "N = P + Q = 10 + 1 = 11.\nConferindo a contagem dos k: os dois extremos entram (de 1 a 3 são 3 números: 3 − 1 + 1). Por isso de −10 a 20 são 20 − (−10) + 1 = 31 valores. Servem os 10 negativos e o k = 9.\nResposta: alternativa D.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "P",
+        "10 valores de k"
+       ],
+       [
+        "Q",
+        "1 valor (k = 9)"
+       ],
+       [
+        "N",
+        "11 valores de k"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: equação com t⁴ e t² → troque t² por u, leia no gráfico quantos u dá cada k e lembre: u positivo dá 2 valores de t.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "t⁴ − 6t² + k = 0; k de −10 a 20; tabela de h(u)"
+       ],
+       [
+        "2. Equação em letras",
+        "N = P + Q"
+       ],
+       [
+        "3. Uma letra por vez",
+        "P = 10 (k negativos); Q = 1 (k = 9); N = 11"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "t⁴ − 4t² + k = 0, com k inteiro de −5 a 6. Em quantos k há exatamente 2 soluções reais?",
+    "opcoes": [
+     "6",
+     "5",
+     "4",
+     "7"
+    ],
+    "certa": "6",
+    "resposta": "Com u = t²: h(u) = u² − 4u tem fundo −4 em u = 2. Os k de −5 a −1 dão 2 soluções (5 valores) e k = 4 dá só u = 2 (2 soluções). Total 5 + 1 = 6."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-fun-00d",
+  "nome": "mat-ita-fun-00d",
+  "enunciado": "Seja f(x) = 1/(1 − x), definida para x real diferente de 1. Indique por f²⁰²⁶ a função obtida aplicando f em sequência 2 026 vezes (f²(x) = f(f(x)), f³(x) = f(f(f(x))), e assim por diante). Quantos números reais x, com x diferente de 0 e de 1 (f(1) não existe, e f(0) = 1 levaria a f(1) na aplicação seguinte), satisfazem f²⁰²⁶(x) = x?",
+  "A": "1",
+  "B": "2",
+  "C": "3",
+  "D": "2 026",
+  "E": "0",
+  "resposta": "E",
+  "explicacao": {
+   "conferencia": "f aplicada 3 vezes devolve x, e 2 026 = 3 · 675 + 1, então f²⁰²⁶ = f. Resolver f(x) = x dá x² − x + 1 = 0, com Δ = 1 − 4 = −3 < 0: nenhuma solução real. Resposta: alternativa E. Erros: Alternativa A = Respondeu o resto 1 da divisão de 2 026 por 3; Alternativa B = Contou as 2 raízes de x² − x + 1 = 0 sem ver que Δ é negativo; Alternativa C = Respondeu o período do ciclo (3 aplicações); Alternativa D = Contou uma solução por aplicação.",
+   "ideia": "Aplicar f três vezes devolve o x de partida, então só importa o resto de 2 026 ÷ 3. Sobra 1 aplicação: resolva f(x) = x e veja o sinal do discriminante.",
+   "pecas": [
+    {
+     "termo": "Função composta",
+     "significado": "f² = f(f(x)): aplicar f duas vezes."
+    },
+    {
+     "termo": "Ciclo",
+     "significado": "Depois de 3 aplicações volta ao começo."
+    },
+    {
+     "termo": "Discriminante",
+     "significado": "Δ = b² − 4ac: se for negativo, não há raiz real."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "texto",
+        "nome": "Função composta",
+        "formula": "f²(x) = f(f(x))"
+       },
+       {
+        "figura": "contagem",
+        "nome": "Volta ao começo",
+        "formula": "f³(x) = x"
+       },
+       {
+        "figura": "grafico",
+        "nome": "Discriminante",
+        "formula": "Δ = b² − 4ac"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Regra",
+        "f(x) = 1/(1 − x)"
+       ],
+       [
+        "Aplicações",
+        "2 026 seguidas"
+       ],
+       [
+        "Domínio",
+        "x diferente de 0 e de 1"
+       ],
+       [
+        "Quero",
+        "quantos x com f²⁰²⁶(x) = x"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Se f volta ao começo a cada 3 aplicações, sobram só r aplicações. Para r = 1 ou r = 2 a equação fʳ(x) = x é de 2º grau (aqui r será 1), e o sinal de Δ diz quantos x existem. Com r = 0, f voltou ao começo e vale para qualquer x.\nAgora é só achar r e Δ, uma por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "N = 0 se Δ < 0;  N = 1 se Δ = 0;  N = 2 se Δ > 0",
+      "leitura": "quantos x, conforme o sinal do discriminante Δ da equação fʳ(x) = x",
+      "letras": [
+       {
+        "letra": "N",
+        "oque": "quantos x servem (o que a questão quer)"
+       },
+       {
+        "letra": "r",
+        "oque": "quantas aplicações de f sobram depois das voltas completas"
+       },
+       {
+        "letra": "Δ",
+        "oque": "discriminante da equação fʳ(x) = x"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando r: teste com número",
+     "texto": "Com x = 2: f(2) = 1/(1 − 2) = −1. f(−1) = 1/(1 + 1) = 1/2. f(1/2) = 1/(1 − 1/2) = 2.\nDepois de 3 aplicações, voltou ao 2.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O ciclo de x = 2",
+      "cabecalho": [
+       "Aplicação",
+       "Resultado"
+      ],
+      "linhas": [
+       [
+        "início",
+        "2"
+       ],
+       [
+        "1ª",
+        "−1"
+       ],
+       [
+        "2ª",
+        "1/2"
+       ],
+       [
+        "3ª",
+        "2"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Achando r: aplicar f duas vezes",
+     "texto": "Agora com letras, para qualquer x. f²(x) = 1/(1 − 1/(1 − x)).\nO 1 do começo vira (1 − x)/(1 − x), que também vale 1 (como 5/5 = 1), para ficar com o mesmo embaixo da outra fração: (1 − x)/(1 − x) − 1/(1 − x) = (1 − x − 1)/(1 − x) = −x/(1 − x)."
+    },
+    {
+     "titulo": "Achando r: dividir por fração",
+     "texto": "Logo f²(x) = 1 ÷ (−x/(1 − x)). Dividir por fração é inverter: 1 ÷ 1/2 = 2 (cabem 2 meios em 1). Aqui vira (1 − x)/(−x); cima e baixo vezes −1: (x − 1)/x.\nTeste com x = 2: f(f(2)) = f(−1) = 1/2 e (2 − 1)/2 = 1/2."
+    },
+    {
+     "titulo": "Achando r: a terceira aplicação",
+     "texto": "f³(x) = f(f²(x)) = 1/(1 − (x − 1)/x).\n1 − (x − 1)/x = (x − (x − 1))/x = 1/x.\nEntão f³(x) = 1/(1/x) = x: três aplicações devolvem o x de partida."
+    },
+    {
+     "titulo": "Achando r: o resto de 2 026 ÷ 3",
+     "texto": "A cada 3 aplicações a função volta ao começo. 2 026 ÷ 3: 3 · 600 = 1 800, restam 226; 3 · 75 = 225, resta 1. Então 600 + 75 = 675 voltas e resta 1."
+    },
+    {
+     "titulo": "Achando r: o que sobra",
+     "texto": "São 675 voltas completas (3 · 675 = 2 025) e mais 1 aplicação: f²⁰²⁶(x) = f(x). Então r = 1."
+    },
+    {
+     "titulo": "Achando Δ: igualar f(x) a x",
+     "texto": "Como f²⁰²⁶ = f, a equação é f(x) = x: 1/(1 − x) = x.\nMultiplicar os dois lados por (1 − x) tira a fração (como 6 ÷ 2 = 3 vira 6 = 3 · 2), e (1 − x) não é zero. Fica 1 = x · (1 − x) = x − x²."
+    },
+    {
+     "titulo": "Achando Δ: passando para um lado",
+     "texto": "Passar tudo para um lado: some x² e tire x dos dois lados de 1 = x − x². Fica x² − x + 1 = 0.\nTeste com x = 2: 1 − (2 − 4) = 3 e 4 − 2 + 1 = 3. Os dois lados dão o mesmo, e 3 não é 0: o 2 não resolve."
+    },
+    {
+     "titulo": "Achando Δ: o discriminante",
+     "texto": "Em x² − x + 1 = 0: a = 1, b = −1, c = 1.\nΔ = b² − 4ac = (−1)² − 4 · 1 · 1 = 1 − 4 = −3.\nΔ é negativo: a equação não tem raiz real."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "Δ = −3 é menor que 0, então N = 0.\nConferindo com x = 2: f²⁰²⁶(2) = f(2) = −1, que não é 2.\nResposta: alternativa E.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "r",
+        "1"
+       ],
+       [
+        "Δ",
+        "−3"
+       ],
+       [
+        "N",
+        "0"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: função aplicada um número enorme de vezes → ache em quantas aplicações ela volta ao começo, use o resto da divisão e resolva a equação que sobra.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "f(x) = 1/(1 − x); 2 026 aplicações; f²⁰²⁶(x) = x"
+       ],
+       [
+        "2. Equação em letras",
+        "N = 0 se Δ < 0;  N = 1 se Δ = 0;  N = 2 se Δ > 0"
+       ],
+       [
+        "3. Uma letra por vez",
+        "f³ = x; r = 1; Δ = −3; N = 0"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "f(x) = 1/(1 − x). Aplicando f 7 vezes ao número 2, qual é o resultado?",
+    "opcoes": [
+     "−1",
+     "2",
+     "1/2",
+     "1"
+    ],
+    "certa": "−1",
+    "resposta": "f aplicada 3 vezes volta ao começo. 7 = 2 · 3 + 1 sobra 1: f⁷(2) = f(2) = 1/(1 − 2) = −1."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-gra-00a",
+  "nome": "mat-ita-gra-00a",
+  "enunciado": "Uma família herdou uma fazenda e foi à prefeitura buscar a planta dela, desenhada na escala 1 : 30 000. O funcionário explicou que a planta original não sai do arquivo e fez uma fotocópia reduzida a 50% do tamanho, em todas as direções. Como a cópia ficou pequena demais para ler, a família a levou a uma papelaria, onde ela foi ampliada para 150% do tamanho da cópia que recebeu. Nenhuma das duas cópias traz essa informação no papel. Na cópia final, a família calculou a área do desenho do terreno em uma folha quadriculada. Para o imposto, a prefeitura cobra R$ 15 por hectare, e o corretor lembrou que 1 hectare equivale a 10 000 m². A tabela resume o que a família tem.\n\nDocumento | Como foi feito | Escala\nPlanta original | desenhada pela prefeitura | 1 : 30 000\n1ª cópia | reduzida a 50% da planta | não consta no papel\n2ª cópia (a final) | ampliada a 150% da 1ª cópia | não consta no papel\n\nNa 2ª cópia, o desenho do terreno ocupa 17,5 cm². A área real do terreno, em hectares, é:",
+  "A": "17,5",
+  "B": "280",
+  "C": "157,5",
+  "D": "210",
+  "E": "2 800 000",
+  "resposta": "B",
+  "explicacao": {
+   "conferencia": "Cópias: 0,5 · 1,5 = 0,75; 1 cm da 2ª cópia = 30 000 ÷ 0,75 = 40 000 cm. Área: 17,5 · 40 000 · 40 000 = 28 000 000 000 cm²; 1 ha = 100 000 000 cm²; 280 ha. Resposta: alternativa B. Erros: Alternativa A = Dividiu 150% por 50% e achou fator 3: planta 1 : 10 000; Alternativa C = Ignorou as duas cópias e usou 1 : 30 000; Alternativa D = Aplicou o fator 0,75 na área em vez de no comprimento; Alternativa E = Parou em m²: não passou de m² para hectares (÷ 10 000).",
+   "ideia": "As duas cópias mexem na escala: o fator não é 1 nem 3, é 0,5 vezes 1,5. E a escala vale para o comprimento; na área ela entra duas vezes, e ainda é preciso passar de cm² para hectares.",
+   "pecas": [
+    {
+     "termo": "Duas cópias em cadeia",
+     "significado": "A 2ª cópia é feita em cima da 1ª: os fatores se multiplicam. 50% e depois 150% dão 0,5 · 1,5 = 0,75."
+    },
+    {
+     "termo": "Escala na área",
+     "significado": "Se 1 cm do papel vale K cm do chão, 1 cm² do papel vale K · K cm² do chão."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "quadrado",
+        "nome": "Área e escala",
+        "formula": "área do chão = área do papel · K · K"
+       },
+       {
+        "figura": "porcentagem",
+        "nome": "Duas cópias",
+        "formula": "fator = 0,5 · 1,5 = 0,75"
+       },
+       {
+        "figura": "texto",
+        "nome": "Hectare",
+        "formula": "1 ha = 10 000 m² = 100 000 000 cm²"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Planta original",
+        "escala 1 : 30 000"
+       ],
+       [
+        "1ª cópia",
+        "reduzida a 50% da planta"
+       ],
+       [
+        "2ª cópia (a final)",
+        "ampliada a 150% da 1ª cópia"
+       ],
+       [
+        "Desenho do terreno",
+        "17,5 cm² na 2ª cópia"
+       ],
+       [
+        "Imposto",
+        "R$ 15 por hectare (não entra na conta)"
+       ],
+       [
+        "Quero",
+        "área real, em hectares"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "De onde vem cada fórmula",
+     "texto": "Um quadradinho de 1 cm por 1 cm no papel tem área 1 cm². Se cada 1 cm do papel vale 3 cm do chão, o quadradinho do chão tem lado 3 cm e área 3 · 3 = 9 cm². Ou seja: a área do chão é 9 vezes a do papel, e não 3 vezes. Aqui cada 1 cm vale K cm, então cada 1 cm² vale K · K cm²."
+    },
+    {
+     "titulo": "O desenho",
+     "texto": "Veja a planta e as duas cópias: a 1ª é 50% da planta, a 2ª é 150% da 1ª, e o terreno ocupa 17,5 cm² na 2ª.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "terreno-escala",
+      "rotulos": []
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Os R$ 15 por hectare do imposto não entram: a questão pede a área, não o imposto. Os 17,5 vêm do enunciado. K diz quanto 1 cm da cópia final vale no chão; como é área, K entra duas vezes. Dividir por U passa de cm² para hectares.\nAgora é só achar K e U, uma por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "H = 17,5 × (K × K) ÷ U",
+      "leitura": "hectares = área no papel (cm²) × cm² do chão por cm² do papel ÷ cm² que cabem em 1 hectare",
+      "letras": [
+       {
+        "letra": "H",
+        "oque": "área real, em hectares (o que a questão quer)"
+       },
+       {
+        "letra": "K",
+        "oque": "quantos cm do chão valem 1 cm da 2ª cópia"
+       },
+       {
+        "letra": "U",
+        "oque": "quantos cm² cabem em 1 hectare"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando K: o que as duas cópias fazem",
+     "texto": "Exemplo: um lado de 10 cm na planta fica com 10 · 0,5 = 5 cm na 1ª cópia e com 5 · 1,5 = 7,5 cm na 2ª. A cópia final tem 7,5 ÷ 10 = 0,75 do tamanho da planta.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "Um lado de 10 cm da planta",
+      "cabecalho": [
+       "Documento",
+       "Quanto mede o lado"
+      ],
+      "linhas": [
+       [
+        "Planta original",
+        "10 cm"
+       ],
+       [
+        "1ª cópia (50%)",
+        "5 cm"
+       ],
+       [
+        "2ª cópia (150% da 1ª)",
+        "7,5 cm"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Achando K: o que as duas cópias fazem (2 de 2)",
+     "texto": "Não é 50% + 150%, é 0,5 · 1,5 = 0,75: 0,5 é a metade, e a metade de 1,5 é 0,75. Conferindo o 5 · 1,5: 5 · 1 = 5 e 5 · 0,5 = 2,5; 5 + 2,5 = 7,5."
+    },
+    {
+     "titulo": "Achando K: 1 cm da cópia vale quantos cm do chão",
+     "texto": "Na planta, 1 cm vale 30 000 cm do chão. A cópia final é 0,75 da planta: o desenho encolheu, então 1 cm dela vale MAIS chão que 1 cm da planta (na tabela, os 10 cm da planta cabem em só 7,5 cm). Para voltar ao tamanho da planta, divido por 0,75.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "terreno-escala",
+      "rotulos": [
+       "",
+       "0,5 · 1,5 = 0,75 da planta",
+       "1 cm da 2ª cópia = 40 000 cm do chão"
+      ]
+     }
+    },
+    {
+     "titulo": "Achando K: 1 cm da cópia vale quantos cm do chão (2 de 2)",
+     "texto": "K = 30 000 ÷ 0,75. Multiplico os dois por 4 (o resultado da divisão não muda): 0,75 · 4 = 3 e 30 000 · 4 = 120 000. K = 120 000 ÷ 3 = 40 000 cm."
+    },
+    {
+     "titulo": "Achando U: cm² em 1 hectare",
+     "texto": "1 m = 100 cm, então 1 m² = 100 · 100 = 10 000 cm². E 1 hectare = 10 000 m².\nU = 10 000 · 10 000 = 100 000 000 cm² (1 seguido de 8 zeros)."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "H = 17,5 × (40 000 × 40 000) ÷ 100 000 000.\n40 000 · 40 000: 4 · 4 = 16 e 4 + 4 = 8 zeros, dá 1 600 000 000. Dividir por 100 000 000 é cortar 8 zeros: 16.\n17,5 · 16 = 175 + 105 = 280 hectares (17,5 · 10 = 175 e 17,5 · 6 = 105).\nResposta: alternativa B.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "K",
+        "40 000 cm"
+       ],
+       [
+        "U",
+        "100 000 000 cm²"
+       ],
+       [
+        "H",
+        "280 hectares"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"cópia reduzida e depois ampliada\" → multiplique os dois fatores para achar a escala nova; \"área\" → a escala entra duas vezes; passe de cm² para hectares no fim.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "escala 1 : 30 000; cópias 50% e 150%; 17,5 cm²"
+       ],
+       [
+        "2. Equação em letras",
+        "H = 17,5 × (K × K) ÷ U"
+       ],
+       [
+        "3. Uma letra por vez",
+        "K = 40 000 cm; U = 100 000 000 cm²; H = 280 ha"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Planta 1 : 1 000, copiada a 50%. Na cópia, o terreno ocupa 6 cm². Qual a área real, em m²?",
+    "opcoes": [
+     "2 400 m²",
+     "120 m²",
+     "600 m²",
+     "24 000 m²"
+    ],
+    "certa": "2 400 m²",
+    "resposta": "1 cm da cópia = 2 · 1 000 = 2 000 cm = 20 m. Área: 1 cm² vale 20 · 20 = 400 m². 6 · 400 = 2 400 m²."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-mat-ita-gra-00b",
+  "nome": "mat-ita-gra-00b",
+  "enunciado": "Um robô percorre, em linha reta, 8 trechos seguidos de 1 m cada um. No 1º trecho a velocidade dele é 4 m/min e, ao terminar cada trecho, a velocidade passa à metade da que tinha. Dentro de cada trecho a velocidade é constante. Quanto tempo o robô leva para percorrer os 8 m?",
+  "A": "2 min",
+  "B": "8 min 2 s",
+  "C": "1 h 03 min 45 s",
+  "D": "1 h 04 min",
+  "E": "4 h 16 min",
+  "resposta": "C",
+  "explicacao": {
+   "conferencia": "Cada trecho leva 1 ÷ velocidade, e o tempo dobra: 0,25; 0,5; 1; 2; 4; 8; 16; 32 min. Soma = 63,75 min = 1 h 03 min 45 s. Resposta: alternativa C. Erros: Alternativa A = Dividiu 8 m pela velocidade do começo: 8 ÷ 4; Alternativa B = Dividiu 8 m pela média das 8 velocidades (7,96875 ÷ 8, cerca de 0,996 m/min); Alternativa D = Arredondou os 45 s para 1 minuto cheio: 63 min + 1 min; Alternativa E = Dividiu 8 m pela última velocidade, 1/32 m/min: 8 · 32 = 256 min.",
+   "ideia": "Velocidade pela metade quer dizer tempo em dobro: cada metro leva o dobro do anterior. Some os 8 tempos e passe os minutos para horas, minutos e segundos; a média das velocidades não serve.",
+   "pecas": [
+    {
+     "termo": "Tempo de um trecho",
+     "significado": "Distância ÷ velocidade. Se a velocidade cai à metade, o tempo do trecho dobra."
+    },
+    {
+     "termo": "Média das velocidades",
+     "significado": "Somar as 8 velocidades e dividir por 8 não serve: o robô passa mais tempo nas velocidades baixas."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "carro",
+        "nome": "Tempo de um trecho",
+        "formula": "tempo = distância ÷ velocidade"
+       },
+       {
+        "figura": "contagem",
+        "nome": "Tempo total",
+        "formula": "soma dos tempos dos 8 trechos"
+       },
+       {
+        "figura": "texto",
+        "nome": "Minutos em segundos",
+        "formula": "1 min = 60 s; 1 h = 60 min"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Trechos",
+        "8 trechos de 1 m cada"
+       ],
+       [
+        "Velocidade no 1º trecho",
+        "4 m/min"
+       ],
+       [
+        "A cada trecho que termina",
+        "a velocidade cai à metade"
+       ],
+       [
+        "Quero",
+        "tempo total, em horas, minutos e segundos"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "O tempo total é a soma dos tempos de todos os trechos. Separei em dois grupos de 4 só para a conta ficar curta.\nAgora é só achar P e Q, uma por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "T = P + Q",
+      "leitura": "tempo total = tempo dos 4 primeiros trechos + tempo dos 4 últimos trechos",
+      "letras": [
+       {
+        "letra": "T",
+        "oque": "tempo total para os 8 m, em minutos (o que a questão quer)"
+       },
+       {
+        "letra": "P",
+        "oque": "tempo dos 4 primeiros trechos, em minutos"
+       },
+       {
+        "letra": "Q",
+        "oque": "tempo dos 4 últimos trechos, em minutos"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando P: os 4 primeiros trechos",
+     "texto": "Tempo = distância ÷ velocidade. No 1º trecho: 1 ÷ 4 = 0,25 min (porque 4 · 0,25 = 1).\nVelocidade pela metade, o mesmo metro leva o dobro do tempo: 0,5; 1; 2 min.\nP = 0,25 + 0,5 + 1 + 2 = 0,75 + 1 + 2 = 3,75 min.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "Os 4 primeiros trechos",
+      "cabecalho": [
+       "Trecho",
+       "Velocidade (m/min)",
+       "Tempo (min)"
+      ],
+      "linhas": [
+       [
+        "1º",
+        "4",
+        "0,25"
+       ],
+       [
+        "2º",
+        "2",
+        "0,5"
+       ],
+       [
+        "3º",
+        "1",
+        "1"
+       ],
+       [
+        "4º",
+        "0,5",
+        "2"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Achando Q: os 4 últimos trechos",
+     "texto": "O tempo continua dobrando a cada trecho: o 4º levou 2 min, então o 5º leva 4, o 6º leva 8, o 7º leva 16 e o 8º leva 32 min.\nQ = 4 + 8 + 16 + 32 = 12 + 16 + 32 = 28 + 32 = 60 min.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "Os 4 últimos trechos",
+      "cabecalho": [
+       "Trecho",
+       "Tempo (min)"
+      ],
+      "linhas": [
+       [
+        "5º",
+        "4"
+       ],
+       [
+        "6º",
+        "8"
+       ],
+       [
+        "7º",
+        "16"
+       ],
+       [
+        "8º",
+        "32"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "T = 3,75 + 60 = 63,75 min.\nO 0,75 min vira segundos: 0,75 · 60 = 45 s (0,75 · 6 = 4,5 e depois ·10). Os 63 min são 60 + 3 = 1 h 03 min.\nT = 1 h 03 min 45 s.\nResposta: alternativa C. Conferindo: só o último metro leva 32 min, metade do total, e 8 m a 4 m/min (2 min) seria muito menos.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "P",
+        "3,75 min"
+       ],
+       [
+        "Q",
+        "60 min"
+       ],
+       [
+        "T",
+        "63,75 min = 1 h 03 min 45 s"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"velocidade cai à metade\" a cada trecho → o tempo de cada trecho dobra: ache o tempo do 1º (distância ÷ velocidade), dobre, some e passe os minutos para h, min e s.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "8 trechos de 1 m; 4 m/min; cai à metade a cada trecho"
+       ],
+       [
+        "2. Equação em letras",
+        "T = P + Q"
+       ],
+       [
+        "3. Uma letra por vez",
+        "P = 3,75 min; Q = 60 min; T = 1 h 03 min 45 s"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Robô de 4 trechos de 1 m. O 1º trecho é a 2 m/min e a velocidade cai à metade a cada trecho. Quanto tempo leva?",
+    "opcoes": [
+     "7,5 min",
+     "2 min",
+     "16 min",
+     "4 min"
+    ],
+    "certa": "7,5 min",
+    "resposta": "1º trecho: 1 ÷ 2 = 0,5 min. O tempo dobra: 1; 2; 4. Soma: 0,5 + 1 + 2 + 4 = 7,5 min."
+   },
+   "seuErro": null
+  }
+ }
+]

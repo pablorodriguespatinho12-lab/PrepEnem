@@ -1,0 +1,1060 @@
+[
+ {
+  "id": "d2-escada-fis-ele-02",
+  "nome": "fis-ele-02",
+  "enunciado": "Três lâmpadas iguais, cada uma com resistência de 12 ohms, são ligadas a uma bateria de 18 V assim: duas delas ficam em paralelo entre si, e esse conjunto fica em série com a terceira lâmpada. Considere que a resistência das lâmpadas não muda. A potência em cada uma das duas lâmpadas que estão em paralelo é de",
+  "A": "12 W",
+  "B": "27 W",
+  "C": "3 W",
+  "D": "6 W",
+  "E": "9 W",
+  "resposta": "C",
+  "explicacao": {
+   "conferencia": "Req = 12/2 + 12 = 18; I = 1 A; i = 0,5 A; P = 0,25*12 = 3 W. C. A = a lâmpada em série (1²*12); B = 18²/12, como se cada uma tivesse os 18 V; D = o par inteiro (1²*6); E = metade da potência total (18 W).",
+   "ideia": "Troque o par em paralelo por um só resistor de 6 ohms: o circuito vira 6 + 12 = 18 ohms, e a corrente é 18 ÷ 18 = 1 A. Essa corrente se divide ao meio no par, 0,5 A em cada, e P = 0,5 × 0,5 × 12 = 3 W.",
+   "pecas": [
+    {
+     "termo": "Em paralelo",
+     "significado": "Lado a lado: a corrente se divide entre elas."
+    },
+    {
+     "termo": "Em série",
+     "significado": "Uma depois da outra: a mesma corrente passa pelas duas."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Estas são as fórmulas que a questão usa. Já estão prontas: é só usar.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "circuito",
+        "nome": "Iguais em paralelo",
+        "formula": "R do par = R ÷ 2"
+       },
+       {
+        "figura": "circuito",
+        "nome": "Em série",
+        "formula": "R total = soma"
+       },
+       {
+        "figura": "circuito",
+        "nome": "Corrente",
+        "formula": "I = U ÷ R"
+       },
+       {
+        "figura": "circuito",
+        "nome": "Potência",
+        "formula": "P = i × i × R"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os números do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Cada lâmpada",
+        "12 ohms"
+       ],
+       [
+        "Bateria",
+        "18 V"
+       ],
+       [
+        "Ligação",
+        "2 em paralelo, em série com 1"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "A questão quer a potência P em cada lâmpada do par.\nPor que a corrente? As 3 lâmpadas têm a mesma resistência; o que muda de uma para outra é a corrente que passa nela.\nAgora é só achar cada letra.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "P = i × i × 12",
+      "leitura": "potência = corrente na lâmpada ao quadrado × resistência",
+      "letras": [
+       {
+        "letra": "P",
+        "oque": "potência em cada lâmpada do par (o que a questão quer)"
+       },
+       {
+        "letra": "Req",
+        "oque": "resistência do circuito todo"
+       },
+       {
+        "letra": "I",
+        "oque": "corrente que sai da bateria"
+       },
+       {
+        "letra": "i",
+        "oque": "corrente em cada lâmpada do par"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando Req (circuito todo)",
+     "texto": "O par em paralelo vale 12 ÷ 2 = 6 ohms.\nEle está em série com a 3ª lâmpada:\nReq = 6 + 12 = 18 ohms"
+    },
+    {
+     "titulo": "Achando I (corrente da bateria)",
+     "texto": "I = 18 ÷ 18 = 1 A\nToda essa corrente passa pela lâmpada em série."
+    },
+    {
+     "titulo": "Achando i: o seu jeito",
+     "texto": "Parece certo dar os 18 V a cada lâmpada: 18 × 18 ÷ 12 = 27 W, a letra B. Mas a bateria é dividida entre a lâmpada em série e o par.\nNo par, a corrente de 1 A se divide em duas partes iguais:\ni = 1 ÷ 2 = 0,5 A"
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "P = 0,5 × 0,5 × 12\nP = 0,25 × 12 = 3 W\nLetra C. A lâmpada em série gasta 12 W, 4 vezes mais.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Req",
+        "18 ohms"
+       ],
+       [
+        "I",
+        "1 A"
+       ],
+       [
+        "i",
+        "0,5 A"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: lâmpadas iguais misturando série e paralelo → troque cada paralelo por um resistor só, ache a corrente da bateria e divida essa corrente no paralelo.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "3 × 12 ohms; 18 V"
+       ],
+       [
+        "2. Equação em letras",
+        "P = i × i × 12"
+       ],
+       [
+        "3. Achar cada letra",
+        "Req = 18; I = 1; i = 0,5"
+       ],
+       [
+        "4. Substituir",
+        "0,25 × 12 = 3"
+       ]
+      ]
+     }
+    }
+   ],
+   "seuErro": null,
+   "checagem": {
+    "pergunta": "Duas lâmpadas de 10 ohms em paralelo. Resistência do par?",
+    "opcoes": [
+     "5 ohms",
+     "20 ohms",
+     "10 ohms",
+     "2 ohms"
+    ],
+    "certa": "5 ohms",
+    "resposta": "Iguais em paralelo: divida uma pelo número delas. 10 ÷ 2 = 5."
+   }
+  }
+ },
+ {
+  "id": "d2-escada-fis-ita-cin-00a",
+  "nome": "fis-ita-cin-00a",
+  "enunciado": "Uma rodovia de 30 km, do km 100 ao km 130, tem fiscalização por radar de trecho. Três pórticos com câmera registram a hora em que cada carro passa, e o sistema calcula a velocidade média entre o primeiro e o último pórtico. O limite do trecho é 90 km/h para carros (80 km/h para caminhões). Se a velocidade média do carro passar disso, há multa, mesmo que nenhuma câmera o tenha visto acima de 90 km/h. A câmera do pórtico do meio só registra a hora e não multa ninguém. Uma motorista, dirigindo um carro, passou pelos pórticos como mostra a tabela.\n\nPórtico | Marco da rodovia | Horário\n1 | km 118 | 14 h 02 min 20 s\n2 | km 124 | 14 h 05 min 20 s\n3 | km 130 | ainda vai passar\n\nAo passar pelo pórtico 2, ela percebeu que vinha rápida e decidiu reduzir. Para chegar ao pórtico 3 sem ser multada, qual é a maior velocidade média, em km/h, que ela pode manter entre o pórtico 2 e o pórtico 3?",
+  "A": "45",
+  "B": "72",
+  "C": "60",
+  "D": "90",
+  "E": "144",
+  "resposta": "B",
+  "explicacao": {
+   "conferencia": "12 km a 90 km/h pedem 8 min; ela gastou 3 min; sobram 5 min para 6 km: 6 ÷ 5 = 1,2 km/min = 72 km/h. Resposta: alternativa B. Erros: Alternativa A = Dividiu os 6 km pelos 8 min inteiros, sem descontar os 3 min já gastos: 60 · 6 ÷ 8; Alternativa C = Achou que as duas velocidades (120 e a pedida) devem ter média 90: 2 · 90 = 180 e 180 − 120; Alternativa D = Repetiu o limite, como se a 2ª metade pudesse andar na própria média; Alternativa E = Usou os 12 km do trecho inteiro nos 5 min que sobram: 60 · 12 ÷ 5.",
+   "ideia": "Radar de trecho multa pela velocidade média, e velocidade média é distância total ÷ tempo total, não a média das velocidades. O que se reparte é o tempo: 8 minutos permitidos, 3 já gastos, 5 para os 6 km finais.",
+   "pecas": [
+    {
+     "termo": "Velocidade média no trecho",
+     "significado": "Distância do trecho inteiro ÷ tempo gasto nele. Não é a média das velocidades de cada metade."
+    },
+    {
+     "termo": "Marco da rodovia",
+     "significado": "O número do km na placa. A distância entre dois marcos é a subtração: km 130 − km 124."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "carro",
+        "nome": "Tempo permitido",
+        "formula": "tempo = distância ÷ velocidade"
+       },
+       {
+        "figura": "carro",
+        "nome": "km/min para km/h",
+        "formula": "km/h = km/min · 60"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Pórtico 1",
+        "km 118, às 14 h 02 min 20 s"
+       ],
+       [
+        "Pórtico 2",
+        "km 124, às 14 h 05 min 20 s"
+       ],
+       [
+        "Pórtico 3",
+        "km 130 (ainda vai passar)"
+       ],
+       [
+        "Limite do trecho para carros",
+        "90 km/h, na média"
+       ],
+       [
+        "Não entram na conta",
+        "Fora do trecho medido: 30 km, km 100; caminhão"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "A velocidade pedida é os km que faltam ÷ os minutos que sobram. O 60 passa de km por minuto para km por hora (1 hora = 60 minutos).\nAgora é só achar kf, tp e tg, uma por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "vm = 60 · kf ÷ (tp − tg)",
+      "leitura": "km/h = 60 · km da 2ª metade ÷ (minutos permitidos − minutos já gastos)",
+      "letras": [
+       {
+        "letra": "vm",
+        "oque": "maior velocidade média na 2ª metade, em km/h (o que a questão quer)"
+       },
+       {
+        "letra": "kf",
+        "oque": "km que faltam: do pórtico 2 ao 3"
+       },
+       {
+        "letra": "tp",
+        "oque": "tempo total permitido no trecho, em min"
+       },
+       {
+        "letra": "tg",
+        "oque": "tempo já gasto do pórtico 1 ao 2, em min"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando kf: os km que faltam",
+     "texto": "O pórtico 2 está no km 124 e o 3 no km 130.\nkf = 130 − 124 = 6 km.\nOs 30 km da rodovia e o km 100 ficam fora: só vale o trecho entre os pórticos. O limite de caminhões (80 km/h) não vale para carro."
+    },
+    {
+     "titulo": "Achando tp: o tempo total permitido",
+     "texto": "Do pórtico 1 (km 118) ao 3 (km 130): 130 − 118 = 12 km. Em 60 min o limite anda 90 km, então 90 ÷ 60 = 1,5 km por minuto.\ntp = 12 ÷ 1,5. Para tirar a vírgula, multiplico o 12 e o 1,5 por 10: 120 e 15. O 15 cabe 8 vezes no 120 (15 · 8 = 120).\ntp = 8 min."
+    },
+    {
+     "titulo": "Achando tg: o tempo já gasto",
+     "texto": "Do pórtico 1 (14 h 02 min 20 s) ao 2 (14 h 05 min 20 s) os 20 s são iguais e se cancelam: passaram 5 − 2 = 3 min.\ntg = 3 min. Ela fez 6 km em 3 min, 120 km/h: rápido, mas só o total conta."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "vm = 60 · 6 ÷ (8 − 3) = 360 ÷ 5 = 72 km/h (5 · 72 = 360).\nResposta: alternativa B. Conferindo: 3 min a 120 km/h dão 6 km e 5 min a 72 km/h dão 6 km; 12 km em 8 min é 90 km/h, o limite.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "kf",
+        "6 km"
+       ],
+       [
+        "tp",
+        "8 min"
+       ],
+       [
+        "tg",
+        "3 min"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"radar de trecho\" ou \"velocidade média entre dois pontos\" → ache o tempo que o limite permite (distância ÷ limite), tire o que já gastou e divida os km que faltam pelo tempo que sobra.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "6 km restantes, trecho de 12 km a 90 km/h, 3 min gastos"
+       ],
+       [
+        "2. Equação em letras",
+        "vm = 60 · kf ÷ (tp − tg)"
+       ],
+       [
+        "3. Uma letra por vez",
+        "kf = 6 km; tp = 8 min; tg = 3 min"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Trecho de 10 km, limite de 60 km/h na média. Na 1ª metade (5 km) gastou 4 min. Qual a maior velocidade média na 2ª metade?",
+    "opcoes": [
+     "50 km/h",
+     "60 km/h",
+     "75 km/h",
+     "30 km/h"
+    ],
+    "certa": "50 km/h",
+    "resposta": "60 km/h = 1 km/min: 10 min permitidos; sobram 6 min para 5 km; 5 ÷ 6 km/min · 60 = 50 km/h."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-fis-ita-cin-00b",
+  "nome": "fis-ita-cin-00b",
+  "enunciado": "Uma esfera é abandonada do repouso do alto de uma torre de 20 m de altura. No mesmo instante, um canhão situado sobre uma plataforma a 5 m do solo e a 8 m de distância horizontal da torre dispara um projétil, com um ângulo de lançamento a ser escolhido. Desprezando a resistência do ar e adotando g = 10 m/s², a menor velocidade de lançamento, em m/s, para que o projétil atinja a esfera antes de ela tocar o solo ou, no máximo, no instante em que a toca, é:",
+  "A": "4",
+  "B": "7,5",
+  "C": "8,5",
+  "D": "11,5",
+  "E": "17",
+  "resposta": "C",
+  "explicacao": {
+   "conferencia": "Queda de 20 m: 2 s. Para quem cai com a esfera, o projétil anda em reta: dr · dr = 8 · 8 + 15 · 15 = 289, então dr = 17 m; vmin = 17 ÷ 2 = 8,5 m/s. Resposta: alternativa C. Erros: Alternativa A = Dividiu só a distância horizontal pelo tempo de queda: 8 ÷ 2; Alternativa B = Dividiu só a diferença de altura pelo tempo de queda: 15 ÷ 2; Alternativa D = Somou 8 + 15 em vez de usar Pitágoras: 23 ÷ 2; Alternativa E = Deu a distância em linha reta, 17 m, sem dividir pelo tempo.",
+   "ideia": "A esfera e o projétil caem a mesma altura em cada instante, então o encontro acontece quando o projétil percorreria, em reta e sem gravidade, a distância até o ponto de onde a esfera foi solta. Basta essa distância em linha reta ÷ o tempo de queda.",
+   "pecas": [
+    {
+     "termo": "Cair junto",
+     "significado": "Esfera e projétil descem a mesma altura em cada instante: 5 m em 1 s, 20 m em 2 s. A gravidade não muda a distância entre os dois."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "triangulo-retangulo",
+        "nome": "Pitágoras",
+        "formula": "dr · dr = lado1 · lado1 + lado2 · lado2"
+       },
+       {
+        "figura": "carro",
+        "nome": "Queda livre",
+        "formula": "altura = média · tempo"
+       },
+       {
+        "figura": "carro",
+        "nome": "Velocidade constante",
+        "formula": "v = distância ÷ tempo"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Altura da torre (de onde a esfera cai)",
+        "20 m"
+       ],
+       [
+        "Altura do canhão",
+        "5 m"
+       ],
+       [
+        "Distância horizontal",
+        "8 m"
+       ],
+       [
+        "Gravidade",
+        "10 m/s²"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "O desenho",
+     "texto": "Uma esfera cai do alto de uma torre de 20 m. O canhão fica numa plataforma de 5 m, a 8 m da torre.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "torre-esfera-canhao",
+      "rotulos": []
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "O projétil percorre dr em linha reta e tem de chegar até o tempo tq da queda. A menor velocidade é a que gasta justo esse tempo.\nAgora é só achar dr e tq.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "vmin = dr ÷ tq",
+      "leitura": "velocidade mínima = distância em linha reta ÷ tempo de queda da esfera",
+      "letras": [
+       {
+        "letra": "vmin",
+        "oque": "menor velocidade de lançamento, em m/s (o que a questão quer)"
+       },
+       {
+        "letra": "dr",
+        "oque": "distância em linha reta do canhão ao ponto de onde a esfera foi solta, em m"
+       },
+       {
+        "letra": "tq",
+        "oque": "tempo que a esfera leva para tocar o solo, em s"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando dr: a distância em linha reta",
+     "texto": "A esfera foi solta a 20 m e o canhão está a 5 m: a diferença de altura é 20 − 5 = 15 m. A distância horizontal é 8 m. Esses dois lados, 15 m (para cima) e 8 m (de lado), formam um canto reto.\n8 · 8 = 64 e 15 · 15 = 225 (15 · 10 = 150 e 15 · 5 = 75). 64 + 225 = 289.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "torre-esfera-canhao",
+      "rotulos": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "17 m em linha reta",
+       "catetos: 15 m (20 − 5) e 8 m"
+      ]
+     }
+    },
+    {
+     "titulo": "Achando dr: a distância em linha reta (2 de 2)",
+     "texto": "O número que vezes ele mesmo dá 289 é 17: 17 · 10 = 170, 17 · 7 = 119, 170 + 119 = 289. dr = 17 m."
+    },
+    {
+     "titulo": "Achando tq: o tempo de queda",
+     "texto": "Aula da queda: velocidade cresce 10 m/s a cada segundo; distância = média × tempo. Em 1 s: média 5, cai 5 m. Em 2 s: chega a 20 m/s, média 10, cai 10 · 2 = 20 m.\nA torre tem 20 m, então tq = 2 s."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "vmin = 17 ÷ 2 = 8,5 m/s (16 ÷ 2 = 8 e sobra 1, que dividido por 2 é 0,5).\nResposta: alternativa C. Com velocidade maior o projétil chega antes. Com 8 m/s ele faria só 8 · 2 = 16 m em 2 s e ainda faltaria 1 m: a esfera já teria batido no chão.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "dr",
+        "17 m"
+       ],
+       [
+        "tq",
+        "2 s"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"solta e dispara no mesmo instante\" → os dois caem juntos: ache a reta entre o canhão e o ponto onde a esfera foi solta e divida pelo tempo de queda.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "20 m, 5 m, 8 m, g = 10"
+       ],
+       [
+        "2. Equação em letras",
+        "vmin = dr ÷ tq"
+       ],
+       [
+        "3. Uma letra por vez",
+        "dr = 17 m; tq = 2 s"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Esfera solta de 45 m; canhão no chão, a 24 m da torre. Qual a menor velocidade para atingi-la até o fim da queda? (g = 10)",
+    "opcoes": [
+     "17 m/s",
+     "15 m/s",
+     "23 m/s",
+     "51 m/s"
+    ],
+    "certa": "17 m/s",
+    "resposta": "Queda de 45 m: 3 s. 24 · 24 = 576 e 45 · 45 = 2 025; soma 2 601 = 51 · 51. dr = 51 m. v = 51 ÷ 3 = 17 m/s."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-fis-ita-cin-00c",
+  "nome": "fis-ita-cin-00c",
+  "enunciado": "Em uma pista reta de 1 000 m, Ana parte do repouso do ponto P, em direção ao ponto Q, e acelera de modo constante até atingir a sua velocidade máxima, que mantém daí em diante. A tabela mostra a velocidade de Ana em alguns instantes depois da partida.\n\nt (s) | 0 | 4 | 8 | 12 | 16 | 20\nv (m/s) | 0 | 2 | 4 | 5 | 5 | 5\n\nVinte segundos depois da partida de Ana, Bia parte de Q em direção a P, com velocidade constante de 5 m/s. Considere que as duas seguem pela pista sem parar. A que distância de P, em metros, Ana e Bia se encontram?",
+  "A": "462,5",
+  "B": "500",
+  "C": "525",
+  "D": "537,5",
+  "E": "550",
+  "resposta": "D",
+  "explicacao": {
+   "conferencia": "Ana chega a 5 m/s em 10 s (a = 0,5) e anda 25 m; nos 10 s seguintes anda 50 m; aos 20 s está a 75 m. Faltam 925 m a 10 m/s: 92,5 s. xe = 75 + 5 · 92,5 = 537,5 m. Resposta: alternativa D. Erros: Alternativa A = Deu a distância a partir de Q, não de P; Alternativa B = Fez como se saíssem juntas, a 5 m/s: 1 000 ÷ 10 = 100 s e 5 · 100; Alternativa C = Supôs Ana acelerando durante os 20 s (50 m): 50 + 5 · 95; Alternativa E = Supôs Ana a 5 m/s desde a partida (100 m aos 20 s): 100 + 5 · 90.",
+   "ideia": "Ana acelera e depois fica a 5 m/s, e a fase constante começa aos 10 s, antes dos 12 s que a tabela mostra. Quando Bia sai (20 s), Ana já está nela, e só então vale somar as velocidades das duas.",
+   "pecas": [
+    {
+     "termo": "Gráfico de v contra t",
+     "significado": "Velocidade no alto (v) e tempo embaixo (t): a linha sobe reta enquanto Ana acelera e depois fica reta na horizontal."
+    },
+    {
+     "termo": "Velocidade de aproximação",
+     "significado": "Quando dois vão um contra o outro, a distância entre eles cai a soma das velocidades: 5 + 5 = 10 m/s."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "grafico",
+        "nome": "Aceleração",
+        "formula": "a = variação da velocidade ÷ tempo"
+       },
+       {
+        "figura": "carro",
+        "nome": "Distância (média)",
+        "formula": "distância = média · tempo"
+       },
+       {
+        "figura": "carro",
+        "nome": "Aproximação",
+        "formula": "v de aproximação = v1 + v2"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Pista",
+        "1 000 m, de P a Q"
+       ],
+       [
+        "Ana",
+        "sai de P, do repouso; tabela v × t"
+       ],
+       [
+        "Bia",
+        "sai de Q aos 20 s, a 5 m/s constantes"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "O desenho",
+     "texto": "Pontos da tabela de Ana (v em m/s, t em s). Bia sai de Q aos 20 s.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "grafico-vt-ana",
+      "rotulos": []
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "O 5 vem dos 5 m/s de Ana depois que Bia sai. Antes disso, Ana já andou ac + cte.\nAgora é só achar ac, cte e ap, uma por vez.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "xe = ac + cte + 5 · ap",
+      "leitura": "distância de P = o que Ana andou acelerando + o que andou a 5 m/s antes de Bia sair + o que anda depois",
+      "letras": [
+       {
+        "letra": "xe",
+        "oque": "distância de P ao encontro, em m (o que a questão quer)"
+       },
+       {
+        "letra": "ac",
+        "oque": "distância de Ana na fase acelerando, em m"
+       },
+       {
+        "letra": "cte",
+        "oque": "distância de Ana a 5 m/s até Bia sair, em m"
+       },
+       {
+        "letra": "ap",
+        "oque": "tempo, depois de Bia sair, até se cruzarem, em s"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando ac: Ana acelerando",
+     "texto": "Pela tabela, a velocidade sobe 2 m/s a cada 4 s: a = 2 ÷ 4 = 0,5 m/s² (4 · 0,5 = 2). Ou seja, +0,5 m/s a cada segundo. Quantos 0,5 cabem em 5? 10: chega a 5 m/s em 10 s (antes dos 12 s da tabela).\nMédia: (0 + 5) ÷ 2 = 2,5 m/s. ac = 2,5 · 10 = 25 m.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "grafico-vt-ana",
+      "rotulos": [
+       "",
+       "",
+       "",
+       "10 s: 5 m/s",
+       "ac = 25 m",
+       ""
+      ]
+     }
+    },
+    {
+     "titulo": "Achando cte: Ana a 5 m/s antes de Bia sair",
+     "texto": "Bia sai aos 20 s. De 10 s a 20 s Ana já está a 5 m/s: 20 − 10 = 10 s.\ncte = 5 · 10 = 50 m. Aos 20 s, Ana está a 25 + 50 = 75 m de P.",
+     "visual": {
+      "tipo": "grafico",
+      "titulo": "Velocidade de Ana (m/s) pelo tempo (s)",
+      "funcoes": [
+       {
+        "expr": "(0.5*x+5-abs(0.5*x-5))/2",
+        "rotulo": "v de Ana"
+       }
+      ],
+      "pontos": [
+       {
+        "x": 10,
+        "y": 5,
+        "rotulo": "10 s: 5 m/s"
+       },
+       {
+        "x": 20,
+        "y": 5,
+        "rotulo": "20 s: Bia sai"
+       }
+      ],
+      "x": [
+       0,
+       22
+      ],
+      "y": [
+       0,
+       6
+      ]
+     }
+    },
+    {
+     "titulo": "Achando ap: o tempo até se cruzarem",
+     "texto": "Quando Bia sai, restam 1 000 − 75 = 925 m entre as duas. Em 1 s Ana anda 5 m e Bia anda 5 m: a distância cai 5 + 5 = 10 m a cada segundo.\nap = 925 ÷ 10 = 92,5 s (dividir por 10 anda a vírgula uma casa)."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "xe = 25 + 50 + 5 · 92,5 = 75 + 462,5 = 537,5 m (5 · 92 = 460 e 5 · 0,5 = 2,5).\nResposta: alternativa D. Conferindo por Bia: 5 · 92,5 = 462,5 m e 537,5 + 462,5 = 1 000 m.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "ac",
+        "25 m"
+       ],
+       [
+        "cte",
+        "50 m"
+       ],
+       [
+        "ap",
+        "92,5 s"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"acelera e depois fica constante\" e \"sai depois\" → veja em que fase está quem saiu antes quando o outro sai, some as distâncias dele até aí e use a soma das velocidades.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "1 000 m; Ana: tabela v × t; Bia sai aos 20 s a 5 m/s"
+       ],
+       [
+        "2. Equação em letras",
+        "xe = ac + cte + 5 · ap"
+       ],
+       [
+        "3. Uma letra por vez",
+        "ac = 25 m; cte = 50 m; ap = 92,5 s"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Ana acelera de 0 a 4 m/s em 8 s e depois segue a 4 m/s. Quantos metros ela anda nos primeiros 12 s?",
+    "opcoes": [
+     "32 m",
+     "48 m",
+     "24 m",
+     "16 m"
+    ],
+    "certa": "32 m",
+    "resposta": "Acelerando: (0 + 4) ÷ 2 · 8 = 16 m. Depois, 12 − 8 = 4 s a 4 m/s = 16 m. Total 32 m."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-fis-ita-cin-00d",
+  "nome": "fis-ita-cin-00d",
+  "enunciado": "Um carrinho anda em linha reta durante um número inteiro de segundos. A velocidade dele, em m/s, é sempre um número inteiro e fica constante dentro de cada segundo; a cada novo segundo ela é exatamente 1 m/s menor que no segundo anterior. A velocidade inicial é positiva e o carrinho anda sempre para a frente: em nenhum segundo ele para (velocidade zero) nem inverte o sentido (velocidade negativa). Ele anda por mais de 1 segundo e percorre 120 m no total. Quantas velocidades iniciais diferentes o carrinho pode ter?",
+  "A": "4",
+  "B": "5",
+  "C": "8",
+  "D": "20",
+  "E": "3",
+  "resposta": "E",
+  "explicacao": {
+   "conferencia": "seg · pu = 240 (seg segundos, pu = 1ª + última velocidade); seg e pu de paridades diferentes; com seg > 1 e última velocidade ≥ 1 servem seg = 3, 5 e 15: 3 velocidades iniciais (41, 26 e 15 m/s). Resposta: alternativa E. Erros: Alternativa A = Contou também o caso de 1 só segundo (120 m/s), que o enunciado exclui; Alternativa B = Contou também 1 segundo e o caso de 16 s, que termina com velocidade zero; Alternativa C = Contou os 8 casos de paridade certa (1, 3, 5, 15, 16, 48, 80, 240 s), sem exigir velocidade positiva; Alternativa D = Contou todos os 20 divisores de 240, sem pensar na paridade.",
+   "ideia": "Cada segundo anda \"velocidade · 1 s\", então a distância é a soma das velocidades dos degraus: seg · (1ª + última) ÷ 2 = 120. Como seg + (1ª + última) é ímpar, um é par e o outro é ímpar, o que deixa poucos casos.",
+   "pecas": [
+    {
+     "termo": "Soma em degraus",
+     "significado": "Velocidades que descem de 1 em 1: soma = quantidade · (primeira + última) ÷ 2."
+    },
+    {
+     "termo": "Última velocidade",
+     "significado": "É a 1ª menos (seg − 1). Tem de ser 1 ou mais, senão o carrinho para ou volta."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "grafico",
+        "nome": "Soma em degraus",
+        "formula": "soma = seg · (1ª + última) ÷ 2"
+       },
+       {
+        "figura": "contagem",
+        "nome": "Produto",
+        "formula": "seg · pu = 2 · 120 = 240"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Velocidade",
+        "inteira, cai 1 m/s a cada segundo"
+       ],
+       [
+        "Distância total",
+        "120 m"
+       ],
+       [
+        "Tempo",
+        "mais de 1 s, sempre em movimento"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Cada seg que serve dá uma velocidade inicial v1. A soma em degraus diz seg · pu ÷ 2 = 120. Multiplico os dois lados por 2 para sumir o ÷ 2: seg · pu = 240. Teste: seg = 3, pu = 80: 3 · 80 ÷ 2 = 120 e 3 · 80 = 240.\nAgora é só achar seg, pu e v1 e contar os que servem.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "qt = quantos seg servem em seg · pu = 240",
+      "leitura": "quantidade de valores de seg com seg · pu = 240, onde pu = 1ª velocidade + última",
+      "letras": [
+       {
+        "letra": "qt",
+        "oque": "quantas velocidades iniciais diferentes (o que a questão quer)"
+       },
+       {
+        "letra": "seg",
+        "oque": "quantos segundos o carrinho anda"
+       },
+       {
+        "letra": "pu",
+        "oque": "soma da primeira velocidade com a última, em m/s"
+       },
+       {
+        "letra": "v1",
+        "oque": "primeira velocidade (a inicial), em m/s"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando seg: os segundos possíveis",
+     "texto": "seg divide 240. Só um exemplo: velocidades 41, 40, 39 dão seg = 3 e pu = 41 + 39 = 80; 3 + 80 = 83, ímpar. Sempre assim: a última é a 1ª − (seg − 1), então seg + pu = 2 · (1ª) + 1, ímpar. Um é par, o outro é ímpar."
+    },
+    {
+     "titulo": "Achando seg: os segundos possíveis (2 de 3)",
+     "texto": "240 = 2 · 2 · 2 · 2 · 15 = 16 · 15 (16 · 10 = 160, 16 · 5 = 80, 160 + 80 = 240). Número ímpar não tem 2 dentro, então o ímpar (seg ou pu) é divisor de 15: 1, 3, 5 ou 15. O outro leva os quatro 2 todos: 16, 48, 80 ou 240."
+    },
+    {
+     "titulo": "Achando seg: os segundos possíveis (3 de 3)",
+     "texto": "seg = 1, 3, 5, 15 (pu = 240, 80, 48, 16) ou seg = 16, 48, 80, 240 (pu = 15, 5, 3, 1)."
+    },
+    {
+     "titulo": "Achando pu: a soma de cada caso",
+     "texto": "Para cada seg, pu = 240 ÷ seg. Exemplos: 240 ÷ 3 = 80 (3 · 80 = 240) e 240 ÷ 15 = 16 (15 · 16 = 240).\nA tabela do próximo passo traz os 8 casos."
+    },
+    {
+     "titulo": "Achando v1: a velocidade inicial de cada caso",
+     "texto": "Do pu = 1ª + última e última = 1ª − (seg − 1): pu = 2 · v1 − seg + 1. Para isolar v1, desfaço de trás para frente: somo seg − 1 dos dois lados (some o −seg + 1) e fica pu + seg − 1 = 2 · v1; depois divido os dois lados por 2: v1 = (pu + seg − 1) ÷ 2.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "Os 8 casos de seg",
+      "cabecalho": [
+       "seg",
+       "pu = 240 ÷ seg",
+       "v1",
+       "Última",
+       "Serve?"
+      ],
+      "linhas": [
+       [
+        "1",
+        "240",
+        "120",
+        "120",
+        "não: só 1 s"
+       ],
+       [
+        "3",
+        "80",
+        "41",
+        "39",
+        "sim"
+       ],
+       [
+        "5",
+        "48",
+        "26",
+        "22",
+        "sim"
+       ],
+       [
+        "15",
+        "16",
+        "15",
+        "1",
+        "sim"
+       ],
+       [
+        "16",
+        "15",
+        "15",
+        "0",
+        "não: para"
+       ],
+       [
+        "48",
+        "5",
+        "26",
+        "−21",
+        "não: volta"
+       ],
+       [
+        "80",
+        "3",
+        "41",
+        "−38",
+        "não: volta"
+       ],
+       [
+        "240",
+        "1",
+        "120",
+        "−119",
+        "não: volta"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Achando v1: a velocidade inicial de cada caso (2 de 2)",
+     "texto": "Teste seg = 3, pu = 80: 80 + 3 − 1 = 82 e 82 ÷ 2 = 41. A última é v1 − (seg − 1) e precisa ser 1 ou mais; seg precisa ser maior que 1.\nServem seg = 3, 5 e 15."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "Servem seg = 3 (41 + 40 + 39 = 120), seg = 5 (26 + 25 + 24 + 23 + 22 = 120) e seg = 15 (15 + 14 + ... + 1 = 120). São 3 velocidades iniciais: 41, 26 e 15 m/s.\nResposta: alternativa E.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "seg",
+        "3, 5 ou 15 s"
+       ],
+       [
+        "pu",
+        "80, 48 ou 16 m/s"
+       ],
+       [
+        "v1",
+        "41, 26 ou 15 m/s"
+       ],
+       [
+        "qt",
+        "3"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"velocidade inteira que cai de 1 em 1\" e \"distância total\" → soma em degraus: seg · pu = 2 · distância; liste os pares de paridade oposta e tire os casos em que a velocidade zera ou fica negativa.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "120 m; cai 1 m/s por segundo; mais de 1 s"
+       ],
+       [
+        "2. Equação em letras",
+        "qt = quantos seg servem em seg · pu = 240"
+       ],
+       [
+        "3. Uma letra por vez",
+        "seg = 3, 5, 15; pu = 80, 48, 16"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Mesmo carrinho, mas com 12 m no total. Quantas velocidades iniciais diferentes?",
+    "opcoes": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "certa": "1",
+    "resposta": "seg · pu = 24: com paridade oposta, seg = 1, 3, 8 ou 24. seg = 1 é só 1 s. seg = 8 (pu = 3): v1 = 5 e a última, 5 − 7 = −2, volta. seg = 24 (pu = 1): v1 = 12 e a última é negativa. Só seg = 3 (pu = 8, v1 = 5): 5 + 4 + 3 = 12."
+   },
+   "seuErro": null
+  }
+ }
+]

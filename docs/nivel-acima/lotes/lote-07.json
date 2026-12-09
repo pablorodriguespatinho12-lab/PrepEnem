@@ -1,0 +1,1186 @@
+[
+ {
+  "id": "d2-escada-fis-ita-ele-00b",
+  "nome": "fis-ita-ele-00b",
+  "enunciado": "Duas baterias reais, uma de força eletromotriz 16 V e resistência interna 1,5 Ω e outra de 4 V e 3 Ω, são ligadas em paralelo (positivo com positivo, negativo com negativo). Entre os terminais comuns liga-se um resistor de imersão, de resistência R ajustável, mergulhado em 100 g de água. Toda a potência dissipada em R vira calor na água, sem perdas. O valor de R é ajustado para a maior potência possível no resistor. Considere o calor específico da água igual a 4 200 J/(kg · °C). O tempo, em segundos, para a água subir 6 °C é:",
+  "A": "24,2",
+  "B": "72,9",
+  "C": "100,8",
+  "D": "70",
+  "E": "70 000",
+  "resposta": "D",
+  "explicacao": {
+   "conferencia": "Fem = (16 · 3 + 4 · 1,5) ÷ 4,5 = 12 V e Rin = 1,5 · 3 ÷ 4,5 = 1 Ω; potência máxima com R = Rin = 1 Ω: corrente 6 A, potência 36 W; calor = 0,1 · 4 200 · 6 = 2 520 J; tempo = 2 520 ÷ 36 = 70 s. Resposta: alternativa D. Erros: Alternativa A = Usou a potência total das duas baterias, 104 W (16 · 6,67 − 4 · 0,67; a de 4 V é carregada); parte dela esquenta as próprias baterias; Alternativa B = Casou R com 1,5 Ω, a menor resistência interna, em vez da resistência da bateria única: potência 34,56 W; Alternativa C = Tirou a média simples das fem (10 V) em vez de ponderar pelas resistências: potência 25 W; Alternativa E = Usou 100 g como se fossem 100 kg: calor de 2 520 000 J.",
+   "ideia": "As duas baterias em paralelo valem uma só, com Fem e Rin equivalentes. A potência no resistor é máxima quando R é igual à Rin, e o tempo é o calor da água dividido por essa potência.",
+   "pecas": [
+    {
+     "termo": "Bateria única",
+     "significado": "A bateria que deixa o resistor igual: mesma tensão e mesma corrente nele que as duas em paralelo."
+    },
+    {
+     "termo": "Potência máxima no resistor",
+     "significado": "Com R muito pequeno quase não há tensão nele; com R muito grande, quase não há corrente. O topo fica em R = Rin."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "circuito",
+        "nome": "Fem da bateria única",
+        "formula": "(ε1 · r2 + ε2 · r1) ÷ (r1 + r2)"
+       },
+       {
+        "figura": "circuito",
+        "nome": "Rin da bateria única",
+        "formula": "(r1 · r2) ÷ (r1 + r2)"
+       },
+       {
+        "figura": "circuito",
+        "nome": "Potência no resistor",
+        "formula": "(R · corrente) · corrente"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Bateria 1",
+        "16 V e 1,5 Ω"
+       ],
+       [
+        "Bateria 2",
+        "4 V e 3 Ω"
+       ],
+       [
+        "Ligação das baterias",
+        "em paralelo"
+       ],
+       [
+        "Resistor R",
+        "ajustado para a potência máxima"
+       ],
+       [
+        "Água",
+        "100 g, sobe 6 °C, sem perdas"
+       ],
+       [
+        "Calor específico da água",
+        "4 200 J/(kg · °C)"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "O desenho",
+     "texto": "Veja o circuito: duas baterias reais em paralelo, cada uma com a sua resistência interna, e o resistor R mergulhado na água.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "baterias-paralelo",
+      "rotulos": []
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "O resistor entrega Pot joules por segundo à água. Dividindo o calor que a água pede por Pot, sai o tempo.\nAgora é só achar Cal, Fem, Rin e Pot.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "Tmp = Cal ÷ Pot",
+      "leitura": "tempo = calor que a água pede ÷ potência no resistor",
+      "letras": [
+       {
+        "letra": "Tmp",
+        "oque": "tempo para a água subir 6 °C, em segundos (o que a questão quer)"
+       },
+       {
+        "letra": "Cal",
+        "oque": "calor que a água pede, em joules"
+       },
+       {
+        "letra": "Pot",
+        "oque": "maior potência no resistor, em watts"
+       },
+       {
+        "letra": "Fem",
+        "oque": "força eletromotriz da bateria única, em volts"
+       },
+       {
+        "letra": "Rin",
+        "oque": "resistência interna da bateria única, em ohms"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando Cal: o calor da água",
+     "texto": "100 g = 0,1 kg. Cal = 0,1 · 4 200 · 6.\n0,1 · 4 200 = 420 e 420 · 6 = 2 520 J."
+    },
+    {
+     "titulo": "Achando Fem: a bateria única",
+     "texto": "Regra do \"Antes\" (ε lê-se \"épsilon\", a fem de cada bateria): Fem = (ε1 · r2 + ε2 · r1) ÷ (r1 + r2). Teste: duas de 12 V dão 12 · (r1 + r2) ÷ (r1 + r2) = 12 V.\nAqui ε1 = 16, r1 = 1,5, ε2 = 4, r2 = 3: 16 · 3 = 48 e 4 · 1,5 = 6; 48 + 6 = 54. Embaixo: 1,5 + 3 = 4,5."
+    },
+    {
+     "titulo": "Achando Fem: a divisão por decimal",
+     "texto": "54 ÷ 4,5: multiplico os dois por 10 e a conta não muda: 540 ÷ 45.\n45 · 12 = 540 (45 · 10 = 450 e 45 · 2 = 90). Fem = 12 V."
+    },
+    {
+     "titulo": "Achando Rin: a resistência da bateria única",
+     "texto": "Rin = (r1 · r2) ÷ (r1 + r2) = (1,5 · 3) ÷ 4,5 = 4,5 ÷ 4,5 = 1 Ω.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "baterias-paralelo",
+      "rotulos": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "bateria única: 12 V e 1 Ω"
+      ]
+     }
+    },
+    {
+     "titulo": "Achando Pot: a corrente e a potência",
+     "texto": "A bateria única (Fem = 12 V, Rin = 1 Ω) fica em fila com R: as resistências somam, R + 1. Corrente = 12 ÷ (R + 1).\nPotência em R = (R · corrente) · corrente. Exemplo: R = 5: corrente 12 ÷ 6 = 2 A; (5 · 2) · 2 = 20 W."
+    },
+    {
+     "titulo": "Achando Pot: o R que dá o máximo",
+     "texto": "Teste perto de R = 1 (≈ lê-se \"cerca de\"): R = 0,8: corrente 12 ÷ 1,8 ≈ 6,67 A e potência (0,8 · 6,67) · 6,67 ≈ 35,6 W. R = 1: corrente 6 A e (1 · 6) · 6 = 36 W. R = 1,25: corrente 12 ÷ 2,25 ≈ 5,33 A e potência ≈ 35,6 W (com a corrente sem arredondar: 1,25 · 5,333 · 5,333).",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "baterias-paralelo",
+      "rotulos": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "bateria única: 12 V e 1 Ω",
+       "R = 1 Ω: potência máxima 36 W"
+      ]
+     }
+    },
+    {
+     "titulo": "Achando Pot: o R que dá o máximo (2 de 2)",
+     "texto": "Mais longe: R = 0,5 e R = 2 dão 32 W; R = 3 dá 27 W. Outra bateria (12 V e 3 Ω): R = 2 dá 11,5 W, R = 3 dá 12 W, R = 6 dá 10,7 W. Em ambas o topo é em R = Rin. Aqui Pot = 36 W."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "Tmp = 2 520 ÷ 36 = 70 s (pois 36 · 70 = 2 520: 36 · 7 = 252).\nResposta: alternativa D. Conferindo: com R = 1 Ω, a corrente é 6 A e (1 · 6) · 6 = 36 W.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Cal",
+        "2 520 J"
+       ],
+       [
+        "Fem",
+        "12 V"
+       ],
+       [
+        "Rin",
+        "1 Ω"
+       ],
+       [
+        "Pot",
+        "36 W"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"baterias em paralelo\" e \"maior potência\" → troque as duas por uma bateria única (Fem e Rin), ponha R = Rin para a potência máxima e divida o calor pela potência.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "16 V e 1,5 Ω; 4 V e 3 Ω; paralelo; 100 g, 6 °C"
+       ],
+       [
+        "2. Equação em letras",
+        "Tmp = Cal ÷ Pot"
+       ],
+       [
+        "3. Uma letra por vez",
+        "Cal = 2 520; Fem = 12; Rin = 1; Pot = 36"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Bateria de 10 V e Rin = 5 Ω. Qual a potência máxima no resistor?",
+    "opcoes": [
+     "5 W",
+     "10 W",
+     "20 W",
+     "2,5 W"
+    ],
+    "certa": "5 W",
+    "resposta": "R = 5 Ω; corrente = 10 ÷ 10 = 1 A; potência = (5 · 1) · 1 = 5 W."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-fis-ita-ele-00c",
+  "nome": "fis-ita-ele-00c",
+  "enunciado": "Numa aula de eletrônica, um aluno monta um circuito numa protoboard, placa em que todos os furos de uma mesma linha estão ligados entre si por dentro e formam um único ponto do circuito. Os fios de uma fonte contínua de 18 V ocupam as linhas 1 (positivo) e 3 (negativo), e os seis resistores são encaixados como mostra a tabela. Os fios e a fonte são ideais, e nenhum outro fio ou peça toca a placa.\n\nLinha 1: fio positivo e uma ponta de R1\nLinha 2: outra ponta de R1; uma ponta de R2; uma ponta de R3; as duas pontas de R4; uma ponta de R5\nLinha 3: outra ponta de R2; uma ponta de R6; fio negativo\nLinha 4: outra ponta de R5; outra ponta de R6\nLinha 5: outra ponta de R3\n\nR1 = 0,10 kΩ; R2 = 300 Ω; R3 = 0,15 kΩ; R4 = 0,47 kΩ; R5 = 60 Ω; R6 = 90 Ω.\n\nQual é, em miliampères (mA), a corrente que passa pelo resistor R6?",
+  "A": "17,9 mA",
+  "B": "30 mA",
+  "C": "45 mA",
+  "D": "90 mA",
+  "E": "60 mA",
+  "resposta": "E",
+  "explicacao": {
+   "conferencia": "R4 em curto (as duas pontas na linha 2) e R3 aberto (ponta solta na linha 5) saem da conta. R5 + R6 = 150 Ω em série; 300 · 150 ÷ 450 = 100 Ω em paralelo com R2; com R1 = 100 Ω, total 200 Ω; corrente total 18 ÷ 200 = 90 mA; tensão 100 · 0,09 = 9 V; corrente em R6 = 9 ÷ 150 = 60 mA. Resposta: alternativa E. Erros: Alternativa A = Pôs R4 em série (não viu o curto): 100 + 100 + 470 = 670 Ω, corrente total 26,9 mA, tensão 2,69 V no paralelo; Alternativa B = Deu a corrente de R2 (9 ÷ 300), não a do ramo de R5 e R6; Alternativa C = Pôs R3 em paralelo (não viu o aberto): 150 e 150 dão 75 Ω; 300 e 75 dão 22 500 ÷ 375 = 60 Ω; total 100 + 60 = 160 Ω, corrente total 18 ÷ 160 = 112,5 mA, tensão 6,75 V, 6,75 ÷ 150 = 45 mA; Alternativa D = Deu a corrente total (18 ÷ 200), sem dividir entre R2 e o ramo de R5 e R6.",
+   "ideia": "Dois defeitos escondidos na tabela: R4 está em curto e R3 está aberto, e nenhum leva corrente. O resto é R1 em série com R2 em paralelo com o ramo R5 e R6.",
+   "pecas": [
+    {
+     "termo": "Linha da protoboard",
+     "significado": "Todos os furos de uma linha estão ligados: valem um ponto só do circuito."
+    },
+    {
+     "termo": "Resistor em curto",
+     "significado": "Com as duas pontas no mesmo ponto, não há tensão sobre ele e nenhuma corrente passa."
+    },
+    {
+     "termo": "Resistor aberto",
+     "significado": "Com uma ponta num ponto onde mais nada se liga, a corrente não tem para onde ir e nenhuma passa."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "circuito",
+        "nome": "Série",
+        "formula": "resistências somam"
+       },
+       {
+        "figura": "circuito",
+        "nome": "Dois em paralelo",
+        "formula": "X · Y ÷ (X + Y)"
+       },
+       {
+        "figura": "texto",
+        "nome": "Prefixos",
+        "formula": "1 kΩ = 1 000 Ω; 1 A = 1 000 mA"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Fonte",
+        "18 V (linha 1 positivo, linha 3 negativo)"
+       ],
+       [
+        "R1",
+        "0,10 kΩ, entre as linhas 1 e 2"
+       ],
+       [
+        "R2",
+        "300 Ω, entre as linhas 2 e 3"
+       ],
+       [
+        "R3",
+        "0,15 kΩ, da linha 2 à linha 5 (sem mais nada)"
+       ],
+       [
+        "R4",
+        "0,47 kΩ, as duas pontas na linha 2"
+       ],
+       [
+        "R5 e R6",
+        "60 Ω e 90 Ω, linha 2 a 4 e linha 4 a 3"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "O desenho",
+     "texto": "Veja a protoboard: cada barra é uma linha, e todos os furos de uma linha são um ponto só. A fonte de 18 V está ligada nas linhas 1 e 3.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "protoboard-curto-aberto",
+      "rotulos": []
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "O ramo de R5 e R6 está entre as linhas 2 e 3, e a mesma corrente passa pelos dois. Dividindo a tensão entre essas linhas pela resistência do ramo, sai a corrente.\nAgora é só achar Ram, Par, Itot e Tp.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "Ic = Tp ÷ Ram",
+      "leitura": "corrente em R6 = tensão entre as linhas 2 e 3 ÷ resistência do ramo R5 + R6",
+      "letras": [
+       {
+        "letra": "Ic",
+        "oque": "corrente em R6, em mA (\"I de corrente\"; o que a questão quer)"
+       },
+       {
+        "letra": "Tp",
+        "oque": "tensão no paralelo, entre as linhas 2 e 3, em V (\"T de tensão\")"
+       },
+       {
+        "letra": "Ram",
+        "oque": "resistência do ramo R5 e R6, em Ω"
+       },
+       {
+        "letra": "Par",
+        "oque": "resistência do paralelo entre as linhas 2 e 3, em Ω (\"P de paralelo\")"
+       },
+       {
+        "letra": "Itot",
+        "oque": "corrente total que sai da fonte, em A"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Quem sai da conta: R3 e R4",
+     "texto": "Leia a tabela com cuidado. R4 tem as duas pontas na linha 2: o mesmo ponto dos dois lados, sem tensão e sem corrente (curto). R3 tem uma ponta na linha 2 e a outra na linha 5, onde mais nada se liga: a corrente não tem para onde ir (aberto). R3 e R4 saem do circuito.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "protoboard-curto-aberto",
+      "rotulos": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "R4: curto, sem corrente",
+       "R3: aberto, sem corrente"
+      ]
+     }
+    },
+    {
+     "titulo": "Achando Ram: o ramo de R5 e R6",
+     "texto": "R5 liga a linha 2 à 4 e R6 liga a 4 à 3, e nada mais toca a linha 4: estão em fila, mesma corrente, e as resistências somam.\nRam = 60 + 90 = 150 Ω."
+    },
+    {
+     "titulo": "Achando Par: os dois caminhos",
+     "texto": "Entre as linhas 2 e 3 sobram dois caminhos: R2 = 300 Ω e o ramo de 150 Ω. Em paralelo: 300 · 150 = 45 000 e 300 + 150 = 450.\n45 000 ÷ 450 = 100 (pois 450 · 100 = 45 000). Par = 100 Ω."
+    },
+    {
+     "titulo": "Achando Itot: a corrente total",
+     "texto": "R1 = 0,10 kΩ = 0,10 · 1 000 = 100 Ω, em fila com o paralelo: 100 + 100 = 200 Ω.\nItot = 18 ÷ 200 = 9 ÷ 100 = 0,09 A (dividi os dois por 2). Em mA: 0,09 · 1 000 = 90 mA."
+    },
+    {
+     "titulo": "Achando Tp: a tensão entre as linhas 2 e 3",
+     "texto": "Tp = Par · Itot = 100 · 0,09 = 9 V.\nR1 gasta os outros 9 V (100 · 0,09 = 9), e 9 + 9 = 18 V, a fonte."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "Ic = 9 ÷ 150 = 0,06 A (pois 150 · 0,06 = 9).\nEm mA: 0,06 · 1 000 = 60 mA.\nResposta: alternativa E. Conferindo: R2 leva 9 ÷ 300 = 0,03 A = 30 mA, e 60 + 30 = 90 mA, a corrente total.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Ram",
+        "150 Ω"
+       ],
+       [
+        "Par",
+        "100 Ω"
+       ],
+       [
+        "Itot",
+        "0,09 A = 90 mA"
+       ],
+       [
+        "Tp",
+        "9 V"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"protoboard\" → furos da mesma linha são um ponto só; resistor com as duas pontas na mesma linha (curto) ou com ponta solta (aberto) sai da conta. O resto é série e paralelo; atenção a kΩ e mA.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "18 V; R1 100 Ω; R2 300 Ω; R5 e R6 em série; R3 aberto"
+       ],
+       [
+        "1. Tabela do que eu tenho (cont.)",
+        "R4 em curto"
+       ],
+       [
+        "2. Equação em letras",
+        "Ic = Tp ÷ Ram"
+       ],
+       [
+        "3. Uma letra por vez",
+        "Ram = 150; Par = 100; Itot = 0,09; Tp = 9"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Fonte de 12 V, resistor de 4 Ω e outro de 6 Ω com uma ponta solta (sem ligação). Qual a corrente?",
+    "opcoes": [
+     "3 A",
+     "1,2 A",
+     "2 A",
+     "5 A"
+    ],
+    "certa": "3 A",
+    "resposta": "O de 6 Ω está aberto: não conduz. Fica só 4 Ω; corrente = 12 ÷ 4 = 3 A."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-fis-ita-ele-00d",
+  "nome": "fis-ita-ele-00d",
+  "enunciado": "Doze resistores iguais, de 12 Ω cada um, formam as arestas de um cubo (as 12 quinas, onde duas faces se encontram). Uma bateria é ligada a dois vértices (cantos) opostos, P e Q, as pontas de uma diagonal do cubo (a reta que cruza o cubo de um canto ao canto mais longe). A resistência equivalente entre P e Q, em ohms, é:",
+  "A": "10",
+  "B": "4",
+  "C": "6",
+  "D": "8",
+  "E": "12",
+  "resposta": "A",
+  "explicacao": {
+   "conferencia": "Com 6 A saindo de P: 2 A nas 3 primeiras arestas, 1 A nas 6 do meio e 2 A nas 3 últimas; quedas 24 V + 12 V + 24 V = 60 V; Req = 60 ÷ 6 = 10 Ω, que é 5/6 de 12. Resposta: alternativa A. Erros: Alternativa B = Deu 12 ÷ 3, como se só as três primeiras arestas contassem; Alternativa C = Deu 12 ÷ 2, sem raciocínio de simetria; Alternativa D = Somou só duas etapas: 4 + 4; Alternativa E = Deu a resistência de um resistor só.",
+   "ideia": "Por simetria, a corrente que sai de P se divide em 3 partes iguais, depois em 6, e volta a juntar em 3. Somando as quedas de tensão nas três etapas e dividindo pela corrente total, sai o equivalente.",
+   "pecas": [
+    {
+     "termo": "Simetria",
+     "significado": "Se o circuito fica igual depois de girar o cubo, as peças que trocam de lugar levam a mesma corrente."
+    },
+    {
+     "termo": "Lei dos nós",
+     "significado": "Num vértice, a corrente que chega é igual à que sai."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "circuito",
+        "nome": "Queda de tensão",
+        "formula": "resistência · corrente"
+       },
+       {
+        "figura": "circuito",
+        "nome": "Lei dos nós",
+        "formula": "o que chega = o que sai"
+       },
+       {
+        "figura": "circuito",
+        "nome": "Resistência equivalente",
+        "formula": "Req = tensão ÷ corrente total"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Resistores",
+        "12 resistores de 12 Ω cada"
+       ],
+       [
+        "Montagem",
+        "arestas de um cubo"
+       ],
+       [
+        "Bateria",
+        "nos vértices (cantos) opostos P e Q"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "O desenho",
+     "texto": "Cada traço do cubo é um resistor de 12 Ω. A bateria liga P e Q, as pontas de uma diagonal.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "cubo-resistores",
+      "rotulos": [
+       "P",
+       "Q",
+       "",
+       "",
+       "",
+       "cada aresta é um resistor de 12 Ω"
+      ]
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "Em três etapas a corrente passa por arestas iguais. A soma das três quedas de tensão, dividida pela corrente total, dá o equivalente, que é uma fração de Rar.\nAgora é só achar Rar e Fra.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "Req = Fra · Rar",
+      "leitura": "equivalente = fração · resistência de uma aresta",
+      "letras": [
+       {
+        "letra": "Req",
+        "oque": "resistência equivalente entre P e Q, em ohms (o que a questão quer)"
+       },
+       {
+        "letra": "Fra",
+        "oque": "fração de Rar que a simetria do cubo dá"
+       },
+       {
+        "letra": "Rar",
+        "oque": "resistência de cada aresta, em ohms"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando Rar: a aresta",
+     "texto": "O enunciado dá: Rar = 12 Ω."
+    },
+    {
+     "titulo": "Achando Fra: as 3 primeiras arestas",
+     "texto": "Escolho 6 A saindo de P: divide certo por 3 e por 6 (com outro valor, correntes e quedas mudam juntas e a fração é a mesma). Gire o cubo em volta da diagonal P-Q: as 3 arestas de P trocam de lugar e o cubo fica igual, então levam a mesma corrente: 6 ÷ 3 = 2 A em cada.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "cubo-resistores",
+      "rotulos": [
+       "P",
+       "Q",
+       "saem de P: 2 A em cada",
+       "",
+       "",
+       "cada aresta é um resistor de 12 Ω"
+      ]
+     }
+    },
+    {
+     "titulo": "Achando Fra: as 6 arestas do meio",
+     "texto": "Cada vizinho de P recebe 2 A e tem 2 arestas saindo. Espelhe o cubo: as duas trocam de lugar, então levam a mesma corrente. Cada uma leva 2 ÷ 2 = 1 A (são 6 arestas).",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "cubo-resistores",
+      "rotulos": [
+       "P",
+       "Q",
+       "saem de P: 2 A em cada",
+       "no meio: 1 A em cada",
+       "",
+       "cada aresta é um resistor de 12 Ω"
+      ]
+     }
+    },
+    {
+     "titulo": "Achando Fra: chegando em Q",
+     "texto": "Num vértice, o que chega é o que sai (a eletricidade não some nem aparece). Cada vizinho de Q recebe 1 A + 1 A = 2 A, e a última aresta leva esses 2 A a Q. São 3 arestas com 2 A: 2 + 2 + 2 = 6 A, o total.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "cubo-resistores",
+      "rotulos": [
+       "P",
+       "Q",
+       "saem de P: 2 A em cada",
+       "no meio: 1 A em cada",
+       "chegam em Q: 2 A em cada",
+       "cada aresta é um resistor de 12 Ω"
+      ]
+     }
+    },
+    {
+     "titulo": "Um caso com números: quedas e Req",
+     "texto": "Queda = resistência · corrente. 1ª etapa: 12 · 2 = 24 V. Meio: 12 · 1 = 12 V. Última: 12 · 2 = 24 V.\nDe P a Q por qualquer caminho passam 3 arestas, uma de cada etapa, e as quedas somam: 24 + 12 + 24 = 60 V. Req = 60 ÷ 6 = 10 Ω."
+    },
+    {
+     "titulo": "Achando Fra: as quedas como fração (1 de 2)",
+     "texto": "Sem números: as correntes são 1/3, 1/6 e 1/3 da total I, e cada queda é essa fração de I · Rar. Confira com o caso: I · Rar = 6 · 12 = 72 V; 1/3 de 72 = 24 V e 1/6 de 72 = 12 V, igual às quedas de cima."
+    },
+    {
+     "titulo": "Achando Fra: somando as frações (2 de 2)",
+     "texto": "Para somar, o mesmo número embaixo: 1/3 = 2/6. Soma: 2/6 + 1/6 + 2/6 = 5/6 (lê-se \"cinco sextos\").\nA tensão é 5/6 de I · Rar; dividindo pela corrente I, Req = (5/6) · Rar. Então Fra = 5/6."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "Req = (5/6) · 12: 12 ÷ 6 = 2 e 2 · 5 = 10 Ω. Confere com o caso numérico: 60 ÷ 6 = 10 Ω.\nResposta: alternativa A.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Rar",
+        "12 Ω"
+       ],
+       [
+        "Fra",
+        "5/6"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"resistores iguais nas arestas de um cubo\" → por simetria a corrente se divide em 1/3, 1/6 e 1/3; some as quedas e divida pela corrente total.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "12 resistores de 12 Ω; cubo; bateria nas pontas da diagonal"
+       ],
+       [
+        "2. Equação em letras",
+        "Req = Fra · Rar"
+       ],
+       [
+        "3. Uma letra por vez",
+        "Rar = 12; Fra = 5/6"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Cubo de resistores de 6 Ω cada, ligado pela diagonal. Qual o equivalente?",
+    "opcoes": [
+     "5 Ω",
+     "6 Ω",
+     "4 Ω",
+     "3 Ω"
+    ],
+    "certa": "5 Ω",
+    "resposta": "(5/6) · 6 = 5 Ω."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-fis-ita-ond-00a",
+  "nome": "fis-ita-ond-00a",
+  "enunciado": "Uma equipe de biólogos estuda um lago profundo e precisa saber a que distância, na vertical, um cardume está do fundo, para decidir até onde descer as redes. Do barco, parado na superfície, o sonar emite um pulso de ultrassom (som agudo demais para o ouvido humano) em todas as direções e mede o tempo até cada eco. O pulso volta de dois pontos. O primeiro eco vem do cardume, que um segundo sonar, que mede para o lado, localiza a 270 m do barco, na horizontal, e chega 0,6 s depois da emissão. O segundo vem do fundo do lago, exatamente abaixo do barco, e chega 0,8 s depois da emissão. A velocidade do som na água depende da temperatura. O termômetro do barco, que marca em graus Fahrenheit, indica 68 °F na água do lago, e o manual do sonar traz esta tabela, de valores aproximados:\n\n10 °C: 1 450 m/s\n20 °C: 1 500 m/s\n30 °C: 1 550 m/s\n\nO cardume, o barco e o fundo estão no mesmo plano vertical. A distância vertical, em metros, entre o cardume e o fundo do lago é:",
+  "A": "150",
+  "B": "330",
+  "C": "360",
+  "D": "240",
+  "E": "960",
+  "resposta": "D",
+  "explicacao": {
+   "conferencia": "68 °F = 20 °C, som a 1 500 m/s; fundo: 1 500 · 0,8 ÷ 2 = 600 m; eco inclinado: 1 500 · 0,6 ÷ 2 = 450 m; Pitágoras: 360 m de profundidade; 600 − 360 = 240 m. Resposta: alternativa D. Erros: Alternativa A = Tomou o trajeto inclinado (450 m) como profundidade do cardume: 600 − 450; Alternativa B = Usou os 270 m da horizontal como profundidade do cardume: 600 − 270; Alternativa C = Deu a profundidade do cardume (360 m), e não a distância até o fundo; Alternativa E = Somou as profundidades do fundo e do cardume: 600 + 360.",
+   "ideia": "Cada eco é de ida e volta, então a distância é metade do que o som andou. O eco do cardume é inclinado: a profundidade dele sai do triângulo de canto reto; antes, o termômetro em °F escolhe a linha da tabela.",
+   "pecas": [
+    {
+     "termo": "Eco inclinado",
+     "significado": "O pulso vai até o cardume em linha reta e volta. Esse caminho é a diagonal de um triângulo; só o lado vertical dele é profundidade."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "termometro",
+        "nome": "°F para °C",
+        "formula": "°C = (°F − 32) · 5 ÷ 9"
+       },
+       {
+        "figura": "onda",
+        "nome": "Eco: ida e volta",
+        "formula": "distância = velocidade · tempo ÷ 2"
+       },
+       {
+        "figura": "triangulo-retangulo",
+        "nome": "Pitágoras",
+        "formula": "diagonal · diagonal = horiz · horiz + vert · vert"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Eco do cardume",
+        "0,6 s depois da emissão"
+       ],
+       [
+        "Eco do fundo (abaixo do barco)",
+        "0,8 s depois da emissão"
+       ],
+       [
+        "Cardume, na horizontal",
+        "270 m do barco"
+       ],
+       [
+        "Termômetro da água",
+        "68 °F"
+       ],
+       [
+        "Tabela do som na água",
+        "10 °C: 1 450; 20 °C: 1 500; 30 °C: 1 550 m/s"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "De onde vem cada fórmula (1 de 2)",
+     "texto": "O eco é o som que bate e volta: o tempo medido é de ida e volta, então a distância até o ponto é a velocidade do som vezes o tempo, dividida por 2."
+    },
+    {
+     "titulo": "De onde vem cada fórmula (2 de 2)",
+     "texto": "O cardume está de lado: o trajeto até ele é a diagonal de um triângulo de canto reto. A profundidade dele é o lado vertical, que sai por Pitágoras."
+    },
+    {
+     "titulo": "O desenho",
+     "texto": "O barco está na superfície. O eco do cardume, a 270 m na horizontal, volta em 0,6 s; o do fundo, abaixo do barco, em 0,8 s.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "sonar-eco-obliquo",
+      "rotulos": []
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "O fundo e o cardume estão em profundidades diferentes: dis é a diferença. Para cada um, preciso da velocidade do som.\nAgora é só achar vel, fun, obl e car.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "dis = fun − car",
+      "leitura": "distância = profundidade do fundo − profundidade do cardume",
+      "letras": [
+       {
+        "letra": "dis",
+        "oque": "distância vertical entre cardume e fundo, em m (o que a questão quer)"
+       },
+       {
+        "letra": "fun",
+        "oque": "profundidade do fundo, em m"
+       },
+       {
+        "letra": "car",
+        "oque": "profundidade do cardume, em m"
+       },
+       {
+        "letra": "obl",
+        "oque": "trajeto inclinado do barco ao cardume (só a ida), em m"
+       },
+       {
+        "letra": "vel",
+        "oque": "velocidade do som na água, em m/s"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando vel: a velocidade do som",
+     "texto": "Termômetro: 68 °F. Tire 32: 68 − 32 = 36. Multiplique por 5: 36 · 5 = 180. Divida por 9: 180 ÷ 9 = 20 °C.\nNa tabela, a linha de 20 °C diz 1 500 m/s. vel = 1 500 m/s."
+    },
+    {
+     "titulo": "Achando fun: a profundidade do fundo",
+     "texto": "O som fez ida e volta: andou vel · 0,8 = 1 500 · 0,8. Como 0,8 = 8 ÷ 10: 1 500 · 8 = 12 000 e 12 000 ÷ 10 = 1 200 m.\nSó a ida: fun = 1 200 ÷ 2 = 600 m."
+    },
+    {
+     "titulo": "Achando obl: o trajeto inclinado até o cardume",
+     "texto": "Ida e volta: 1 500 · 0,6 = 1 500 · 6 ÷ 10 = 9 000 ÷ 10 = 900 m.\nSó a ida: obl = 900 ÷ 2 = 450 m. Esse caminho é inclinado: não é a profundidade do cardume."
+    },
+    {
+     "titulo": "Achando car: a profundidade do cardume",
+     "texto": "Triângulo de canto reto: diagonal 450 m (o lado maior), horizontal 270 m, vertical car. Diagonal · diagonal = horizontal · horizontal + car · car. Como 10 = 4 + 6 dá 6 = 10 − 4, car · car = 450 · 450 − 270 · 270.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "sonar-eco-obliquo",
+      "rotulos": [
+       "",
+       "",
+       "",
+       "",
+       "600 m",
+       "450 m",
+       "360 m",
+       "240 m"
+      ]
+     }
+    },
+    {
+     "titulo": "Achando car: a profundidade do cardume (2 de 3)",
+     "texto": "45 · 45 = 1 800 + 225 = 2 025, então 450 · 450 = 202 500. 27 · 27 = 540 + 189 = 729, então 270 · 270 = 72 900. Diferença: 202 500 − 72 900 = 129 600."
+    },
+    {
+     "titulo": "Achando car: a profundidade do cardume (3 de 3)",
+     "texto": "Qual número vezes ele mesmo dá 129 600? 300 · 300 = 90 000 é pouco e 400 · 400 = 160 000 é muito. Teste 360: 36 · 36 = 1 080 + 216 = 1 296 e, com 10 · 10 = 100 a mais, 360 · 360 = 129 600. car = 360 m."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "dis = 600 − 360 = 240 m.\nResposta: alternativa D. Conferindo: 270 · 270 + 360 · 360 = 72 900 + 129 600 = 202 500 = 450 · 450.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "vel",
+        "1 500 m/s"
+       ],
+       [
+        "fun",
+        "600 m"
+       ],
+       [
+        "obl",
+        "450 m"
+       ],
+       [
+        "car",
+        "360 m"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"dois ecos, um deles de lado\" → cada eco é ida e volta (÷ 2); o inclinado entra em Pitágoras; a temperatura em °F escolhe a velocidade na tabela.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "0,6 s; 0,8 s; 270 m; 68 °F; tabela"
+       ],
+       [
+        "2. Equação em letras",
+        "dis = fun − car"
+       ],
+       [
+        "3. Uma letra por vez",
+        "vel = 1 500; fun = 600; obl = 450; car = 360"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Um som vai e volta de um paredão em 2 s, com velocidade de 340 m/s. A que distância está o paredão?",
+    "opcoes": [
+     "340 m",
+     "680 m",
+     "170 m",
+     "1 360 m"
+    ],
+    "certa": "340 m",
+    "resposta": "Ida e volta: 340 · 2 = 680 m. Só a ida: 680 ÷ 2 = 340 m."
+   },
+   "seuErro": null
+  }
+ },
+ {
+  "id": "d2-escada-fis-ita-ond-00b",
+  "nome": "fis-ita-ond-00b",
+  "enunciado": "Sobre uma mesa horizontal e lisa, uma pequena sirene de 0,8 kg está presa à ponta de um fio ideal de 1,7 m, cuja outra ponta é fixa no centro da mesa. A sirene gira em círculo com velocidade de módulo constante e emite um som de frequência fe, que ninguém mediu. Um microfone parado, no plano da mesa e muito mais longe do que o raio do círculo, registra, ao longo de várias voltas, uma frequência máxima de 420 Hz e uma mínima de 380 Hz. Não há vento e o som se propaga a 340 m/s. A tração no fio, em newtons, é:",
+  "A": "8",
+  "B": "123",
+  "C": "272",
+  "D": "603",
+  "E": "136",
+  "resposta": "E",
+  "explicacao": {
+   "conferencia": "fo máx · (340 − vf) = fo mín · (340 + vf) = fe · 340; 142 800 − 420 · vf = 129 200 + 380 · vf; vf = 17 m/s; tra = 0,8 · 17 · 17 ÷ 1,7 = 231,2 ÷ 1,7 = 136 N. Resposta: alternativa E. Erros: Alternativa A = Esqueceu o quadrado da velocidade: massa · vf ÷ raio = 0,8 · 17 ÷ 1,7; Alternativa B = Tomou a média simples (400 Hz) como fe: vf ≈ 16,2 m/s; Alternativa C = Tomou 1,7 m como diâmetro e usou o raio 0,85 m; Alternativa D = Dividiu a diferença das frequências só pela mínima: vf ≈ 35,8 m/s.",
+   "ideia": "São duas incógnitas, fe e a velocidade vf da sirene, e duas frequências: fe some quando as duas equações são igualadas. Com vf, a tração é a força que faz a curva.",
+   "pecas": [
+    {
+     "termo": "Frequência máxima e mínima",
+     "significado": "A máxima é ouvida quando a sirene vem direto ao microfone; a mínima, quando vai embora. Nos dois casos só conta a velocidade vf, na direção do microfone."
+    }
+   ],
+   "passos": [
+    {
+     "titulo": "As fórmulas desta questão",
+     "texto": "Cada fórmula é explicada, com números, no passo em que for usada. Aqui você só vê o nome dela.",
+     "visual": {
+      "tipo": "formulas",
+      "itens": [
+       {
+        "figura": "onda",
+        "nome": "Doppler, fonte chegando",
+        "formula": "fo = fe · vsom ÷ (vsom − vf)"
+       },
+       {
+        "figura": "onda",
+        "nome": "Doppler, fonte indo embora",
+        "formula": "fo = fe · vsom ÷ (vsom + vf)"
+       },
+       {
+        "figura": "circulo",
+        "nome": "Tração no giro",
+        "formula": "tra = massa · vf · vf ÷ raio"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "O que eu tenho",
+     "texto": "Primeiro, tire os dados do enunciado.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "O que eu tenho",
+      "cabecalho": [
+       "Informação",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "Sirene",
+        "0,8 kg, na ponta de um fio de 1,7 m"
+       ],
+       [
+        "Mesa",
+        "horizontal e lisa"
+       ],
+       [
+        "Frequência máxima no microfone",
+        "420 Hz"
+       ],
+       [
+        "Frequência mínima no microfone",
+        "380 Hz"
+       ],
+       [
+        "Som no ar",
+        "340 m/s"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "De onde vem cada fórmula (1 de 3)",
+     "texto": "A sirene vem direto ao microfone quando a velocidade dela aponta para ele: aí vale a fórmula de chegando, com vsom = 340 m/s. Quando aponta para longe, vale a de indo embora."
+    },
+    {
+     "titulo": "De onde vem cada fórmula (2 de 3)",
+     "texto": "Nos outros pontos do círculo só conta a parte da velocidade que aponta para o microfone, e ela é menor que vf. Exemplo: com a sirene andando de lado, nada se aproxima nem se afasta, e o microfone ouve a frequência emitida, entre 380 e 420 Hz."
+    },
+    {
+     "titulo": "De onde vem cada fórmula (2 de 3) (2 de 2)",
+     "texto": "O microfone está muito longe: a direção da sirene até ele quase não muda durante a volta."
+    },
+    {
+     "titulo": "De onde vem cada fórmula (3 de 3)",
+     "texto": "Mesa lisa: a única força horizontal na sirene é a tração do fio, e ela faz a curva (aula \"Força para fazer a curva\"): tra = massa · vf · vf ÷ raio."
+    },
+    {
+     "titulo": "O desenho",
+     "texto": "Veja a mesa de cima: a sirene gira na ponta do fio e o microfone está muito longe. Quando ela vem direto ao microfone, ele ouve 420 Hz (a máxima); no ponto oposto ela se afasta e ele ouve 380 Hz (a mínima).",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "sirene-no-circulo",
+      "rotulos": []
+     }
+    },
+    {
+     "titulo": "A equação em letras",
+     "texto": "A massa e o fio são dados. Falta a velocidade vf, e as duas frequências a escondem. cte é o número fe · 340, que é o mesmo nas duas.\nAgora é só achar cte e vf.",
+     "visual": {
+      "tipo": "equacao",
+      "formula": "tra = 0,8 · vf · vf ÷ 1,7",
+      "leitura": "tração = massa · velocidade · velocidade ÷ raio (o raio é o fio)",
+      "letras": [
+       {
+        "letra": "tra",
+        "oque": "tração no fio, em N (o que a questão quer)"
+       },
+       {
+        "letra": "vf",
+        "oque": "velocidade da sirene no círculo, em m/s"
+       },
+       {
+        "letra": "cte",
+        "oque": "o número fe · 340, igual nas duas frequências (some na conta)"
+       }
+      ]
+     }
+    },
+    {
+     "titulo": "Achando cte: o que as duas frequências têm em comum",
+     "texto": "Chegando: 420 = fe · 340 ÷ (340 − vf). Multiplique os dois lados por (340 − vf) para sumir a divisão (como 6 = 12 ÷ 2 vira 6 · 2 = 12): 420 · (340 − vf) = fe · 340.\nIndo embora: 380 · (340 + vf) = fe · 340. Então cte = fe · 340 aparece nas duas."
+    },
+    {
+     "titulo": "Achando vf: a velocidade da sirene",
+     "texto": "Iguale: 420 · (340 − vf) = 380 · (340 + vf). Abra os parênteses: 420 · 340 = 42 · 34 · 100 (tire os zeros e ponha de volta). 42 · 34 = 1 260 + 168 = 1 428: 142 800. Do mesmo jeito 38 · 34 = 1 140 + 152 = 1 292: 129 200.",
+     "visual": {
+      "tipo": "diagrama",
+      "nome": "sirene-no-circulo",
+      "rotulos": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "vf = 17 m/s"
+      ]
+     }
+    },
+    {
+     "titulo": "Achando vf: a velocidade da sirene (2 de 2)",
+     "texto": "142 800 − 420 · vf = 129 200 + 380 · vf. Some 420 · vf nos dois lados, para o vf sair da esquerda: 142 800 = 129 200 + 380 · vf + 420 · vf = 129 200 + 800 · vf (380 + 420 = 800).\nTire 129 200 dos dois lados: 13 600 = 800 · vf. Divida por 800: 136 ÷ 8 = 17, pois 8 · 17 = 136. vf = 17 m/s."
+    },
+    {
+     "titulo": "Volta na equação",
+     "texto": "tra = 0,8 · 17 · 17 ÷ 1,7. 17 · 17 = 170 + 119 = 289. 0,8 · 289 = 8 · 289 ÷ 10 = 2 312 ÷ 10 = 231,2.\n231,2 ÷ 1,7: multiplico os dois por 10 e fica 2 312 ÷ 17. 17 · 100 = 1 700 e sobram 612. 17 · 30 = 510 e sobram 102; 17 · 6 = 102. Então 100 + 30 + 6 = 136 N.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "As letras",
+      "cabecalho": [
+       "Letra",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "cte",
+        "135 660 (420 · 323, com 323 = 340 − 17)"
+       ],
+       [
+        "vf",
+        "17 m/s"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Volta na equação (2 de 2)",
+     "texto": "Resposta: alternativa E. Conferindo: 340 − 17 = 323 e 340 + 17 = 357; cte = 420 · 323 = 135 660 (420 · 300 = 126 000 e 420 · 23 = 9 660) = 380 · 357; fe = 135 660 ÷ 340 = 399 Hz."
+    },
+    {
+     "titulo": "Questão parecida? Faça assim",
+     "texto": "Pista: \"duas frequências, máxima e mínima, de fonte em círculo\" → monte máx · (vsom − vf) = mín · (vsom + vf); o fe some. Com vf, tração = massa · vf · vf ÷ raio.",
+     "visual": {
+      "tipo": "tabela",
+      "titulo": "A receita",
+      "cabecalho": [
+       "Passo",
+       "Nesta questão"
+      ],
+      "linhas": [
+       [
+        "1. Tabela do que eu tenho",
+        "0,8 kg; fio 1,7 m; 420 e 380 Hz; 340 m/s"
+       ],
+       [
+        "2. Equação em letras",
+        "tra = 0,8 · vf · vf ÷ 1,7"
+       ],
+       [
+        "3. Uma letra por vez",
+        "cte = fe · 340; vf = 17 m/s"
+       ]
+      ]
+     }
+    }
+   ],
+   "checagem": {
+    "pergunta": "Uma fonte de 380 Hz vem na direção de um ouvinte parado a 17 m/s (som a 340 m/s). Qual frequência o ouvinte percebe?",
+    "opcoes": [
+     "400 Hz",
+     "380 Hz",
+     "362 Hz",
+     "323 Hz"
+    ],
+    "certa": "400 Hz",
+    "resposta": "Chegando: 340 − 17 = 323; 380 · 340 ÷ 323 = 129 200 ÷ 323 = 400 Hz."
+   },
+   "seuErro": null
+  }
+ }
+]
