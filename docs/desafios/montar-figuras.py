@@ -125,9 +125,18 @@ def figura_2():
     f.rotulo((0.5 * k, 0), '1', 0, -8)
     f.rotulo((2 * k, 0), '2', 0, -8)
     f.rotulo((4.5 * k, 0), '3', 0, -8)
+    # raio de cada círculo, com o valor do enunciado (o desenho não está em escala)
+    ang = math.radians(35)
+    f.linha(O, (O[0] + R * math.cos(ang), O[1] + R * math.sin(ang)))
+    f.rotulo((O[0] + R * 0.5 * math.cos(ang), O[1] + R * 0.5 * math.sin(ang)), '23', 4, -12)
+    c = (2 * k, h / 2)
+    ang2 = math.radians(145)
+    f.ponto(c, '', 0, 0)
+    f.linha(c, (c[0] + r * math.cos(ang2), c[1] + r * math.sin(ang2)))
+    f.rotulo((c[0] + r * 0.5 * math.cos(ang2), c[1] + r * 0.5 * math.sin(ang2)), '11', -24, -4)
     f.rotulo((O[0] - R * 0.78, h + R * 0.72), 'Ω', 0, 0, 22)
     f.rotulo((2 * k - r * 0.95, h / 2 + r * 0.8), 'ω', 0, 0, 20)
-    return f.svg(), 'Fora de escala: os raios desenhados não são 23 e 11. Os números 1, 2, 3 são as partes PM, MN, NQ.'
+    return f.svg(), 'Fora de escala: os raios desenhados não medem 23 e 11 de verdade. Os números 1, 2, 3 são as partes PM, MN, NQ.'
 
 
 def figura_3():
