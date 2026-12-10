@@ -26,3 +26,4 @@ metadata:
 - Regra de três composta: mostrar antes "cães × gramas × dias = ração" e dividir antes por agora explica por que as inversas ficam do lado dos dias (`montar-leva-17.py`).
 - Cone ou pirâmide semelhante: calcular altura e lado do sólido menor e aplicar a fórmula direto; dispensa o "cubo da razão" (`montar-leva-15.py`).
 - Enunciado com 2 tabelas e 700+ letras cabe no 1º quadro com texto 16,5px e tabela 15,5px (`montar-leva-13.py`); 18px estoura.
+- Desenho em escala com detalhe pequeno (cantos sujos de 18 px): recortar o viewBox (`svg('55 0 280 222', ...)`) e borda vermelha fina; `desenho()` fixa 390 de largura e deixa o detalhe invisível. Só arcos com M L (polígono de `arco_pontos`), sem `A` (lousa). Ver `montar-leva-19.py`.

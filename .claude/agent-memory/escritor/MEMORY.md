@@ -1,2 +1,3 @@
 - [Aula em blocos de papel](aula-em-blocos-papel.md) — exec do gerador antigo; limites da lousa; db-guard no conversor
 - [Questão real no nível Cume](cume-lote-de-questao-real.md) — PDF via PyMuPDF; listar telas da lousa; gabarito por força bruta
+- [Desafios de geometria (piloto)](desafios-geometria-piloto.md) — âncoras HMMT geo; conferir em Python; gabarito fora do repo

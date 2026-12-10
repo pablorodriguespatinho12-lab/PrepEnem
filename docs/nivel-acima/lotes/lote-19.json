@@ -1,0 +1,14 @@
+[
+  {
+    "id": "d2-banco-mat-cob-01",
+    "nome": "mat-cob-01",
+    "enunciado": "Um robô aspirador redondo, de raio 20 cm, limpa uma sala quadrada de 2 m de lado. Ele passa por todo o resto do chão, com a borda encostando nas paredes, mas, por ser redondo, nunca alcança o fundo dos 4 cantos. Uma migalha cai num ponto qualquer do chão, ao acaso. Use π = 3.\nA probabilidade de a migalha cair num lugar que o robô não alcança é de",
+    "A": "0,25%",
+    "B": "1%",
+    "C": "3%",
+    "D": "4%",
+    "E": "0,75%",
+    "resposta": "B",
+    "explicacao": "Sala 200 × 200 = 40 000 cm². Em cada canto, o quadradinho de lado 20 (o raio) tem 20 × 20 = 400; o robô limpa 1/4 do círculo = 3 × 20 × 20 ÷ 4 = 300; sujo = 100 por canto; 4 cantos = 400. Chance = 400 ÷ 40 000 = 1/100 = 1%. A frase do enunciado foi ajustada: antes dizia 'Ele anda encostado nas paredes' (ambíguo entre borda e centro)."
+  }
+]

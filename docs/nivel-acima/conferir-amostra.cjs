@@ -36,6 +36,12 @@ const FOLGA = 14;
         if (reduziu && !fracs.some(([a, b]) => a.includes('÷') && b.includes('÷'))) out.push('simplificou sem mostrar ÷ em cima e embaixo');
       }
       if (!s.querySelector('.al') && /raiz de \d|√\s?\d/.test(s.textContent) && !s.querySelector('.rz')) out.push('raiz escrita sem o desenho (.rz)');
+      // Regra 59 (Pablo, 09/12/2026): papel parado, sem verbo de clicar nem palpite inventado do aluno.
+      const proibida = s.textContent.match(/\b(aperte|clique|toque (aqui|no|na))\b|você pensou|você achou|seu jeito|veja o robô/i);
+      if (proibida) out.push(`frase proibida (regra 59): "${proibida[0]}"`);
+      // Regra 60 (Pablo, 10/12/2026): letra repetida se junta (t², 3t²), só a definição "t² é t × t" pode.
+      const solta = s.textContent.replace(/[²2] é \p{L} × \p{L}/gu, '').match(/(?<!\p{L})(\p{L}) × (?:\d+ × )?\1(?!\p{L})/u);
+      if (solta) out.push(`letra repetida solta (regra 60): "${solta[0]}", escreva com ²`);
       return out;
     }, FOLGA);
     r.forEach((x) => achados.push(`quadro ${i + 1}: ${x}`));

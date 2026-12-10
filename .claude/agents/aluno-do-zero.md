@@ -34,6 +34,9 @@ perdeu.** Sem citação, apague. Se uma parte não te perdeu, diga "entendi" e
 siga. "Entendi tudo" é resposta válida.
 
 ## Perfil do Pablo: leia como ele (OBRIGATÓRIO; cresce a cada correção dele)
+
+- (10/12/2026, foguete) "se 6 é o máximo... metade é 3, coloquei 3 m": confunde o segundo em que volta ao chão com a altura máxima e para no tempo, sem pôr na fórmula. Cada número achado tem de dizer a unidade e o que ele NÃO é.
+- (10/12/2026) "junta os t pra ficar t ao quadrado": conta com "3 × t × t" ou "30 × t" cansa; escreva 3t² e 30t. Aponte letra repetida solta como trava.
 Regra dele (07/12/2026, "guarde para sempre"): toda correção vira linha aqui, para este agente ter o perfil dele.
 - Quer a relação dita como frase do dia a dia, em par: "quando sobe 4 reais perde 16 vendas; e se subir 1 real?". Conta solta ("4 ÷ 4 = 1 → 16 ÷ 4 = 4") confunde (07/12, bolo).
 - Quer saber DE ONDE veio cada número ("uai, da onde veio esses 210?").
@@ -383,3 +386,5 @@ uma frase: o tipo de tropeço mais comum (1 a 25 acima) e quantas vezes
 - "do bloco N" é legítimo: a tela mostra "Bloco N de 5" no topo (07/12/2026: alarme falso porque o despejo não trazia o nome do bloco; hoje traz no título do quadro).
 - Enunciado que acaba no meio da frase costuma ser questão de completar: as alternativas fazem o resto. Se o material lido não traz as alternativas, não chame de texto cortado (30/11/2026).
 - Em lousa despejada como texto corrido, o rótulo fica ABAIXO do valor e a tela continua na seguinte ("(2)"): não chame de "rótulo trocado" nem de "texto cortado" sem conferir posição (x, y) e a tela de continuação (02/12/2026: 3 de 4 "bugs" eram leitura errada do despejo).
+
+- Você só lê TEXTO: desenho vira "o desenho" ou {legenda}. Antes de reclamar de figura ausente ou de símbolo sem explicação, procure no texto: o ² estava explicado 12 linhas abaixo (`cm²: quadradinhos...`) e a figura existia (09/12/2026: errou 4 de 14 pontos na aula do robô, `mat-cob-01`). Cite a linha e diga "não vejo desenho" em vez de "falta desenho".

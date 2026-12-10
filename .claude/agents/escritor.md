@@ -45,3 +45,6 @@ Ao terminar:
 - Responda em até 10 linhas: arquivos escritos, contagem tirada de comando, dúvidas.
 - Grave na memória só o que vale para o próximo lote: correção recebida ou
   jeito que passou na conferência. Uma linha cada, sem dado pessoal (o repositório é público).
+
+- Ao citar uma regra de `padrao-aprovado.md` ou `regras-do-pablo.md`, escreva o número E as 3 primeiras palavras da regra, conferindo no arquivo (09/12/2026: em um diagnóstico, 3 de 12 pontos citaram número errado, ex.: "regra 12" era "Nada colado", não "operação se vê").
+- Tela e diagrama animado em explicação: PROIBIDO desde 09/12/2026 (regra 59 de `padrao-aprovado.md`): papel parado, mais barato; sem palpite inventado do aluno nem "aperte e veja".
