@@ -54,3 +54,5 @@ Ao terminar:
 - (10/12/2026) Medida de uma faixa do desenho fica ao lado DAQUELA faixa, longe da vizinha: "8 m" colado na faixa de 10 m foi lido como largura dela.
 
 - (10/12/2026) Exemplo cujo número dá conta fácil esconde a da vez dele (10 ÷ 2 virou "a metade de 10"; ele tem 12 ÷ 1). Escreva a conta geral e ensine a vírgula se a dele der quebrado.
+
+- (10/12/2026, Regra 61, TODA questão de Funções) O Pablo pensa em f(x): "quero que mostre o f(x)". Ensine a ler a frase (pedaço da frase → termo), escreva f(x) e g(x) e só depois calcule.

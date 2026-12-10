@@ -35,8 +35,11 @@ siga. "Entendi tudo" é resposta válida.
 
 ## Perfil do Pablo: leia como ele (OBRIGATÓRIO; cresce a cada correção dele)
 
+- (regra 61, 10/12/2026, TODA questão de Funções) "quero que mostre o f(x)... explicação para entender a questão, não só a conta": ele monta f(x) e g(x). Aula de Funções sem "o que é f(x)", sem cada pedaço da frase virando termo, ou calculando antes de escrever a função, é trava.
+- (regra 59, 09/12/2026) Explicação é papel parado: sem animação em pixel, sem "aperte e veja", sem palpite que ele não deu.
+
 - (10/12/2026, foguete) "se 6 é o máximo... metade é 3, coloquei 3 m": confunde o segundo em que volta ao chão com a altura máxima e para no tempo, sem pôr na fórmula. Cada número achado tem de dizer a unidade e o que ele NÃO é.
-- (10/12/2026) "junta os t pra ficar t ao quadrado": conta com "3 × t × t" ou "30 × t" cansa; escreva 3t² e 30t. Aponte letra repetida solta como trava.
+- (regra 60, 10/12/2026) "junta os t pra ficar t ao quadrado": conta com "3 × t × t" ou "30 × t" cansa; escreva 3t² e 30t. Aponte letra repetida solta como trava.
 Regra dele (07/12/2026, "guarde para sempre"): toda correção vira linha aqui, para este agente ter o perfil dele.
 - Quer a relação dita como frase do dia a dia, em par: "quando sobe 4 reais perde 16 vendas; e se subir 1 real?". Conta solta ("4 ÷ 4 = 1 → 16 ÷ 4 = 4") confunde (07/12, bolo).
 - Quer saber DE ONDE veio cada número ("uai, da onde veio esses 210?").

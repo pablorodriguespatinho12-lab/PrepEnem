@@ -237,3 +237,5 @@ então ainda não conta como piloto com no máximo 1 trava.
 **Regra 59 (Pablo, 09/12/2026, robô aspirador `d2-banco-mat-cob-01`):** explicação SEMPRE em papel parado. Nada de animação em pixel nem verbo de clicar ("aperte e veja"); nunca "Você pensou..." com palpite que o aluno não deu. Varredura no banco em 09/12: 6 de 44 questões `d2-banco-mat-*` têm diagrama animado (cob-01, 02, 03, 04, p26-01, p26-02) e 4 de 44 dizem "Aperte" (cob-01, cob-04, p26-01, p26-02); só cob-01 foi refeita.
 
 **Regra 60 (Pablo, 10/12/2026, foguete `d2-banco-mat-p26-13`):** junte as letras: **t²**, **3t²**, **30t**, nunca "3 × t × t". "t² é t × t" aparece só uma vez, como definição. Trava: `conferir-amostra.cjs`.
+
+**Regra 61 (Pablo, 10/12/2026, planos de celular; vale para TODA questão de Funções):** a aula ensina a ENTENDER a questão, não só a conta: quadro "o que é f(x)", cada pedaço da frase ao lado do que vira na função, e a função escrita (f(x), g(x)) antes de calcular.

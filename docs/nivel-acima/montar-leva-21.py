@@ -165,45 +165,55 @@ def comeco(nome_a, valor_a, minuto_a, nome_b, minuto_b):
         rotulo(105, 196, minuto_a, 15), rotulo(285, 196, minuto_b, 15), largura=430)
 
 
+def frases(linhas):
+    """Duas colunas: o pedaço da frase e o que ele vira na função."""
+    corpo = ''.join(f'<tr><td style="text-align:left;padding:7px 14px">{a}</td>'
+                    f'<td style="text-align:left;padding:7px 14px"><b>{b}</b></td></tr>' for a, b in linhas)
+    return f'<table style="margin:10px auto;border-collapse:collapse">{corpo}</table>'
+
+
+def grande(t):
+    return f'<div style="font-size:30px;margin:14px 0">{t}</div>'
+
+
 planos = [
     do_lote('mat-jun-fun-02'),
     ('o desenho', comeco('plano A', 'R$ 50', 'e R$ 0,50 por minuto', 'plano B', 'R$ 0,90 por minuto')
-     + 'antes do 1º minuto: A já cobra, B não<br>depois, cada minuto de B custa <b>mais caro</b><br>'
-       'quer: os <b>minutos</b> em que os dois <b>empatam</b>'),
+     + 'quer: os <b>minutos</b> em que os dois <b>custam igual</b>'),
+    ('o que é f(x)', '<b>x</b>: o que você <b>não sabe</b> e pode mudar. Aqui, os <b>minutos</b>'
+     + grande('f(x)')
+     + 'lê "f de x": o <b>preço</b> da conta de quem falou x minutos<br><br>'
+       'é uma máquina: entra o <b>minuto</b>, sai o <b>preço</b>'),
     ('outro caso, para aprender', 'a conta do seu fica com você. Este é <b>parecido</b>: alugar bicicleta<br><br>'
      '<b>plano A:</b> R$ 18 por mês e mais R$ 0,20 por minuto<br><br>'
      '<b>plano B:</b> sem mensalidade, R$ 0,80 por minuto<br><br>'
      'com quantos minutos os dois custam igual?'),
-    ('a largada', comeco('plano A', 'R$ 18', 'e R$ 0,20 por minuto', 'plano B', 'R$ 0,80 por minuto')
-     + 'na largada você paga <b>R$ 18 a mais</b> no A'),
-    ('um minuto', 'em <b>centavos</b> fica sem vírgula: R$ 1 são 100 centavos<br>'
-     'você pedala 1 minuto: A cobra <b>20</b>, B cobra <b>80</b>'
-     + contas(('B cobra a mais', [('D', '80 − 20'), ('D', '<b>60 centavos</b>')]))
-     + 'a cada minuto, B <b>chega 60 centavos mais perto</b> do A'),
-    ('quanto falta o B alcançar', 'os R$ 18 da largada, em centavos'
-     + contas(('largada', [('L', '18 × 100'), ('L', '<b>1 800 centavos</b>')]))
-     + 'em 2 minutos chega 2 × 60 = 120<br>em 10 minutos chega 10 × 60 = 600<br>falta chegar em <b>1 800</b>'),
-    ('quantos minutos', '<b>M</b>: os minutos. <b>60M</b> é 60 vezes M'
-     + contas(('empatar', [('60M', '1 800'), ('M', fr(1800, 60))]),
-              ('cima e baixo por 10', [('M', f"{fr('1800 ÷ 10', '60 ÷ 10')} = {fr(180, 6)}")]),
-              ('6 × 30 = 180', [('M', '<b>30 minutos</b>')]))
-     + '30 é <b>tempo</b>, não é o preço'),
-    ('tira-prova: plano A', '30 minutos, em reais'
-     + contas(('minutos', [('30 × 20', '600 centavos'), ('em reais', fr(600, 100) + ' = 6')]),
-              ('plano A', [('A', '18 + 6'), ('A', '<b>R$ 24</b>')]))),
-    ('tira-prova: plano B', contas(('minutos', [('30 × 80', '2 400 centavos'), ('em reais', fr(2400, 100) + ' = 24')]),
-                                   ('plano B', [('B', '<b>R$ 24</b>')]))
-     + 'os dois dão <b>R$ 24</b>: empate'),
-    ('agora o seu', 'A: <b>R$ 50</b> e mais <b>R$ 0,50</b> por minuto<br>B: <b>R$ 0,90</b> por minuto<br><br>'
-     '<b>1.</b> quantos centavos B cobra a mais por minuto?<br><br><b>2.</b> a largada em centavos?<br><br>'
-     '<b>3.</b> quantos minutos para alcançar tudo?<br><br>faça no papel e marque a alternativa'),
-    ('só depois de tentar', contas(('por minuto', [('D', '90 − 50 = 40')]),
-                                   ('largada', [('L', '50 × 100 = 5 000')]),
-                                   ('empatar', [('40M', '5 000'), ('M', fr(5000, 40)),
-                                                ('M', f"{fr('5000 ÷ 10', '40 ÷ 10')} = {fr(500, 4)}"),
-                                                ('M', '<b>125 minutos</b>')]))
-     + '500 é 400 + 100<br>400 ÷ 4 = 100 e 100 ÷ 4 = 25: 100 + 25 = 125<br><b>alternativa B</b>'),
+    ('a frase vira função: plano A', frases([('R$ 18 por mês', '18, sozinho'),
+                                            ('mais', '+'),
+                                            ('R$ 0,20 por minuto', '0,20x')])
+     + grande('f(x) = 18 + 0,20x')
+     + '<b>sozinho</b>: paga uma vez só<br><b>com x</b>: repete a cada minuto'),
+    ('a frase vira função: plano B', frases([('sem mensalidade', 'nada sozinho'),
+                                            ('R$ 0,80 por minuto', '0,80x')])
+     + grande('g(x) = 0,80x')
+     + 'o nome <b>g</b> é só para não confundir com o <b>f</b> do plano A'),
+    ('"custam o mesmo" vira =', frases([('plano A', 'f(x)'), ('custa o mesmo que', '='), ('plano B', 'g(x)')])
+     + grande('18 + 0,20x = 0,80x')
+     + 'achar o x é achar os <b>minutos</b> do empate'),
+    ('juntar os x de um lado', contas(('tirar 0,20x dos dois', [('18', '0,80x − 0,20x'), ('18', '0,60x')]),
+                                      ('dividir', [('x', fr(18, '0,60'))]),
+                                      ('os dois × 100', [('x', fr(1800, 60)), ('x', '<b>30 minutos</b>')]))),
+    ('tira-prova', contas(('plano A', [('f(30)', '18 + 0,20 × 30'), ('f(30)', '18 + 6 = <b>R$ 24</b>')]),
+                          ('plano B', [('g(30)', '0,80 × 30'), ('g(30)', '<b>R$ 24</b>')]))
+     + '<b>f(30)</b>: o preço do plano A com 30 minutos<br>deu igual nos dois: está certo'),
+    ('agora o seu', '<b>1.</b> escreva o f(x) do plano A<br><br><b>2.</b> escreva o g(x) do plano B<br><br>'
+     '<b>3.</b> "custam o mesmo": iguale<br><br><b>4.</b> junte os x de um lado e ache o x<br><br>'
+     'faça no papel e marque a alternativa'),
+    ('só depois de tentar', contas(('funções', [('f(x)', '50 + 0,50x'), ('g(x)', '0,90x')]),
+                                   ('iguais', [('50 + 0,50x', '0,90x'), ('50', '0,40x')]),
+                                   ('dividir', [('x', f"{fr(50, '0,40')} = {fr(5000, 40)}"), ('x', '<b>125 minutos</b>')]))
+     + '<b>alternativa B</b>'),
 ]
-gravar('mat-jun-fun-02', 'Dois planos: quando empatam, no papel', planos,
-       [('A questão', 2), ('Outro caso', 2), ('Alcançar', 2), ('Os minutos', 1), ('Tira-prova', 2),
+gravar('mat-jun-fun-02', 'Dois planos: montar f(x), no papel', planos,
+       [('A questão', 2), ('O que é f(x)', 2), ('A frase vira função', 2), ('O empate', 3),
         ('Sua vez', 1), ('Conferir', 1)])
