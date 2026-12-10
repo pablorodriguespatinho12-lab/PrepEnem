@@ -356,5 +356,6 @@ if __name__ == '__main__':
     except SystemExit:
         raise
     except Exception as erro:  # gancho nunca trava o chat, mas também não finge que conferiu
-        print(f'[fiscal] não consegui conferir: {type(erro).__name__}: {erro}', file=sys.stderr)
+        # na saída normal: com código 0, o que vai para a saída de erro não aparece no chat
+        print(f'[fiscal] não consegui conferir, avise o Pablo: {type(erro).__name__}: {erro}')
         sys.exit(0)
