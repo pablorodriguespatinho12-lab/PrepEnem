@@ -24,7 +24,8 @@ printf '%s' "$CMD" | grep -q 'DB_CONFIRMED=1' && exit 0
 TOUCHES_DB=""
 printf '%s' "$CMD" | grep -qE 'prisma[[:space:]]+(db[[:space:]]+(push|pull|execute|seed)|migrate|studio)' && TOUCHES_DB="comando prisma"
 printf '%s' "$CMD" | grep -qE '(^|[;&|[:space:]])psql([[:space:]]|$)' && TOUCHES_DB="psql"
-printf '%s' "$CMD" | grep -qE '(tsx|ts-node|node)[[:space:]]+[^[:space:]]*scripts/' && TOUCHES_DB="script em scripts/"
+printf '%s' "$CMD" | grep -qE '(tsx|ts-node|node|bun|deno)[[:space:]]+([^;&|]*[[:space:]/="])?scripts/' && TOUCHES_DB="script em scripts/"
+printf '%s' "$CMD" | grep -qE 'cd[[:space:]]+[^;&|]*scripts(/[^;&|[:space:]]*)?[[:space:]]*(&&|;).*(tsx|ts-node|node|bun|deno)[[:space:]]' && TOUCHES_DB="script rodado de dentro de scripts/"
 
 [ -z "$TOUCHES_DB" ] && exit 0
 

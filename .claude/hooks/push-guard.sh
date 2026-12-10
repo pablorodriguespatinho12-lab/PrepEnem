@@ -20,6 +20,7 @@ command -v jq >/dev/null 2>&1 || exit 0
 INPUT=$(cat)
 CMD=$(printf '%s' "$INPUT" | jq -r '.tool_input.command // empty' 2>/dev/null)
 [ -z "$CMD" ] && exit 0
+CMD=$(printf '%s' "$CMD" | sed -E 's/git([[:space:]]+-C[[:space:]]+[^[:space:]]+)+/git/g')
 
 printf '%s' "$CMD" | grep -qE '(^|[;&|[:space:]])git[[:space:]]+push([[:space:]]|$)' || exit 0
 
