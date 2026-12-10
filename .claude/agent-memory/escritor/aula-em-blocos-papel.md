@@ -29,3 +29,6 @@ metadata:
 - Desenho em escala com detalhe pequeno (cantos sujos de 18 px): recortar o viewBox (`svg('55 0 280 222', ...)`) e borda vermelha fina; `desenho()` fixa 390 de largura e deixa o detalhe invisível. Só arcos com M L (polígono de `arco_pontos`), sem `A` (lousa). Ver `montar-leva-19.py`.
 - Alternativas que são gráficos: redesenhar os 5 em um único SVG no 1º quadro (`montar-leva-22.py`), conferir o texto do lote contra a página (lote do est-q trocava `]300, 400]` por `[300, 400]`), e o gráfico do exemplo tem forma DIFERENTE da resposta.
 - Enunciado do lote com "√3" ou "[IMAGEM]": trocar por `.rz` (o conferidor exige no 1º quadro) e pela figura redesenhada da página em public/questoes-imagens (`montar-leva-23.py`).
+- Rótulo contra traço se confere por programa: bbox de cada `text` contra pontos de `getPointAtLength` (x `getScreenCTM`) de path/line; o conferidor não vê isso (leva 24).
+- Planificação de octaedro: nomear pontas em 3 pares contrários; pular de face troca 1 ponta pelo contrário, oposta troca as 3. Tronco de cone: completar o cone e tirar a ponta (`montar-leva-25.py`).
+- Rótulo no meio de linha tracejada (diâmetro "D = 10 cm"): abrir o vão pelo tamanho do texto; o conferidor dá 0 mesmo atravessado.

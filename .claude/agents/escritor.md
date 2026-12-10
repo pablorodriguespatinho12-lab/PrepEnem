@@ -52,3 +52,5 @@ Ao terminar:
 - (10/12/2026, planos de celular) Escreveu "B encosta 60 centavos no A": gíria nova usada antes de explicar. Em aula, use a palavra comum ("chega mais perto", "alcança") e explique no mesmo quadro.
 
 - (10/12/2026) Medida de uma faixa do desenho fica ao lado DAQUELA faixa, longe da vizinha: "8 m" colado na faixa de 10 m foi lido como largura dela.
+
+- (10/12/2026) Exemplo cujo número dá conta fácil esconde a da vez dele (10 ÷ 2 virou "a metade de 10"; ele tem 12 ÷ 1). Escreva a conta geral e ensine a vírgula se a dele der quebrado.

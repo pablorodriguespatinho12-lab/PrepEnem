@@ -1,0 +1,67 @@
+[
+  {
+    "id": "d2-banco-mat-p26-10",
+    "nome": "mat-esp-p10",
+    "enunciado": "Um tanque de água tem a forma de um cilindro com 2 m de raio e 5 m de altura. Só a parede lateral será pintada, sem o topo nem o fundo. Cada litro de tinta cobre 6 m². Use π = 3.\nA quantidade mínima de tinta necessária é de",
+    "A": "5 L",
+    "B": "20 L",
+    "C": "60 L",
+    "D": "10 L",
+    "E": "14 L",
+    "resposta": "D",
+    "imagem": null,
+    "explicacao": null
+  },
+  {
+    "id": "d2-escada-mat-jun-esp-01",
+    "nome": "mat-jun-esp-01",
+    "enunciado": "Um arquiteto fez a maquete de uma caixa d'água na escala 1 : 10: cada medida da maquete é 10 vezes menor que a real. A maquete, cheia, guarda 2 litros. Quantos litros guarda a caixa d'água de verdade?",
+    "A": "20 L",
+    "B": "200 L",
+    "C": "2 000 L",
+    "D": "20 000 L",
+    "E": "2 L",
+    "resposta": "C",
+    "imagem": null,
+    "explicacao": null
+  },
+  {
+    "id": "d2-escada-mat-jun-esp-02",
+    "nome": "mat-jun-esp-02",
+    "enunciado": "Uma piscina em forma de bloco retangular tem 10 m de comprimento, 5 m de largura e 2 m de profundidade. Ela é enchida até 80% da profundidade. Considerando que 1 m³ tem 1 000 litros, quantos litros de água ela recebe?",
+    "A": "100 000 L",
+    "B": "80 L",
+    "C": "8 000 L",
+    "D": "800 000 L",
+    "E": "80 000 L",
+    "resposta": "E",
+    "imagem": null,
+    "explicacao": null
+  },
+  {
+    "id": "cmoudnnw60036uoz9g3ui2n61",
+    "nome": "mat-esp-q-a",
+    "enunciado": "Num octaedro regular, duas faces são consideradas opostas quando não têm arestas, nem vértices em comum. Na figura, observa-se um octaedro regular e uma de suas planificações [IMAGEM], na qual há uma face colorida na cor cinza escuro e outras quatro faces numeradas. Qual(is) face(s) ficará(ão) oposta(s) à face de cor cinza escuro, quando o octaedro for reconstruído a partir da planificação dada?",
+    "A": "1, 2, 3 e 4",
+    "B": "1 e 3",
+    "C": "1",
+    "D": "2",
+    "E": "4",
+    "resposta": "E",
+    "imagem": "/questoes-imagens/cmoudnnw60036uoz9g3ui2n61-expandida.webp",
+    "explicacao": "A relação entre faces opostas é obtida ao montar a planificação do octaedro e identificar as faces sem aresta ou vértice em comum com a face cinza escuro."
+  },
+  {
+    "id": "cmoudnnwb0038uoz9voie5aoz",
+    "nome": "mat-esp-q-b",
+    "enunciado": "Uma pessoa comprou uma caneca para tomar sopa, conforme ilustração [IMAGEM]. Sabe-se que 1 cm³ = 1 mL e que o topo da caneca é uma circunferência de diâmetro (D) medindo 10 cm, e a base é um círculo de diâmetro (d) medindo 8 cm. Além disso, sabe-se que a altura (h) dessa caneca mede 12 cm (distância entre o centro das circunferências do topo e da base). Utilize 3 como aproximação para π. Qual é a capacidade volumétrica, em mililitro, dessa caneca?",
+    "A": "216",
+    "B": "408",
+    "C": "732",
+    "D": "2 196",
+    "E": "2 928",
+    "resposta": "C",
+    "imagem": "/questoes-imagens/cmoudnnwb0038uoz9voie5aoz-expandida.webp",
+    "explicacao": "A caneca tem forma de tronco de cone, então o volume é calculado pela fórmula correspondente usando D, d, h e π≈3."
+  }
+]

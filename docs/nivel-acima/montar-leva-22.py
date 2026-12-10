@@ -274,7 +274,7 @@ def barras(ys, inicio, valores, marcadas=0, numeros=False, largura=400, nomex=''
     partes = []
     for v in ys:
         y = base - v * escala
-        partes.append(rotulo(22, y + 5, v, 13))
+        partes.append(rotulo(18, y + 5, v, 13))
         if v:
             partes.append(tracejado(36, y, 380, y))
     partes += [seta(36, base, 390, base, w=1.5), seta(36, base, 36, 4, w=1.5)]

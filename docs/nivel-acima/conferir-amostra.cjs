@@ -42,6 +42,27 @@ const FOLGA = 14;
       // Regra 60 (Pablo, 10/12/2026): letra repetida se junta (t², 3t²), só a definição "t² é t × t" pode.
       const solta = s.textContent.replace(/[²2] é \p{L} × \p{L}/gu, '').match(/(?<!\p{L})(\p{L}) × (?:\d+ × )?\1(?!\p{L})/u);
       if (solta) out.push(`letra repetida solta (regra 60): "${solta[0]}", escreva com ²`);
+      // Pablo 09/12: rótulo nunca toca traço nem outro texto (checagem criada em 10/12/2026).
+      for (const svg of s.querySelectorAll('svg')) {
+        const sb = svg.getBoundingClientRect();
+        const textos = [...svg.querySelectorAll('text')].map((t) => [t.textContent, t.getBoundingClientRect()]);
+        const pontos = [];
+        for (const g of svg.querySelectorAll('path, line, rect, circle')) {
+          const n = g.getTotalLength(); const m = g.getScreenCTM();
+          for (let d = 0; d <= n; d += 1) {
+            const q = g.getPointAtLength(d);
+            pontos.push([q.x * m.a + q.y * m.c + m.e, q.x * m.b + q.y * m.d + m.f]);
+          }
+        }
+        textos.forEach(([s, c], k) => {
+          const y0 = c.top + c.height * 0.15, y1 = c.bottom - c.height * 0.1;
+          if (pontos.some(([x, y]) => x > c.left - 3 && x < c.right + 3 && y > y0 - 2 && y < y1 + 2)) out.push(`"${s}" toca traço`);
+          if (c.left < sb.left || c.right > sb.right || y0 < sb.top - 2 || y1 > sb.bottom + 2) out.push(`"${s}" cortado`);
+          textos.slice(k + 1).forEach(([s2, d]) => {
+            if (c.left < d.right + 3 && d.left < c.right + 3 && y0 < d.bottom - 3 && d.top + 3 < y1) out.push(`"${s}" sobre "${s2}"`);
+          });
+        });
+      }
       return out;
     }, FOLGA);
     r.forEach((x) => achados.push(`quadro ${i + 1}: ${x}`));
