@@ -15,3 +15,4 @@
 - 08/12: questão cmwz9ebf9000p12thg3zd8fad (campanha de marketing) não diz que as visualizações crescem junto com o investimento e dá 31,5 compradores; reescrever o enunciado sem mudar as alternativas.
 
 - Enunciado da questão cmoudnnxt003suoz9zpriwdpc (Estatística, imóveis) no banco diz "[300, 400]"; a prova traz "]300, 400]" e falta "do conjunto de" (achado em 10/12/2026, conferir na página antes de mudar).
+- Fiscal das regras ainda não lê `.claude/skills/*/referencias/*.md` (10/12/2026): incluir na próxima mudança do fiscal.

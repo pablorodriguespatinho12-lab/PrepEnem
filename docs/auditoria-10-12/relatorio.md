@@ -14,7 +14,7 @@ Travas de envio ao GitHub, de arquivo de senhas e do banco; aprovação gravada 
 tempo; envio barrado quando vem junto do commit.
 
 ## Ficaram
-`decisoes-prepenem` com ~700 linhas (dividir é uma frente própria); teste do plugin caveman sem medida;
+(a `decisoes-prepenem` foi dividida no mesmo dia: 699 para 316 linhas); teste do plugin caveman sem medida;
 configuração de compactação não conferida; README velho dos ganchos globais; teto das lições em linhas;
 descrição antiga da trava de ramo numa memória. A lista de permissões (`settings.json`) não foi tocada.
 
