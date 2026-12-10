@@ -14,6 +14,7 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
@@ -25,9 +26,13 @@ CAMINHO = re.compile(r'`((?:~/|\.claude/|app/|components/|lib/|scripts/|docs/|da
 HISTORIA = re.compile(r'(?i)não (há|existe|tem|crie)|sem (pasta|migra)|removid|apagad|existiam|foi tirad|vencid')
 COMUNS = set('para como mais quando antes depois cada sempre nunca esta este isso essa esse todo toda '
              'pablo dele deve fazer vale pode ainda entre sobre mesmo mesma então porque onde'.split())
-# (trava global, comando de mentira que ela TEM de barrar); nada é executado
+# (trava, comando de mentira que ela TEM de barrar). O comando só é lido pela trava, nunca executado.
 TRAVAS = [('branch-guard.sh', 'cd /tmp && git push --force origin x'),
-          ('secret-guard.sh', 'cd /tmp && git add .env')]
+          ('secret-guard.sh', 'cd /tmp && git add .env'),
+          ('destructive-guard.sh', 'cd /tmp && git reset --hard')]
+TRAVAS_DO_PROJETO = [('db-guard.sh', 'npx prisma db push'),
+                     ('push-guard.sh', 'git push'),              # num repositório sem commit novo
+                     ('commit-guard.sh', 'git commit -m x')]     # com a checagem de tipos marcada como falha
 
 
 def raiz_do_projeto(pasta):
@@ -202,14 +207,55 @@ def problemas(raiz):
         achados += [f'memória: o índice aponta para {a}, que não existe'
                     for a in re.findall(r'\]\(([^)#]+\.md)\)', indice) if not (mem / a).is_file()]
 
-    for trava, comando in TRAVAS:
-        arq = GLOBAL / 'hooks' / trava
-        if arq.is_file():
-            r = subprocess.run(['bash', str(arq)], input=json.dumps({'tool_input': {'command': comando}}),
-                               capture_output=True, text=True, cwd='/tmp', timeout=10)
-            if r.returncode != 2:
-                achados.append(f'TRAVA FURADA: {trava} deixou passar um comando perigoso de teste')
+    achados += problemas_das_travas(raiz)
     return sorted(set(achados))
+
+
+def ganchos_ligados(*arquivos):
+    """Texto só da parte de ganchos dos arquivos de configuração (o resto não é lido adiante)."""
+    texto = ''
+    for arq in arquivos:
+        if arq.is_file():
+            texto += json.dumps(json.loads(arq.read_text(encoding='utf-8')).get('hooks', {}))
+    return texto
+
+
+def cenario_das_travas(pasta):
+    """Repositório de mentira: nenhum commit novo e checagem de tipos marcada como falha."""
+    git = ['git', '-C', str(pasta), '-c', 'user.name=fiscal', '-c', 'user.email=fiscal@local',
+           '-c', 'commit.gpgsign=false', '-c', 'core.hooksPath=/dev/null']
+    for args in (['init', '-q', '-b', 'teste'], ['commit', '-q', '--allow-empty', '-m', 'x'],
+                 ['update-ref', 'refs/remotes/origin/teste', 'HEAD']):
+        subprocess.run(git + args, check=True, capture_output=True, timeout=10)
+    estado = pasta / 'node_modules' / '.cache' / 'prepenem-typecheck.state'
+    estado.parent.mkdir(parents=True)
+    estado.write_text('FAIL')
+
+
+def problemas_das_travas(raiz):
+    """Cada trava tem de existir, estar ligada na configuração e barrar o comando de teste."""
+    globais = ganchos_ligados(GLOBAL / 'settings.json')
+    todas = [(GLOBAL / 'hooks' / t, c, globais) for t, c in TRAVAS]
+    if raiz:
+        do_projeto = ganchos_ligados(raiz / '.claude' / 'settings.json', raiz / '.claude' / 'settings.local.json')
+        todas += [(raiz / '.claude' / 'hooks' / t, c, do_projeto) for t, c in TRAVAS_DO_PROJETO
+                  if t in do_projeto or (raiz / '.claude' / 'hooks' / t).is_file()]
+    achados = []
+    ambiente = {**os.environ, 'CC_BLOCK_LOG': os.devnull, 'CC_ALLOW_DESTRUCTIVE': '0'}
+    with tempfile.TemporaryDirectory() as temp:
+        pasta = Path(temp)
+        cenario_das_travas(pasta)
+        for arq, comando, ligados in todas:
+            if not arq.is_file():
+                achados.append(f'TRAVA SUMIU: {arq.name} não existe')
+                continue
+            if arq.name not in ligados:
+                achados.append(f'TRAVA DESLIGADA: {arq.name} existe mas nenhum gancho chama')
+            r = subprocess.run(['bash', str(arq)], input=json.dumps({'tool_input': {'command': comando}}),
+                               capture_output=True, text=True, cwd=pasta, env=ambiente, timeout=10)
+            if r.returncode != 2:
+                achados.append(f'TRAVA FURADA: {arq.name} deixou passar um comando perigoso de teste')
+    return achados
 
 
 def aceitos():
