@@ -54,6 +54,38 @@ def memoria_de(raiz):
     return GLOBAL / 'projects' / str(raiz).replace('/', '-') / 'memory' if raiz else None
 
 
+def blocos(linhas):
+    """Parágrafos e itens de lista (com as linhas de continuação), fora de código, tabela e cabeçalho."""
+    atual, codigo, cabecalho = [], False, bool(linhas) and linhas[0] == '---'
+    for n, linha in enumerate(linhas + ['']):
+        limpa = linha.strip()
+        if cabecalho:
+            cabecalho = n == 0 or limpa != '---'
+            continue
+        if limpa.startswith('```'):
+            codigo = not codigo
+            limpa = ''
+        if codigo:
+            continue
+        novo = re.match(r'([-*] |\d+\. |#|\|)', limpa)
+        if (not limpa or novo) and atual:
+            yield atual
+            atual = []
+        if limpa and not limpa.startswith(('#', '|', '@', '<')):
+            atual.append(linha)
+
+
+def frases_cortadas(linhas, indice=False):
+    """Texto que termina no ar, ou crase, negrito ou parêntese aberto e não fechado."""
+    for bloco in blocos(linhas):
+        texto = ' '.join(x.strip() for x in bloco)
+        sem_codigo = re.sub(r'`[^`]*`', '', texto)
+        no_ar = not indice and len(bloco[-1]) >= 60 and re.search(r'[a-zà-ú,]$', texto) and not re.search(r'https?://\S+$', texto)
+        aberto = texto.count('`') % 2 or sem_codigo.count('**') % 2 or sem_codigo.count('(') > sem_codigo.count(')')
+        if no_ar or aberto:
+            yield texto[-60:]
+
+
 def problemas(raiz):
     achados, frases = [], defaultdict(set)
     desligadas = {p.parent.name for p in (GLOBAL / 'skills-disabled').glob('*/SKILL.md') if '-' in p.parent.name}
@@ -81,6 +113,7 @@ def problemas(raiz):
                 chave = re.sub(r'\W+', ' ', frase).strip().lower()
                 if len(chave) > 60:
                     frases[chave].add(nome)
+        achados += [f'frase cortada ou aberta: {nome} termina em "...{f}"' for f in frases_cortadas(linhas)]
         if arq.name == 'SKILL.md' and len(linhas) > 500:
             achados.append(f'arquivo grande: {nome} passa de 500 linhas')
         if arq.name == 'CLAUDE.md':
@@ -91,6 +124,10 @@ def problemas(raiz):
     achados += [f'regra copiada: "{k[:50]}..." em {", ".join(sorted(v))}' for k, v in frases.items() if len(v) > 1]
 
     mem = memoria_de(raiz)
+    if mem and mem.is_dir():
+        for arq in mem.glob('*.md'):
+            achados += [f'frase cortada ou aberta: memória {arq.name} termina em "...{f}"'
+                        for f in frases_cortadas(arq.read_text(encoding='utf-8', errors='replace').split('\n'), arq.name == 'MEMORY.md')]
     if mem and (mem / 'MEMORY.md').is_file():
         indice = (mem / 'MEMORY.md').read_text(encoding='utf-8', errors='replace')
         if len(indice.split('\n')) > 200 or len(indice.encode()) > 25_000:
