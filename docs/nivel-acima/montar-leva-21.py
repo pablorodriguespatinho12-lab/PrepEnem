@@ -213,7 +213,12 @@ planos = [
                                    ('iguais', [('50 + 0,50x', '0,90x'), ('50', '0,40x')]),
                                    ('dividir', [('x', f"{fr(50, '0,40')} = {fr(5000, 40)}"), ('x', '<b>125 minutos</b>')]))
      + '<b>alternativa B</b>'),
+    ('tira-prova do seu', 'troque o x por 125 <b>nos dois</b> planos'
+     + contas(('metade de 125', [('0,50 × 125', '62,5')]),
+              ('plano A', [('f(125)', '50 + 62,5'), ('f(125)', '<b>R$ 112,50</b>')]),
+              ('plano B', [('g(125)', '0,90 × 125'), ('g(125)', '<b>R$ 112,50</b>')]))
+     + '90 × 125 = 11 250 centavos<br>no plano A não esqueça o <b>50</b>'),
 ]
 gravar('mat-jun-fun-02', 'Dois planos: montar f(x), no papel', planos,
        [('A questão', 2), ('O que é f(x)', 2), ('A frase vira função', 2), ('O empate', 3),
-        ('Sua vez', 1), ('Conferir', 1)])
+        ('Sua vez', 1), ('Conferir', 2)])

@@ -35,6 +35,7 @@ siga. "Entendi tudo" é resposta válida.
 
 ## Perfil do Pablo: leia como ele (OBRIGATÓRIO; cresce a cada correção dele)
 
+- (10/12/2026, planos) "deu 125 mas se eu trocar não dá igual": o tira-prova com decimal e dois lados trava. Toda aula de equação mostra o tira-prova também com o número DELE no bloco Conferir, os dois lados, um por linha.
 - (regra 61, 10/12/2026, TODA questão de Funções) "quero que mostre o f(x)... explicação para entender a questão, não só a conta": ele monta f(x) e g(x). Aula de Funções sem "o que é f(x)", sem cada pedaço da frase virando termo, ou calculando antes de escrever a função, é trava.
 - (regra 59, 09/12/2026) Explicação é papel parado: sem animação em pixel, sem "aperte e veja", sem palpite que ele não deu.
 
