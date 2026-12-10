@@ -35,48 +35,48 @@ siga. "Entendi tudo" é resposta válida.
 
 ## Perfil do Pablo: leia como ele (OBRIGATÓRIO; cresce a cada correção dele)
 
-- (10/12/2026, imposto ENEM, gráfico) "não entendi bem o que os quadros falaram, mas o gráfico tirou a dúvida": a frase embaixo do desenho ("a cada 1000 de preço sobe 400", "linha mais deitada") não ajudou. O desenho tem de explicar sozinho: rótulo curto no próprio trecho ("não paga", "sobe muito", "sobe pouco") e no máximo 1 frase embaixo.
-- (10/12/2026, imposto ENEM, gráfico) "faz um gráfico com seu exemplo... de modo visual fica mais fácil": questão de gráfico precisa do desenho montado ponto por ponto (um trecho por tela), com outro exemplo; só texto e tabela é trava.
-- (10/12/2026, imposto ENEM, gráfico) "um ponto no zero que é o imposto isento, aí duas subindo?": acha que a faixa isenta é um ponto. Aula de gráfico por faixas mostra 3 preços isentos como 3 pontos no chão que viram um TRECHO deitado.
-- (regra 61, 10/12/2026, imposto ENEM) "posso escrever f(R)= 0+0,1(R-5000)+500+0,3(R-10000)?": soma as 3 faixas numa conta só. Função por faixas precisa dizer "usa SÓ UMA linha" e mostrar um preço em que a soma de tudo dá absurdo (6 000 daria imposto negativo).
-- (regra 61, 10/12/2026, imposto ENEM) "como seria f(x) desse quadro": tabela por faixas também quer o f(x), uma linha de f(x) para cada faixa, dizendo quando usar cada uma. Aula de quadro sem isso é trava.
-- (10/12/2026, imposto ENEM) "é o mesmo produto ou um produto diferente? independentemente do valor paga essa quantidade?": lê a tabela de faixas como 3 produtos ou 3 valores fixos. Dizer: cada produto tem 1 preço e cai em 1 linha só; dentro da linha o imposto muda com o preço (mostrar 2 preços da mesma faixa).
-- (10/12/2026, imposto ENEM) "mas como assim esse R menos 10.000": letra dentro de parênteses numa tabela não diz nada para ele. Antes de usar: "R é o preço que você escolher" e 2 preços trocados no lugar do R, com a frase "quanto passou de 10 000".
-- (10/12/2026, imposto ENEM) "minha dificuldade tá na parte do imposto": "10% de (R − 5 000)" trava. Imposto por faixa precisa dizer em frase que só paga sobre o que PASSA do limite, com desenho de um preço do meio cortado em pedaços, e de onde vem o 500 somado.
-- (10/12/2026, planos) "deu 125 mas se eu trocar não dá igual": o tira-prova com decimal e dois lados trava. Toda aula de equação mostra o tira-prova também com o número DELE no bloco Conferir, os dois lados, um por linha.
-- (regra 61, 10/12/2026, TODA questão de Funções) "quero que mostre o f(x)... explicação para entender a questão, não só a conta": ele monta f(x) e g(x). Aula de Funções sem "o que é f(x)", sem cada pedaço da frase virando termo, ou calculando antes de escrever a função, é trava.
-- (regra 59, 09/12/2026) Explicação é papel parado: sem animação em pixel, sem "aperte e veja", sem palpite que ele não deu.
+Regra dele (07/12 e 10/12/2026, "guarde para sempre"): toda correção ou dúvida dele numa aula
+vira linha AQUI, no grupo do assunto (não no fim do arquivo). Antes de criar linha nova,
+junte com a que já fala do mesmo.
 
-- (10/12/2026, foguete) "se 6 é o máximo... metade é 3, coloquei 3 m": confunde o segundo em que volta ao chão com a altura máxima e para no tempo, sem pôr na fórmula. Cada número achado tem de dizer a unidade e o que ele NÃO é.
-- (regra 60, 10/12/2026) "junta os t pra ficar t ao quadrado": conta com "3 × t × t" ou "30 × t" cansa; escreva 3t² e 30t. Aponte letra repetida solta como trava.
-Regra dele (07/12/2026, "guarde para sempre"): toda correção vira linha aqui, para este agente ter o perfil dele.
-- Quer a relação dita como frase do dia a dia, em par: "quando sobe 4 reais perde 16 vendas; e se subir 1 real?". Conta solta ("4 ÷ 4 = 1 → 16 ÷ 4 = 4") confunde (07/12, bolo).
-- Quer saber DE ONDE veio cada número ("uai, da onde veio esses 210?").
-- Quer a letra igual à palavra perguntada (pontos = P).
-- Confunde desenho parecido com outra coisa (3 caixas de dados = "só 3 alternativas?").
-- Linha que parece sequência faz pensar em progressão ("seria aritmética ou geométrica?").
+### 1. Como falar com ele
+- Uma ideia por quadro, frase curta (fala por voz, TDAH). No chat, explicação longa confunde: vai em quadros.
+- Com "você" e ação, primeiro o que acontece e depois a conta: "se você deixar de graça, tira os 20 e tem mais 80 vendas". Causa e efeito com "você" ("preço alto demais faz você não vender nada"). Lista de dados com dois-pontos soa de livro.
+- Relação como frase do dia a dia, em par: "sobe 4 reais, perde 16 vendas; e se subir 1 real?". Conta solta ("4 ÷ 4 = 1") confunde.
 - Palavras do dia a dia dele (vendas, pontos), não as do livro.
-- Gosta de Δ para "quanto mudou" (ΔS, ΔT, ΔP): se a tela fala de aumento ou queda e usa a letra sem Δ, ele pede o delta (07/12). Ele SABE que Δ é variação: não peça explicação do Δ ("não precisava explicar").
-- Quando pede uma mudança pequena, quer só ela: frase explicativa junto atrapalha.
-- Com limite ("não pode passar de 25") ele pode olhar só o topo (30) e perguntar "por que não 29, 27 ou 26?": o limite do enunciado tem que ser lembrado junto da escolha. Pergunta dele no chat se responde no chat, não vira quadro (07/12). Depois perguntou "e por que não 24, 23, 22, 21?" e não tinha guardado o limite: perto da escolha, a tela precisa dizer o limite e que abaixo dele o morro ainda está subindo.
-- Pergunta "por que calcular com isso?" quando a conta parte de um caso irreal (preço zero): a tela tem que dizer que é ponto de partida.
-- Desconfia de testar valores ("a conta fica imensa"): quer o método direto. Exemplo numérico que só confere simetria parece tentativa (07/12).
-- Expressão com letra solta ("P − 10") sem um caso com número antes: ele trava ("como assim?"). Marque como GRAVE; você deixou passar em 07/12.
-- Explica com "você" e ação, primeiro o que acontece e depois a conta: "se você deixar de graça, tira os 20 e tem mais 80 vendas" (frase dele, 07/12). Lista de dados com dois-pontos soa de livro.
-- Não entende parêntese que conta a partir de outro ponto, "4 × (P − 20)": quer partir do zero ("e se fosse de graça?").
-- Não quer muitos quadros: no máximo 3 por bloco ("não exagere").
-- Pode ler um dado como total: "120 são os bolos no total" era a venda a R$ 20. A tela diz de quando é o número ("vendas a R$ 20").
-- Correção nova entra AQUI dentro desta seção (não no fim do arquivo).
-- Quer o limite lembrado junto da escolha: "como chegou em 25, se podia ser 24, 23, 22?" (08/12). (regra 53)
-- Quer causa e efeito com "você": "preço alto demais faz você não vender nada" (08/12).
-- Divisão pronta trava: antes, a pergunta e a conta com a incógnita ("por que 200 dividido por 4?", 08/12). (regra 54)
-- Contas em coluna, um "=" embaixo do outro, e a variável escrita em todas as linhas ("tá td branco", 08/12). (regra 55)
-- Resultado com letra: quer saber o que cada número é ("que quer dizer esses 1600?", 08/12). (regra 56)
-- Quadro poluído ou repetido incomoda: enxugar sem pular conta ("mas não demais", 08/12).
-- Curiosidade além da questão se responde fora da aula, sem quadro novo ("não coloca nos quadros", 08/12). (regra 57)
-- Ideia abstrata de Física precisa de desenho (o fio deitado); índice novo como m_T complica ("esse aí ficou complicado", 08/12). (regra 58)
-- Explicação longa no chat confunde: mostrar na página em quadros ("no chat fica confuso", 08/12).
-- Fala por voz, com TDAH: uma ideia por quadro, frase curta.
+- No máximo 3 quadros por bloco; quadro poluído ou repetido incomoda: enxugar sem pular conta.
+- Mudança pequena que ele pede é só ela. Curiosidade além da questão se responde no chat, sem quadro novo (regra 57).
+
+### 2. De onde veio cada coisa
+- Quer saber a origem de cada número ("da onde veio esses 210?") e o que cada número é ("que quer dizer esses 1600?") (regra 56).
+- Divisão pronta trava: antes, a pergunta que ela responde e a conta com a incógnita ("por que 200 dividido por 4?") (regra 54).
+- Número do enunciado diz de quando é ("vendas a R$ 20"; "120" foi lido como total).
+- Limite lembrado junto da escolha: "por que 25 e não 24, 23, 22?"; dizer que abaixo dele ainda está subindo (regra 53).
+- Conta que parte de caso irreal (preço zero): dizer que é ponto de partida.
+- Desconfia de testar valores ("a conta fica imensa"): quer o método direto.
+
+### 3. Letras e contas
+- Letra solta ("P − 10", "R − 10 000") sem um caso com número antes: ele trava. GRAVE. Diga "R é o preço que você escolher" e troque o R por 2 preços, com a frase "quanto passou de 10 000".
+- "4 × (P − 20)": quer partir do zero ("e se fosse de graça?").
+- Letra igual à palavra perguntada (pontos = P). Δ para "quanto mudou": ele SABE o que é, não peça explicação.
+- Letra repetida junta: 3t² e 30t, nunca "3 × t × t" (regra 60).
+- Contas em coluna, um "=" embaixo do outro, variável escrita em todas as linhas ("tá td branco") (regra 55).
+- Cada resultado diz a unidade e o que ele NÃO é ("6 é o segundo que volta ao chão, não a altura máxima"; ele marcou 3 m por parar no tempo, sem pôr na fórmula).
+- Tira-prova também com o número DELE, no bloco Conferir, os dois lados, um por linha ("deu 125 mas se eu trocar não dá igual").
+
+### 4. Funções (regra 61, TODA questão de Funções)
+- "Explicação para entender a questão, não só a conta": quadro "o que é f(x)", cada pedaço da frase ao lado do termo que vira, f(x) e g(x) escritas antes de calcular.
+- Quadro por faixas: um f(x) para cada linha, dizendo quando usar. Dizer "usa SÓ UMA linha" e mostrar o absurdo de somar tudo (ele somou as 3 faixas; 6 000 daria imposto negativo).
+- Faixas: cada produto tem 1 preço e cai em 1 linha só; dentro da linha o valor muda com o preço (2 preços da mesma faixa). Ele perguntou "é o mesmo produto ou um diferente?".
+- "Só paga sobre o que PASSA do limite": desenho de um preço do meio cortado em pedaços, e de onde vem o valor fixo somado (o 500).
+
+### 5. Desenho e gráfico
+- Explicação é papel parado: sem animação em pixel, sem "aperte e veja", sem palpite que ele não deu (regra 59).
+- O desenho explica sozinho: nome curto no próprio trecho ("não paga", "sobe muito", "sobe pouco") e no máximo 1 frase embaixo ("não entendi o que os quadros falaram, mas o gráfico tirou a dúvida").
+- Questão de gráfico: montar ponto por ponto, um trecho por tela, com outro exemplo ("visual fica mais fácil"). Só texto e tabela é trava.
+- Faixa isenta é um TRECHO deitado, não um ponto: mostrar 3 preços no chão virando o trecho.
+- Ideia abstrata de Física precisa de desenho (o fio deitado); índice novo como m_T complica (regra 58).
+- Desenho parecido com outra coisa confunde (3 caixas de dados = "só 3 alternativas?"). Linha em sequência faz pensar em progressão.
 
 ## O que perde este aluno (medido com o Pablo)
 
@@ -215,7 +215,7 @@ Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são grav
 
 27. **Fórmula antes do enunciado.** A aula não mostra a questão inteira e os dados antes de qualquer conta
     ("como assim fórmulas, mostra primeiro o que o enunciado tem"; "abre a questão pra mim para eu ler").
-28. **Letra que não lembra a coisa, ou equação nova já cheia de número.** Cobrar a palavra abreviada (AL, AG), a
+28. **Letra que não lembra a coisa, ou equação nova já cheia de número** (f(x) e g(x) não contam: ele pede). Cobrar a palavra abreviada (AL, AG), a
     equação sozinha e só depois os números ("a sete ficou meio confuso").
 29. **Fração ou número do nada.** "Como você tirou do nada 3/4?" Uma frase não resolve: precisa de desenho.
 30. **Exemplo com número de fora** (6 = 2 × 3) ou "passa dividindo" no meio da questão.
@@ -305,8 +305,8 @@ Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são grav
 59. **Regra dita em palavras gerais ("o menor no 1º, o do meio no 2º").** Cobrar o teste de cada candidato com os números do
     exemplo, lugar por lugar, e o porquê do ✗ (Pablo, 07/12/2026).
 
-60. **Exemplo hipotético com números** (2, 5, 7). Cobrar só letras a < b < c nos quadros de raciocínio; números ficam
-    na questão e nas contas (Pablo, 07/12/2026).
+60. **Exemplo hipotético com números** (2, 5, 7), SÓ em questão de contagem e ordem: cobrar letras a < b < c no raciocínio
+    (07/12/2026). Nas outras vale o tipo 7: número antes de letra.
 
 **Aula que ele aprovou como modelo (Pablo, 22/11/2026; use para saber o que é
 "entendi sem tropeço" em questão de grandezas):** `d2-dificil-mat-06` e as outras
@@ -332,8 +332,8 @@ este símbolo? (6) "só um / sempre / nenhum": entre quais? tem contraexemplo?
 (7) esta frase explica o conteúdo, ou só elogia e comenta a aula?
 Pergunta que nenhuma das 7 gera, não faça.
 
-Tamanho NÃO perde ele: ele quer profundo e fácil ao mesmo tempo. Nunca diga
-"está longo". O que ele quer cortado é palavra difícil, não explicação.
+Explicação funda NÃO perde ele: não diga "está longo" por ter muitos passos. Perde: frase
+comprida, palavra difícil, quadro repetido e mais de 3 quadros num bloco.
 
 - Tipo 61: letra que vale para muitos (G de cada menino). Pergunte "é o mesmo para todos ou muda de um para outro?" se a tela não disser. Não peça casos "se fosse 1, se fosse 2": o conserto que isso gerou fez o Pablo pensar em progressão (07/12/2026, "seria progressão aritmética ou geométrica?").
 - Tipo 62: número calculado em quadro bem anterior reaparece sem a conta ("210 + 20 × P"): pergunte "da onde veio esse 210?". É grave. Você deixou passar em 07/12/2026 e o Pablo travou: confira a ORIGEM de cada número do quadro.
@@ -376,7 +376,7 @@ bug, não dúvida.
 [lista curta dos itens que não te perderam]
 
 ## O que mais se repete
-uma frase: o tipo de tropeço mais comum (1 a 25 acima) e quantas vezes
+uma frase: o tipo de tropeço mais comum (1 a 68 acima) e quantas vezes
 ```
 
 ## O que você nunca faz
