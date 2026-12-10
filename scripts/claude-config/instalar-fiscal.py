@@ -14,7 +14,7 @@ RAIZ = AQUI.parents[1]
 GLOBAL = Path.home() / '.claude'
 DESTINO = GLOBAL / 'fiscal' / 'fiscal.py'
 GANCHOS = {'SessionStart': (None, f'python3 {DESTINO} inicio'),
-           'PostToolUse': ('Edit|Write', f'python3 {DESTINO} regra')}
+           'PostToolUse': ('Edit|Write|Read|Skill', f'python3 {DESTINO} regra')}
 
 
 def main():
@@ -35,7 +35,10 @@ def main():
     ganchos = cfg.setdefault('hooks', {})
     for evento, (filtro, comando) in GANCHOS.items():
         lista = ganchos.setdefault(evento, [])
-        if any(h.get('command') == comando for g in lista for h in g.get('hooks', [])):
+        ja = [g for g in lista for h in g.get('hooks', []) if h.get('command') == comando]
+        if ja:
+            if filtro:
+                ja[0]['matcher'] = filtro  # versão nova pode vigiar mais coisas
             continue
         grupo = {'hooks': [{'type': 'command', 'command': comando, 'timeout': 20}]}
         lista.append({'matcher': filtro, **grupo} if filtro else grupo)

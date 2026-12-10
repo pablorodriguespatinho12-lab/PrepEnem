@@ -2,9 +2,11 @@
 """Fiscal das regras do assistente. Vale em qualquer projeto e não gasta token quando está tudo certo.
 
   inicio   (gancho SessionStart)  confere e só fala se achar problema NOVO
-  regra    (gancho PostToolUse)   ao gravar regra, mostra as parecidas que já existem
+  regra    (gancho PostToolUse)   ao gravar regra, mostra as parecidas que já existem;
+                                  ao abrir pesquisa com mais de 90 dias, avisa que venceu
   tudo                            mostra todos os problemas, inclusive os já aceitos
   aceitar                         guarda os problemas de agora para não repetir o aviso
+  procurado                       anota que a busca por novidades foi feita hoje (lembra de novo em 30 dias)
 """
 import json
 import math
@@ -13,6 +15,7 @@ import re
 import subprocess
 import sys
 from collections import Counter, defaultdict
+from datetime import date
 from pathlib import Path
 
 CASA = Path.home()
@@ -54,6 +57,32 @@ def memoria_de(raiz):
     return GLOBAL / 'projects' / str(raiz).replace('/', '-') / 'memory' if raiz else None
 
 
+ULTIMA_BUSCA = GLOBAL / 'fiscal' / 'ultima-busca.txt'
+DIAS_ENTRE_BUSCAS = 30
+
+
+def marcar_busca():
+    ULTIMA_BUSCA.parent.mkdir(parents=True, exist_ok=True)
+    ULTIMA_BUSCA.write_text(date.today().isoformat())
+
+
+def lembrete_de_novidades():
+    """Uma linha a cada 30 dias. Nada é pesquisado sozinho: o Pablo decide."""
+    if not ULTIMA_BUSCA.is_file():
+        marcar_busca()  # começa a contar de hoje
+        return None
+    try:
+        dias = (date.today() - date.fromisoformat(ULTIMA_BUSCA.read_text().strip())).days
+    except ValueError:
+        marcar_busca()
+        return None
+    if dias <= DIAS_ENTRE_BUSCAS:
+        return None
+    return (f'[fiscal] Faz {dias} dias que não se procura novidade (Claude Code, estudos, ferramentas). Ofereça ao Pablo, na '
+            'caixinha, 1 busca curta sem agente: novidades da versão e até 3 coisas que resolvam problema real dele, com '
+            'link aberto; guardar em ~/.claude/novidades.md. Aceitando ou recusando, rode: python3 ~/.claude/fiscal/fiscal.py procurado')
+
+
 def blocos(linhas):
     """Parágrafos e itens de lista (com as linhas de continuação), fora de código, tabela e cabeçalho."""
     atual, codigo, cabecalho = [], False, bool(linhas) and linhas[0] == '---'
@@ -86,6 +115,42 @@ def frases_cortadas(linhas, indice=False):
             yield texto[-60:]
 
 
+VALIDADE_DIAS = 90  # palpite; escolha do Pablo em 10/12/2026: rever a fonte só quando for usar
+DATA_PESQUISA = re.compile(r'(?i)\b(?:pesquisa|pesquisado|(?:re)?conferid[oa]s?)\b[^\n]{0,40}?(\d{2})/(\d{2})/(\d{4})')
+
+
+def pesquisa_vencida(arq):
+    """Data (DD/MM/AAAA) da pesquisa do arquivo, se a mais nova já passou da validade."""
+    texto = arq.read_text(encoding='utf-8', errors='replace')
+    datas = []
+    for d, m, a in DATA_PESQUISA.findall(texto):
+        try:
+            datas.append(date(int(a), int(m), int(d)))
+        except ValueError:
+            continue
+    if datas and (date.today() - max(datas)).days > VALIDADE_DIAS:
+        return max(datas).strftime('%d/%m/%Y')
+    return None
+
+
+def aviso_de_validade(entrada, raiz):
+    """Aviso para quando uma pesquisa vencida é aberta (arquivo lido ou skill carregada)."""
+    dados = entrada.get('tool_input', {})
+    if entrada.get('tool_name') == 'Skill':
+        nome = dados.get('skill', '')
+        candidatos = [base / 'skills' / nome / 'SKILL.md' for base in ([raiz / '.claude'] if raiz else []) + [GLOBAL]]
+        arq = next((c for c in candidatos if c.is_file()), None)
+    else:
+        arq = Path(dados.get('file_path', ''))
+    if not arq or arq.suffix != '.md' or not arq.is_file():
+        return None
+    quando = pesquisa_vencida(arq)
+    if not quando:
+        return None
+    return (f'[fiscal] A pesquisa em {curto(arq, raiz)} é de {quando} (mais de {VALIDADE_DIAS} dias). Se a tarefa depender '
+            'dela, reabra a fonte antes de confiar e escreva "reconferido em DD/MM/AAAA" no arquivo. Se não depender, siga.')
+
+
 def problemas(raiz):
     achados, frases = [], defaultdict(set)
     desligadas = {p.parent.name for p in (GLOBAL / 'skills-disabled').glob('*/SKILL.md') if '-' in p.parent.name}
@@ -114,6 +179,8 @@ def problemas(raiz):
                 if len(chave) > 60:
                     frases[chave].add(nome)
         achados += [f'frase cortada ou aberta: {nome} termina em "...{f}"' for f in frases_cortadas(linhas)]
+        if arq.name == 'CLAUDE.md' and pesquisa_vencida(arq):  # carrega sozinho, ninguém 'abre'
+            achados.append(f'pesquisa vencida: {nome}, de {pesquisa_vencida(arq)}; reconferir só se for usar')
         if arq.name == 'SKILL.md' and len(linhas) > 500:
             achados.append(f'arquivo grande: {nome} passa de 500 linhas')
         if arq.name == 'CLAUDE.md':
@@ -194,6 +261,12 @@ def main():
     raiz = raiz_do_projeto(entrada.get('cwd') or os.getcwd())
 
     if modo == 'regra':
+        if entrada.get('tool_name') in ('Read', 'Skill'):
+            aviso = aviso_de_validade(entrada, raiz)
+            if aviso:
+                print(json.dumps({'hookSpecificOutput': {'hookEventName': 'PostToolUse', 'additionalContext': aviso}},
+                                 ensure_ascii=False))
+            return
         dados = entrada.get('tool_input', {})
         arquivo = dados.get('file_path', '')
         novo = dados.get('new_string') or dados.get('content') or ''
@@ -207,6 +280,11 @@ def main():
                              ensure_ascii=False))
         return
 
+    if modo == 'procurado':
+        marcar_busca()
+        print('anotado')
+        return
+
     achados = problemas(raiz)
     if modo == 'aceitar':
         ACEITOS.parent.mkdir(parents=True, exist_ok=True)
@@ -218,6 +296,9 @@ def main():
         if novos:
             print(f'[fiscal] {len(novos)} problema(s) nas regras. Avise o Pablo em 1 linha e conserte se for pequeno:')
             print('\n'.join(novos[:5]))
+        lembrete = lembrete_de_novidades()
+        if lembrete:
+            print(lembrete)
     else:
         print('\n'.join(achados) or 'tudo certo')
         sys.exit(1 if achados else 0)
