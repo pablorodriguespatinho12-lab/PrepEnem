@@ -23,8 +23,8 @@ Celular: vale "só computador por enquanto". Papel parado: vale para explicaçã
 quadros: 18.
 
 ## Travas que ficam
-`python3 scripts/claude-config/medir-regras.py` (caminho quebrado e frase repetida; peguei um defeito
-plantado) e `node docs/nivel-acima/conferir-registro.cjs`.
+`scripts/claude-config/fiscal.py`, ligado em todos os chats por `instalar-fiscal.py` (9 de 9 casos com
+defeito plantado; leva 1,3 s) e `node docs/nivel-acima/conferir-registro.cjs`.
 
 Não pedi segunda opinião externa nem rodei o aluno cego com defeito plantado, para economizar.
 Cópia de antes: `~/backups-prepenem/instrucoes-antes-2026-12-10.tgz`.

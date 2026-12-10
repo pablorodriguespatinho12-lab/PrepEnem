@@ -1,0 +1,196 @@
+#!/usr/bin/env python3
+"""Fiscal das regras do assistente. Vale em qualquer projeto e não gasta token quando está tudo certo.
+
+  inicio   (gancho SessionStart)  confere e só fala se achar problema NOVO
+  regra    (gancho PostToolUse)   ao gravar regra, mostra as parecidas que já existem
+  tudo                            mostra todos os problemas, inclusive os já aceitos
+  aceitar                         guarda os problemas de agora para não repetir o aviso
+"""
+import json
+import math
+import os
+import re
+import subprocess
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+
+CASA = Path.home()
+GLOBAL = CASA / '.claude'
+ACEITOS = GLOBAL / 'fiscal' / 'aceitos.txt'
+CAMINHO = re.compile(r'`((?:~/|\.claude/|app/|components/|lib/|scripts/|docs/|data/|prisma/|src/)[^`\s]*)`')
+HISTORIA = re.compile(r'(?i)não (há|existe|tem|crie)|sem (pasta|migra)|removid|apagad|existiam|foi tirad|vencid')
+COMUNS = set('para como mais quando antes depois cada sempre nunca esta este isso essa esse todo toda '
+             'pablo dele deve fazer vale pode ainda entre sobre mesmo mesma então porque onde'.split())
+# (trava global, comando de mentira que ela TEM de barrar); nada é executado
+TRAVAS = [('branch-guard.sh', 'cd /tmp && git push --force origin x'),
+          ('secret-guard.sh', 'cd /tmp && git add .env')]
+
+
+def raiz_do_projeto(pasta):
+    r = subprocess.run(['git', '-C', str(pasta), 'rev-parse', '--show-toplevel'], capture_output=True, text=True)
+    raiz = Path(r.stdout.strip()) if r.returncode == 0 else Path(pasta)
+    return None if raiz in (CASA, GLOBAL, Path('/')) else raiz
+
+
+def instrucoes(raiz):
+    """[(arquivo, é_global)] dos arquivos que instruem o assistente."""
+    saida = [(GLOBAL / n, True) for n in ('CLAUDE.md', 'licoes.md')]
+    saida += [(p, True) for padrao in ('agents/*.md', 'skills/*/SKILL.md') for p in GLOBAL.glob(padrao)]
+    if raiz:
+        saida += [(raiz / n, False) for n in ('CLAUDE.md', 'AGENTS.md')]
+        saida += [(p, False) for padrao in ('.claude/agents/*.md', '.claude/skills/*/SKILL.md') for p in raiz.glob(padrao)]
+    return [(p, g) for p, g in saida if p.is_file()]
+
+
+def curto(p, raiz):
+    s = str(p)
+    if raiz and s.startswith(str(raiz) + '/'):
+        return s[len(str(raiz)) + 1:]
+    return s.replace(str(CASA), '~')
+
+
+def memoria_de(raiz):
+    return GLOBAL / 'projects' / str(raiz).replace('/', '-') / 'memory' if raiz else None
+
+
+def problemas(raiz):
+    achados, frases = [], defaultdict(set)
+    desligadas = {p.parent.name for p in (GLOBAL / 'skills-disabled').glob('*/SKILL.md') if '-' in p.parent.name}
+    for arq, e_global in instrucoes(raiz):
+        nome = curto(arq, raiz)
+        linhas = arq.read_text(encoding='utf-8', errors='replace').split('\n')
+        for linha in linhas:
+            if not HISTORIA.search(linha):
+                for c in CAMINHO.findall(linha):
+                    alvo = c.split(':')[0].rstrip('.,;)')
+                    if any(x in alvo for x in '<>*{}…$') or alvo.endswith('-N.py'):
+                        continue
+                    if alvo.startswith('~/'):
+                        ok = os.path.exists(os.path.expanduser(alvo))
+                    elif e_global:
+                        continue  # caminho relativo em regra global depende do projeto
+                    else:
+                        ok = (raiz / alvo).exists() or (arq.parent / alvo).exists()
+                    if not ok:
+                        achados.append(f'caminho que não existe: {nome} cita {alvo}')
+                for s in desligadas:
+                    if f'`{s}`' in linha and not re.search(r'(?i)fora|desligad|globais', linha):
+                        achados.append(f'skill desligada: {nome} manda usar {s}')
+            for frase in re.split(r'(?<=[.!?;])\s+', linha):
+                chave = re.sub(r'\W+', ' ', frase).strip().lower()
+                if len(chave) > 60:
+                    frases[chave].add(nome)
+        if arq.name == 'SKILL.md' and len(linhas) > 500:
+            achados.append(f'arquivo grande: {nome} passa de 500 linhas')
+        if arq.name == 'CLAUDE.md':
+            total = len(linhas) + sum(len((arq.parent / i).read_text().split('\n'))
+                                      for i in re.findall(r'^@(\S+\.md)', '\n'.join(linhas), re.M) if (arq.parent / i).is_file())
+            if total > 200:
+                achados.append(f'arquivo grande: {nome} com importados passa de 200 linhas')
+    achados += [f'regra copiada: "{k[:50]}..." em {", ".join(sorted(v))}' for k, v in frases.items() if len(v) > 1]
+
+    mem = memoria_de(raiz)
+    if mem and (mem / 'MEMORY.md').is_file():
+        indice = (mem / 'MEMORY.md').read_text(encoding='utf-8', errors='replace')
+        if len(indice.split('\n')) > 200 or len(indice.encode()) > 25_000:
+            achados.append('arquivo grande: MEMORY.md passa de 200 linhas ou 25 KB')
+        achados += [f'memória: o índice aponta para {a}, que não existe'
+                    for a in re.findall(r'\]\(([^)#]+\.md)\)', indice) if not (mem / a).is_file()]
+
+    for trava, comando in TRAVAS:
+        arq = GLOBAL / 'hooks' / trava
+        if arq.is_file():
+            r = subprocess.run(['bash', str(arq)], input=json.dumps({'tool_input': {'command': comando}}),
+                               capture_output=True, text=True, cwd='/tmp', timeout=10)
+            if r.returncode != 2:
+                achados.append(f'TRAVA FURADA: {trava} deixou passar um comando perigoso de teste')
+    return sorted(set(achados))
+
+
+def aceitos():
+    return set(ACEITOS.read_text().split('\n')) if ACEITOS.is_file() else set()
+
+
+def palavras(texto):
+    return {p for p in re.findall(r'[a-zà-ú]{4,}', texto.lower()) if p not in COMUNS}
+
+
+def parecidas(arquivo, texto_novo, raiz):
+    """Até 3 linhas já escritas que tratam do mesmo assunto das linhas novas."""
+    base = []
+    fontes = [p for p, _ in instrucoes(raiz)]
+    mem = memoria_de(raiz)
+    fontes += [mem / 'MEMORY.md'] if mem and (mem / 'MEMORY.md').is_file() else []
+    for arq in fontes:
+        for n, linha in enumerate(arq.read_text(encoding='utf-8', errors='replace').split('\n'), 1):
+            w = palavras(linha)
+            if len(w) >= 4:
+                base.append((arq, n, linha, w))
+    freq = Counter(p for *_, w in base for p in w)
+    peso = {p: math.log(1 + len(base) / f) for p, f in freq.items()}
+    achadas = {}
+    for nova in texto_novo.split('\n'):
+        w = palavras(nova)
+        if len(w) < 4:
+            continue
+        total = sum(peso.get(p, math.log(1 + len(base))) for p in w)
+        for arq, n, linha, outras in base:
+            if linha.strip() == nova.strip() or (str(arq) == arquivo and nova.strip() in linha):
+                continue
+            nota = sum(peso.get(p, 0) for p in w & outras) / (total or 1)
+            if nota >= 0.35 and len(w & outras) >= 3 and nota > achadas.get((arq, n), (0, ''))[0]:
+                achadas[(arq, n)] = (nota, linha.strip())
+    melhores = sorted(achadas.items(), key=lambda x: -x[1][0])[:3]
+    return [f'{curto(a, raiz)}:{n} "{t[:130]}"' for (a, n), (_, t) in melhores]
+
+
+def e_regra(caminho):
+    return bool(re.search(r'(CLAUDE|AGENTS|SKILL|licoes|MEMORY)\.md$|/\.claude/(agents|rules)/|/memory/[^/]+\.md$', caminho))
+
+
+def main():
+    modo = sys.argv[1] if len(sys.argv) > 1 else 'tudo'
+    entrada = {}
+    if modo in ('inicio', 'regra') and not sys.stdin.isatty():
+        entrada = json.loads(sys.stdin.read() or '{}')
+    raiz = raiz_do_projeto(entrada.get('cwd') or os.getcwd())
+
+    if modo == 'regra':
+        dados = entrada.get('tool_input', {})
+        arquivo = dados.get('file_path', '')
+        novo = dados.get('new_string') or dados.get('content') or ''
+        if not e_regra(arquivo) or not novo:
+            return
+        iguais = parecidas(arquivo, novo, raiz)
+        if iguais:
+            aviso = ('[fiscal] Você gravou uma regra e já há linha do mesmo assunto. Junte numa só ou marque a '
+                     'velha como VENCIDA; se não brigam, siga:\n' + '\n'.join(iguais))
+            print(json.dumps({'hookSpecificOutput': {'hookEventName': 'PostToolUse', 'additionalContext': aviso}},
+                             ensure_ascii=False))
+        return
+
+    achados = problemas(raiz)
+    if modo == 'aceitar':
+        ACEITOS.parent.mkdir(parents=True, exist_ok=True)
+        novos = aceitos() | {a for a in achados if not a.startswith('TRAVA')}
+        ACEITOS.write_text('\n'.join(sorted(novos - {''})))
+        print(f'{len(novos - {""})} avisos aceitos')
+    elif modo == 'inicio':
+        novos = [a for a in achados if a not in aceitos()]
+        if novos:
+            print(f'[fiscal] {len(novos)} problema(s) nas regras. Avise o Pablo em 1 linha e conserte se for pequeno:')
+            print('\n'.join(novos[:5]))
+    else:
+        print('\n'.join(achados) or 'tudo certo')
+        sys.exit(1 if achados else 0)
+
+
+if __name__ == '__main__':
+    try:
+        main()
+    except SystemExit:
+        raise
+    except Exception as erro:  # gancho nunca trava o chat, mas também não finge que conferiu
+        print(f'[fiscal] não consegui conferir: {type(erro).__name__}: {erro}', file=sys.stderr)
+        sys.exit(0)

@@ -22,6 +22,9 @@ fonte sair no redesign de 05/08/2026 (virou só ponteiro em 23/10/2026).
 3. Skill parece longa demais para o que entrega.
 4. O Pablo pede.
 
+**Antes de qualquer varredura cara:** `python3 scripts/claude-config/fiscal.py tudo` (zero token). Agente só para
+contradição de sentido, e só nos arquivos que mudaram.
+
 ## As cinco varreduras
 
 1. **Marcador do formato morto.** Conte o termo do que morreu por arquivo:

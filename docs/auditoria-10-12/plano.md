@@ -1,6 +1,6 @@
 # Plano: varredura de regras, agentes e skills (10/12/2026)
 
-Segue a skill global `plano-do-pablo`.
+Segue a skill global `plano-do-pablo`. A medida do passo 2 virou o `scripts/claude-config/fiscal.py`.
 
 **Entendi:** achar contradição, regra velha, ponteiro quebrado e prática errada em tudo que instrui o
 assistente, julgar com base em pesquisa, consertar e testar.
