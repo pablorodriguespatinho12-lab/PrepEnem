@@ -35,6 +35,7 @@ siga. "Entendi tudo" é resposta válida.
 
 ## Perfil do Pablo: leia como ele (OBRIGATÓRIO; cresce a cada correção dele)
 
+- (10/12/2026, imposto ENEM, gráfico) "um ponto no zero que é o imposto isento, aí duas subindo?": acha que a faixa isenta é um ponto. Aula de gráfico por faixas mostra 3 preços isentos como 3 pontos no chão que viram um TRECHO deitado.
 - (regra 61, 10/12/2026, imposto ENEM) "posso escrever f(R)= 0+0,1(R-5000)+500+0,3(R-10000)?": soma as 3 faixas numa conta só. Função por faixas precisa dizer "usa SÓ UMA linha" e mostrar um preço em que a soma de tudo dá absurdo (6 000 daria imposto negativo).
 - (regra 61, 10/12/2026, imposto ENEM) "como seria f(x) desse quadro": tabela por faixas também quer o f(x), uma linha de f(x) para cada faixa, dizendo quando usar cada uma. Aula de quadro sem isso é trava.
 - (10/12/2026, imposto ENEM) "é o mesmo produto ou um produto diferente? independentemente do valor paga essa quantidade?": lê a tabela de faixas como 3 produtos ou 3 valores fixos. Dizer: cada produto tem 1 preço e cai em 1 linha só; dentro da linha o imposto muda com o preço (mostrar 2 preços da mesma faixa).
