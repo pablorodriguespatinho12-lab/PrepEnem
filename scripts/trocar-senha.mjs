@@ -1,11 +1,16 @@
 // Troca a senha de um usuário do site. A senha é digitada escondida e não fica em arquivo nem no histórico.
-// Uso, numa janela de terminal comum: node scripts/trocar-senha.mjs [usuario]   (padrão: admin)
+// Uso, numa janela de terminal comum: node scripts/trocar-senha.mjs <usuario>
 import { createRequire } from 'node:module';
 import readline from 'node:readline';
 
 const MINIMO = 12;
 const req = createRequire(import.meta.url);
-const usuario = process.argv[2] ?? 'admin';
+const usuario = process.argv[2];
+
+if (!usuario) {
+  console.error('Diga o usuário: node scripts/trocar-senha.mjs SEU_USUARIO');
+  process.exit(1);
+}
 
 if (!process.stdin.isTTY) {
   console.error('Abra uma janela de terminal comum e rode lá: aqui não dá para digitar a senha escondida.');
