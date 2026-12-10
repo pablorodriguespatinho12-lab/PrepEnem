@@ -35,6 +35,7 @@ siga. "Entendi tudo" é resposta válida.
 
 ## Perfil do Pablo: leia como ele (OBRIGATÓRIO; cresce a cada correção dele)
 
+- (regra 61, 10/12/2026, imposto ENEM) "como seria f(x) desse quadro": tabela por faixas também quer o f(x), uma linha de f(x) para cada faixa, dizendo quando usar cada uma. Aula de quadro sem isso é trava.
 - (10/12/2026, imposto ENEM) "é o mesmo produto ou um produto diferente? independentemente do valor paga essa quantidade?": lê a tabela de faixas como 3 produtos ou 3 valores fixos. Dizer: cada produto tem 1 preço e cai em 1 linha só; dentro da linha o imposto muda com o preço (mostrar 2 preços da mesma faixa).
 - (10/12/2026, imposto ENEM) "mas como assim esse R menos 10.000": letra dentro de parênteses numa tabela não diz nada para ele. Antes de usar: "R é o preço que você escolher" e 2 preços trocados no lugar do R, com a frase "quanto passou de 10 000".
 - (10/12/2026, imposto ENEM) "minha dificuldade tá na parte do imposto": "10% de (R − 5 000)" trava. Imposto por faixa precisa dizer em frase que só paga sobre o que PASSA do limite, com desenho de um preço do meio cortado em pedaços, e de onde vem o 500 somado.
