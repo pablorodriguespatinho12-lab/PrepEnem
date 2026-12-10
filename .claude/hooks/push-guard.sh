@@ -23,6 +23,9 @@ CMD=$(printf '%s' "$INPUT" | jq -r '.tool_input.command // empty' 2>/dev/null)
 
 printf '%s' "$CMD" | grep -qE '(^|[;&|[:space:]])git[[:space:]]+push([[:space:]]|$)' || exit 0
 
+# commit e push no mesmo comando: o commit ainda não existe quando o hook roda (10/12/2026)
+printf '%s' "$CMD" | grep -qE 'git[[:space:]]+commit.*(&&|;).*git[[:space:]]+push' && exit 0
+
 git rev-parse --git-dir >/dev/null 2>&1 || exit 0
 
 UPSTREAM=$(git rev-parse --abbrev-ref --symbolic-full-name '@{u}' 2>/dev/null || true)
