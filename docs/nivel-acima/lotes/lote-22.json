@@ -1,0 +1,41 @@
+[
+  {
+    "id": "cmoudnnwt003fuoz92knaxjy4",
+    "nome": "mat-fun-q9",
+    "enunciado": "[IMAGEM] O quadro representa a relação entre o preço de um produto (R) e seu respectivo imposto devido (I). Preço do produto (R) / Imposto devido (I): R ≤ 5 000 → isento; 5 000 < R ≤ 10 000 → 10% de (R − 5 000); 10 000 < R ≤ 15 000 → 500 + 30% de (R − 10 000). O gráfico que melhor representa essa relação é",
+    "A": "gráfico por trechos com I = 0 de R ≤ 5 000, depois segmento até (10 000, 500) e outro até (15 000, 2 000)",
+    "B": "gráfico por trechos com I = 0 de R ≤ 5 000, depois segmento até (10 000, 500) e outro até (15 000, 1 000)",
+    "C": "gráfico por trechos com segmento até (10 000, 500) e outro até (15 000, 1 000)",
+    "D": "gráfico em degraus com I = 0 até 5 000, I = 500 de 5 000 a 10 000 e I = 2 000 de 10 000 a 15 000",
+    "E": "gráfico por trechos com início em (5 000, 0) e término em (15 000, 1 000), passando por (10 000, 500)",
+    "resposta": "A",
+    "imagem": "/questoes-imagens/cmoudnnwt003fuoz92knaxjy4-expandida.webp",
+    "explicacao": "A relação é definida por partes, então o gráfico correto deve respeitar os intervalos e os pontos de transição indicados na tabela."
+  },
+  {
+    "id": "cmoudnnwy003guoz9p71tqbky",
+    "nome": "mat-fun-q10",
+    "enunciado": "O administrador de um teatro percebeu que, com o ingresso do evento a R$ 20,00, um show conseguia atrair 200 pessoas e que, a cada R$ 1,00 de redução no preço do ingresso, o número de pessoas aumentava em 40. Ele sabe que os donos do teatro só admitem trabalhar com valores inteiros para os ingressos, pela dificuldade de disponibilizar troco, e pretende convencê-los a diminuir o preço do ingresso. Assim, apresentará um gráfico da arrecadação em função do valor do desconto no preço atual do ingresso. [IMAGEM] O gráfico que mais se assemelha ao que deve ser elaborado pelo administrador é",
+    "A": "gráfico de reta crescente",
+    "B": "gráfico de pontos crescente",
+    "C": "gráfico de reta decrescente",
+    "D": "gráfico de curva contínua côncava para baixo",
+    "E": "gráfico de curva pontilhada côncava para baixo",
+    "resposta": "E",
+    "imagem": "/questoes-imagens/cmoudnnwy003guoz9p71tqbky-expandida.webp",
+    "explicacao": "A arrecadação depende do desconto por um produto entre preço e público, gerando uma função quadrática côncava para baixo."
+  },
+  {
+    "id": "cmoudnnxt003suoz9zpriwdpc",
+    "nome": "mat-est-q",
+    "enunciado": "[IMAGEM] Um casal está planejando comprar um apartamento de dois quartos num bairro de uma cidade e consultou a página de uma corretora de imóveis, encontrando 105 apartamentos de dois quartos à venda no bairro desejado. Eles usaram um aplicativo da corretora para gerar a distribuição dos preços dos imóveis selecionados. O gráfico ilustra a distribuição de frequências dos preços de venda dos apartamentos dessa lista (em mil reais), na qual as faixas de preço são dadas por [300, 400], [400, 500], [500, 600], [600, 700], [700, 800], [800, 900], [900, 1000], [1000, 1100], [1100, 1200] e [1200, 1300]. A mesma corretora anuncia que cerca de 50% dos apartamentos de dois quartos nesse bairro, publicados em sua página, têm preço de venda inferior a 550 mil reais. No entanto, o casal achou que essa última informação não era compatível com o gráfico obtido. Com base no gráfico obtido, o menor preço, p, em mil reais, para o qual pelo menos 50% dos apartamentos apresenta preço inferior a p é",
+    "A": "600",
+    "B": "700",
+    "C": "800",
+    "D": "900",
+    "E": "1 000",
+    "resposta": "C",
+    "imagem": "/questoes-imagens/cmoudnnxt003suoz9zpriwdpc-expandida.webp",
+    "explicacao": "Somando as frequências do histograma, até 800 mil reais a acumulação já atinge pelo menos metade dos 105 imóveis; portanto, o menor p é 800."
+  }
+]

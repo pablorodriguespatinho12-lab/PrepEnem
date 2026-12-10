@@ -13,3 +13,5 @@
 - (08/12) Aulas copiadas do papel (din-01, cin-01, est-01, com-01, fun-00a, pla-01): regravar questão ou lousa a partir de `data/revisao-final` ou `lousa-do-robo.ts` desfaz. Falta trava nesses programas.
 - 08/12: questão d2-escada-fis-ter-02 (pneu) usa 30 psi do calibrador como pressão absoluta; com a atmosférica daria cerca de 34,5 psi e não 33 (revisor-de-fatos). Enunciado precisa dizer "considere pressão absoluta".
 - 08/12: questão cmwz9ebf9000p12thg3zd8fad (campanha de marketing) não diz que as visualizações crescem junto com o investimento e dá 31,5 compradores; reescrever o enunciado sem mudar as alternativas.
+
+- Enunciado da questão cmoudnnxt003suoz9zpriwdpc (Estatística, imóveis) no banco diz "[300, 400]"; a prova traz "]300, 400]" e falta "do conjunto de" (achado em 10/12/2026, conferir na página antes de mudar).

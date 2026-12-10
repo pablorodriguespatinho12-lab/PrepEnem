@@ -20,6 +20,8 @@
     if (r > 230 && g > 230 && b > 220) return null;
     if (r > 200 && g > 170 && b < 160) return 'amarelo';
     if (b > 200 && r > 150) return 'azulClaro';
+    // Verde claro virava cinza escuro e escondia o rótulo (10/12/2026).
+    if (g > 200 && g > r && g > b) return 'verdeClaro';
     // Cor clara sem par na lousa (rosa) virava preto e tampava o desenho (08/12/2026).
     const cor = corDe(rgb);
     return cor === 'tinta' && Math.min(r, g, b) > 140 ? 'amarelo' : cor;
@@ -121,7 +123,8 @@
         const n = (el.getAttribute('points') || el.getAttribute('d')).match(/-?[\d.]+/g).map(Number);
         v = Array.from({ length: n.length / 2 }, (_, j) => p(n[2 * j], n[2 * j + 1]));
       }
-      itens.unshift({ k: 'cheio', v, cor });
+      // depois das caixas pintadas, senão o quadrado cobre o círculo (10/12/2026)
+      itens.splice(itens.findLastIndex((x) => x.k === 'hl') + 1, 0, { k: 'cheio', v, cor });
     }
 
     // 2b. Muitos quadradinhos iguais e encostados viram 1 fundo + 2 caminhos (o porteiro corta em 60).

@@ -50,3 +50,5 @@ Ao terminar:
 - Tela e diagrama animado em explicação: PROIBIDO desde 09/12/2026 (regra 59 de `padrao-aprovado.md`): papel parado, mais barato; sem palpite inventado do aluno nem "aperte e veja".
 
 - (10/12/2026, planos de celular) Escreveu "B encosta 60 centavos no A": gíria nova usada antes de explicar. Em aula, use a palavra comum ("chega mais perto", "alcança") e explique no mesmo quadro.
+
+- (10/12/2026) Medida de uma faixa do desenho fica ao lado DAQUELA faixa, longe da vizinha: "8 m" colado na faixa de 10 m foi lido como largura dela.
