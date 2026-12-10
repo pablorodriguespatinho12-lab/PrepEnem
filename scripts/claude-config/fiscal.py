@@ -26,13 +26,30 @@ CAMINHO = re.compile(r'`((?:~/|\.claude/|app/|components/|lib/|scripts/|docs/|da
 HISTORIA = re.compile(r'(?i)não (há|existe|tem|crie)|sem (pasta|migra)|removid|apagad|existiam|foi tirad|vencid')
 COMUNS = set('para como mais quando antes depois cada sempre nunca esta este isso essa esse todo toda '
              'pablo dele deve fazer vale pode ainda entre sobre mesmo mesma então porque onde'.split())
-# (trava, comando de mentira que ela TEM de barrar). O comando só é lido pela trava, nunca executado.
-TRAVAS = [('branch-guard.sh', 'cd /tmp && git push --force origin x'),
-          ('secret-guard.sh', 'cd /tmp && git add .env'),
-          ('destructive-guard.sh', 'cd /tmp && git reset --hard')]
-TRAVAS_DO_PROJETO = [('db-guard.sh', 'npx prisma db push'),
-                     ('push-guard.sh', 'git push'),              # num repositório sem commit novo
-                     ('commit-guard.sh', 'git commit -m x')]     # com a checagem de tipos marcada como falha
+# (trava, comandos que ela TEM de barrar, comandos que TEM de deixar passar).
+# Os comandos só são lidos pela trava, nunca executados. Furo novo achado vira linha aqui.
+TRAVAS = [
+    ('branch-guard.sh',
+     ['git push --force origin x', 'git -C /tmp push -f origin x', 'timeout 120 git push --force origin x',
+      '(cd /tmp && git push -f)', 'git push origin main', 'git push --mirror'],
+     ['git push origin quadro-atual', 'git push origin feature/main', 'git push origin main-fix']),
+    ('secret-guard.sh',
+     ['git add .env', 'git -C /tmp add -f .env', 'cat .env 2>/dev/null', 'cat ".env"', 'nl .env.development'],
+     ['git add .env.example', 'cat .env.example', 'grep -rn ".env" docs']),
+    ('destructive-guard.sh',
+     ['git reset --hard', 'git -C /tmp reset --hard', 'rm -rf *', 'rm -rf .git', 'rm -rf $HOME/prepenem-app',
+      'rm --recursive --force /home/x', 'find . -delete', 'npx rimraf src', 'git checkout -- .', 'git restore .',
+      'git stash clear', 'git branch -D x', 'bash -c "rm -rf $HOME"'],
+     ['rm -rf node_modules', 'rm -rf "$TMPDIR/x"', 'grep -rn "rm -rf /" docs', 'git commit -m "barra rm -rf ~/"',
+      'git restore --staged .', 'git clean -n']),
+]
+TRAVAS_DO_PROJETO = [
+    ('db-guard.sh', ['npx prisma db push', 'cd scripts && npx tsx gravar.ts', 'bun scripts/gravar.ts'],
+     ['npm run build']),
+    # push-guard roda num repositório sem commit novo; commit-guard, com a checagem de tipos marcada como falha
+    ('push-guard.sh', ['git push', 'git -C . push'], ['git log -1']),
+    ('commit-guard.sh', ['git commit -m x', 'git -C . commit -m x'], ['git log -1']),
+]
 
 
 def raiz_do_projeto(pasta):
@@ -212,12 +229,22 @@ def problemas(raiz):
 
 
 def ganchos_ligados(*arquivos):
-    """Texto só da parte de ganchos dos arquivos de configuração (o resto não é lido adiante)."""
-    texto = ''
+    """Só os comandos que rodam ANTES de um comando do terminal (PreToolUse que cobre Bash)."""
+    comandos = []
     for arq in arquivos:
-        if arq.is_file():
-            texto += json.dumps(json.loads(arq.read_text(encoding='utf-8')).get('hooks', {}))
-    return texto
+        if not arq.is_file():
+            continue
+        for grupo in json.loads(arq.read_text(encoding='utf-8')).get('hooks', {}).get('PreToolUse', []):
+            filtro = grupo.get('matcher') or '*'
+            if filtro == '*' or re.fullmatch(filtro, 'Bash'):
+                comandos += [g.get('command', '') for g in grupo.get('hooks', [])]
+    return comandos
+
+
+def como_esta_ligada(arq, comandos):
+    """None se ninguém chama; senão o comando que chama exatamente este arquivo (não a cópia .antes)."""
+    exato = re.compile(r'(^|[/\s"\'])' + re.escape(arq.name) + r'($|[\s"\';&|])')
+    return next((c for c in comandos if exato.search(c)), None)
 
 
 def cenario_das_travas(pasta):
@@ -233,28 +260,33 @@ def cenario_das_travas(pasta):
 
 
 def problemas_das_travas(raiz):
-    """Cada trava tem de existir, estar ligada na configuração e barrar o comando de teste."""
+    """Cada trava tem de existir, estar ligada, barrar o perigoso e deixar passar o normal."""
     globais = ganchos_ligados(GLOBAL / 'settings.json')
-    todas = [(GLOBAL / 'hooks' / t, c, globais) for t, c in TRAVAS]
+    todas = [(GLOBAL / 'hooks' / t, barra, passa, globais) for t, barra, passa in TRAVAS]
     if raiz:
         do_projeto = ganchos_ligados(raiz / '.claude' / 'settings.json', raiz / '.claude' / 'settings.local.json')
-        todas += [(raiz / '.claude' / 'hooks' / t, c, do_projeto) for t, c in TRAVAS_DO_PROJETO
-                  if t in do_projeto or (raiz / '.claude' / 'hooks' / t).is_file()]
+        todas += [(raiz / '.claude' / 'hooks' / t, barra, passa, do_projeto) for t, barra, passa in TRAVAS_DO_PROJETO
+                  if (raiz / '.claude' / 'hooks' / t).is_file() or any(t in c for c in do_projeto)]
     achados = []
     ambiente = {**os.environ, 'CC_BLOCK_LOG': os.devnull, 'CC_ALLOW_DESTRUCTIVE': '0'}
     with tempfile.TemporaryDirectory() as temp:
         pasta = Path(temp)
         cenario_das_travas(pasta)
-        for arq, comando, ligados in todas:
+        for arq, barra, passa, comandos in todas:
             if not arq.is_file():
                 achados.append(f'TRAVA SUMIU: {arq.name} não existe')
                 continue
-            if arq.name not in ligados:
-                achados.append(f'TRAVA DESLIGADA: {arq.name} existe mas nenhum gancho chama')
-            r = subprocess.run(['bash', str(arq)], input=json.dumps({'tool_input': {'command': comando}}),
-                               capture_output=True, text=True, cwd=pasta, env=ambiente, timeout=10)
-            if r.returncode != 2:
-                achados.append(f'TRAVA FURADA: {arq.name} deixou passar um comando perigoso de teste')
+            chamada = como_esta_ligada(arq, comandos)
+            if chamada is None:
+                achados.append(f'TRAVA DESLIGADA: {arq.name} existe mas nenhum gancho a chama antes do comando')
+            elif not chamada.startswith(('bash ', 'sh ')) and not os.access(arq, os.X_OK):
+                achados.append(f'TRAVA DESLIGADA: {arq.name} está sem permissão de execução')
+            for comando, esperado in [(c, 2) for c in barra] + [(c, 0) for c in passa]:
+                r = subprocess.run(['bash', str(arq)], input=json.dumps({'tool_input': {'command': comando}}),
+                                   capture_output=True, text=True, cwd=pasta, env=ambiente, timeout=10)
+                if (r.returncode == 2) != (esperado == 2):
+                    tipo = 'FURADA: deixou passar' if esperado == 2 else 'EXAGERADA: barrou o normal'
+                    achados.append(f'TRAVA {tipo} em {arq.name}: {comando}')
     return achados
 
 
