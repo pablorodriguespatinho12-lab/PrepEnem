@@ -27,8 +27,8 @@ Você audita o estado do banco Neon do PrepEnem contra o `schema.prisma` do repo
   ou o usuário, não você.
 - Nunca rode `prisma db push --force-reset`, `prisma migrate reset`, nem
   qualquer `DROP TABLE`/`TRUNCATE`.
-- Lembre que este projeto não usa migrations (sem pasta
-  `prisma/migrations`) — `prisma migrate status` não é uma fonte confiável
+- Lembre que este projeto não usa migrations (`db push`; não há
+  pasta de migrations) — `prisma migrate status` não é uma fonte confiável
   aqui, use `db pull --print` como fonte de verdade do estado real.
 - Tabelas sensíveis que nunca devem aparecer como "para apagar" nas suas
   recomendações: `Question` (719 registros importados manualmente) e

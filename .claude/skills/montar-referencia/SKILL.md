@@ -49,7 +49,7 @@ DB_CONFIRMED=1 MEDIR_SAIDA=<scratchpad> npx tsx scripts/medir-referencia.mts "<u
 DB_CONFIRMED=1 MEDIR_SAIDA=<scratchpad> npx tsx scripts/medir-referencia.mts "<url>" 375
 ```
 
-- O `DB_CONFIRMED=1` vem do `db-guard`, que barra **qualquer** comando com
+- O `DB_CONFIRMED=1` vem do `db-guard`, que barra rodar com `tsx`/`node` arquivo com
   `scripts/` no caminho. Este script não toca no banco, então o aviso não se
   aplica, mas sem a variável o comando não roda.
 - O script imprime uma linha de resumo. O JSON completo e o screenshot ficam em
@@ -91,9 +91,3 @@ itens. Ele escolhe uma. Registre a escolha com data em `decisoes-prepenem`,
 numa seção "Referência por tela". A partir daí ela é **a** referência daquela
 tela, e a regra do logica-app passa a valer aqui também: antes de mudar a tela,
 meça de novo e diga o número na mensagem.
-
-## A regra comum: meça antes de despejar
-
-Saída de comando entra inteira no contexto, e contexto gasto no começo é
-trabalho que não cabe no fim. Antes de ler vários arquivos, rodar build ou
-chamar subagente, carregue `token-economy`.

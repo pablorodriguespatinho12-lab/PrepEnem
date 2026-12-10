@@ -19,16 +19,16 @@ Regra só escrita em memória não me obriga a olhar. Por isso: (1) ritual de ab
 | 3 | Difícil de verdade: texto de prova (a ≥ 600 letras), junção de conteúdos, pegadinha, 4+ passos; "operários" é fácil demais | nivel-acima-dificil-de-verdade | teste (tamanho, "operários") |
 | 4 | Tabela ou desenho em pelo menos 40% | idem (medidas de sucesso) | **ABERTO**: Física 1 de 24; ver abaixo |
 | 5 | Dizer onde o canal Universo Narrado ensina (`arquivo [h:mm:ss]`) ou "fora do canal: motivo" | aula-nova-comeca-pelo-canal | teste (campo `canal`) |
-| 6 | Conteúdo de outro tema vira aula "Antes" (aula + 2 exercícios), não parágrafo na explicação | explicacao-so-com-o-que-ele-estudou | teste (`antes-da-questao.json`) |
+| 6 | Conteúdo de outro tema vira aula "Antes" (só a explicação na tela; os 2 exercícios ficam no JSON), não parágrafo na explicação | explicacao-so-com-o-que-ele-estudou | teste (`antes-da-questao.json`) |
 | 7 | Passo com mais de ~300 letras é longo: não rolar a tela | explicacao-curta-sem-rolar | teste |
-| 8 | Molde do robô: dados, equação em letras, uma letra por tela, volta na equação, "Sua vez" | provas-dia-2.test.ts | teste |
+| 8 | (SUBSTITUÍDA para questão nova pelas regras 15 e `padrao-aprovado.md`; o teste segue nas antigas) Molde do robô: dados, equação em letras, uma letra por tela, volta na equação, "Sua vez" | provas-dia-2.test.ts | teste |
 | 9 | Gabarito conferido por outro agente às cegas | plano (controle 1) | processo (agente) |
 | 10 | `aluno-do-zero` lê a explicação, em rodadas até os tropeços serem detalhe | nao-entendi-vira-regra-do-aluno-do-zero | processo (agente) |
 | 11 | Substituir as antigas: listar no banco o que cada prova tem; prova com resposta só acrescenta | licoes.md (23/11) | `scripts/tirar-acima-antigo-das-provas.ts` + consulta |
 | 12 | Abrir a prova na tela antes de dizer "está no site" (`scripts/varrer-prova.mts`) | testar-como-aluno-antes-de-entregar | processo (ver abaixo) |
 | 13 | Resposta escrita por extenso ("Resposta: alternativa B"), nunca "Letra B" | aluno-do-zero tipo 17 | teste |
 | 14 | Mostrar UMA amostra ao Pablo antes de gravar um lote novo (ele pode dispensar, como em 23/11) | nivel-acima-dificil-de-verdade | processo |
-| 15 | Toda questão de Mat/Fís tem aula em LOUSA (quadro do Universo Narrado), não o molde do robô: depois de gravar, rodar `scripts/lousa-do-robo.ts` e contar por SQL com `jsonb_typeof(conteudo->'lousa')='object'` (nunca LIKE) | Pablo 21/11 e 24/11 ("por que não fez") | processo (SQL) |
+| 15 | (09/12: questão NOVA de qualquer matéria usa os BLOCOS de `padrao-aprovado.md`) Toda questão de Mat/Fís tem aula em LOUSA (quadro do Universo Narrado), não o molde do robô: depois de gravar, rodar `scripts/lousa-do-robo.ts` e contar por SQL com `jsonb_typeof(conteudo->'lousa')='object'` (nunca LIKE) | Pablo 21/11 e 24/11 ("por que não fez") | processo (SQL) |
 | 16 | Tela real antes de "pronto": enunciado (tabela), "Não sei isso", correção e RECARREGAR no meio da questão | erros-da-sessao-24-11-o-que-ele-ve | processo (foto) |
 | 17 | Quadro de conta antes de texto: valores, cálculo e equação desenhados; fala curta, sem repetir o que está na tela | Pablo 24/11 ("mais quadros de contas, menos texto") | processo (foto) |
 | 18 | Equação com micro legendas embaixo de cada letra (como placa de estação), depois a MESMA equação com números | Pablo 24/11 | processo (foto) |
@@ -37,7 +37,7 @@ Regra só escrita em memória não me obriga a olhar. Por isso: (1) ritual de ab
 | 21 | Questão de geometria sem figura: a solução desenha a figura | Pablo 24/11 | processo (foto) |
 | 22 | Dados da questão UMA vez, em figura (planta, escala, desenho) ou tabela de cotas; as telas seguintes não repetem os dados | Pablo 24/11 ("não precisa ficar repetindo toda hora os dados") | processo (foto) |
 | 23 | Por enquanto SÓ computador (1366 px); celular fica para depois, não fotografar nem consertar 390 px | Pablo 24/11 | processo |
-| 24 | Lousa de exatas: MÉDIA de mais ou menos 80% das telas (entre 70 e 90; não é conta exata por aula) são SÓ equação (letras com legendas, depois a mesma equação com números, `a + b = c`); só ~20% no começo dizem o que a questão quer e quais números pegar. Fator na fórmula (÷ 2) tem tela do PORQUÊ com números (queda livre: 0 a 20, média 10) | Pablo 24/11 ("pq dividir a gravidade por 2 ... 80 por cento dos quadros só a equação") | teste da fase 3 (média de telas `eq` entre 70 e 90%, nunca exigir 80% exato por aula) + aluno-do-zero (tropeços 20 e 21) |
+| 24 | (conferência: processo; não há teste automático) Lousa de exatas: MÉDIA de mais ou menos 80% das telas (entre 70 e 90; não é conta exata por aula) são SÓ equação (letras com legendas, depois a mesma equação com números, `a + b = c`); só ~20% no começo dizem o que a questão quer e quais números pegar. Fator na fórmula (÷ 2) tem tela do PORQUÊ com números (queda livre: 0 a 20, média 10) | Pablo 24/11 ("pq dividir a gravidade por 2 ... 80 por cento dos quadros só a equação") | teste da fase 3 (média de telas `eq` entre 70 e 90%, nunca exigir 80% exato por aula) + aluno-do-zero (tropeços 20 e 21) |
 | 25 | Divisão sempre em FRAÇÃO desenhada (em pé) nas lousas de exatas, nunca "a ÷ b" em linha; "72 km/h" é unidade e não vira fração | Pablo 24/11 ("coloca por fração, é mais fácil") | teste `quadro-de-conta.test.ts` + foto |
 | 26 | Enunciado SEM resumo "Dados:" no fim: o aluno acha os números no texto; quem cita tabela traz a tabela | Pablo 29/11 ("deixa eu tentar encontrar nos textos") | teste `nivel-acima-regras.test.ts` |
 

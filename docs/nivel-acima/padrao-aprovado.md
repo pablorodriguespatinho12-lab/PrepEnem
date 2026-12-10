@@ -21,7 +21,7 @@ Amostra aprovada em papel: https://claude.ai/artifact/9sjAmt9U8tM8zqb4cFreSw
 
 11. **O 1º quadro é a questão inteira**, como no enunciado (Pablo, 04/12/2026: "abre a questão para eu ler").
 12. **Nada colado:** pelo menos 14 px entre equações e desenhos, linha tracejada entre duas equações ("uma literalmente
-    colada na outra"). Quem confere: `node docs/nivel-acima/conferir-amostra.cjs <html>`.
+    colada na outra"). Quem confere: `node docs/nivel-acima/conferir-amostra.cjs <html>` (no quadro das alternativas ele é mais frouxo: olhar a foto).
 
 13. **Desenhe o todo antes do pedaço** (o lago de 12 quadradinhos) e marque o número que o enunciado já dá como
     "o enunciado dá", em equação. "Metade" mostra os dois pedaços. A letra usa a palavra da pergunta (ÁREA).
@@ -112,7 +112,7 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
     crescentes"). Desenho de objetos: pequeno, para não encher a tela.
 
 36. **Contagem: o método que escala vem primeiro, listar só confere.** Vagas com a conta (3 × 2 × 1) antes de escrever as
-    ordens; depois, mostrar que listar não serve em tamanho maior (6 cartões = 720). Nunca ensinar contando "uma debaixo
+    ordens (sem repetir o método com número maior, regra 40). Nunca ensinar contando "uma debaixo
     da outra" (Pablo, 07/12/2026).
 
 37. **O quadro explica; não responde a conversa.** Pergunta dele no chat ("e com 6 cartões?") não vira quadro de resposta nem
@@ -123,7 +123,7 @@ o valor, inclusive nas alternativas; cerca de 16 quadros.
     por que falha (o 2 ficaria à direita do 5, e 2 < 5: ✗); só depois dizer "o menor dos três". (Pablo, 07/12/2026:
     "ficou confuso... pego uma ordem a, b, c; c é menor que b...").
 
-39. **Exemplo hipotético usa SÓ letras, sem valor (a < b < c)** em todos os quadros de raciocínio; número no exemplo confunde
+39. **Exemplo hipotético usa SÓ letras, sem valor (a < b < c)** em questão de contagem e ordem, em todos os quadros de raciocínio; número no exemplo confunde
     (Pablo, 07/12/2026: "substitui 257 por a, b, c... não pode colocar valores"). Só a questão e as contas usam números.
     Antes (substituído): nomear os objetos com letras (a = 2, b = 5, c = 7) quando o raciocínio compara posições**: "o a ficaria à
     direita do b, e a < b". Letra embaixo de cada cartão, valor dito uma vez (Pablo, 07/12/2026: "coloca a b c").

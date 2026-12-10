@@ -47,7 +47,7 @@ Se não, sai. Quarenta linhas afiadas vencem duzentas completas.
 ## Encerramento obrigatório
 
 1. Estrutura com `write-a-skill` ou `anthropic-skills:skill-creator`.
-2. Validar com `ln-162-skill-reviewer` passando o caminho do `SKILL.md` (não a
+2. Validar com `anthropic-skills:skill-creator` passando o caminho do `SKILL.md` (não a
    pasta). Ela é de outro repositório: falta de versão, data, `**Type:**`,
    `Definition of Done` e description acima de 200 caracteres reprovam por
    convenção alheia — **ignore esses cinco**; aproveite frontmatter, tamanho,
@@ -55,9 +55,3 @@ Se não, sai. Quarenta linhas afiadas vencem duzentas completas.
 3. Anotar a skill no `CLAUDE.md` e na tabela de `combinar-skills` — skill que
    ninguém cita é skill que ninguém chama.
 4. Fechar com o bloco "A regra comum" igual ao das outras.
-
-## A regra comum: meça antes de despejar
-
-Saída de comando entra inteira no contexto, e contexto gasto no começo é
-trabalho que não cabe no fim. Antes de ler vários arquivos, rodar build ou
-chamar subagente, carregue `token-economy`.

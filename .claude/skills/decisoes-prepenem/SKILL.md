@@ -24,7 +24,8 @@ o redesign pode reinventar quase tudo, **menos** os itens abaixo.
 - **Exceção do flip no reduced-motion.**
 - **Proibição de treemap.**
 
-**Aberto para o redesign:** tipografia, escala, densidade, elevação, forma
+**Direção atual: modo Jardim (padrão desde 26/11/2026; ver abaixo).** O trecho a seguir é de antes dele.
+**Era aberto para o redesign:** tipografia, escala, densidade, elevação, forma
 dos componentes, movimento, personalidade visual. Nada disso está decidido
 — não trate o estado atual como referência a preservar.
 
@@ -315,6 +316,7 @@ O PrepEnem não tem site de referência. Cada tela ganha a sua pela skill
   ("fica mais fácil de entender a lógica"; ex.: mais aperto, menos água). Fonte única
   `lib/aulas-desenho-dados.js`; prévia gerada por `scripts/gerar-aulas-em-desenho.mjs`.
   O movimento do desenho continua com "reduzir movimento", só mais lento (explica, como o flip).
+  **Desde 09/12/2026 (regra 59):** explicação NOVA de questão é papel parado; isto vale só para os desenhos antigos.
   **Aula de CADA questão (Pablo, mesmo dia: "cada exercício tem uma aula diferente"):**
   conceito em desenho (do tema) → a explicação pronta DESTA questão, passo a passo, sem
   "A resposta" → "Tentar responder"; o resto do conteúdo fica atrás de "Mais do
@@ -378,7 +380,7 @@ O PrepEnem não tem site de referência. Cada tela ganha a sua pela skill
   **Macete curinga por conteúdo (mesmo dia: "um jeito curinga que serve para a maioria
   das ocasiões... até o nível ENEM"):** campo `macete` em `aulas.json` (nome, regra, até 4
   passos, exemplo), tela própria na aula da questão logo depois de "Os dados", e no lugar da
-  Palavra-chave em "Aula do conteúdo". Todo Jeito rápido começa por "Macete de <conteúdo>:"
+  Palavra-chave em "Aula do conteúdo". (VENCIDO nas provas novas desde 17/11: sem macete nem Jeito rápido.) Nas antigas, todo Jeito rápido começa por "Macete de <conteúdo>:"
   e aplica o mesmo macete (teste `data/revisao-final/macetes.test.ts`). Feito: Química (5
   macetes, 28 questões), Física (5, 24), Biologia (6, 28) e Matemática (6, 80): as 160 das provas. Falta o banco ENEM.
 - **Passo em linhas (Pablo, 12/11/2026, foto do "Jeito rápido" da mangueira: "deixa

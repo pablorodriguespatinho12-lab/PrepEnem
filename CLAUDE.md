@@ -6,7 +6,7 @@
    plano curto de quem faz cada parte.
 2. Responda em voz alta, mesmo quando for não: **falta skill?** Skill nova só
    para tarefa recorrente com procedimento não óbvio (`desenhar-skill` →
-   `write-a-skill` → `ln-162-skill-reviewer`). Quase sempre é uma LINHA numa existente.
+   `anthropic-skills:skill-creator`). Quase sempre é uma LINHA numa existente.
 3. Carregue cada skill no instante antes do trabalho que ela governa.
 4. No fim da frente, no mesmo commit: o que ela tornou FALSO
    (`auditar-o-repertorio`) e o que tornou VERDADEIRO (`inventar-daqui`).
@@ -16,7 +16,7 @@
 6. **Bug ou melhoria visto no caminho é automático** (Pablo, 27/11/2026): pequeno (até 3 arquivos), consertar
    e dizer; maior, 1 linha em `docs/melhorias.md`. Regra vencida que eu encontrar sai no mesmo commit.
 7. **Rapidez** (27/11/2026: "demorando muito pra fazer coisas mais ou menos simples"): tarefa pequena = sem agente,
-   sem skill além da que governa o arquivo (e `token-economy`), foto só do que mudou, build em segundo plano.
+   sem skill além da que governa o arquivo (e `token-economy` e `explicar-ao-pablo`), foto só do que mudou, build em segundo plano.
 8. **O Pablo tem TDAH**: toda mensagem final passa por `explicar-ao-pablo` —
    curta, pelo que aparece na tela, no máximo duas opções.
 
@@ -72,9 +72,9 @@ de verdade dessas decisões (elas não sobrevivem ao /compact de outro jeito).
 
 ## Questão ou aula nova (nível acima, escada, lousa)
 O Pablo não pode ter que lembrar regra que ele já deu (23/11/2026). ANTES de escrever: `ls ~/.claude/projects/-home-pablo-prepenem-app/memory`,
-ler as descrições e abrir as que tocam a tarefa, e ler `docs/nivel-acima/regras-do-pablo.md` (14 regras, fonte e quem confere cada uma).
+ler as descrições e abrir as que tocam a tarefa, e ler `docs/nivel-acima/regras-do-pablo.md` (fonte e quem confere cada regra).
 DEPOIS: `npx vitest run data/revisao-final/nivel-acima-regras.test.ts data/revisao-final/provas-dia-2.test.ts` e conferir as linhas de processo
-(gabarito às cegas, `aluno-do-zero` em rodadas, prova aberta na tela, lista do que cada prova tem no banco).
+(aula em blocos: a trava é `conferir-amostra.cjs`, os testes acima não leem essas aulas; gabarito às cegas, `aluno-do-zero` em rodadas, prova aberta na tela, lista do que cada prova tem no banco).
 **TODA questão nova leva a explicação em BLOCOS com lousa, no estilo das 92 de exatas** (Pablo, 09/12/2026: "a partir de agora, todas
 que você for criar, tem que ser nessa explicação desse naipe... sempre"). Receita: `docs/nivel-acima/padrao-aprovado.md` +
 `pedido-escritor-lote.md`; gerador `montar-leva-N.py` → `conferir-amostra.cjs` → `amostra-para-lousa.mts` → gravador. Questão sem

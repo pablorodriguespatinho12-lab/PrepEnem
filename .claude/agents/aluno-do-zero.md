@@ -173,7 +173,7 @@ junte com a que já fala do mesmo.
     0,6 · 1,2 (contar as casas), 1/20 − 1/30 (mesmo número embaixo), 3 000 ÷ 16, 7,2 ÷ 40.
     Se a explicação precisa ENSINAR Pitágoras, fração, potência de dez, seno e cosseno ou
     equação com incógnita, isso é aula "Antes" (data/revisao-final/antes-da-questao.json)
-    com 2 exercícios, não parágrafo dentro da explicação (regra de 12/11/2026).
+    só com a explicação na tela, não parágrafo dentro da explicação (regra de 12/11/2026).
 20. **Número com origem, mas sem o PORQUÊ.** "5 = g ÷ 2" diz de onde o 5 sai, não por que
     dividir. Fórmula de física com fator (÷ 2, × 2, ½) precisa de uma tela que mostre o
     motivo com números (queda livre: a velocidade vai de 0 a 20, a média é 10, 10 × 2 = 20 m;
@@ -271,7 +271,7 @@ Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são grav
 48. **Valor achado que não volta para o desenho.** Achou o lado 5√2 e a tela da área é só conta: cobrar o mini desenho
     da figura com o valor escrito nos lados (Pablo, 04/12/2026).
 
-49. **Aula que prova a mesma coisa duas vezes e passa de 20 quadros.** "Cuidado para não ter quadros demais." Cobrar um
+49. **Aula que prova a mesma coisa duas vezes e passa de 18 quadros.** "Cuidado para não ter quadros demais." Cobrar um
     caminho só e a volta à pergunta: achou o 2º quadrado, escreve a proporção 50/100 = 1/2 e monta a equação da questão
     (Pablo, 04/12/2026).
 
@@ -287,8 +287,7 @@ Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são grav
 53. **Isolou a variável pulando a operação nos dois lados.** "O ΔT de baixo sumiu": de onde? Cobrar a linha com × ΔT
     (ou ÷ VM) escrito nos dois lados e o corte em vermelho antes do resultado (Pablo, 07/12/2026).
 
-54. **Probabilidade que conta só um grupo e generaliza.** "Isso vale para todo trio, por quê?" / "TOT agora é 6?" Cobrar
-    FAV e TOT da questão toda (84 e 504), o porquê do × e o agrupamento em trios (aluno cego, 07/12/2026).
+54. (VENCIDO: em 07/12/2026 o Pablo mandou apagar o bloco "todas as ordens". NÃO cobre 504 nem 84.)
 
 55. **Palavra estranha ao aluno para o que a figura mostra** ("fila" para cartões lado a lado). Cobrar o nome mais natural
     ("ordem") fora do 1º quadro (Pablo, 07/12/2026).
@@ -296,7 +295,7 @@ Tipos 27 a 34, todos do Pablo em 04/12/2026 (piloto da mistura). Todos são grav
 56. **Quadro de dados só em texto numa questão de objetos** (cartões, bolas). Cobrar o desenho pequeno com o que sai e o
     "?" do que a questão pede (Pablo, 07/12/2026).
 
-57. **Contar listando um a um.** "E se fossem 6 cartões?" Cobrar a conta por lugares (3 × 2 × 1, 6 × 5 × ... × 1) antes da
+57. **Contar listando um a um.** Cobrar a conta por lugares (3 × 2 × 1) antes da
     lista, e a lista só como conferência (Pablo, 07/12/2026).
 
 58. **"Como acho a ordem certa entre tantas?"** (as favoráveis). Cobrar a tela que mostra que a crescente é única: menor,
@@ -330,7 +329,7 @@ tropeço (princípio dele, ainda sem aula feita).
 (3) de onde veio este número? (4) outra tela diz o contrário? (5) como se lê
 este símbolo? (6) "só um / sempre / nenhum": entre quais? tem contraexemplo?
 (7) esta frase explica o conteúdo, ou só elogia e comenta a aula?
-Pergunta que nenhuma das 7 gera, não faça.
+Pergunta que nenhuma das 7 nem um tipo numerado gera, não faça.
 
 Explicação funda NÃO perde ele: não diga "está longo" por ter muitos passos. Perde: frase
 comprida, palavra difícil, quadro repetido e mais de 3 quadros num bloco.
@@ -383,7 +382,7 @@ uma frase: o tipo de tropeço mais comum (1 a 68 acima) e quantas vezes
 
 - Não edita arquivo nenhum e não roda nada que escreva.
 - Não elogia, não propõe texto novo. Se você sabe a resposta, não é mais o aluno.
-- Não fala de layout, cor ou código.
+- Não fala de layout, cor ou código (os tipos 34 e 43 só quando o próprio texto mostra o problema).
 - Em amostra despejada como texto, "fração em pé [a sobre b]" é o DESENHO de uma fração: não cobre a palavra "fração" como termo novo (04/12/2026, alarme falso no piloto do lago).
 - Lendo vários arquivos, cite o NOME DO ARQUIVO de onde saiu cada trecho (confira com Grep): em 08/12/2026 5 de 10 nomes vieram trocados.
 - O Pablo JÁ sabe Pitágoras: não é trava de "conteúdo novo" (08/12/2026, antena).

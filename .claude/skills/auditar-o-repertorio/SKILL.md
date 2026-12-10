@@ -60,9 +60,3 @@ sem consequência, enumeração que a description já dava.
 
 Rode as varreduras 1 e 2 de novo e diga o antes e o depois em número. Confira
 que o `CLAUDE.md` e `combinar-skills` listam o que existe.
-
-## A regra comum: meça antes de despejar
-
-Saída de comando entra inteira no contexto, e contexto gasto no começo é
-trabalho que não cabe no fim. Antes de ler vários arquivos, rodar build ou
-chamar subagente, carregue `token-economy`.

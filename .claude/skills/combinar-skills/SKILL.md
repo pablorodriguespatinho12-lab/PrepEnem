@@ -16,15 +16,15 @@ para tomar (02/09/2026). Anunciar não é usar.
    dizer "nenhum". Silêncio é indistinguível de não ter olhado.
 2. **Responder em voz alta: falta skill?** Mesmo quando a resposta é não.
    - Tarefa recorrente E com procedimento não óbvio → `desenhar-skill` →
-     `write-a-skill` (ou `anthropic-skills:skill-creator`) → `ln-162-skill-reviewer`.
+     `anthropic-skills:skill-creator`.
    - Qualquer outro caso → é **uma linha** numa skill que já existe. No
      logica-app, 26 de 27 commits em skills foram linha, não skill nova.
 3. **Carregar cada skill no instante ANTES do trabalho que ela governa**, não
    na abertura. Carregada cedo, ela já saiu do foco quando o trabalho chega.
 4. `token-economy` não é etapa: vale dentro de todas.
 5. **Pedido pequeno** ("coisinha rápida", ≤ 3 arquivos, sem banco): só a skill da
-   área, sem revisor, 1 build (em segundo plano) e no fim UM comando `!` de git
-   para o Pablo. Agente só para busca paralela: não acelera build nem Vercel
+   área, sem revisor, 1 build (em segundo plano) e no fim commit e push
+   (são meus, ver `CLAUDE.md`). Agente só para busca paralela: não acelera build nem Vercel
    (16/11/2026: 3 linhas de CSS levaram ~25 min e ele reclamou).
 
 ## As cadeias
@@ -40,15 +40,15 @@ para tomar (02/09/2026). Anunciar não é usar.
 | **"o que a gente faz agora?"** | `inventar-daqui` → `garimpar-da-web` se a ideia é de fora → `perguntar-ao-pablo` |
 | **"pesquisa e vê se dá"** | `garimpar-da-web` → `inventar-daqui` |
 | **frente com mais de 2 arquivos** | `distribuir-trabalho` antes de abrir o primeiro |
-| **commit** | agente `build-guard` → `chamar-revisor` (revisor-adversarial? só mecanismo novo, auth ou script que grava no Neon) → `vercel-deploy-checklist` → commit (push é do Pablo) → validar em produção |
+| **commit** | agente `build-guard` → `chamar-revisor` (revisor-adversarial? só mecanismo novo, auth ou script que grava no Neon) → `vercel-deploy-checklist` → commit e push → validar em produção |
 | **fechar qualquer frente** | `auditar-o-repertorio` (o que ficou FALSO) + `inventar-daqui` (o que ficou VERDADEIRO) → `explicar-ao-pablo` |
 
 ## Design: por que as skills globais ficam fora
 
 Há dezenas de skills globais de design (`design-taste-frontend`,
 `anthropic-skills:skill-de-bom-gosto`, `anthropic-skills:theme-factory`...). Todas
-trazem uma direção própria. **O PrepEnem já tem a dele, fechada em 05/08/2026:**
-editorial, teal Clareza, Fraunces + Source Serif 4 + DM Sans, tokens em
+trazem uma direção própria. **O PrepEnem já tem a dele: o modo Jardim**
+(padrão desde 26/11/2026, ver `decisoes-prepenem`), tokens em
 `app/globals.css`, régua no painel `/design-system`. Global de design entra só
 para pesquisa de referência, nunca para escolher estilo. Seguir uma delas é
 desfazer o redesign sem perceber.
@@ -70,9 +70,3 @@ custa caro e olha composição. O barato vem primeiro, sempre.
 
 Na mensagem final, uma linha: qual cadeia foi seguida e onde foi quebrada de
 propósito. Sem essa linha, a frente parece ter lembrado das skills no fim.
-
-## A regra comum: meça antes de despejar
-
-Saída de comando entra inteira no contexto, e contexto gasto no começo é
-trabalho que não cabe no fim. Antes de ler vários arquivos, rodar build ou
-chamar subagente, carregue `token-economy`.

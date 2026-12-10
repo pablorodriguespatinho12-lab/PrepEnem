@@ -3,12 +3,12 @@
 Você recebe o número do lote N e o arquivo JSON com as questões (já existem no site).
 
 - Não mude enunciado, alternativa nem gabarito. Não toque no banco, não rode nada de `scripts/`, não use `DB_CONFIRMED`.
-- Leia `docs/nivel-acima/padrao-aprovado.md` (regras 1 a 58), `docs/nivel-acima/montar-leva-2.py` (formato) e sua memória.
+- Leia `docs/nivel-acima/padrao-aprovado.md` (o arquivo inteiro, até a última regra), `docs/nivel-acima/montar-leva-2.py` (formato) e sua memória.
   O campo `explicacao` do JSON é só pista da solução: refaça a conta você mesmo.
 - Entregue `docs/nivel-acima/montar-leva-N.py`: reaproveite as funções com `exec` do trecho de `montar-leva-2.py` antes de
   `# ================ 1. cubo`; termine com o mesmo laço `AULAS`. Cada aula grava `docs/nivel-acima/amostra-<nome>.html`
   (`nome` vem no JSON). Outros agentes escrevem outros lotes ao mesmo tempo: toque só nos seus arquivos.
-- 1º quadro = questão com as 5 alternativas; no máximo 3 quadros por bloco; 8 a 16 quadros; variável antes de todo `=`;
+- 1º quadro = questão com as 5 alternativas; no máximo 3 quadros por bloco; 8 a 18 quadros; variável antes de todo `=`;
   divisão em fração em pé. Física: símbolos explicados e fórmula com a origem desenhada.
 - Travas que mais repetiram (não repita): divisão, vírgula ou divisão por negativo sem o passo do meio; número que
   troca uma soma sem mostrar a equação de origem; símbolo usado antes de explicado; letra sem caso com número antes;

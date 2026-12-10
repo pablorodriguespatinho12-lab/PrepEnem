@@ -20,7 +20,7 @@ sleep 8 && tail -5 /tmp/.../scratchpad/dev-server.log
 ```
 
 Sempre em background com log em arquivo. Ao terminar:
-`kill $(lsof -t -i:3000)`.
+achar o PID com `ss -ltnp | grep 3000` e encerrar pelo número (`lsof` mente aqui).
 
 ### Antes de acreditar em qualquer medição: um servidor só
 

@@ -13,10 +13,10 @@ Para ver se o push já publicou, liste os deploys do `prep-enem` e confira o `gi
 
 Erros que **já aconteceram** neste projeto e a causa raiz confirmada:
 
-## 1. `next.config.js` deve ficar vazio/mínimo
+## 1. `next.config.js`: manter os cabeçalhos de segurança, sem opção de tracing
 
 `outputFileTracingRoot` já causou falha de build na Vercel (commit
-`9658066`). O arquivo correto hoje está vazio (0 linhas). Não adicione
+`9658066`). O arquivo tem `headers()` com os cabeçalhos de segurança (12/11/2026): **nunca esvaziar**. Não adicione
 `outputFileTracingRoot`, `output: 'standalone'` ou outras opções de tracing
 sem testar deploy real antes — a Vercel já tem seu próprio root detection.
 

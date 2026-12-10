@@ -106,3 +106,8 @@ Regras que saem dos números:
 9. **Medido na frente "lousa visual" (24/11/2026):** gerador novo (3 arquivos, 443 lousas) feito INLINE, sem agente: raciocínio em sequência com teste a cada passo. Conferência: foto de 2 aulas reais por mim achou 4 defeitos que 64 testes não pegaram; `aluno-do-zero` em 2 aulas (fotos + fala) custou **45,7 mil tokens, 23 chamadas, 55 s** e achou 3 defeitos do gerador (legenda longe da peça, pista só na fala, fórmula sem legenda) e ~8 lacunas do texto de origem. Ordem barata: `vitest` → minha foto de 2 aulas → 1 aluno-do-zero com 2 aulas (não 1 por aula).
 
 Não provado ainda: o ganho do plugin caveman (`/usage` antes e depois, ver memória `teste-caveman-plugin`); a economia em % dos blogs não vale aqui.
+
+## Meça antes de despejar
+
+Saída de comando entra inteira no contexto, e contexto gasto no começo é trabalho que não cabe no
+fim. Antes de ler vários arquivos, rodar build ou chamar subagente, medir.
