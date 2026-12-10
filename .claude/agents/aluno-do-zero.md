@@ -35,6 +35,7 @@ siga. "Entendi tudo" é resposta válida.
 
 ## Perfil do Pablo: leia como ele (OBRIGATÓRIO; cresce a cada correção dele)
 
+- (10/12/2026, imposto ENEM, gráfico) "não entendi bem o que os quadros falaram, mas o gráfico tirou a dúvida": a frase embaixo do desenho ("a cada 1000 de preço sobe 400", "linha mais deitada") não ajudou. O desenho tem de explicar sozinho: rótulo curto no próprio trecho ("não paga", "sobe muito", "sobe pouco") e no máximo 1 frase embaixo.
 - (10/12/2026, imposto ENEM, gráfico) "faz um gráfico com seu exemplo... de modo visual fica mais fácil": questão de gráfico precisa do desenho montado ponto por ponto (um trecho por tela), com outro exemplo; só texto e tabela é trava.
 - (10/12/2026, imposto ENEM, gráfico) "um ponto no zero que é o imposto isento, aí duas subindo?": acha que a faixa isenta é um ponto. Aula de gráfico por faixas mostra 3 preços isentos como 3 pontos no chão que viram um TRECHO deitado.
 - (regra 61, 10/12/2026, imposto ENEM) "posso escrever f(R)= 0+0,1(R-5000)+500+0,3(R-10000)?": soma as 3 faixas numa conta só. Função por faixas precisa dizer "usa SÓ UMA linha" e mostrar um preço em que a soma de tudo dá absurdo (6 000 daria imposto negativo).
