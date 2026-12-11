@@ -16,6 +16,7 @@ Você recebe o número do lote N e o arquivo JSON com as questões (já existem 
 - **Antes de entregar, passe quadro por quadro e para CADA número pergunte "de onde saiu?"**: tem de estar na mesma
   tela ou citado ("do bloco 2"). Número inventado para testar é anunciado como exemplo. Cada "÷ n" ou "+ n nos dois
   lados" diz para quê. Foi a trava de 9 em 10 aulas da onda 1. Pitágoras ele já sabe.
+- Fração que vira número no fim (84/12 = 7): dizer na tela "84 ÷ 12: 12 vezes quanto dá 84?" antes da conta (leva 28, 3 de 6).
 - Conta com vírgula: mostre o passo das casas (45 × 45 = 2025, depois ÷ 100). Foi a trava mais repetida nos lotes 11-13.
 - Enunciado com tabela ou mais de 600 letras: no 1º quadro, letra menor, sem estourar a tela.
 - Se um gabarito parecer errado ou o enunciado tiver furo, escreva a aula das outras e AVISE qual.

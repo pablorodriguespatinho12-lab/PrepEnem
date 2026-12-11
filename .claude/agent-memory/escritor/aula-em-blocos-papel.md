@@ -33,3 +33,4 @@ metadata:
 - Planificação de octaedro: nomear pontas em 3 pares contrários; pular de face troca 1 ponta pelo contrário, oposta troca as 3. Tronco de cone: completar o cone e tirar a ponta (`montar-leva-25.py`).
 - Rótulo no meio de linha tracejada (diâmetro "D = 10 cm"): abrir o vão pelo tamanho do texto; o conferidor dá 0 mesmo atravessado.
 - Toda letra (b, x, p, F, "dia 0") só aparece depois de um caso com número na tela anterior ou na mesma (trava do lote 26; ver `montar-leva-27.py`).
+- Questão com `[IMAGEM]`: conferir as alternativas do JSON contra a página (mat-com-q1 trocava os sinais de C e D). Mapa de trechos com n caminhos e prismas aninhados prontos em `montar-leva-28.py`.

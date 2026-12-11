@@ -1,0 +1,80 @@
+[
+  {
+    "id": "cmoudnnvn0030uoz9oe0iomqg",
+    "nome": "mat-com-q1",
+    "enunciado": "Uma pessoa produzirá uma fantasia utilizando como materiais: 2 tipos de tecidos diferentes e 5 tipos distintos de pedras ornamentais. Essa pessoa tem à sua disposição 6 tecidos diferentes e 15 pedras ornamentais distintas. A quantidade de fantasias com materiais diferentes que podem ser produzidas é representada pela expressão [IMAGEM]",
+    "A": "6!/(4!2!) × 15!/(10!5!)",
+    "B": "6!/(4!2!) + 15!/(10!5!)",
+    "C": "6!/2! × 15!/5!",
+    "D": "6!/2! + 15!/5!",
+    "E": "21!/(7!14!)",
+    "resposta": "A",
+    "imagem": "/questoes-imagens/cmoudnnvn0030uoz9oe0iomqg-expandida.webp",
+    "explicacao": "Escolhem-se 2 tecidos entre 6 e 5 pedras entre 15: C(6,2)·C(15,5) = 6!/(4!2!) × 15!/(10!5!)."
+  },
+  {
+    "id": "cmoudnnw30035uoz9kkm8kiae",
+    "nome": "mat-com-q2",
+    "enunciado": "Muitos brinquedos que frequentemente são encontrados em praças e parques públicos apresentam formatos de figuras geométricas bidimensionais e tridimensionais. Uma empresa foi contratada para desenvolver uma nova forma de brinquedo. A proposta apresentada pela empresa foi de uma estrutura formada apenas por hastes metálicas, conectadas umas às outras, como apresentado na figura. As hastes de mesma tonalidade e espessura são congruentes. [IMAGEM] Com base na proposta apresentada, quantas figuras geométricas planas de cada tipo são formadas pela união das hastes?",
+    "A": "12 trapézios isósceles e 12 quadrados.",
+    "B": "24 trapézios isósceles e 12 quadrados.",
+    "C": "12 paralelogramos e 12 quadrados.",
+    "D": "8 trapézios isósceles e 12 quadrados.",
+    "E": "12 trapézios escalenos e 12 retângulos.",
+    "resposta": "A",
+    "imagem": "/questoes-imagens/cmoudnnw30035uoz9kkm8kiae-expandida.webp",
+    "explicacao": "A estrutura gerada pela união das hastes produz 12 figuras em cada um dos dois tipos pedidos, correspondendo a 12 trapézios isósceles e 12 quadrados."
+  },
+  {
+    "id": "cmpq9tfam0023wxc8zl266jl0",
+    "nome": "mat-com-q3",
+    "enunciado": "Em um baralho de 52 cartas, qual é a probabilidade de retirar um Ás ao acaso?",
+    "A": "1/52",
+    "B": "1/26",
+    "C": "1/13",
+    "D": "1/4",
+    "E": "4/13",
+    "resposta": "C",
+    "imagem": null,
+    "explicacao": "CONTEXTO: Probabilidade é um dos temas mais frequentes no ENEM, aparecendo em contextos de jogos, pesquisas e situações cotidianas.\n\nINTERPRETAÇÃO: Há 4 ases (um por naipe) em um baralho de 52 cartas. P(evento) = favoráveis / possíveis.\n\nRESOLUÇÃO: P(Ás) = 4/52 = 1/13 ≈ 7,7%. Alternativa C.\n\nALTERNATIVAS ERRADAS: A) Probabilidade de uma carta específica. B) 2/52. D) Probabilidade de um naipe inteiro. E) 16/52.\n\nCONCEITO-CHAVE: P = favoráveis / total. Baralho: 52 cartas, 4 naipes × 13 valores. P(ás) = 4/52 = 1/13. P(copas) = 13/52 = 1/4."
+  },
+  {
+    "id": "cmpq9tfav0027wxc8wkuptq68",
+    "nome": "mat-com-q4",
+    "enunciado": "Na análise combinatória, de quantas formas diferentes 4 livros podem ser organizados em uma prateleira?",
+    "A": "4",
+    "B": "8",
+    "C": "16",
+    "D": "24",
+    "E": "256",
+    "resposta": "D",
+    "imagem": null,
+    "explicacao": "CONTEXTO: Permutação calcula o número de arranjos possíveis quando a ordem importa — fundamental no ENEM para contagem e probabilidade.\n\nINTERPRETAÇÃO: Organizar 4 livros diferentes em sequência = permutação simples de 4 elementos.\n\nRESOLUÇÃO: P₄ = 4! = 4 × 3 × 2 × 1 = 24. Alternativa D.\n\nALTERNATIVAS ERRADAS: A) 4¹. B) 4×2. C) 2⁴ (se fossem decisões binárias). E) 4⁴ (arranjo com repetição).\n\nCONCEITO-CHAVE: Permutação: n! = n×(n-1)×...×1. Arranjo: A(n,p) = n!/(n-p)!. Combinação: C(n,p) = n!/[p!(n-p)!]. Ordem importa → permutação/arranjo. Ordem não importa → combinação."
+  },
+  {
+    "id": "d2-banco-mat-p26-02",
+    "nome": "mat-com-p02",
+    "enunciado": "Num parque, o passeio vai da portaria ao lago, do lago ao mirante, do mirante à cachoeira e da cachoeira à saída, nessa ordem. Da portaria ao lago há 4 trilhas, e da cachoeira à saída há 3. O mapa não mostra quantas trilhas ligam o lago ao mirante nem o mirante à cachoeira, mas há mais trilhas entre o lago e o mirante. Ao todo, há 84 caminhos diferentes da portaria até a saída.\nO número de trilhas entre o lago e o mirante é",
+    "A": "12",
+    "B": "7",
+    "C": "77",
+    "D": "21",
+    "E": "28",
+    "resposta": "B",
+    "imagem": null,
+    "explicacao": null
+  },
+  {
+    "id": "d2-banco-mat-p26-04",
+    "nome": "mat-com-p04",
+    "enunciado": "Um ônibus vai da cidade A à cidade E passando, nesta ordem, por B, C e D. De A a B há 3 estradas, e de D a E há 4. O mapa não mostra quantas estradas ligam B a C nem C a D, mas há menos estradas entre C e D do que entre B e C. Ao todo existem 132 rotas diferentes de A até E.\nO número de estradas entre C e D é",
+    "A": "11",
+    "B": "12",
+    "C": "33",
+    "D": "7",
+    "E": "1",
+    "resposta": "E",
+    "imagem": null,
+    "explicacao": null
+  }
+]
