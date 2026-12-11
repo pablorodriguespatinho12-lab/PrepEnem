@@ -238,4 +238,6 @@ então ainda não conta como piloto com no máximo 1 trava.
 
 **Regra 60 (Pablo, 10/12/2026, foguete `d2-banco-mat-p26-13`):** junte as letras: **t²**, **3t²**, **30t**, nunca "3 × t × t". "t² é t × t" aparece só uma vez, como definição. Trava: `conferir-amostra.cjs`.
 
+**Regra 62 (Pablo, 11/12/2026, aula-modelo de Trigonometria, quadro "só depois de tentar"):** quadro enxuto e organizado. No máximo **4 linhas de conta** por quadro (tabela de 2 colunas conta como 2; nota pequena embaixo não conta). Passou disso, DIVIDE em dois quadros, mesmo que passe de 18 no total (o teto de 18 nunca justifica juntar). Ele disse: "está muita coisa escrita num quadro só... esse aqui deixa mais organizado". Trava: `conferir-amostra.cjs` ("quadro carregado").
+
 **Regra 61 (Pablo, 10/12/2026, planos de celular; vale para TODA questão de Funções):** a aula ensina a ENTENDER a questão, não só a conta: quadro "o que é f(x)", cada pedaço da frase ao lado do que vira na função, e a função escrita (f(x), g(x)) antes de calcular.

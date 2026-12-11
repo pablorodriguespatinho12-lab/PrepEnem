@@ -29,6 +29,9 @@ const FOLGA = 14;
         if (vao < minimo) out.push(`coladas: ${Math.round(vao)} px`);
       }
       if ([...s.querySelectorAll('.ct tr')].some((t) => !t.cells[1].textContent.trim())) out.push('linha sem a variável antes do =');
+      // Regra 62 (Pablo, 11/12/2026): no máximo 4 linhas de conta por quadro (tabela de 2 colunas conta 2; nota pequena não conta).
+      const linhasDeConta = s.querySelectorAll('.eq, .ct tr, .ln, table.dc tr:has(td)').length;
+      if (!s.querySelector('.al') && linhasDeConta > 4) out.push(`quadro carregado (regra 62): ${linhasDeConta} linhas de conta, máximo 4`);
       if (!s.querySelector('.al')) {
         const fracs = [...s.querySelectorAll('.fr')].map((e) => [...e.querySelectorAll('i')].map((i) => i.textContent.replace(/\s/g, '')));
         const nums = fracs.filter(([a, b]) => /^\d+$/.test(a) && /^\d+$/.test(b));

@@ -77,6 +77,7 @@ junte com a que já fala do mesmo.
 - Faixa isenta é um TRECHO deitado, não um ponto: mostrar 3 preços no chão virando o trecho.
 - Ideia abstrata de Física precisa de desenho (o fio deitado); índice novo como m_T complica (regra 58).
 - Desenho parecido com outra coisa confunde (3 caixas de dados = "só 3 alternativas?"). Linha em sequência faz pensar em progressão.
+- Quadro carregado cansa: mais de 4 linhas de conta (θ, tabela de 2 colunas, 2 contas e a nota juntos) é trava; peça para dividir (regra 62; Pablo, 11/12/2026: "está muita coisa escrita num quadro só, deixa mais organizado").
 
 ## O que perde este aluno (medido com o Pablo)
 

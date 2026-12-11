@@ -75,7 +75,7 @@ def duas_colunas(cab, linhas):
     """Regra de três em duas colunas: cabeçalho e linhas (esq, dir)."""
     corpo = ''.join(f'<tr><td style="padding:0 26px;text-align:right">{a}</td>'
                     f'<td style="padding:0 26px;text-align:left">{b}</td></tr>' for a, b in linhas)
-    return (f'<table style="margin:8px auto;border-collapse:collapse;font-size:27px"><tr>'
+    return (f'<table class="dc" style="margin:8px auto;border-collapse:collapse;font-size:27px"><tr>'
             f'<th style="font-weight:400;font-size:19px;color:#666;padding:2px 26px;border-bottom:2px solid #333">{cab[0]}</th>'
             f'<th style="font-weight:400;font-size:19px;color:#666;padding:2px 26px;border-bottom:2px solid #333">{cab[1]}</th></tr>'
             f'{corpo}</table>')
@@ -135,7 +135,7 @@ MEIA = desenho(
 
 
 def lin(*partes):
-    return f'<div style="font-size:25px;margin:4px 0">{" ".join(partes)}</div>'
+    return f'<div class="ln" style="font-size:25px;margin:4px 0">{" ".join(partes)}</div>'
 
 
 ALT_FR = [fr('π', 6), fr(3, 'π'), fr('π', 3), '75π', '20π']
@@ -180,17 +180,24 @@ aula = [
     ('de grau para radiano: 45°', 'o canto de uma folha dobrada na diagonal: 45°<br>duas colunas que andam juntas: <b>regra de três</b>'
      + duas_colunas(('radianos', 'graus'), [('π', '180°'), ('x', '45°')])
      + lin('x × 180', '=', 'π × 45', '<span style="font-size:18px">(multiplicar em cruz)</span>')
-     + lin('x', '=', fr('π × 45', '180'), '<span style="font-size:18px">(÷ 180 nos dois lados)</span>')
+     + lin('x', '=', fr('π × 45', '180'), '<span style="font-size:18px">(÷ 180 nos dois lados)</span>')),
+    ('45°: simplificar', 'o 45 e o 180 se dividem por 45 (45 é o maior número que cabe nos dois)'
+     + lin('x', '=', fr('π × 45', '180'))
      + lin('x', '=', 'π ×', fr('45 ÷ 45', '180 ÷ 45'), '=', 'π ×', fr(1, 4), '=', '<b>' + fr('π', 4) + ' rad</b>')),
     ('de grau para radiano: 30°', 'pizza em 12 fatias iguais: cada uma abre 360 sobre 12'
      + lin(fr(360, 12), '= 30', '<span style="font-size:19px">(12 × 30 = 360)</span>')
      + duas_colunas(('radianos', 'graus'), [('π', '180°'), ('x', '30°')])
-     + lin('x × 180', '=', 'π × 30')
-     + lin('x', '=', fr('π × 30', '180'), '=', 'π ×', fr('30 ÷ 30', '180 ÷ 30'), '=', 'π ×', fr(1, 6), '=', '<b>' + fr('π', 6) + ' rad</b>')),
+     + lin('x × 180', '=', 'π × 30', '<span style="font-size:18px">(multiplicar em cruz)</span>')),
+    ('30°: simplificar', 'o 30 e o 180 se dividem por 30 (30 é o maior número que cabe nos dois)'
+     + lin('x', '=', fr('π × 30', '180'), '<span style="font-size:18px">(÷ 180 nos dois lados)</span>')
+     + lin('x', '=', 'π ×', fr('30 ÷ 30', '180 ÷ 30'), '=', 'π ×', fr(1, 6), '=', '<b>' + fr('π', 6) + ' rad</b>')),
     ('agora o seu', 'outra roda-gigante: <b>raio 9 m</b>, a cabine anda um <b>arco de 6π m</b><br><br>'
      '<b>1.</b> escreva θ = ARCO ÷ RAIO com os números<br><br><b>2.</b> simplifique, mostrando o ÷<br><br>'
      '<b>3.</b> passe de radiano para grau, multiplicando em cruz<br><br>faça no papel'),
-    ('só depois de tentar', lin('θ', '=', fr('6π m', '9 m'), '=', fr('6π ÷ 3', '9 ÷ 3'), '=', fr('2π', 3), 'rad')
+    ('só depois de tentar: θ', 'ARCO 6π m, RAIO 9 m (o 3 divide 6π e 9: 6π ÷ 3 = 2π, 9 ÷ 3 = 3)'
+     + lin('θ', '=', fr('ARCO', 'RAIO'), '=', fr('6π m', '9 m'))
+     + lin('θ', '=', fr('6π ÷ 3', '9 ÷ 3'), '=', fr('2π', 3), 'rad')),
+    ('só depois de tentar: graus', 'agora o θ = ' + fr('2π', 3) + ' rad em graus'
      + duas_colunas(('radianos', 'graus'), [('π', '180°'), (fr('2π', 3), 'x')])
      + lin('π × x', '=', '180 ×', fr('2π', 3))
      + lin('x', '=', '180 ×', fr('2π', '3 × π'), '=', '180 ×', fr(2, 3), '=', fr(360, 3), '= <b>120°</b>')
@@ -206,7 +213,8 @@ aula = [
      + 'em 180 sobre 3: 3 vezes quanto dá 180? 3 × 60 = 180'),
 ]
 BLOCOS = [('A situação', 2), ('Contar com um palmo', 3), ('Círculos de mesmo centro', 1), ('Grau', 2),
-          ('Radiano', 3), ('Grau e radiano', 3), ('Sua vez', 2), ('Conferir', 2)]
+          ('Radiano', 3), ('Meia volta', 1), ('Grau para radiano: 45°', 2), ('Grau para radiano: 30°', 2),
+          ('Sua vez', 3), ('Conferir', 2)]
 
 html = re.sub(r'<meta name="claude:search"[^>]*>', '', pagina('Arcos e ângulos: grau e radiano, no papel', aula, BLOCOS))
 (AQUI / 'amostra-trig-arcos.html').write_text(html)
