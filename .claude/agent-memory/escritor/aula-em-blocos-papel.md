@@ -32,3 +32,4 @@ metadata:
 - Rótulo contra traço se confere por programa: bbox de cada `text` contra pontos de `getPointAtLength` (x `getScreenCTM`) de path/line; o conferidor não vê isso (leva 24).
 - Planificação de octaedro: nomear pontas em 3 pares contrários; pular de face troca 1 ponta pelo contrário, oposta troca as 3. Tronco de cone: completar o cone e tirar a ponta (`montar-leva-25.py`).
 - Rótulo no meio de linha tracejada (diâmetro "D = 10 cm"): abrir o vão pelo tamanho do texto; o conferidor dá 0 mesmo atravessado.
+- Toda letra (b, x, p, F, "dia 0") só aparece depois de um caso com número na tela anterior ou na mesma (trava do lote 26; ver `montar-leva-27.py`).

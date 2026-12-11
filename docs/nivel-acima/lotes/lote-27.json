@@ -1,0 +1,41 @@
+[
+  {
+    "id": "d2-escada-mat-fun-b04",
+    "nome": "mat-fun-b04",
+    "enunciado": "A água de um tanque, em litros, é dada por f(t) = 60 − 5t, em que t é o tempo em minutos. Depois de quantos minutos o tanque fica vazio?",
+    "A": "60",
+    "B": "55",
+    "C": "300",
+    "D": "5",
+    "E": "12",
+    "resposta": "E",
+    "imagem": null,
+    "explicacao": null
+  },
+  {
+    "id": "d2-escada-mat-fun-b05",
+    "nome": "mat-fun-b05",
+    "enunciado": "Uma tabela mostra o preço de uma corrida: 1 km custa R$ 8,00; 2 km, R$ 11,00; 3 km, R$ 14,00. Mantido o padrão, quanto custam 4 km, em reais?",
+    "A": "16",
+    "B": "17",
+    "C": "32",
+    "D": "22",
+    "E": "15",
+    "resposta": "B",
+    "imagem": null,
+    "explicacao": null
+  },
+  {
+    "id": "d2-escada-mat-fun-b06",
+    "nome": "mat-fun-b06",
+    "enunciado": "Num plano de celular, a conta é um valor fixo mais um preço por gigabyte usado. Com 2 gigabytes a conta foi de R$ 30,00, e com 6 gigabytes, R$ 50,00. Quanto será a conta com 10 gigabytes, em reais?",
+    "A": "70",
+    "B": "150",
+    "C": "80",
+    "D": "60",
+    "E": "50",
+    "resposta": "A",
+    "imagem": null,
+    "explicacao": null
+  }
+]

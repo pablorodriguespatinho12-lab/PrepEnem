@@ -1,0 +1,41 @@
+[
+  {
+    "id": "d2-escada-mat-fun-b01",
+    "nome": "mat-fun-b01",
+    "enunciado": "Uma função é dada por f(x) = 3x + 2. Qual é o valor de f(4)?",
+    "A": "9",
+    "B": "12",
+    "C": "14",
+    "D": "36",
+    "E": "18",
+    "resposta": "C",
+    "imagem": null,
+    "explicacao": null
+  },
+  {
+    "id": "d2-escada-mat-fun-b02",
+    "nome": "mat-fun-b02",
+    "enunciado": "Um estacionamento cobra R$ 7,00 de entrada mais R$ 4,00 por hora. Quanto paga, em reais, quem fica 3 horas?",
+    "A": "19",
+    "B": "33",
+    "C": "25",
+    "D": "14",
+    "E": "12",
+    "resposta": "A",
+    "imagem": null,
+    "explicacao": null
+  },
+  {
+    "id": "d2-escada-mat-fun-b03",
+    "nome": "mat-fun-b03",
+    "enunciado": "Uma planta cresce sempre no mesmo ritmo. No dia 2 ela media 14 cm, e no dia 6 media 26 cm. Quantos centímetros ela cresce por dia?",
+    "A": "12",
+    "B": "7",
+    "C": "4",
+    "D": "3",
+    "E": "2",
+    "resposta": "D",
+    "imagem": null,
+    "explicacao": null
+  }
+]
