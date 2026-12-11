@@ -41,9 +41,3 @@ de aprovação.
 Antes de construir. Pergunta depois do pronto é pedido de aprovação, e ele
 responde olhando o que existe em vez de dizer o que queria. Exceção: frente
 longa — uma foto no meio do caminho substitui três perguntas.
-
-## A regra comum: meça antes de despejar
-
-Saída de comando entra inteira no contexto, e contexto gasto no começo é
-trabalho que não cabe no fim. Antes de ler vários arquivos, rodar build ou
-chamar subagente, carregue `token-economy`.

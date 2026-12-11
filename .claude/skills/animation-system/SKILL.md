@@ -23,11 +23,11 @@ durante a rolagem (18/10/2026: partículas e medalha 3D não paravam).
 | Flip 3D de flashcard (opção A, Pablo 05/10/2026) | `animate={{ rotateY: flipped ? 180 : 0 }}`, `transition={{ duration: 0.42, ease: [0.2, 0.8, 0.2, 1] }}` (firme, sem quique de mola), `transformStyle: 'preserve-3d'` + `backfaceVisibility: 'hidden'` nas duas faces. Pilha de até 2 cartões atrás (`PilhaDeCartoes`); o próximo sobe dela (`y: 12`) e o respondido sai para o lado da resposta (Errei esquerda, Acertei direita) via `custom` no `AnimatePresence` |
 | Hover em card clicável | `whileHover={{ y: -6, transition: { duration: 0.2 } }}` |
 | Botão de ação | `whileHover={{ scale: 1.05 }}` `whileTap={{ scale: 0.95 }}` |
-| Barra de progresso | `initial={{ width: 0 }}` → `animate={{ width: '${pct}%' }}`, `duration: 0.6` |
+| Barra de progresso | `transform: scaleX(...)` com origem à esquerda (nunca animar `width`), `duration: 0.6` |
 | Troca de card sem "buraco" em branco (`AnimatePresence`) | Use `mode="popLayout"` (não `mode="wait"`) quando o card exibido tem altura fixa e a troca precisa parecer contínua — remove o elemento que sai do fluxo (`position: absolute`) em vez de esperar a saída terminar antes de montar o próximo. Envolva num `<div className="relative">` só ao redor do `AnimatePresence` para a posição absoluta não vazar para o header/progresso acima. |
 | Cena, roda, retângulo e fatias do Cálculo (`components/visual/`) | Relógio contínuo (`useRelogio`, `animate` do framer, linear). **Toca sozinho ao aparecer** (`useTocarAoVer`, uma vez); sob reduced-motion nasce no fim. Sem deslizante e sem "Mais 1" (Pablo, 07/10/2026: não usava, enchia a tela); só o botão "Ver de novo". Objeto anda por `transform` |
 | Conta escrita à mão (`components/visual/caneta.tsx` + `quadro.tsx`) | LaTeX vira SVG no servidor (`/api/caneta`, MathJax, só pacotes base/ams); cada letra é `path`: contorno se desenha (`stroke-dashoffset`, pathLength 1) e a tinta preenche, 95 ms por letra. Quadro = uma linha por vez com Continuar / Repetir / Não entendi (`NaoEntendiContext` manda para a IA da tela). Linha já escrita: `jaEscrita` (não reanima) |
-| Mundo pixel (prova e Início, 12/11/2026) | Imagem desenhada uma vez em canvas vira fundo CSS (`image-rendering: pixelated`); dia/noite = opacidade, sol/lua = braço girando, fumaça e faíscas com `steps()`. Animado só com `data-animado="sim"` e com `!important` (a regra geral de reduced-motion também é). Aba escondida pausa (`data-pausado`). Ver `decisoes-prepenem` |
+| Mundo pixel | REMOVIDO em 30/11/2026 (ver `decisoes-prepenem`); não recriar sem pedido |
 | Personagem e vento (14/11/2026) | Sprite com N quadros numa folha (`background-size: N00%`, `background-position` por quadro); reação por atributo (`data-reacao`). `steps()` vale POR TRECHO de keyframe: trecho parado não redesenha. Camada cheia de tela que pisca custa composição: use rajada, não ciclo contínuo |
 | Canvas que copia um SVG escondido (14/11/2026) | Busque o elemento de novo a cada quadro (`querySelector` + `isConnected`), nunca guarde a referência: dentro da janela da aula o React trocou o SVG e o antigo, solto da página, não tinha cor (`getComputedStyle` vazio) e o desenho saiu TODO PRETO na tela do Pablo. Funcionava fora da janela |
 | Camada sobreposta que repinta um retângulo (14/11/2026) | Repintar o retângulo com a base APAGA o que estiver perto dele (as árvores vizinhas sumiam). Depois da base, redesenhe tudo que cai ali, não só o que mexe |
@@ -35,8 +35,8 @@ durante a rolagem (18/10/2026: partículas e medalha 3D não paravam).
 
 ## Regras
 
-- Durações curtas: 200–300ms para transições de UI, 500–600ms só para o
-  flip 3D (efeito físico, spring).
+- Durações curtas: 200–300ms para transições de UI, 420 ms só para o
+  flip 3D (firme, sem quique de mola).
 - Anime **apenas** `transform` (`x`, `y`, `scale`, `rotateY`) e `opacity`.
   Nunca anime `width`/`height` de layout real fora de barras de progresso
   (que já são elementos dedicados, sem reflow de vizinhos).

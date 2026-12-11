@@ -43,9 +43,3 @@ Material novo vira fato (corrige plano), validação (acalma, não muda nada) ou
 **distinção** (separa duas coisas que eram tratadas como uma). Só a distinção
 reabre porta. Ideia que não muda nenhuma linha de nenhum arquivo daqui não é
 ideia: diga o fato em uma frase e siga.
-
-## A regra comum: meça antes de despejar
-
-Saída de comando entra inteira no contexto, e contexto gasto no começo é
-trabalho que não cabe no fim. Antes de ler vários arquivos, rodar build ou
-chamar subagente, carregue `token-economy`.

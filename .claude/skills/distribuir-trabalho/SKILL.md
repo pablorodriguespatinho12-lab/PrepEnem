@@ -14,7 +14,7 @@ plausível que ninguém confere e entra no commit com cara de revisado.
 | Quem | Serve para | Nunca peça |
 |---|---|---|
 | eu | decidir, escrever código | — |
-| `Explore` | "onde está X", quem chama quem | julgar se X está certo |
+| `explorador` | "onde está X", quem chama quem | julgar se X está certo |
 | `build-guard` | build com só os erros | interpretar o erro |
 | `db-inspector` | schema vs Neon real antes de script | rodar o script |
 | `design-system-auditor` | tabela de contraste, raio, transição | opinar sobre composição |
@@ -61,7 +61,7 @@ Eu penso e respondo pelo resultado. Antes de CADA leva, as 7 linhas; a que falha
 | O agente tem a ferramenta que a saída exige (Write? Bash?) | 2 de 3 voltaram sem poder gravar |
 | Um agente por arquivo escrito; nomes compartilhados registrados antes | 3 em paralelo no mesmo `.tsx` se atropelariam |
 | Leva de até 4; a 1ª conferida antes da 2ª | 8 de uma vez, 5 mortos com 429 |
-| Script e guardas da máquina colados no pedido (sem heredoc; `DB_CONFIRMED=1`) | heredoc barrado |
+| Script e guardas da máquina colados no pedido (sem heredoc; agente NÃO usa `DB_CONFIRMED=1`: comando barrado volta para mim) | heredoc barrado |
 | Modelo mais barato que dá conta; ≤5 linhas em 1 arquivo faço inline | arranque de 20 mil tokens por agente |
 | Pablo sabe em 1 linha o que cada um vai fazer | disparo recusado 2 vezes sem aviso |
 
@@ -94,11 +94,3 @@ se atropelam.
 ## Quando não delegar
 
 Arquivo único que já sei onde fica; decisão de produto; contexto já curto.
-
-## A regra comum: meça antes de despejar
-
-Saída de comando entra inteira no contexto, e contexto gasto no começo é
-trabalho que não cabe no fim. Antes de ler vários arquivos, rodar build ou
-chamar subagente, carregue `token-economy`.
-
-- Pesquisa com Haiku sobre repositório: pedir o nome ATUAL por `gh api repos/<r> --jq .full_name` (08/12/2026: deu `everything-claude-code` como atual; o repo hoje é `affaan-m/ECC`).

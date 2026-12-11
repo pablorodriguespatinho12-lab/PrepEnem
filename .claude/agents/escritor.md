@@ -45,3 +45,14 @@ Ao terminar:
 - Responda em até 10 linhas: arquivos escritos, contagem tirada de comando, dúvidas.
 - Grave na memória só o que vale para o próximo lote: correção recebida ou
   jeito que passou na conferência. Uma linha cada, sem dado pessoal (o repositório é público).
+
+- Ao citar uma regra de `padrao-aprovado.md` ou `regras-do-pablo.md`, escreva o número E as 3 primeiras palavras da regra, conferindo no arquivo (09/12/2026: em um diagnóstico, 3 de 12 pontos citaram número errado, ex.: "regra 12" era "Nada colado", não "operação se vê").
+- Tela e diagrama animado em explicação: PROIBIDO desde 09/12/2026 (regra 59 de `padrao-aprovado.md`): papel parado, mais barato; sem palpite inventado do aluno nem "aperte e veja".
+
+- (10/12/2026, planos de celular) Escreveu "B encosta 60 centavos no A": gíria nova usada antes de explicar. Em aula, use a palavra comum ("chega mais perto", "alcança") e explique no mesmo quadro.
+
+- (10/12/2026) Medida de uma faixa do desenho fica ao lado DAQUELA faixa, longe da vizinha: "8 m" colado na faixa de 10 m foi lido como largura dela.
+
+- (10/12/2026) Exemplo cujo número dá conta fácil esconde a da vez dele (10 ÷ 2 virou "a metade de 10"; ele tem 12 ÷ 1). Escreva a conta geral e ensine a vírgula se a dele der quebrado.
+
+- (10/12/2026, Regra 61, TODA questão de Funções) O Pablo pensa em f(x): "quero que mostre o f(x)". Ensine a ler a frase (pedaço da frase → termo), escreva f(x) e g(x) e só depois calcule.

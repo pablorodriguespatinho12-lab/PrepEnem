@@ -1,0 +1,67 @@
+[
+  {
+    "id": "d2-facil-mat-18",
+    "nome": "mat-esp-f18",
+    "enunciado": "Uma caixa tem 10 cm de comprimento, 5 cm de largura e 4 cm de altura. Qual é o volume da caixa?",
+    "A": "19 cm³",
+    "B": "50 cm³",
+    "C": "220 cm³",
+    "D": "200 cm³",
+    "E": "2 000 cm³",
+    "resposta": "D",
+    "imagem": null,
+    "explicacao": null
+  },
+  {
+    "id": "d2-facil-mat-19",
+    "nome": "mat-esp-f19",
+    "enunciado": "Um cubo tem 3 cm de aresta. Qual é o volume desse cubo?",
+    "A": "9 cm³",
+    "B": "27 cm³",
+    "C": "54 cm³",
+    "D": "12 cm³",
+    "E": "36 cm³",
+    "resposta": "B",
+    "imagem": null,
+    "explicacao": null
+  },
+  {
+    "id": "d2-medio-mat-18",
+    "nome": "mat-esp-m18",
+    "enunciado": "Uma forma de bolo tem fundo retangular de 30 cm por 20 cm. A massa é colocada até a altura de 5 cm. Quantos litros de massa há na forma?",
+    "A": "0,3 L",
+    "B": "30 L",
+    "C": "3 L",
+    "D": "3 000 L",
+    "E": "0,6 L",
+    "resposta": "C",
+    "imagem": null,
+    "explicacao": null
+  },
+  {
+    "id": "d2-medio-mat-19",
+    "nome": "mat-esp-m19",
+    "enunciado": "Um copo cilíndrico tem 4 cm de raio e 10 cm de altura. Quantos copos cheios são necessários para encher uma jarra de 1,44 litro? Use π = 3.",
+    "A": "12",
+    "B": "3",
+    "C": "6",
+    "D": "36",
+    "E": "30",
+    "resposta": "B",
+    "imagem": null,
+    "explicacao": null
+  },
+  {
+    "id": "d2-banco-mat-p26-09",
+    "nome": "mat-esp-p09",
+    "enunciado": "Uma coluna de concreto tem a forma de um cilindro com 1 m de diâmetro e 3 m de altura. Para uma festa, ela será coberta por uma faixa de tecido que envolve só a lateral, sem cobrir o topo nem a base. Use π = 3.\nA área de tecido necessária é de",
+    "A": "9 m²",
+    "B": "4,5 m²",
+    "C": "10,5 m²",
+    "D": "1,5 m²",
+    "E": "18 m²",
+    "resposta": "A",
+    "imagem": null,
+    "explicacao": null
+  }
+]

@@ -29,6 +29,9 @@ const FOLGA = 14;
         if (vao < minimo) out.push(`coladas: ${Math.round(vao)} px`);
       }
       if ([...s.querySelectorAll('.ct tr')].some((t) => !t.cells[1].textContent.trim())) out.push('linha sem a variável antes do =');
+      // Regra 62 (Pablo, 11/12/2026): no máximo 4 linhas de conta por quadro (tabela de 2 colunas conta 2; nota pequena não conta).
+      const linhasDeConta = s.querySelectorAll('.eq, .ct tr, .ln, table.dc tr:has(td)').length;
+      if (!s.querySelector('.al') && linhasDeConta > 4) out.push(`quadro carregado (regra 62): ${linhasDeConta} linhas de conta, máximo 4`);
       if (!s.querySelector('.al')) {
         const fracs = [...s.querySelectorAll('.fr')].map((e) => [...e.querySelectorAll('i')].map((i) => i.textContent.replace(/\s/g, '')));
         const nums = fracs.filter(([a, b]) => /^\d+$/.test(a) && /^\d+$/.test(b));
@@ -36,6 +39,33 @@ const FOLGA = 14;
         if (reduziu && !fracs.some(([a, b]) => a.includes('÷') && b.includes('÷'))) out.push('simplificou sem mostrar ÷ em cima e embaixo');
       }
       if (!s.querySelector('.al') && /raiz de \d|√\s?\d/.test(s.textContent) && !s.querySelector('.rz')) out.push('raiz escrita sem o desenho (.rz)');
+      // Regra 59 (Pablo, 09/12/2026): papel parado, sem verbo de clicar nem palpite inventado do aluno.
+      const proibida = s.textContent.match(/\b(aperte|clique|toque (aqui|no|na))\b|você pensou|você achou|seu jeito|veja o robô/i);
+      if (proibida) out.push(`frase proibida (regra 59): "${proibida[0]}"`);
+      // Regra 60 (Pablo, 10/12/2026): letra repetida se junta (t², 3t²), só a definição "t² é t × t" pode.
+      const solta = s.textContent.replace(/[²2] é \p{L} × \p{L}/gu, '').match(/(?<!\p{L})(\p{L}) × (?:\d+ × )?\1(?!\p{L})/u);
+      if (solta) out.push(`letra repetida solta (regra 60): "${solta[0]}", escreva com ²`);
+      // Pablo 09/12: rótulo nunca toca traço nem outro texto (checagem criada em 10/12/2026).
+      for (const svg of s.querySelectorAll('svg')) {
+        const sb = svg.getBoundingClientRect();
+        const textos = [...svg.querySelectorAll('text')].map((t) => [t.textContent, t.getBoundingClientRect()]);
+        const pontos = [];
+        for (const g of svg.querySelectorAll('path, line, rect, circle')) {
+          const n = g.getTotalLength(); const m = g.getScreenCTM();
+          for (let d = 0; d <= n; d += 1) {
+            const q = g.getPointAtLength(d);
+            pontos.push([q.x * m.a + q.y * m.c + m.e, q.x * m.b + q.y * m.d + m.f]);
+          }
+        }
+        textos.forEach(([s, c], k) => {
+          const y0 = c.top + c.height * 0.15, y1 = c.bottom - c.height * 0.1;
+          if (pontos.some(([x, y]) => x > c.left - 3 && x < c.right + 3 && y > y0 - 2 && y < y1 + 2)) out.push(`"${s}" toca traço`);
+          if (c.left < sb.left || c.right > sb.right || y0 < sb.top - 2 || y1 > sb.bottom + 2) out.push(`"${s}" cortado`);
+          textos.slice(k + 1).forEach(([s2, d]) => {
+            if (c.left < d.right + 3 && d.left < c.right + 3 && y0 < d.bottom - 3 && d.top + 3 < y1) out.push(`"${s}" sobre "${s2}"`);
+          });
+        });
+      }
       return out;
     }, FOLGA);
     r.forEach((x) => achados.push(`quadro ${i + 1}: ${x}`));

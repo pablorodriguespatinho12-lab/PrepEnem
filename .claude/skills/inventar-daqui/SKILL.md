@@ -68,9 +68,3 @@ por nome.
 Ideia que não muda linha de nenhum arquivo sai. Ideia que muda linha protegida
 por comentário com medida sai mais rápido. Ideia de hook morre se um teste ou
 o build já cobre — hook custa em toda chamada de ferramenta.
-
-## A regra comum: meça antes de despejar
-
-Saída de comando entra inteira no contexto, e contexto gasto no começo é
-trabalho que não cabe no fim. Antes de ler vários arquivos, rodar build ou
-chamar subagente, carregue `token-economy`.

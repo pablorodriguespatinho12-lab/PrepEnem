@@ -1,0 +1,67 @@
+[
+  {
+    "id": "d2-banco-mat-cob-02",
+    "nome": "mat-cob-02",
+    "enunciado": "Num terreno quadrado de 40 m de lado, um irrigador fica no centro e gira molhando um círculo que encosta nos 4 lados do terreno. Nos cantos, onde a água não chega, o dono vai plantar uma grama que aguenta seca. Cada metro quadrado dessa grama custa R$ 5,00. Use π = 3.\nO gasto com essa grama será de",
+    "A": "R$ 400,00",
+    "B": "R$ 500,00",
+    "C": "R$ 6 000,00",
+    "D": "R$ 2 000,00",
+    "E": "R$ 8 000,00",
+    "resposta": "D",
+    "imagem": null,
+    "explicacao": null
+  },
+  {
+    "id": "d2-escada-mat-jun-pla-01",
+    "nome": "mat-jun-pla-01",
+    "enunciado": "Um terreno retangular mede 20 m por 30 m. O dono comprou uma faixa dos vizinhos e cada lado do terreno aumentou 10%. Em quantos por cento aumentou a área do terreno?",
+    "A": "21%",
+    "B": "20%",
+    "C": "10%",
+    "D": "100%",
+    "E": "11%",
+    "resposta": "A",
+    "imagem": null,
+    "explicacao": null
+  },
+  {
+    "id": "d2-escada-mat-jun-pla-02",
+    "nome": "mat-jun-pla-02",
+    "enunciado": "Um sitiante tem 40 m de tela e quer cercar uma horta retangular, usando toda a tela nos 4 lados. Ele quer a maior área possível. Qual é essa área máxima?",
+    "A": "400 m²",
+    "B": "96 m²",
+    "C": "40 m²",
+    "D": "100 m²",
+    "E": "200 m²",
+    "resposta": "D",
+    "imagem": null,
+    "explicacao": null
+  },
+  {
+    "id": "cmoudnnvl002zuoz9x9bog4i4",
+    "nome": "mat-pla-q-a",
+    "enunciado": "Uma unidade de medida comum usada para expressar áreas de terrenos de grandes dimensões é o hectare, que equivale a 10 000 m2. Um fazendeiro decide fazer um loteamento utilizando 3 hectares de sua fazenda, dos quais 0,9 hectare será usado para a construção de ruas e calçadas e o restante será dividido em terrenos com área de 300 m2 cada um. Os 20 primeiros terrenos vendidos terão preços promocionais de R$ 20 000,00 cada um, e os demais, R$ 30 000,00 cada um. Nas condições estabelecidas, o valor total, em real, obtido pelo fazendeiro com a venda de todos os terrenos será igual a [IMAGEM]",
+    "A": "700 000.",
+    "B": "1 600 000.",
+    "C": "1 900 000.",
+    "D": "2 200 000.",
+    "E": "2 800 000.",
+    "resposta": "C",
+    "imagem": "/questoes-imagens/cmoudnnvl002zuoz9x9bog4i4-expandida.webp",
+    "explicacao": "3 ha = 30 000 m². Descontando 0,9 ha = 9 000 m², sobram 21 000 m², o que permite 70 lotes de 300 m². Receita: 20×20 000 + 50×30 000 = 1 900 000."
+  },
+  {
+    "id": "cmoudnnw80037uoz9ery6eb51",
+    "nome": "mat-pla-q-b",
+    "enunciado": "O instrumento de percussão conhecido como triângulo é composto por uma barra fina de aço, dobrada em um formato que se assemelha a um triângulo, com uma abertura e uma haste, conforme ilustra a Figura 1 [IMAGEM]. Uma empresa de brindes promocionais contrata uma fundição para a produção de miniaturas de instrumentos desse tipo. A fundição produz, inicialmente, peças com o formato de um triângulo equilátero de altura h, conforme ilustra a Figura 2 [IMAGEM]. Após esse processo, cada peça é aquecida, deformando os cantos, e cortada em um dos vértices, dando origem à miniatura. Assuma que não ocorram perdas de material no processo de produção, de forma que o comprimento da barra utilizada seja igual ao perímetro do triângulo equilátero representado na Figura 2. Considere 1,7 como valor aproximado para √3. Nessas condições, o valor que mais se aproxima da medida do comprimento da barra, em centímetro, é",
+    "A": "9,07",
+    "B": "13,60",
+    "C": "20,40",
+    "D": "27,18",
+    "E": "36,24",
+    "resposta": "D",
+    "imagem": "/questoes-imagens/cmoudnnw80037uoz9ery6eb51-expandida.webp",
+    "explicacao": "Usa-se a relação entre altura e lado do triângulo equilátero e depois calcula-se o perímetro com √3 aproximado por 1,7."
+  }
+]

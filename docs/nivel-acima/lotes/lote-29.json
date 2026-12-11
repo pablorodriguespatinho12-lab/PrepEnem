@@ -1,0 +1,80 @@
+[
+  {
+    "id": "d2-escada-mat-com-01",
+    "nome": "mat-com-e01",
+    "enunciado": "Uma lanchonete tem 3 tipos de pão e 4 tipos de recheio. Quantos sanduíches diferentes dá para montar com 1 pão e 1 recheio?",
+    "A": "12",
+    "B": "7",
+    "C": "34",
+    "D": "1",
+    "E": "24",
+    "resposta": "A",
+    "imagem": null,
+    "explicacao": null
+  },
+  {
+    "id": "d2-escada-mat-com-02",
+    "nome": "mat-com-e02",
+    "enunciado": "Num dado comum de 6 faces, qual é a chance de sair o número 5?",
+    "A": "1/5",
+    "B": "5/6",
+    "C": "1/2",
+    "D": "1/6",
+    "E": "5%",
+    "resposta": "D",
+    "imagem": null,
+    "explicacao": null
+  },
+  {
+    "id": "d2-escada-mat-jun-com-01",
+    "nome": "mat-com-j01",
+    "enunciado": "Numa caixa há 3 bolas vermelhas e 2 azuis, todas iguais ao toque. Uma pessoa tira 2 bolas, uma depois da outra, sem devolver a primeira. Qual é a probabilidade de as duas serem vermelhas?",
+    "A": "36%",
+    "B": "30%",
+    "C": "60%",
+    "D": "15%",
+    "E": "40%",
+    "resposta": "B",
+    "imagem": null,
+    "explicacao": null
+  },
+  {
+    "id": "d2-escada-mat-jun-com-02",
+    "nome": "mat-com-j02",
+    "enunciado": "No fim de uma reunião, cada pessoa apertou a mão de todas as outras uma única vez. Ao todo, foram 45 apertos de mão. Quantas pessoas estavam na reunião?",
+    "A": "9",
+    "B": "45",
+    "C": "10",
+    "D": "90",
+    "E": "15",
+    "resposta": "C",
+    "imagem": null,
+    "explicacao": null
+  },
+  {
+    "id": "d2-escada-mat-com-03",
+    "nome": "mat-com-e03",
+    "enunciado": "Numa cantina, o lanche é montado com 1 salgado e 1 suco. Há 4 tipos de salgado e 3 tipos de suco. De quantas maneiras diferentes dá para montar o lanche?",
+    "A": "7",
+    "B": "4",
+    "C": "64",
+    "D": "12",
+    "E": "24",
+    "resposta": "D",
+    "imagem": null,
+    "explicacao": null
+  },
+  {
+    "id": "d2-escada-mat-com-04",
+    "nome": "mat-com-e04",
+    "enunciado": "Numa corrida com 5 atletas, de quantas maneiras diferentes pode ficar o pódio com 1º, 2º e 3º lugar? Não há empate.",
+    "A": "125",
+    "B": "60",
+    "C": "15",
+    "D": "10",
+    "E": "12",
+    "resposta": "B",
+    "imagem": null,
+    "explicacao": null
+  }
+]

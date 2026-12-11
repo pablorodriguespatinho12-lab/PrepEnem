@@ -57,7 +57,7 @@ async function main() {
   }
 
   if (!gravar) return console.log('Simulação: nada gravado.');
-  const copia = `${process.env.HOME}/backups-prepenem/lousa-amostra-antes-${new Date().toISOString().slice(0, 16).replace(':', 'h')}.json`;
+  const copia = `${process.env.HOME}/backups-prepenem/lousa-amostra-antes-${new Date().toISOString().slice(0, 19).replace(/[:T]/g, '-')}.json`;
   writeFileSync(copia, JSON.stringify(antes));
   console.log(`Cópia: ${copia}`);
   for (const { id, conteudo, alts } of novos) {

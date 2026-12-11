@@ -42,8 +42,11 @@ TSC="node_modules/.bin/tsc"
 VITEST="node_modules/.bin/vitest"
 [ -x "$TSC" ] || exit 0
 
-TIPOS=$(timeout 90 "$TSC" --noEmit --pretty false --incremental \
-  --tsBuildInfoFile "$STATE_DIR/tsc-hook.tsbuildinfo" 2>&1 | grep -E "error TS[0-9]+" | head -10)
+SAIDA=$(timeout 90 "$TSC" --noEmit --pretty false --incremental \
+  --tsBuildInfoFile "$STATE_DIR/tsc-hook.tsbuildinfo" 2>&1)
+# estourou o tempo: não grava aprovação (10/12/2026)
+[ $? -eq 124 ] && exit 0
+TIPOS=$(printf '%s\n' "$SAIDA" | grep -E "error TS[0-9]+" | head -10)
 if [ -n "$TIPOS" ]; then
   echo "FAIL" > "$STATE_DIR/prepenem-typecheck.state"
   {
@@ -58,6 +61,7 @@ if [ -x "$VITEST" ]; then
   # shellcheck disable=SC2086
   TESTES=$(timeout 120 "$VITEST" related --run --passWithNoTests $(printf '%s ' $MUDADOS) 2>&1)
   CODIGO=$?
+  [ $CODIGO -eq 124 ] && exit 0
   if [ $CODIGO -ne 0 ] && [ $CODIGO -ne 124 ]; then
     {
       echo "[verificar-antes-de-parar] Teste falhando ligado aos arquivos mudados. Conserte antes de dizer que está pronto:"

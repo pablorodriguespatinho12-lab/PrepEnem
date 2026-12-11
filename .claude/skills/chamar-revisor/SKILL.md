@@ -36,9 +36,3 @@ adversarial entra sem triagem.
 
 Diga em voz alta: "não chamei o inspetor porque a composição só mudou de lugar
 e a foto mostrou X". Pular em silêncio é indistinguível de esquecer.
-
-## A regra comum: meça antes de despejar
-
-Saída de comando entra inteira no contexto, e contexto gasto no começo é
-trabalho que não cabe no fim. Antes de ler vários arquivos, rodar build ou
-chamar subagente, carregue `token-economy`.

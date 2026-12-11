@@ -15,7 +15,8 @@ function conferirRegistro(padrao = fs.readFileSync(PADRAO, 'utf8'), aluno = fs.r
   if (aluno.includes('\\n')) achados.push('aluno-do-zero.md tem "\\n" escrito no texto');
 
   const perfil = (aluno.split('## Perfil do Pablo')[1] || '').split('\n## ')[0];
-  const regras = [...padrao.matchAll(/^(\d+)\. \*\*/gm)].map((m) => Number(m[1]));
+  // os dois jeitos de escrever: "61. **" e "**Regra 61" (este passava batido até 10/12/2026)
+  const regras = [...padrao.matchAll(/^(?:(\d+)\. \*\*|\*\*Regra (\d+))/gm)].map((m) => Number(m[1] || m[2]));
   for (const n of regras.filter((r) => r >= PRIMEIRA_REGRA_ESPELHADA)) {
     if (!new RegExp(`regra ${n}\\b`).test(perfil)) achados.push(`regra ${n} não está no Perfil do Pablo (aluno-do-zero.md)`);
   }

@@ -44,9 +44,3 @@ Um candidato só passa se:
 
 Antes de propor, rode a menor prova: um componente numa rota de rascunho, um
 script em `scripts/` que roda e imprime. Sem isso, você navegou, não pesquisou.
-
-## A regra comum: meça antes de despejar
-
-Saída de comando entra inteira no contexto, e contexto gasto no começo é
-trabalho que não cabe no fim. Antes de ler vários arquivos, rodar build ou
-chamar subagente, carregue `token-economy`.

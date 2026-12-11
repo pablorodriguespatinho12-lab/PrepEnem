@@ -23,7 +23,7 @@ Mais de um respondendo = servidor órfão; diga isso e pare (ver
 **Não suba servidor**: processo que você inicia sobrevive a você.
 
 A sessão autenticada e o script de Playwright estão em `verificacao-local`.
-Fotografe nas larguras 375, 768 e 1440, imprimindo `window.innerWidth` junto —
+Fotografe em 1366 (só computador por enquanto, regra 23 do Pablo; celular quando ele pedir), imprimindo `window.innerWidth` junto —
 medida em largura que ninguém usa produz número correto sobre nada. Salve no
 scratchpad, e **leia as imagens com Read**.
 
@@ -41,7 +41,7 @@ quando o veredito estiver formado.
    no mesmo eixo.
 2. **Buraco no meio de painel** — lê como conteúdo que faltou carregar.
 3. **Hierarquia achatada** — diga qual elemento devia dominar e qual domina.
-   A direção é editorial: título em Fraunces com escala clara sobre o resto.
+   A direção é o modo Jardim (`decisoes-prepenem`): título com serifa e escala clara sobre o resto.
 4. **Rolagem horizontal** — qual elemento vaza.
 5. **Ritmo uniforme** — espaçamento igual em tudo é ausência de decisão.
 6. **O que ficou abaixo da dobra** em tela de uso diário (treino, dashboard).

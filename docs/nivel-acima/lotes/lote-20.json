@@ -1,0 +1,23 @@
+[
+  {
+    "id": "d2-banco-mat-p26-14",
+    "nome": "mat-p26-14",
+    "enunciado": "De um barco, alguém lança um sinalizador para cima. A altura dele, em metros, depois de t segundos, é dada por h = −4t² + 24t + 5.\nA altura máxima que o sinalizador atinge é de",
+    "A": "3 m", "B": "5 m", "C": "36 m", "D": "41 m", "E": "77 m",
+    "resposta": "D"
+  },
+  {
+    "id": "d2-escada-mat-jun-fun-01",
+    "nome": "mat-jun-fun-01",
+    "enunciado": "Um vendedor recebe um salário fixo de R$ 1 500,00 mais 4% de tudo o que vende no mês. Neste mês, ele quer receber R$ 2 300,00. Quanto ele precisa vender?",
+    "A": "R$ 800", "B": "R$ 2 000", "C": "R$ 57 500", "D": "R$ 32 000", "E": "R$ 20 000",
+    "resposta": "E"
+  },
+  {
+    "id": "d2-escada-mat-jun-fun-02",
+    "nome": "mat-jun-fun-02",
+    "enunciado": "Uma operadora oferece dois planos de celular. No plano A, paga-se R$ 50,00 por mês mais R$ 0,50 por minuto. No plano B, não há valor fixo, mas cada minuto custa R$ 0,90. Com quantos minutos por mês os dois planos custam o mesmo valor? (Acima disso, o plano A fica mais barato.)",
+    "A": "100", "B": "125", "C": "55", "D": "62,5", "E": "250",
+    "resposta": "B"
+  }
+]

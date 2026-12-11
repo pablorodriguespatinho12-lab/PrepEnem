@@ -20,8 +20,12 @@ command -v jq >/dev/null 2>&1 || exit 0
 INPUT=$(cat)
 CMD=$(printf '%s' "$INPUT" | jq -r '.tool_input.command // empty' 2>/dev/null)
 [ -z "$CMD" ] && exit 0
+CMD=$(printf '%s' "$CMD" | sed -E 's/git([[:space:]]+-C[[:space:]]+[^[:space:]]+)+/git/g')
 
 printf '%s' "$CMD" | grep -qE '(^|[;&|[:space:]])git[[:space:]]+push([[:space:]]|$)' || exit 0
+
+# commit e push no mesmo comando: o commit ainda não existe quando o hook roda (10/12/2026)
+printf '%s' "$CMD" | grep -qE 'git[[:space:]]+commit.*(&&|;).*git[[:space:]]+push' && exit 0
 
 git rev-parse --git-dir >/dev/null 2>&1 || exit 0
 

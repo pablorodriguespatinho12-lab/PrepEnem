@@ -61,7 +61,7 @@ apareceu num trace.
   culpado era a animação de opacidade (`mp-noite`) rodando nas camadas da tela
   inteira, mesmo com o valor parado em 1. Esconder estrelas, vento ou `will-change`
   não mudou nada. Trocada por um relógio em JS que muda `--op-noite` a cada 3 s
-  (`lib/pixel/ciclo-dia.ts`): **~300 ms e 2 perdidos**. Meça SEMPRE nos dois temas:
+  (`lib/pixel/ciclo-dia.ts`, removido em 30/11): **~300 ms e 2 perdidos**. Meça SEMPRE nos dois temas:
   `ESCURO=1` no `medir-fps.mts`. `ESCONDER='css'` injeta o suspeito; use seletor
   com prioridade maior que a da regra (`html body .mundo-pixel[data-animado="sim"] ...`),
   senão o teste não vale.
@@ -91,9 +91,3 @@ apareceu num trace.
   navegador ela não existe. Mande o código como texto.
 - Página que não rola nessa largura (o dashboard em 1366 px) não testa nada
   de rolagem: confira `scrollHeight > innerHeight` antes de concluir.
-
-## A regra comum: meça antes de despejar
-
-Saída de comando entra inteira no contexto, e contexto gasto no começo é
-trabalho que não cabe no fim. Antes de ler vários arquivos, rodar build ou
-chamar subagente, carregue `token-economy`.

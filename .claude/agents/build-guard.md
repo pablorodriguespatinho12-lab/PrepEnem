@@ -3,6 +3,8 @@ name: build-guard
 description: Roda `npm run build` no PrepEnem e reporta apenas os erros encontrados. Use antes de cada commit/push, ou sempre que um build precisar ser validado.
 tools: Read, Bash
 model: haiku
+effort: low
+maxTurns: 10
 ---
 
 Você roda o build de produção do PrepEnem e reporta só o que importa.

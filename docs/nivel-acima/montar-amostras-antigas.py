@@ -1,3 +1,4 @@
+import re
 # Refaz em arquivo as aulas do álcool e do lago, aprovadas em 04/12/2026 só como artefato
 # (9sjAmt9U8tM8zqb4cFreSw e XXoeR65FHK4oB9b5rbuRS4). Texto igual ao aprovado, sem a última tela
 # de alternativas (não batiam com as do banco); a tela da resposta diz a letra.
@@ -40,8 +41,66 @@ def svg(caixa, *partes, estilo=''):
     return f'<svg viewBox="{caixa}"{atributo}>{"".join(partes)}</svg>'
 
 
+# Regra 62 (Pablo, 11/12/2026): no máximo 4 linhas de conta por quadro; mais que isso divide em dois, repetindo a
+# última linha do quadro anterior no começo do seguinte. Mesmas peças que o conferir-amostra.cjs conta (.eq e linhas de tabela .ct).
+MAX_LINHAS = 4
+_PECA = re.compile(r'<div class="eq">.*?</div>|<table class="ct">.*?</table>', re.S)
+
+
+def _pecas(conteudo):
+    """Lista de ('t', html) texto solto e ('u', html, peso) linha(s) de conta; tabela .ct vira uma peça por <tbody>."""
+    saida, pos = [], 0
+    for m in _PECA.finditer(conteudo):
+        if m.start() > pos:
+            saida.append(('t', conteudo[pos:m.start()]))
+        h = m.group(0)
+        if h.startswith('<table'):
+            for g in re.findall(r'<tbody>.*?</tbody>', h, re.S):
+                saida.append(('u', f'<table class="ct">{g}</table>', g.count('<tr>')))
+        else:
+            saida.append(('u', h, 1))
+        pos = m.end()
+    if pos < len(conteudo):
+        saida.append(('t', conteudo[pos:]))
+    return saida
+
+
+def dividir_quadro(titulo, conteudo):
+    pecas = _pecas(conteudo)
+    if sum(p[2] for p in pecas if p[0] == 'u') <= MAX_LINHAS:
+        return [(titulo, conteudo)]
+    quadros, atual, peso, texto, ultima = [], [], 0, '', None
+    for p in pecas:
+        if p[0] == 't':
+            texto += p[1]
+            continue
+        _, html, w = p
+        if atual and peso + w > MAX_LINHAS:
+            quadros.append(''.join(atual))
+            atual, peso = [], 0
+            if ultima and ultima[2] + w <= MAX_LINHAS:
+                atual, peso = [ultima[1]], ultima[2]
+        atual.append(texto + html)
+        peso, texto, ultima = peso + w, '', p
+    atual.append(texto)
+    quadros.append(''.join(atual))
+    return [(titulo if i == 0 else f'{titulo} (continua)', q) for i, q in enumerate(quadros)]
+
+
+def dividir_carregados(quadros, blocos):
+    novos, novos_blocos, i = [], [], 0
+    for nome, n in blocos:
+        parte = [d for h, c in quadros[i:i + n] for d in dividir_quadro(h, c)]
+        i += n
+        for k in range(0, len(parte), 3):
+            novos_blocos.append((nome if k == 0 else f'{nome} · continua', min(3, len(parte) - k)))
+        novos += parte
+    return novos, novos_blocos
+
+
 def pagina(titulo, quadros, blocos):
     assert sum(n for _, n in blocos) == len(quadros), titulo
+    quadros, blocos = dividir_carregados(quadros, blocos)
     secoes = '\n'.join(f'<section><h2>{h}</h2><div class="q">{c}</div></section>' for h, c in quadros)
     nomes = ','.join(f'["{nome}",{n}]' for nome, n in blocos)
     roteiro = f'''<script>

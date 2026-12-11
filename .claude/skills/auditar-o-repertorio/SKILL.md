@@ -22,6 +22,9 @@ fonte sair no redesign de 05/08/2026 (virou só ponteiro em 23/10/2026).
 3. Skill parece longa demais para o que entrega.
 4. O Pablo pede.
 
+**Antes de qualquer varredura cara:** `python3 scripts/claude-config/fiscal.py tudo` (zero token). Agente só para
+contradição de sentido, e só nos arquivos que mudaram.
+
 ## As cinco varreduras
 
 1. **Marcador do formato morto.** Conte o termo do que morreu por arquivo:
@@ -60,9 +63,3 @@ sem consequência, enumeração que a description já dava.
 
 Rode as varreduras 1 e 2 de novo e diga o antes e o depois em número. Confira
 que o `CLAUDE.md` e `combinar-skills` listam o que existe.
-
-## A regra comum: meça antes de despejar
-
-Saída de comando entra inteira no contexto, e contexto gasto no começo é
-trabalho que não cabe no fim. Antes de ler vários arquivos, rodar build ou
-chamar subagente, carregue `token-economy`.
