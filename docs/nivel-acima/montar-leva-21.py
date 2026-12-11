@@ -13,6 +13,17 @@ AZUL = '#bcd9f5'
 LOTE = {q['nome']: q for q in json.loads((AQUI / 'lotes' / 'lote-20.json').read_text())}
 
 
+def frases(linhas):
+    """Duas colunas: o pedaço da frase e o que ele vira na função."""
+    corpo = ''.join(f'<tr><td style="text-align:left;padding:7px 14px">{a}</td>'
+                    f'<td style="text-align:left;padding:7px 14px"><b>{b}</b></td></tr>' for a, b in linhas)
+    return f'<table style="margin:10px auto;border-collapse:collapse">{corpo}</table>'
+
+
+def grande(t):
+    return f'<div style="font-size:30px;margin:14px 0">{t}</div>'
+
+
 def do_lote(nome):
     q = LOTE[nome]
     return questao(q['enunciado'].replace('\n', '<br>'), [q[letra] for letra in 'ABCDE'])
@@ -48,7 +59,9 @@ def arco(marcados=()):
 
 def maquina(t):
     h = altura(t)
-    return contas((f't = {t}', [('h', f'−2 × {t}² + 16 × {t} + 7'), ('h', f'−{2 * t * t} + {16 * t} + 7'), ('h', f'<b>{h} m</b>')]))
+    return contas((f't = {t}', [(f'h({t})', f'−2 × {t}² + 16 × {t} + 7'), (f'h({t})', f'−2 × {t * t} + {16 * t} + 7'),
+                                (f'h({t})', f'−{2 * t * t} + {16 * t} + 7'),
+                                (f'h({t})', f'<b>{h} m</b>')]))
 
 
 BARCO = desenho(
@@ -62,10 +75,21 @@ sinal = [
     do_lote('mat-p26-14'),
     ('o desenho', BARCO + 'o sinalizador sai do barco, <b>sobe</b> e depois <b>desce</b><br>'
      'quer: a <b>altura</b> do ponto amarelo, em metros'),
-    ('outro sinalizador, para aprender', 'a conta do seu fica com você. Este é <b>parecido</b>:'
-     '<div style="font-size:28px;margin:18px 0">h = −2t² + 16t + 7</div>'
-     '<b>t</b>: quantos <b>segundos</b> passaram<br><b>h</b>: a <b>altura</b> naquele segundo, em metros<br>'
-     '<b>t²</b> é <b>t × t</b><br><b>2t²</b> é 2 vezes t²; <b>16t</b> é 16 vezes t'),
+    ('o que é h(t)', 'a prova costuma escrever <b>f(x)</b>: uma <b>função</b>, uma máquina<br>entra um número, sai outro'
+     + grande('h(t)')
+     + 'em f(x), o <b>f</b> é de <b>f</b>unção e o <b>x</b> é o que entra<br>'
+       'aqui a letra diz o assunto:<br>f vira <b>h</b>, de altura (<b>h</b> de "height", em inglês)<br>'
+       'x vira <b>t</b>, de <b>t</b>empo: os segundos<br>'
+       'lê "h de t": a <b>altura</b> no segundo t'),
+    ('outro sinalizador, para aprender', 'a conta do seu fica com você. Este é <b>parecido</b>:<br><br>'
+     '"De um barco, alguém lança um sinalizador. A altura, em metros, depois de t segundos, é h = −2t² + 16t + 7.<br>'
+     'Qual é a altura máxima?"'),
+    ('a frase vira função', frases([('altura, em metros', 'h(t), o que sai'),
+                                    ('depois de t segundos', 't, o que entra'),
+                                    ('de um barco', '+ 7 (no seu, + 5)'),
+                                    ('altura máxima', 'o maior h(t)')])
+     + grande('h(t) = −2t² + 16t + 7')
+     + 'o número sozinho é a altura do <b>barco</b>, de onde sai<br><b>t²</b> é <b>t × t</b>; <b>2t²</b> é 2 vezes t²; <b>16t</b> é 16 vezes t'),
     ('a hora da saída', 'na saída passaram <b>0</b> segundos: troque t por 0' + maquina(0)
      + 'ele <b>já sai a 7 m</b> da água, porque está no barco'),
     ('um segundo depois', 'troque t por 1' + maquina(1) + '16 − 2 = 14 e 14 + 7 = 21: subiu'),
@@ -74,32 +98,38 @@ sinal = [
      + 'sai a <b>7 m</b> no segundo 0 e passa de novo por <b>7 m</b> no segundo 8<br>a descida é o <b>espelho</b> da subida'),
     ('o mais alto fica no meio', arco(marcados=(0, 4, 8))
      + 'entre as duas alturas iguais, o mais alto está <b>na metade</b>'),
-    ('quando passa de novo na saída', 'sem o desenho: em que segundo a altura volta a ser <b>7</b>?'
-     + contas(('altura 7', [('−2t² + 16t + 7', '7')]),
-              ('tirar 7 dos dois', [('−2t² + 16t', '0')]),
-              ('tira = põe', [('2t²', '16t')]))
-     + 'o que a conta tira é igual ao que ela põe'),
-    ('achando o t', contas(('os 2 lados têm t: tira um de cada', [('2t', '16')]),
-                           ('dividir por 2', [('t', fr(16, 2)), ('t', '<b>8</b>')]))
-     + '2 × 8 = 16, confere<br><b>8</b> é o <b>segundo</b> em que passa de novo<br>não é metro, e não é o mais alto<br>'
-       '(no segundo 0 não dá para dividir por t: é a própria saída)'),
+    ('quando passa de novo na saída', 'quando <b>h(t) = 7</b> de novo? Tire 7 e some 2t²:'
+     + contas(('− 7 nos dois', [(f'−2t² + 16t {risca("+ 7")} {risca("− 7")}', '7 − 7'), ('−2t² + 16t', '0')]),
+              ('+ 2t² nos dois', [(f'{risca("−2t²")} + 16t {risca("+ 2t²")}', '0 + 2t²'), ('16t', '2t²')]),
+              ('o mesmo, virado', [('2t²', '16t')]))
+     + 'tiro o 7 para sobrar só o que tem t<br>somo 2t² para sumir o sinal de menos'),
+    ('dividir os dois lados por t', contas(('÷ t nos dois', [(fr(f'2t{risca("²")}', risca('t')), fr(f'16{risca("t")}', risca('t'))),
+                                                          ('2t', '16')]))
+     + 't² são dois t: o corte tira um (o ²)<br>teste com t = 8: 2 × 8² = 2 × 64 = 128<br>128 ÷ 8 = <b>16</b>, e 2 × 8 = <b>16</b><br>'
+       'aqui t <b>não é zero</b>: o segundo 0 é a própria saída, e não se divide por zero'),
+    ('dividir os dois lados por 2', contas(('÷ 2 nos dois', [(fr(f'{risca(2)} × t', risca(2)), fr(16, 2)), ('t', '<b>8</b>')]))
+     + '<b>8</b> é o <b>segundo</b> em que passa de novo<br>não é metro, e não é o mais alto'),
     ('a metade do tempo', 'as alturas iguais são nos segundos 0 e 8'
      + contas(('metade', [('meio', fr(8, 2)), ('meio', '<b>4 segundos</b>')]))
      + '<b>4</b> é o <b>tempo</b> até o topo<br>ainda não é a altura'),
     ('a altura lá em cima', 'troque t por <b>4</b>' + maquina(4)
-     + '64 − 32 = 32 e 32 + 7 = <b>39</b><br>39 é metro: é o ponto mais alto do exemplo'),
+     + '4² = 16 e 2 × 16 = 32<br>64 − 32 = 32 e 32 + 7 = <b>39</b><br>39 é metro: é o ponto mais alto do exemplo'),
     ('agora o seu', '<div style="font-size:28px;margin-bottom:18px">h = −4t² + 24t + 5</div>'
-     '<b>1.</b> qual é a altura da saída?<br><br><b>2.</b> em que segundo passa nela de novo?<br><br>'
-     '<b>3.</b> qual é a metade desse tempo?<br><br><b>4.</b> ponha a metade na conta do h<br><br>'
+     '<b>1.</b> escreva o h(t)<br><b>2.</b> qual é a altura da saída, h(0)?<br>'
+     '<b>3.</b> em que segundo passa nela de novo?<br><b>4.</b> qual é a metade desse tempo?<br>'
+     '<b>5.</b> ponha a metade no h(t)<br><br>'
      'faça no papel e marque a alternativa'),
-    ('só depois de tentar', contas(('de novo em 5 m', [('4t²', '24t'), ('4t', '24'), ('t', f'{fr(24, 4)} = 6 s')]),
-                                   ('metade', [('meio', f'{fr(6, 2)} = 3 s')]),
-                                   ('t = 3', [('h', '−4 × 3² + 24 × 3 + 5'), ('h', '−36 + 72 + 5'), ('h', '<b>41 m</b>')]))
-     + '4 × 6 = 24 e 2 × 3 = 6, confere<br><b>alternativa D</b>'),
+    ('só depois de tentar', contas(('− 5 nos dois', [(f'−4t² + 24t {risca("+ 5")} {risca("− 5")}', '5 − 5')]),
+                                   ('+ 4t² nos dois', [(f'{risca("−4t²")} + 24t {risca("+ 4t²")}', '0 + 4t²'), ('4t²', '24t')]),
+                                   ('÷ t (não é zero)', [(fr(f'4t{risca("²")}', risca('t')), fr(f'24{risca("t")}', risca('t'))), ('4t', '24')]))),
+    ('o resto da conta', contas(('÷ 4 nos dois', [(fr(f'{risca(4)} × t', risca(4)), f'{fr(24, 4)} = 6 s')]),
+                                ('metade', [('meio', f'{fr(6, 2)} = 3 s')]),
+                                ('t = 3', [('h(3)', '−4 × 3² + 24 × 3 + 5'), ('h(3)', '−36 + 72 + 5'), ('h(3)', '<b>41 m</b>')]))
+     + '<b>alternativa D</b>'),
 ]
 gravar('mat-p26-14', 'Sinalizador: o ponto mais alto, no papel', sinal,
-       [('A questão', 2), ('A conta do h', 3), ('O desenho do voo', 3), ('Passa de novo na saída', 2),
-        ('Achar o topo', 2), ('Sua vez', 1), ('Conferir', 1)])
+       [('A questão', 2), ('A frase vira função', 3), ('A conta do h', 2), ('O desenho do voo', 3), ('Passa de novo na saída', 3),
+        ('Achar o topo', 2), ('Sua vez', 1), ('Conferir', 2)])
 
 
 # ================ 2. vendedor ================
@@ -116,43 +146,69 @@ vendedor = [
     ('o desenho', salario('1 500', '2 300')
      + '<b>fixo</b>: ele recebe mesmo sem vender<br>a parte amarela vem das <b>vendas</b><br>'
        'quer: <b>quanto vender</b>, em reais'),
+    ('o que é f(x)', '<b>x</b>: o que você <b>não sabe</b> e pode mudar. Aqui, <b>quanto ele vende</b>, em reais'
+     + grande('f(x)')
+     + 'lê "f de x": o <b>salário</b> de quem vendeu x reais<br><br>'
+       'é uma <b>função</b>, uma máquina: entra a <b>venda</b>, sai o <b>salário</b>'),
     ('outro vendedor, para aprender', 'a conta do seu fica com você. Este é <b>parecido</b>:<br><br>'
-     'fixo de <b>R$ 1 200</b><br>mais <b>5%</b> do que vender<br>quer receber <b>R$ 1 800</b><br><br>'
-     'quanto ele precisa vender?'),
-    ('quanto falta', salario('1 200', '1 800')
-     + 'o fixo você já tem. O resto sai das vendas'
-     + contas(('falta', [('F', '1 800 − 1 200'), ('F', '<b>600 reais</b>')]))
-     + '600 é a parte que você <b>ganha</b>, não é o que vende'),
+     '"Um vendedor recebe fixo de <b>R$ 1 200</b> mais <b>5%</b> do que vender.<br>'
+     'Quer receber <b>R$ 1 800</b>.<br>Quanto precisa vender?"'),
     ('o que é 5%', '<b>5%</b> quer dizer <b>5 de cada 100</b>'
      + desenho(112, caixa(20, 18, 140, 52, AZUL), seta(172, 44, 218, 44), caixa(230, 18, 140, 52, AMARELO),
                rotulo(90, 51, 'R$ 100', 20), rotulo(300, 51, 'R$ 5', 20),
                rotulo(90, 94, 'você vende', 16), rotulo(300, 94, 'você ganha', 16))
      + 'vendeu 300? São 3 vezes 100:<br>ganha 3 × 5 = <b>15 reais</b>'),
-    ('quantas vezes 100', 'quantas vendas de R$ 100 juntam os <b>600</b>?<br>chame esse número de <b>N</b>: cada uma dá 5'
-     + contas(('juntar 600', [('5N', '600'), ('N', fr(600, 5))]))
-     + '<b>5N</b> é 5 vezes N'),
-    ('a divisão', 'parta o 600 em 500 e 100'
-     + contas(('cada pedaço', [(fr(500, 5), '100'), (fr(100, 5), '20')]),
-              ('juntando', [('N', '100 + 20'), ('N', '<b>120</b>')]))
-     + '120 é <b>quantas</b> vendas de R$ 100<br>ainda não é dinheiro'),
-    ('quanto ele vende', 'são 120 vendas de R$ 100. <b>V</b> é o total vendido'
-     + contas(('vendas', [('V', '120 × 100'), ('V', '<b>R$ 12 000</b>')]))
-     + 'R$ 12 000 é o que ele <b>vende</b><br>não é o que ele ganha'),
-    ('tira-prova', contas(('parte das vendas', [('ganho', '120 × 5'), ('ganho', '600')]),
-                          ('salário', [('S', '1 200 + 600'), ('S', '<b>1 800</b>')]))
+    ('5% vira 0,05x', 'e cada <b>1 real</b> vendido, quanto dá?'
+     + contas(('por real', [('ganho', fr(5, 100)), ('ganho', '<b>0,05</b>')]))
+     + '÷ 100: a vírgula anda 2 casas para a esquerda<br>5,0 → 0,5 → <b>0,05</b> (são 5 centavos)<br>vendeu <b>x</b> reais: ganha 0,05 vezes x'
+     + grande('0,05x')),
+    ('a frase vira função', frases([('fixo de R$ 1 200', '1 200, sozinho'),
+                                    ('mais', '+'),
+                                    ('5% do que vender', '0,05x')])
+     + grande('f(x) = 1 200 + 0,05x')
+     + '<b>sozinho</b>: recebe mesmo sem vender<br><b>com x</b>: cresce com a venda'),
+    ('"quer receber" vira =', frases([('quer receber', 'f(x) ='), ('R$ 1 800', '1 800')])
+     + grande('1 200 + 0,05x = 1 800')
+     + 'achar o x é achar <b>quanto vender</b>'),
+    ('tirar o fixo', salario('1 200', '1 800')
+     + contas(('− 1 200 nos dois', [(f'{risca("1 200")} + 0,05x {risca("− 1 200")}', '1 800 − 1 200'), ('0,05x', '<b>600</b>')]))
+     + '600 é a parte que ele <b>ganha</b>, não é o que vende'),
+    ('dividir os dois lados por 0,05', contas(('0,05x = 600', [(fr(f'{risca("0,05")} × x', risca('0,05')), fr(600, '0,05')),
+                                                            ('x', fr(600, '0,05'))]))
+     + 'o 0,05 de cima corta com o de baixo: sobra o x'),
+    ('sumir com a vírgula', 'teste antes: 6 ÷ 2 = <b>3</b><br>os dois × 100: 600 ÷ 200 = <b>3</b>, não mudou'
+     + contas(('os dois × 100', [('x', fr('600 × 100', '0,05 × 100')), ('x', fr('60 000', 5))]))
+     + '× 100 anda a vírgula 2 casas para a direita<br>0,05 → 0,5 → <b>5</b>'),
+    ('a divisão', '60 000 = 50 000 + 10 000<br>parto assim porque 50 ÷ 5 = 10 e 10 ÷ 5 = 2 são fáceis'
+     + contas(('cada pedaço', [(fr('50 000', 5), '10 000'), (fr('10 000', 5), '2 000')]),
+              ('juntando', [('x', '10 000 + 2 000'), ('x', '<b>R$ 12 000</b>')]))
+     + 'R$ 12 000 é o que ele <b>vende</b>'),
+    ('tira-prova', contas(('0,05 = 5 de 100', [('ganho', f"{fr(5, 100)} × 12 000"), ('ganho', fr('5 × 12 000', 100)),
+                                               ('ganho', fr(f'600{risca("00")}', f'1{risca("00")}')), ('ganho', '600')]),
+                          ('salário', [('f(12 000)', '1 200 + 600'), ('f(12 000)', '<b>1 800</b>')]))
      + 'bateu com o que ele quer receber'),
     ('agora o seu', 'fixo <b>R$ 1 500</b>, <b>4%</b> das vendas, quer <b>R$ 2 300</b><br><br>'
-     '<b>1.</b> quanto falta além do fixo?<br><br><b>2.</b> o que cada R$ 100 vendidos dá?<br><br>'
-     '<b>3.</b> quantas vezes 100 ele precisa?<br><br><b>4.</b> quanto isso é em vendas?<br><br>'
+     '<b>1.</b> escreva o f(x)<br><br><b>2.</b> "quer receber": iguale<br><br>'
+     '<b>3.</b> tire o fixo dos dois lados<br><br><b>4.</b> suma com a vírgula e ache o x<br><br>'
      'faça no papel e marque a alternativa'),
-    ('só depois de tentar', contas(('falta', [('F', '2 300 − 1 500 = 800')]),
-                                   ('de 100 em 100', [('4N', '800'), ('N', f'{fr(800, 4)} = 200')]),
-                                   ('vendas', [('V', '200 × 100'), ('V', '<b>R$ 20 000</b>')]))
-     + '8 ÷ 4 = 2, por isso 800 ÷ 4 = 200<br><b>alternativa E</b>'),
+    ('só depois de tentar', contas(('função', [('f(x)', '1 500 + 0,04x')]),
+                                   ('iguais', [('1 500 + 0,04x', '2 300')]),
+                                   ('− 1 500 nos dois', [(f'{risca("1 500")} + 0,04x {risca("− 1 500")}', '2 300 − 1 500'), ('0,04x', '800')]))),
+    ('o resto da conta', contas(('÷ 0,04 nos dois', [(fr(f'{risca("0,04")} × x', risca('0,04')), fr(800, '0,04'))]),
+                                ('os dois × 100', [('x', fr('800 × 100', '0,04 × 100')), ('x', fr('80 000', 4))]),
+                                ('80 000 = 8 × 10 000', [('x', f"{fr(8, 4)} × 10 000"), ('x', '2 × 10 000 = <b>20 000</b>')]))
+     + '<b>alternativa E</b>: R$ 20 000'),
 ]
+def sem_quebra(html):
+    """Dentro das contas, "1 500" e "− 1 500" não partem em duas linhas."""
+    return re.sub(r'<table class="ct">.*?</table>',
+                  lambda m: re.sub(r'(?<=\d) (?=\d{3})|(?<=[−+×]) (?=\d)', '\u00a0', m[0]), html, flags=re.S)
+
+
+vendedor = [vendedor[0]] + [(h, sem_quebra(c)) for h, c in vendedor[1:]]
 gravar('mat-jun-fun-01', 'Vendedor: quanto precisa vender, no papel', vendedor,
-       [('A questão', 2), ('Outro vendedor', 3), ('De 100 em 100', 2), ('O total vendido', 2),
-        ('Sua vez', 1), ('Conferir', 1)])
+       [('A questão', 2), ('O que é f(x)', 2), ('A frase vira função', 3), ('Montar o =', 3), ('O total vendido', 3),
+        ('Sua vez', 1), ('Conferir', 2)])
 
 
 # ================ 3. dois planos ================
@@ -163,17 +219,6 @@ def comeco(nome_a, valor_a, minuto_a, nome_b, minuto_b):
         rotulo(285, 138, 'R$ 0', 19),
         rotulo(105, 172, nome_a, 17), rotulo(285, 172, nome_b, 17),
         rotulo(105, 196, minuto_a, 15), rotulo(285, 196, minuto_b, 15), largura=430)
-
-
-def frases(linhas):
-    """Duas colunas: o pedaço da frase e o que ele vira na função."""
-    corpo = ''.join(f'<tr><td style="text-align:left;padding:7px 14px">{a}</td>'
-                    f'<td style="text-align:left;padding:7px 14px"><b>{b}</b></td></tr>' for a, b in linhas)
-    return f'<table style="margin:10px auto;border-collapse:collapse">{corpo}</table>'
-
-
-def grande(t):
-    return f'<div style="font-size:30px;margin:14px 0">{t}</div>'
 
 
 planos = [
