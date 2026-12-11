@@ -1,0 +1,11 @@
+2026-12-11 15:27:10 | cartoes | OK | 1 cartões
+2026-12-11 15:27:10 | cartao-foto-existe | FALHA | zz-foto.md: BVS0Rs2nCiY-99999.jpg não existe ou não é do vídeo BVS0Rs2nCiY
+2026-12-11 15:27:11 | cartao-copia | FALHA | zz-copia.md: trecho de 15+ palavras igual à transcrição: "mais completo começando do absoluto zero que tá disponível de forma gratuita na internet começa"
+2026-12-11 15:27:11 | memoria | OK | 1124 MB
+2026-12-11 15:27:11 | agentes | FALHA | 4 agentes vivos, teto 3 no total das frentes
+2026-12-11 15:27:11 | commit | OK | 0 arquivos
+2026-12-11 15:28:29 | cartoes | OK | 1 cartões
+2026-12-11 15:29:11 | cartoes | OK | 2 cartões
+2026-12-11 15:29:11 | escrita | OK | 36 novos
+2026-12-11 15:29:11 | commit | OK | 0 arquivos
+2026-12-11 15:29:27 | cartoes | OK | 2 cartões
