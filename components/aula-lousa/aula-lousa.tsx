@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useRef, useState, type CSSProperties } from 'react';
+import { useCallback, useEffect, useState, type CSSProperties } from 'react';
 import './lousa.css';
 import { ALTURA, LARGURA, type AulaLousa as Aula, type Cena, type Cor, type Desenho, type Fala } from '@/lib/aula-lousa/tipos';
 import { temFracao } from '@/lib/aula-lousa/fracoes';
@@ -15,7 +15,6 @@ const COR: Record<Cor, string> = {
   tinta: '#1b2430', azul: '#1f6fd1', vermelho: '#d63a2f', verde: '#1f9d55',
   amarelo: '#ffe14a', cinza: '#5a6b66', rosa: '#ff8d7a', verdeClaro: '#b9ecc0', azulClaro: '#c5defa',
 };
-const SEGUNDOS_DE_FOLGA = 1.6;
 const LETRAS = ['A', 'B', 'C', 'D', 'E'];
 
 /** Variáveis de tempo do CSS (--t = quando começa, --d = quanto dura). */
@@ -64,17 +63,6 @@ function Traco({ d }: { d: Desenho }) {
 /** O que um leitor de tela ouve no lugar do desenho: os textos da lousa, em ordem. */
 const descricao = (desenho: Desenho[]): string => desenho.flatMap((d) => (d.k === 'tx' ? [d.s] : [])).join('. ');
 
-function Professor({ falando }: { falando: boolean }) {
-  return (
-    <svg className={`lousa-prof${falando ? ' fala' : ''}`} viewBox="0 0 16 16" shapeRendering="crispEdges" role="img" aria-label="Professor de pixel">
-      <rect x="4" y="1" width="8" height="3" fill="#2b2118" /><rect x="4" y="4" width="8" height="6" fill="#e8b98f" />
-      <rect x="5" y="5" width="2" height="2" fill="#fff" stroke="#2b2118" strokeWidth=".6" /><rect x="9" y="5" width="2" height="2" fill="#fff" stroke="#2b2118" strokeWidth=".6" />
-      <rect className="boca" x="7" y="8" width="2" height="1" fill="#7a2e2e" />
-      <rect x="3" y="10" width="10" height="6" fill="#2f6f55" /><rect x="13" y="10" width="1" height="5" fill="#d63a2f" />
-    </svg>
-  );
-}
-
 function Prova({ cena, marcada, onEscolher }: { cena: Extract<Cena, { tipo: 'prova' }>; marcada: number | undefined; onEscolher: (k: number) => void }) {
   const respondeu = marcada !== undefined;
   return (
@@ -98,34 +86,15 @@ function Prova({ cena, marcada, onEscolher }: { cena: Extract<Cena, { tipo: 'pro
   );
 }
 
-/** As falas da cena, em linhas que entram no segundo marcado. */
-function Balao({ falas }: { falas: Fala[] }) {
-  return (
-    <div className="lousa-balao" aria-live="polite">
-      {falas.map(([t, frase], i) => <p key={i} className="f" style={tempo(t)}>{frase}</p>)}
-    </div>
-  );
-}
-
 export function AulaLousa({ aula, questionId, onFechar }: { aula: Aula; questionId?: string; onFechar?: () => void }) {
   const total = aula.cenas.length;
   const [i, setI] = useState(0);
-  const [rodada, setRodada] = useState(0); // "ver de novo" remonta a cena e o traço recomeça
-  const [pronto, setPronto] = useState(false); // "mostrar tudo"
   const [respostas, setRespostas] = useState<Record<number, number>>({});
-  const [falando, setFalando] = useState(true);
   const cena = aula.cenas[i];
   const marcada = respostas[i];
 
   // Falas da cena: se já respondeu a prova, só o motivo da letra escolhida.
   const falas: Fala[] = cena.tipo === 'prova' && marcada !== undefined ? [[0.1, cena.porque[marcada]]] : cena.fala;
-  const fimDaFala = falas.reduce((m, [t]) => Math.max(m, t), 0) + SEGUNDOS_DE_FOLGA;
-  const aviso = useRef<ReturnType<typeof setTimeout> | null>(null);
-  useEffect(() => {
-    setFalando(true);
-    aviso.current = setTimeout(() => setFalando(false), fimDaFala * 1000);
-    return () => { if (aviso.current) clearTimeout(aviso.current); };
-  }, [i, rodada, marcada, fimDaFala]);
 
   // Lousa aberta: o fundo animado do site espera (globals.css). Medido no build com CPU 4x mais lenta:
   // 1.441 ms de tarefa em 6 s caem para 532 ms; sem isso, o mundo pixel atrás gastava 2/3 do tempo.
@@ -134,7 +103,7 @@ export function AulaLousa({ aula, questionId, onFechar }: { aula: Aula; question
     return () => document.documentElement.removeAttribute('data-lousa-aberta');
   }, []);
 
-  const vai = useCallback((n: number) => { setI(Math.min(total - 1, Math.max(0, n))); setPronto(false); }, [total]);
+  const vai = useCallback((n: number) => { setI(Math.min(total - 1, Math.max(0, n))); }, [total]);
   const proximo = () => {
     if (i < total - 1) return vai(i + 1);
     setRespostas({});
@@ -155,7 +124,7 @@ export function AulaLousa({ aula, questionId, onFechar }: { aula: Aula; question
   const bloco = blocos[atual];
   const fimDoBloco = bloco && i === bloco.inicio + bloco.total - 1;
   return (
-    <div className={`lousa${pronto ? ' fim' : ''}`}>
+    <div className="lousa fim">
       <div className="lousa-topo">
         <span>{i + 1}/{total}</span>
         <div className="lousa-barra"><i style={{ width: `${((i + 1) / total) * 100}%` }} /></div>
@@ -175,7 +144,7 @@ export function AulaLousa({ aula, questionId, onFechar }: { aula: Aula; question
         </nav>
       )}
 
-      <div className="lousa-quadro" key={`${i}-${rodada}`}>
+      <div className="lousa-quadro" key={i}>
         {cena.tipo === 'lousa' && (
           <svg viewBox={`0 0 ${LARGURA} ${ALTURA}`} preserveAspectRatio="xMidYMid meet" role="img" aria-label={descricao(cena.desenho)}>
             {acomodarFracoes(cena.desenho).map((d, k) => <Traco key={k} d={d} />)}
@@ -200,19 +169,12 @@ export function AulaLousa({ aula, questionId, onFechar }: { aula: Aula; question
         )}
       </div>
 
-      <div className="lousa-fala">
-        <Professor falando={falando} />
-        <Balao key={`${i}-${rodada}-${marcada ?? 'x'}`} falas={falas} />
-      </div>
-
       <div className="lousa-ctrl">
-        <button type="button" className="lousa-btn lado" hidden={i === 0} onClick={() => vai(i - 1)} aria-label="Voltar">←</button>
-        <button type="button" className="lousa-btn lado" hidden={cena.tipo === 'prova'} onClick={() => setRodada((r) => r + 1)} aria-label="Ver de novo">↻</button>
-        <button type="button" className="lousa-btn lado" hidden={cena.tipo === 'prova' || pronto} onClick={() => setPronto(true)} aria-label="Mostrar tudo de uma vez">⏭</button>
+        <button type="button" className="lousa-btn lado" hidden={i === 0} onClick={() => vai(i - 1)} aria-label="Voltar">Voltar</button>
         {ultima && onFechar ? (
           <button type="button" className="lousa-btn" onClick={onFechar}>Voltar à questão</button>
         ) : (
-          <button type="button" className="lousa-btn" onClick={proximo}>{i === 0 ? 'Começar' : ultima ? 'De novo' : fimDoBloco ? 'Próximo bloco' : 'Próximo'}</button>
+          <button type="button" className="lousa-btn" onClick={proximo}>{ultima ? 'De novo' : fimDoBloco ? 'Próximo bloco' : 'Próximo'}</button>
         )}
       </div>
     </div>

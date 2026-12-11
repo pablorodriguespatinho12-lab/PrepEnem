@@ -59,17 +59,6 @@
 .lousa-figura > div { width: 100%; height: 100%; min-height: 0; margin: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
 .lousa-quadro .lousa-figura svg { width: 100%; max-width: none; height: 100%; min-height: 0; flex: 1; }
 
-/* professor + balão */
-.lousa-fala { display: flex; align-items: center; gap: 12px; margin: 4px; }
-.lousa-prof { width: 68px; height: 68px; flex: none; background: #cfe3d6; box-shadow: 0 -3px 0 0 var(--l-madeira), 0 3px 0 0 var(--l-madeira), -3px 0 0 0 var(--l-madeira), 3px 0 0 0 var(--l-madeira); }
-.lousa-prof .boca { transform-box: fill-box; transform-origin: top; }
-.lousa-prof.fala .boca { animation: lousa-boca .32s steps(1) infinite; }
-@keyframes lousa-boca { 0% { transform: scaleY(1); } 50% { transform: scaleY(2); } }
-.lousa-balao { flex: 1; min-height: 84px; background: #fff; color: #16241d; padding: 10px 14px; position: relative; font-size: 17px; font-weight: 700; display: flex; flex-direction: column; justify-content: center; gap: 3px;
-  box-shadow: 0 -3px 0 0 #16241d, 0 3px 0 0 #16241d, -3px 0 0 0 #16241d, 3px 0 0 0 #16241d; }
-.lousa-balao::before { content: ""; position: absolute; left: -14px; top: 50%; width: 14px; height: 14px; background: #fff; transform: translateY(-50%) rotate(45deg); box-shadow: -3px 3px 0 0 #16241d; }
-.lousa-balao p { margin: 0; }
-
 /* prove você */
 .lousa-prova { width: 100%; height: 100%; padding: 14px 18px; display: flex; flex-direction: column; justify-content: center; gap: 12px; color: var(--l-tinta); overflow: auto; }
 .lousa-prova .q { margin: 0; font-family: var(--l-mao); font-size: clamp(24px, 5vw, 36px); line-height: 1.05; font-weight: 700; }
@@ -90,17 +79,28 @@
 .lousa button:focus { outline: none; }
 .lousa button:focus-visible { outline: 3px solid hsl(var(--foreground)); outline-offset: 4px; }
 
-@media (max-width: 480px) { .lousa-balao { font-size: 15.5px; min-height: 76px; padding: 8px 12px; } .lousa-prof { width: 56px; height: 56px; } .lousa-opt { font-size: 30px; } .lousa-btn { font-size: 24px; } }
+@media (max-width: 480px) { .lousa-opt { font-size: 30px; } .lousa-btn { font-size: 24px; } }
 @media (max-height: 700px) { .lousa-papel { font-size: 12.5px; line-height: 1.3; gap: 4px; padding: 6px 10px; } .lousa-alts { font-size: 17px; gap: 4px; grid-template-columns: repeat(auto-fit, minmax(70px, 1fr)); } .lousa-papel small { font-size: 10.5px; } }
-@media (max-height: 640px) { .lousa-balao { min-height: 64px; } .lousa-papel { gap: 4px; padding: 6px 10px; } }
-/* Celular deitado: só cabe a lousa e o balão; o professor sai para sobrar altura. */
-@media (max-height: 520px) { .lousa { height: 84dvh; } .lousa-prof { display: none; } .lousa-balao::before { display: none; } .lousa-balao { min-height: 52px; font-size: 15px; } .lousa-btn { min-height: 42px; font-size: 22px; padding: 6px 12px; } }
+@media (max-height: 640px) { .lousa-papel { gap: 4px; padding: 6px 10px; } }
+/* Celular deitado: a aula ocupa quase toda a altura. */
+@media (max-height: 520px) { .lousa { height: 84dvh; } .lousa-btn { min-height: 42px; font-size: 22px; padding: 6px 12px; } }
 
 /* Reduzir movimento: o traço segue se desenhando; saem o deslizar, o zoom e a boca. */
 @media (prefers-reduced-motion: reduce) {
   @keyframes lousa-escreve { from { opacity: 0; } to { opacity: 1; } }
   @keyframes lousa-pop { from { opacity: 0; } to { opacity: 1; } }
   .lousa .wipe { transform: none; opacity: 0; animation: lousa-escreve .45s ease-out var(--t, 0s) forwards; }
-  .lousa-prof.fala .boca { animation: none; }
   .lousa-btn, .lousa-opt { transition: none; }
 }
+
+/* PAPEL (Pablo, 11/12/2026: "igual ao artefato", sem o professor de pixel): aula é papel parado.
+   Fundo creme, cartão com borda de caneta, letra de mão, botões Voltar e Próximo. Sem traço que se desenha, sem balão. */
+.lousa { background: #f6f1e4; color: #2b2b2b; padding: 10px; border: 2.5px solid #333; border-radius: 14px 9px 16px 8px; }
+.lousa-quadro { background: #fffdf6; border: 2.5px solid #333; border-radius: 14px 9px 16px 8px; box-shadow: 4px 5px 0 #0002; }
+.lousa-topo, .lousa-blocos { color: #2b2b2b; }
+.lousa-barra { background: #2b2b2b22; border-radius: 6px; }
+.lousa-barra i { background: #2b2b2b; border-radius: 6px; }
+.lousa-blocos button { color: #2b2b2b; border: 2px solid #333; border-radius: 10px 6px 11px 7px; background: #fffdf6; font-family: var(--l-mao); font-size: 16px; }
+.lousa-blocos button.aqui { background: #2b2b2b; color: #fffdf6; }
+.lousa-btn, .lousa-btn.lado { font-family: var(--l-mao); font-size: 24px; font-weight: 700; line-height: 1; padding: 6px 20px; min-height: 46px; background: #fffdf6; color: #2b2b2b; border: 2.5px solid #333; border-radius: 10px 6px 11px 7px; box-shadow: none; transition: none; }
+.lousa-btn:active { transform: none; box-shadow: none; background: #f2e9cf; }
