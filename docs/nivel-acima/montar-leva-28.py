@@ -289,7 +289,7 @@ q3 = [
     ('a fração do Ás', naipes() + eq(('SERVEM', '1 Ás por naipe'), '=', ('4', ''))
      + eq(('P', 'Ás'), '=', (fr(4, 52), '4 Ases em 52'))),
     ('simplificando', grande(f'{fr(4, 52)} = {fr("4 ÷ 4", "52 ÷ 4")} = {fr(1, 13)}')
-     + f'falta o 52 ÷ 4 de baixo: 4 vezes quanto dá 52?<br>4 × 10 = 40, faltam 52 − 40 = 12<br>4 × 3 = 12, então 10 + 3 = <b>13</b><br><br><b>alternativa C</b>'),
+     + f'falta o 52 sobre 4: 4 vezes quanto dá 52?<br>4 × 10 = 40, faltam 52 − 40 = 12<br>4 × 3 = 12, então 10 + 3 = <b>13</b><br><br><b>alternativa C</b>'),
 ]
 B3 = [('A questão', 2), ('O que é probabilidade', 2), ('Outro baralho', 3), ('Simplificar', 2), ('Sua vez', 1),
       ('Conferir', 2)]
@@ -394,7 +394,7 @@ p02 = [
     ('a conta do seu', contas(('montar', [('4 × LM × MC × 3', '84')]),
                               ('4 × 3 = 12', [('12 × LM × MC', '84')]),
                               ('dividir por 12', [('LM × MC', fr(84, 12))]))
-     + 'a fração é 84 ÷ 12: 12 vezes quanto dá 84?<br>10 × 7 = 70 e 2 × 7 = 14<br>70 + 14 = 84, então 12 × <b>7</b> = 84'),
+     + 'em 84 sobre 12: 12 vezes quanto dá 84?<br>10 × 7 = 70 e 2 × 7 = 14<br>70 + 14 = 84, então 12 × <b>7</b> = 84'),
     ('o par', grande('LM × MC = 7')
      + 'só dão 7: 7 × 1 e 1 × 7<br>mais trilhas do lago ao mirante: <b>LM = 7</b>, MC = 1<br><br>'
        'tira-prova: 4 × 7 × 1 × 3 = 28 × 3 = <b>84</b><br><br><b>alternativa B</b>'),
@@ -438,7 +438,7 @@ p04 = [
     ('a conta do seu', contas(('pontas', [('3 × 4', '12')]),
                               ('montar', [('12 × BC × CD', '132')]),
                               ('dividir por 12', [('BC × CD', fr(132, 12))]))
-     + 'a fração é 132 ÷ 12: 12 vezes quanto dá 132?<br>12 × 10 = 120, faltam 132 − 120 = 12<br>12 × <b>11</b> = 132'),
+     + 'em 132 sobre 12: 12 vezes quanto dá 132?<br>12 × 10 = 120, faltam 132 − 120 = 12<br>12 × <b>11</b> = 132'),
     ('o par', grande('BC × CD = 11')
      + 'só dão 11: 11 × 1 e 1 × 11<br>CD é o menor: BC = 11 e <b>CD = 1</b><br><br>'
        'tira-prova: 3 × 11 × 1 × 4 = 33 × 4 = <b>132</b><br><br><b>alternativa E</b>'),

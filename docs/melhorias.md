@@ -16,3 +16,4 @@
 
 - Enunciado da questão cmoudnnxt003suoz9zpriwdpc (Estatística, imóveis) no banco diz "[300, 400]"; a prova traz "]300, 400]" e falta "do conjunto de" (achado em 10/12/2026, conferir na página antes de mudar).
 - Fiscal das regras ainda não lê `.claude/skills/*/referencias/*.md` (10/12/2026): incluir na próxima mudança do fiscal.
+- Questão cmoudnnvn0030uoz9oe0iomqg (fantasia, tecidos e pedras): sinais das alternativas C e D no banco estão trocados em relação à imagem da prova (11/12/2026, escritor; gabarito A não muda; conferir na imagem antes de mudar).

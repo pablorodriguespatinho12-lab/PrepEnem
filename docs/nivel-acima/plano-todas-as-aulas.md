@@ -22,7 +22,7 @@ economize token, orquestre e aprenda.
 1. **Script único de leva** `docs/nivel-acima/leva.sh N id=nome...` (novo, eu escrevo): exporta do banco,
    roda gerador, conferir, texto, separa cego/fim, converte e simula. Corta ~8 chamadas minhas por leva.
    Roda fora do isolamento (tsx precisa de pipe; banco precisa do .env) — já visto hoje.
-2. **Leva de 6, não 3**, com o MESMO escritor e o MESMO aluno continuados por mensagem (continuar custou
+2. **Leva de 6, não 3**, com o MESMO escritor continuado e o aluno NOVO a cada leva (continuado, em 11/12 repetiu o relatório velho) (continuar custou
    menos que abrir: 116 mil x 88 mil para o mesmo tamanho). Abrir agente novo a cada ~4 levas (contexto cheio).
 3. **Aluno-do-zero só lê o cego + fim** (texto curto), e eu só reabro para trava GRAVE.
 4. **Agrupar por conteúdo**: 6 questões do mesmo assunto por leva = escritor reaproveita exemplo e desenho.
