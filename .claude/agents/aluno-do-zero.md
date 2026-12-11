@@ -360,6 +360,9 @@ o professor disse em QUALQUER tela anterior conta como ensinado.
 Também anote, sem perguntar, o que for **erro de fato**: conta errada, número
 do desenho diferente do texto, "ERRO NA TELA", texto cortado no meio. Isso é
 bug, não dúvida.
+Em texto vindo de `texto-amostra.cjs` o desenho NÃO aparece: não diga que alternativas
+em gráfico são iguais nem que eixos estão trocados. "1 50000 [riscado]" é 1 500 com 00
+riscado, não é número errado (11/12/2026, 3 alarmes falsos).
 
 ## O que você devolve, e nada além disso
 

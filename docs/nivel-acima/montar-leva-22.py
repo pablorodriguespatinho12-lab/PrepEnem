@@ -41,6 +41,30 @@ def texto(s, tam=15, extra=''):
     return f'<div style="font-size:{tam}px;line-height:1.3;{extra}">{s}</div>'
 
 
+def frases(linhas):
+    """Duas colunas: o pedaço da frase e o que ele vira na função."""
+    corpo = ''.join(f'<tr><td style="text-align:left;padding:3px 12px">{a}</td>'
+                    f'<td style="text-align:left;padding:3px 12px;white-space:nowrap"><b>{b}</b></td></tr>' for a, b in linhas)
+    return f'<table style="margin:10px auto;border-collapse:collapse">{corpo}</table>'
+
+
+def grande(t):
+    return f'<div style="font-size:30px;margin:14px 0">{t}</div>'
+
+
+def sem_quebra(aula):
+    """Dentro das contas, "1 000" não parte em duas linhas (o 1º quadro é a questão)."""
+    def junta(html):
+        return re.sub(r'<table class="ct">.*?</table>',
+                      lambda m: re.sub(r'(?<=\d) (?=\d{3})|(?<=[−+×]) (?=\d)', '\u00a0', m[0]), html, flags=re.S)
+    return [aula[0]] + [(h, junta(c)) for h, c in aula[1:]]
+
+
+def zeros(cima, baixo=1):
+    """Fração com dois zeros riscados em cima e no 100 de baixo."""
+    return fr(f'{cima}{risca("00")}', f'{baixo}{risca("00")}')
+
+
 # ================ 1. imposto por faixa ================
 def quadro_imposto(linhas, nomes=('Preço do produto (R)', 'Imposto devido (I)'), tam=15):
     celula = 'border:1.5px solid #555;padding:0 14px'
@@ -50,15 +74,15 @@ def quadro_imposto(linhas, nomes=('Preço do produto (R)', 'Imposto devido (I)')
 
 def mini_imposto(ox, oy, letra):
     """Os 5 gráficos da prova. x: 0, 5, 10 e 15 mil; y: 0,05 px por real."""
-    ax, base = ox + 46, oy + 112
-    px = lambda mil: ax + mil * 9
+    ax, base = ox + 48, oy + 112
+    px = lambda mil: ax + mil * 9.3
     py = lambda reais: base - reais * 0.044
     topo = 2000 if letra in 'AD' else 1000
     partes = [rotulo(ox + 10, oy + 14, f'{letra})', 16), seta(ax - 8, base, ax + 160, base, w=1.2),
               seta(ax, base + 5, ax, oy + 12, w=1.2), rotulo(ax - 10, oy + 14, 'I', 13),
               rotulo(ax + 151, base - 9, 'R', 13), rotulo(ax - 8, base + 15, '0', 12)]
-    partes += [rotulo(px(m), base + 17, f'{m} 000', 12) for m in (5, 10, 15)]
-    partes += [rotulo(ax - 22, py(v) + 4, t, 12) for v, t in ((500, '500'), (topo, f'{topo // 1000} 000'))]
+    partes += [rotulo(px(m), base + 17, f'{m} 000', 11) for m in (5, 10, 15)]
+    partes += [rotulo(ax - 27, py(v) + 4, t, 12) for v, t in ((500, '500'), (topo, f'{topo // 1000} 000'))]
     partes += [tracejado(ax, py(500), px(5 if letra == 'D' else 10), py(500)),
                tracejado(ax, py(topo), px(10 if letra == 'D' else 15), py(topo)),
                tracejado(px(10), py(500), px(10), base), tracejado(px(15), py(topo), px(15), base)]
@@ -79,7 +103,7 @@ imposto_q = ('a questão',
              + quadro_imposto([('R ≤ 5 000', 'isento'), ('5 000 &lt; R ≤ 10 000', '10% de (R − 5 000)'),
                                ('10 000 &lt; R ≤ 15 000', '500 + 30% de (R − 10 000)')], tam=14)
              + texto('O gráfico que melhor representa essa relação é', extra='margin-bottom:6px')
-             + tela('0 0 630 272', 600, mini_imposto(0, 0, 'A'), mini_imposto(212, 0, 'B'), mini_imposto(424, 0, 'C'),
+             + tela('0 0 636 272', 600, mini_imposto(0, 0, 'A'), mini_imposto(212, 0, 'B'), mini_imposto(424, 0, 'C'),
                     mini_imposto(105, 136, 'D'), mini_imposto(317, 136, 'E')))
 
 EX_TABELA = quadro_imposto([('R ≤ 2 000', 'isento'), ('2 000 &lt; R ≤ 4 000', '40% de (R − 2 000)'),
@@ -106,65 +130,83 @@ imposto = [
     ('o desenho', desenho(
         120, traco(15, 62, 375, 62, w=3), *[traco(x, 52, x, 72) for x in (15, 135, 255, 375)],
         rotulo(75, 40, 'não paga', 17), rotulo(195, 40, 'uma regra', 17), rotulo(315, 40, 'outra regra', 17),
-        rotulo(18, 92, '0', 15), rotulo(135, 92, '5 000', 15), rotulo(255, 92, '10 000', 15), rotulo(365, 92, '15 000', 15),
+        rotulo(18, 92, '0', 15), rotulo(135, 92, '5 000', 15), rotulo(255, 92, '10 000', 15), rotulo(358, 92, '15 000', 15),
         rotulo(195, 114, 'preço em reais', 15), largura=480)
      + '<b>R</b>: o preço do produto<br><b>I</b>: o imposto que se paga por ele<br>'
        'o preço está cortado em 3 <b>faixas</b> (pedaços)<br>quer: o desenho de <b>I</b> para cada <b>R</b>'),
+    ('o que é I(R)', 'a prova costuma escrever <b>f(x)</b>: uma <b>função</b>, uma máquina<br>entra um número, sai outro'
+     + grande('I(R)')
+     + 'em f(x), o <b>f</b> é de <b>f</b>unção e o <b>x</b> é o que entra<br>'
+       'f vira <b>I</b>, de <b>i</b>mposto<br>x vira <b>R</b>, o preço, a letra que o quadro usa<br>'
+       'lê "I de R": o <b>imposto</b> de quem custa R'),
     ('outro imposto, para aprender', 'a conta do seu fica com você. Este é <b>parecido</b>:' + EX_TABELA
      + '<b>≤</b> é "menor ou igual"; <b>&lt;</b> é "menor"<br>'
        '<b>40%</b> é <b>40 de cada 100</b>; <b>isento</b> é não pagar'),
+    ('a frase vira função', '<div style="font-size:17px;white-space:nowrap">' + frases([('isento', 'I(R) = 0'),
+                                    ('40% de (R − 2 000)', f'I(R) = {fr(40, 100)} × (R − 2 000)'),
+                                    ('800 + 10% de (R − 4 000)', f'I(R) = 800 + {fr(10, 100)} × (R − 4 000)')]) + '</div>'
+     + '<b>de</b> vira <b>×</b>; o preço R escolhe a regra'),
     ('o que é um ponto', grafico_imposto([(3000, 400)])
      + 'para o lado: o <b>preço</b>. Para cima: o <b>imposto</b><br>'
        'a bolinha diz: preço 3 000 paga <b>400</b><br>vamos ver de onde sai esse 400'),
     ('primeira faixa', 'até 2 000 é isento: o imposto é <b>zero</b>' + grafico_imposto([(0, 0), (2000, 0)])
      + 'zero é no chão: a linha fica <b>deitada</b>'),
-    ('segunda faixa: preço 3 000', 'a regra é <b>40% de (R − 2 000)</b>'
-     + contas(('o que passa de 2 000', [('P', '3 000 − 2 000 = 1 000')]),
-              ('pedaços de 100', [('N', fr('1 000', 100) + ' = 10, pois 10 × 100 = 1 000')]),
-              ('40 por pedaço', [('I', '10 × 40'), ('I', '<b>400 reais</b>')]))),
-    ('o fim da segunda faixa: 4 000', contas(('o que passa', [('P', '4 000 − 2 000 = 2 000')]),
-                                              ('pedaços de 100', [('N', fr('2 000', 100) + ' = 20, pois 20 × 100 = 2 000')]),
-                                              ('40 por pedaço', [('I', '20 × 40'), ('I', '<b>800 reais</b>')]))
-     + 'de 3 000 para 4 000 o imposto subiu de 400 para 800'),
-    ('terceira faixa: preço 5 000', 'a regra é <b>800 + 10% de (R − 4 000)</b><br>o 800 é o que já se pagava em 4 000'
-     + contas(('o que passa de 4 000', [('P', '5 000 − 4 000 = 1 000')]),
-              ('10 por pedaço de 100', [('10%', '10 × 10 = 100')]),
-              ('somando', [('I', '800 + 100 = <b>900</b>')]))
-     + '10 × 10: são 10 pedaços de 100, cada um paga 10'),
-    ('o fim: preço 6 000', contas(('o que passa', [('P', '6 000 − 4 000 = 2 000')]),
-                                  ('20 pedaços de 100', [('10%', '20 × 10 = 200')]),
-                                  ('somando', [('I', '800 + 200'), ('I', '<b>1 000 reais</b>')]))
-     + 'a cada 1 000 de preço, agora sobe só <b>100</b><br>antes subia <b>400</b>'),
+    ('antes: cortar dois zeros', 'as contas vão ser divididas por 100<br>teste que você sabe: 200 ÷ 100 = <b>2</b>, pois 2 × 100 = 200'
+     + contas(('cortando 00', [('resultado', zeros(2)), ('resultado', '<b>2</b>')]))
+     + 'riscar 00 em cima e 00 embaixo é dividir os dois por 100<br>o resultado não muda'),
+    ('segunda faixa: preço 3 000', 'o 3 000 está entre 2 000 e 4 000: regra do 40%'
+     + contas(('o que passa', [('R − 2 000', '3 000 − 2 000 = 1 000')]),
+              ('40% disso', [('I(3 000)', f"{fr(40, 100)} × 1 000"), ('I(3 000)', fr('40 × 1 000', 100)),
+                             ('I(3 000)', zeros(400)), ('I(3 000)', '<b>400</b>')]))
+     + 'em cima: 40 × 1 000 = 40 000'),
+    ('o fim da segunda faixa: 4 000', contas(('o que passa', [('R − 2 000', '4 000 − 2 000 = 2 000')]),
+                                              ('40% disso', [('I(4 000)', fr('40 × 2 000', 100)),
+                                                             ('I(4 000)', zeros(800)), ('I(4 000)', '<b>800</b>')]))
+     + '40 × 2 000 = 80 000<br>de 3 000 para 4 000: 800 − 400 = subiu <b>400</b>'),
+    ('terceira faixa: preço 5 000', 'o 800 é o que já se pagava em 4 000'
+     + contas(('o que passa', [('R − 4 000', '5 000 − 4 000 = 1 000')]),
+              ('800 + 10%', [('I(5 000)', f"800 + {fr('10 × 1 000', 100)}"), ('I(5 000)', f'800 + {zeros(100)}'),
+                             ('I(5 000)', '800 + 100 = <b>900</b>')]))
+     + 'em cima: 10 × 1 000 = 10 000'),
+    ('o fim: preço 6 000', contas(('o que passa', [('R − 4 000', '6 000 − 4 000 = 2 000')]),
+                                  ('800 + 10%', [('I(6 000)', f"800 + {fr('10 × 2 000', 100)}"), ('I(6 000)', f'800 + {zeros(200)}'),
+                                                 ('I(6 000)', '800 + 200 = <b>1 000</b>')]))
+     + '10 × 2 000 = 20 000<br>de 5 000 para 6 000: 1 000 − 900 = sobe só <b>100</b>'),
     ('juntando os pontos', grafico_imposto([(0, 0), (2000, 0), (4000, 800), (6000, 1000)])
      + 'deitada, depois <b>muito em pé</b>, depois <b>pouco em pé</b><br>'
        'porcentagem maior: a linha fica mais em pé<br>sem pulo: em 4 000 as duas regras dão 800'),
     ('agora o seu', quadro_imposto([('R ≤ 5 000', 'isento'), ('5 000 &lt; R ≤ 10 000', '10% de (R − 5 000)'),
                                     ('10 000 &lt; R ≤ 15 000', '500 + 30% de (R − 10 000)')], tam=20)
-     + '<b>1.</b> quanto paga o preço 5 000?<br><b>2.</b> e o preço 10 000?<br><b>3.</b> e o preço 15 000?<br>'
-       '<b>4.</b> qual faixa fica mais em pé?<br>marque o gráfico antes de seguir'),
+     + '<b>1.</b> escreva o I(R) das 3 faixas<br><b>2.</b> ache I(5 000), I(10 000) e I(15 000)<br>'
+       '<b>3.</b> qual faixa fica mais em pé?<br>marque o gráfico antes de seguir'),
     ('só depois de tentar', contas(
-        ('R = 5 000', [('I', '<b>0</b> (isento)')]),
-        ('R = 10 000', [('P', '10 000 − 5 000 = 5 000 (50 vezes 100)'), ('I', '50 × 10 = <b>500</b>')]),
-        ('R = 15 000', [('P', '15 000 − 10 000 = 5 000'), ('30%', '50 × 30 = 1 500'), ('I', '500 + 1 500 = <b>2 000</b>')]))
-     + 'chão, sobe até 500, sobe mais forte até 2 000<br><b>alternativa A</b>'),
+        ('5 000: isento', [('I(5 000)', '<b>0</b>')]),
+        ('o que passa', [('R − 5 000', '10 000 − 5 000 = 5 000')]),
+        ('10% disso', [('I(10 000)', fr('10 × 5 000', 100)), ('I(10 000)', zeros(500)), ('I(10 000)', '<b>500</b>')]))
+     + '10 × 5 000 = 50 000'),
+    ('o resto da conta', contas(
+        ('o que passa', [('R − 10 000', '15 000 − 10 000 = 5 000')]),
+        ('500 = I(10 000)', [('I(15 000)', f"500 + {fr('30 × 5 000', 100)}"), ('I(15 000)', f"500 + {zeros('1 500')}"),
+                       ('I(15 000)', '500 + 1 500 = <b>2 000</b>')]))
+     + '30 × 5 000 = 150 000<br>chão, sobe até 500, sobe mais forte até 2 000<br>linha sem pulo, não degrau: <b>alternativa A</b>'),
 ]
-gravar('mat-fun-q9', 'Imposto por faixa: o gráfico, no papel', imposto,
-       [('A questão', 2), ('Outro imposto', 3), ('Segunda faixa', 2), ('Terceira faixa', 2),
-        ('O gráfico', 1), ('Sua vez', 1), ('Conferir', 1)])
+gravar('mat-fun-q9', 'Imposto por faixa: o gráfico, no papel', sem_quebra(imposto),
+       [('A questão', 2), ('A frase vira função', 3), ('O desenho', 2), ('Segunda faixa', 3), ('Terceira faixa', 2),
+        ('O gráfico', 1), ('Sua vez', 1), ('Conferir', 2)])
 
 
 # ================ 2. teatro ================
 def mini_teatro(ox, oy, letra):
     """Os 5 gráficos da prova. x: desconto de 0 a 23; y: arrecadação."""
-    ax, base = ox + 40, oy + 106
+    ax, base = ox + 45, oy + 106
     px = lambda d: ax + d * 6.5
     py = lambda v: round(base - v * 0.0125, 1)
-    partes = [rotulo(ox + 8, oy + 14, f'{letra})', 16), rotulo(ax + 50, oy + 13, 'Arrecadação', 12),
+    partes = [rotulo(ox + 11, oy + 14, f'{letra})', 16), rotulo(ax + 50, oy + 13, 'Arrecadação', 12),
               seta(ax - 5, base, ax + 158, base, w=1.2), seta(ax, base + 4, ax, oy + 6, w=1.2),
               rotulo(px(0), base + 16, '0', 11), rotulo(px(10), base + 16, '10', 11),
               rotulo(px(20), base + 16, '20', 11), rotulo(ax + 75, base + 29, 'Desconto', 12)]
     for v in (2000, 4000, 6000):
-        partes += [rotulo(ax - 20, py(v) + 4, f'{v // 1000} 000', 11), traco(ax - 3, py(v), ax + 3, py(v), w=1)]
+        partes += [rotulo(ax - 26, py(v) + 4, f'{v // 1000} 000', 11), traco(ax - 3, py(v), ax + 3, py(v), w=1)]
     arco = lambda d: (20 - d) * (200 + 40 * d)
     sobe = lambda d: 4000 + 82.5 * d
     if letra in 'AB':
@@ -207,7 +249,7 @@ def pontos_barco(ate):
         partes.append(rotulo(x, 188, d, 13))
         if d <= ate:
             y = round(165 - barco(d) * 0.068, 1)
-            partes += [bola(x, y, AMARELO, 5), rotulo(x, y - 10, barco(d), 13)]
+            partes += [bola(x, y, AMARELO, 5), rotulo(x, y - 10, barco(d), 11)]
     return desenho(210, *partes, rotulo(195, 207, 'desconto em reais', 14), largura=500)
 
 
@@ -221,25 +263,35 @@ teatro = [
     teatro_q,
     ('o desenho', desenho(
         125, caixa(15, 12, 165, 55, AZUL), caixa(210, 12, 165, 55, AMARELO),
-        rotulo(97, 47, 'preço cai', 21), rotulo(292, 47, 'pessoas sobem', 21),
+        rotulo(97, 46, 'preço cai', 18), rotulo(292, 46, 'pessoas sobem', 18),
         seta(97, 76, 97, 112), seta(292, 112, 292, 76), largura=440)
      + '<b>desconto</b>: quantos reais saem do preço<br>'
        '<b>arrecadação</b>: o dinheiro todo que entra<br>(preço de 1 ingresso × número de pessoas)<br>'
        'quer: o desenho da arrecadação para cada desconto'),
+    ('o que é A(d)', 'a prova costuma escrever <b>f(x)</b>: uma <b>função</b>, uma máquina<br>entra um número, sai outro'
+     + grande('A(d)')
+     + 'em f(x), o <b>f</b> é de <b>f</b>unção e o <b>x</b> é o que entra<br>'
+       'f vira <b>A</b>, de <b>a</b>rrecadação<br>x vira <b>d</b>, de <b>d</b>esconto<br>'
+       'lê "A de d": o <b>dinheiro que entra</b> com desconto d'),
     ('outro caso, para aprender', 'a conta do seu fica com você. Este é <b>parecido</b>: um passeio de barco<br><br>'
      'o passeio custa <b>R$ 10</b> e vão <b>200 pessoas</b><br>'
      'a cada R$ 1 de desconto, vêm <b>10 pessoas a mais</b><br>o preço é sempre um número <b>inteiro</b>'),
-    ('sem desconto', 'desconto <b>0</b>: preço 10, vão 200 pessoas'
-     + contas(('entra', [('A', '10 × 200'), ('A', '<b>2 000 reais</b>')]))
-     + '<b>A</b> é a arrecadação'),
-    ('um real de desconto', contas(('preço', [('p', '10 − 1 = 9')]),
-                                   ('pessoas', [('n', '200 + 10 = 210')]),
-                                   ('entra', [('A', '9 × 210'), ('A', '1 800 + 90'), ('A', '<b>1 890</b>')]))
+    ('a frase vira função', frases([('custa 10, tira o desconto', 'preço: 10 − d'),
+                                    ('200, e 10 a mais por real', 'pessoas: 200 + 10d'),
+                                    ('dinheiro que entra', 'preço × pessoas'),
+                                    ('preço inteiro', 'd = 0, 1, 2...')])
+     + grande('A(d) = (10 − d) × (200 + 10d)')
+     + '<b>10d</b> é 10 vezes d: com d = 3 são 30 pessoas a mais'),
+    ('sem desconto', '<b>A(0)</b>: troque d por <b>0</b>'
+     + contas(('d = 0', [('A(0)', '(10 − 0) × (200 + 10 × 0)'), ('A(0)', '10 × 200'), ('A(0)', '<b>2 000 reais</b>')]))),
+    ('um real de desconto', 'troque d por <b>1</b>'
+     + contas(('d = 1', [('A(1)', '(10 − 1) × (200 + 10 × 1)'), ('A(1)', '9 × 210'), ('A(1)', '1 800 + 90'),
+                         ('A(1)', '<b>1 890</b>')]))
      + '9 × 200 = 1 800 e 9 × 10 = 90'),
     ('dois e três de desconto', contas(
-        ('desconto 2', [('p', '10 − 2 = 8'), ('n', '200 + 10 + 10 = 220'), ('A', '8 × 220 = <b>1 760</b>')]),
-        ('desconto 3', [('p', '10 − 3 = 7'), ('n', '220 + 10 = 230'), ('A', '7 × 230 = <b>1 610</b>')]))
-     + '8 × 22 = 176 e 7 × 23 = 161; depois × 10'),
+        ('d = 2', [('A(2)', '(10 − 2) × (200 + 10 × 2)'), ('A(2)', '8 × 220'), ('A(2)', '1 600 + 160 = <b>1 760</b>')]),
+        ('d = 3', [('A(3)', '(10 − 3) × (200 + 10 × 3)'), ('A(3)', '7 × 230'), ('A(3)', '1 400 + 210 = <b>1 610</b>')]))
+     + '8 × 220 é 8 × 200 mais 8 × 20<br>7 × 230 é 7 × 200 mais 7 × 30'),
     ('é uma reta?', 'veja quanto cai de um desconto para o outro'
      + contas(('de 0 para 1', [('queda', '2 000 − 1 890 = 110')]),
               ('de 1 para 2', [('queda', '1 890 − 1 760 = 130')]),
@@ -248,23 +300,28 @@ teatro = [
     ('linha ou bolinhas?', DOIS_JEITOS
      + '<b>linha</b>: vale qualquer número, como 1,50<br><b>bolinhas</b>: só vale 0, 1, 2, 3...<br>'
        'no barco o preço é inteiro: o desconto também'),
+    ('os outros descontos', 'a mesma troca, de 4 até 10: preço × pessoas'
+     + contas(('A(d)', [(f'A({d})', f'{10 - d} × {200 + 10 * d} = <b>{barco(d)}</b>') for d in range(4, 11)]))
+     + 'com d = 10 o preço é 0: entra <b>zero</b>'),
     ('o desenho do barco', pontos_barco(10)
-     + 'a mesma conta para 4, 5... até 10<br>com desconto 10 o preço é 0: entra <b>zero</b><br>'
-       'bolinhas, numa <b>curva</b>'),
+     + 'em cima de cada bolinha: o A(d), em reais<br>bolinhas, numa <b>curva</b>'),
     ('agora o seu', 'preço <b>R$ 20</b>, <b>200</b> pessoas<br>a cada R$ 1 de desconto, <b>40</b> pessoas a mais<br><br>'
-     '<b>1.</b> quanto entra com desconto 0, 1 e 2?<br><b>2.</b> sobe ou desce? Os passos são iguais?<br>'
-     '<b>3.</b> quanto entra com desconto 20?<br><b>4.</b> linha ou bolinhas?<br><br>marque o gráfico antes de seguir'),
+     '<b>1.</b> escreva o A(d)<br><b>2.</b> ache A(0), A(1) e A(2)<br><b>3.</b> sobe ou desce? Os passos são iguais?<br>'
+     '<b>4.</b> ache A(20)<br><b>5.</b> linha ou bolinhas?<br><br>marque o gráfico antes de seguir'),
     ('só depois de tentar', contas(
-        ('desconto 0', [('A', '20 × 200 = 4 000')]),
-        ('desconto 1', [('A', '19 × 240 = 4 800 − 240 = 4 560')]),
-        ('desconto 2', [('A', '18 × 280 = 5 600 − 560 = 5 040')]),
+        ('função', [('A(d)', '(20 − d) × (200 + 40d)')]),
+        ('d = 0', [('A(0)', '20 × 200 = 4 000')]),
+        ('d = 1', [('A(1)', '19 × 240'), ('A(1)', '4 800 − 240 = 4 560')]),
+        ('d = 2', [('A(2)', '18 × 280'), ('A(2)', '5 600 − 560 = 5 040')]))
+     + '19 × 240 é 20 × 240 menos 1 × 240<br>18 × 280 é 20 × 280 menos 2 × 280'),
+    ('o resto da conta', contas(
         ('passos', [('sobe', '4 560 − 4 000 = 560'), ('sobe', '5 040 − 4 560 = 480')]),
-        ('desconto 20', [('A', '0 × 1 000 = 0')]))
-     + 'sobe, entorta e desce até zero, em bolinhas<br><b>alternativa E</b>'),
+        ('d = 20', [('A(20)', '(20 − 20) × (200 + 40 × 20)'), ('A(20)', '0 × 1 000 = <b>0</b>')]))
+     + 'os passos mudam: é curva<br>sobe, entorta e desce até zero<br>preço inteiro: bolinhas<br><b>alternativa E</b>'),
 ]
-gravar('mat-fun-q10', 'Teatro: o gráfico da arrecadação, no papel', teatro,
-       [('A questão', 2), ('Outro caso', 3), ('Que forma é', 3), ('O gráfico do barco', 1),
-        ('Sua vez', 1), ('Conferir', 1)])
+gravar('mat-fun-q10', 'Teatro: o gráfico da arrecadação, no papel', sem_quebra(teatro),
+       [('A questão', 2), ('A frase vira função', 3), ('A máquina', 3), ('Que forma é', 2), ('O gráfico do barco', 2),
+        ('Sua vez', 1), ('Conferir', 2)])
 
 
 # ================ 3. histograma ================
