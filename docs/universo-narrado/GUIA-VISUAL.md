@@ -36,3 +36,10 @@ Mínimo 3 linhas com `[h:mm:ss] foto:`. O horário tem de caber no capítulo; o 
 - Chamar `ffmpeg` direto: só pelo `tirar-quadro-um.sh` (teto de 60 por hora; 403/429 = parar 30 min).
 - Gravar fora de `guia-visual/` (nada em `.claude/`). Trabalhar da raiz do repo.
 - Relatório final com mais de 6 linhas: nomes dos cartões, quantos momentos, dúvidas.
+
+## Ferramenta de folhas e custo medido (11/12/2026, Trigonometria)
+- `python3 docs/universo-narrado/folha.py <ID> <inicio_s> <fim_s>` monta folhas de 12 e imprime hora, foto e fala. Usar o passo padrão (1): o índice já
+  tem 1 foto a cada ~2,3 min (mediana 140 s); pular de 2 em 2 deixou o quadro longe da fala (erro meu no 1º lote).
+- Foto e fala do mesmo minuto às vezes não casam (a foto é tirada na mudança de imagem, a fala corre): anotar a diferença, não forçar.
+- Custo medido: Trigonometria inteira (9,3 h de vídeo, 14 cartões por 3 agentes Sonnet) = 334 mil tokens ≈ 36 mil por hora de vídeo.
+  Estimativa para os 17 vídeos (~96 h): ~3,5 milhões. Teto do fiscal: 45 mil por hora de vídeo.

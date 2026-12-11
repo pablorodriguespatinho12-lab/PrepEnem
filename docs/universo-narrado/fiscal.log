@@ -9,3 +9,18 @@
 2026-12-11 15:29:11 | escrita | OK | 36 novos
 2026-12-11 15:29:11 | commit | OK | 0 arquivos
 2026-12-11 15:29:27 | cartoes | OK | 2 cartões
+2026-12-11 15:30:21 | commit | OK | 5 arquivos
+2026-12-11 15:34:45 | memoria | OK | 1047 MB
+2026-12-11 15:34:45 | agentes | OK | 3
+2026-12-11 15:36:37 | cartoes | OK | 5 cartões
+2026-12-11 15:36:51 | cartoes | OK | 5 cartões
+2026-12-11 15:37:08 | cartoes | OK | 13 cartões
+2026-12-11 15:37:24 | cartoes | OK | 13 cartões
+2026-12-11 15:37:45 | cartoes | OK | 17 cartões
+2026-12-11 15:38:00 | cartoes | OK | 17 cartões
+2026-12-11 15:38:00 | escrita | OK | 33 novos
+2026-12-11 15:38:11 | tokens | OK | 35968 por hora de vídeo
+2026-12-11 15:38:11 | tokens | ESTOUROU | 100000 por hora de vídeo
+2026-12-11 15:38:11 | tokens | ESTOUROU | 100000 por hora de vídeo
+2026-12-11 15:38:11 | tokens | FALHA | 2 estouros seguidos (100000 por hora de vídeo, teto 45000): parar e rever o pedido
+2026-12-11 15:39:18 | tokens | OK | 35968 por hora de vídeo

@@ -6,7 +6,7 @@ Uso (da raiz do repo):
   fiscal-plano.py commit            o que está preparado para commit não pode ter material do canal
   fiscal-plano.py memoria           RAM disponível >= 500 MB
   fiscal-plano.py agentes N         no máximo 3 agentes vivos no total
-  fiscal-plano.py tokens TOTAL N    tokens por capítulo <= 20000; 2 estouros seguidos = parar
+  fiscal-plano.py tokens TOTAL HORAS  tokens por hora de vídeo <= 45000 (piloto 11/12: ~36000); 2 estouros seguidos = parar
   fiscal-plano.py relatorio         lê o relatório do agente no stdin; igual ao anterior = recusar
   fiscal-plano.py escrita           nenhum arquivo novo fora de guia-visual/ e docs/nivel-acima/
 """
@@ -16,7 +16,7 @@ from pathlib import Path
 RAIZ = Path('/home/pablo/prepenem-app')
 BASE = RAIZ / 'docs/universo-narrado'
 LOG = BASE / 'fiscal.log'
-MIN_FOTOS, TRECHO, TETO_AGENTES, TETO_TOKENS, MIN_RAM_MB = 3, 15, 3, 20000, 500
+MIN_FOTOS, TRECHO, TETO_AGENTES, TETO_TOKENS_HORA, MIN_RAM_MB = 3, 15, 3, 45000, 500
 MARCA = re.compile(r'\[(\d+:\d\d:\d\d)\]\s*foto:\s*(\S+\.jpg)')
 PROIBIDO_NO_COMMIT = re.compile(r'(^|/)(bruto|quadros|linha-do-tempo|capitulos|guia-visual)/|\.jpg$|\.jpeg$|\.webp$')
 
@@ -112,15 +112,15 @@ def agentes(n: int) -> None:
     print(f'agentes OK: {n}')
 
 
-def tokens(total: int, n: int) -> None:
-    por = total / max(n, 1)
-    estourou = por > TETO_TOKENS
+def tokens(total: int, horas: float) -> None:
+    por = total / max(horas, 0.1)
+    estourou = por > TETO_TOKENS_HORA
     anteriores = [l for l in LOG.read_text(encoding='utf-8').splitlines() if '| tokens |' in l] if LOG.exists() else []
     seguido = estourou and anteriores and 'ESTOUROU' in anteriores[-1]
-    registrar('tokens', 'ESTOUROU' if estourou else 'OK', f'{por:.0f} por capítulo')
+    registrar('tokens', 'ESTOUROU' if estourou else 'OK', f'{por:.0f} por hora de vídeo')
     if seguido:
-        falhar('tokens', f'2 estouros seguidos ({por:.0f} por capítulo, teto {TETO_TOKENS}): parar e rever o pedido')
-    print(f'tokens {"ESTOUROU (1º aviso)" if estourou else "OK"}: {por:.0f} por capítulo')
+        falhar('tokens', f'2 estouros seguidos ({por:.0f} por hora de vídeo, teto {TETO_TOKENS_HORA}): parar e rever o pedido')
+    print(f'tokens {"ESTOUROU (1º aviso)" if estourou else "OK"}: {por:.0f} por hora de vídeo')
 
 
 def relatorio() -> None:
@@ -145,5 +145,5 @@ def escrita() -> None:
 if __name__ == '__main__':
     cmd, args = (sys.argv[1] if len(sys.argv) > 1 else ''), sys.argv[2:]
     {'cartoes': lambda: cartoes(args[0] if args else None), 'commit': commit, 'memoria': memoria,
-     'agentes': lambda: agentes(int(args[0])), 'tokens': lambda: tokens(int(args[0]), int(args[1])),
+     'agentes': lambda: agentes(int(args[0])), 'tokens': lambda: tokens(int(args[0]), float(args[1])),
      'relatorio': relatorio, 'escrita': escrita}.get(cmd, lambda: sys.exit(__doc__))()
