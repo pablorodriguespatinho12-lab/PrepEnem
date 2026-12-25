@@ -9,7 +9,7 @@ F = lambda **k: {**BASE, **k}
 FICHAS = [
 F(id='d2-banco-mat-cob-01', resp='B', objeto='robô aspirador', cobra='chance',
   confere=100 * 4 * (20 * 20 - PI * 20 * 20 / 4) / (200 * 200),
-  enun='Um robô aspirador redondo, de raio 20 cm, limpa uma sala quadrada de 2 m de lado. Ele anda encostado nas paredes, mas, por ser redondo, nunca alcança o fundo dos 4 cantos. Uma migalha cai num ponto qualquer do chão, ao acaso. Use π = 3.\nA probabilidade de a migalha cair num lugar que o robô não alcança é de',
+  enun='Um robô aspirador redondo, de raio 20 cm, limpa uma sala quadrada de 2 m de lado. Ele passa por todo o resto do chão, com a borda encostando nas paredes, mas, por ser redondo, nunca alcança o fundo dos 4 cantos. Uma migalha cai num ponto qualquer do chão, ao acaso. Use π = 3.\nA probabilidade de a migalha cair num lugar que o robô não alcança é de',
   alts=['0,25%', '1%', '3%', '4%', '0,75%'],
   cena=('cena-robo-aspirador', ['sala: 2 m × 2 m', 'robô: raio 20 cm', 'cantos sem limpar', 'π = 3']),
   ideia='Chance = área onde o robô não passa ÷ área da sala. No canto, o robô fica a 20 cm (o raio) de cada parede: num quadradinho de 20 × 20 = 400 cabe 1/4 dele (300) e sobram 100 cm² sujos.',

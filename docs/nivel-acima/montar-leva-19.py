@@ -99,13 +99,13 @@ OG = (CZ + RG, CY0 + RG)
 
 fig_centro = svg('100 0 190 170', canto_grande(CZ, CY0, RG), quadro(CZ, CY0, RG, RG, cor=AMARELO, tracejado=True),
     circulo(OG[0], OG[1], RG, AZUL + ';fill-opacity:.6'), f'<circle cx="{OG[0]}" cy="{OG[1]}" r="3.5" style="fill:#333"/>',
-    rotulo(OG[0] + 28, CY0 + 40, '20 cm', 15), rotulo(CZ + 33, OG[1] - 7, '20 cm', 15), rotulo(CZ + 12, CY0 + 20, 'Q', 17),
+    rotulo(OG[0] + 28, CY0 + 40, '20 cm', 15), rotulo(CZ + 33, OG[1] - 7, '20 cm', 15), rotulo(CZ + 10, CY0 + 18, 'Q', 17),
     estilo='max-width:240px')
 
 # o círculo do robô cortado em 4 partes iguais, e o quarto que cabe no quadradinho
 fig_corte = desenho(
     150, circulo(195, 75, 55), traco(195, 20, 195, 130), traco(140, 75, 250, 75),
-    forma([(195, 75)] + arco_pontos((195, 75), 55, -180, -90), AZUL), rotulo(167, 55, 'L', 22),
+    forma([(195, 75)] + arco_pontos((195, 75), 55, -180, -90), AZUL), rotulo(171, 59, 'L', 22),
     rotulo(195, 148, 'círculo: 4 partes iguais', 14), largura=250)
 
 fig_quarto = desenho(
@@ -122,7 +122,7 @@ QZ, QY, QL = 125, 12, 140
 fig_sobra = svg(
     '100 0 190 170', quarto_do_canto(QZ, QY, 1, 1, QL), sujo_do_canto(QZ, QY, 1, 1, QL), quadro(QZ, QY, QL, QL, tracejado=True),
     rotulo(QZ + 90, QY + 100, 'L', 22), rotulo(QZ + 90, QY + 124, '300 cm²', 16),
-    rotulo(QZ + 27, QY + 36, '100 cm²', 12), rotulo(QZ + 27, QY + 54, 'N', 17),
+    rotulo(QZ + 31, QY + 17, '100 cm²', 12), rotulo(QZ + 14, QY + 40, 'N', 17),
     estilo='max-width:280px')
 
 
@@ -132,21 +132,21 @@ SALA_100 = sala(rotulos=rotulos_100, largura=250)
 aula = [
     abre(),
     ('o desenho', sala(rotulos=(rotulo(X0 + LADO / 2, Y0 + LADO / 2 - 20, 'sala', 20)))
-     + '<b>azul</b>: o robô redondo, com a borda nas paredes<br><b>rosa</b>: o fundo dos 4 cantos, que ele não alcança'),
+     + '<b>azul</b>: o robô redondo, com a borda nas paredes<br><b>vermelho</b>: o fundo dos 4 cantos, que ele não alcança'),
     ('o que o enunciado dá', 'sala quadrada: lado <b>2 m</b><br>robô redondo: <b>raio 20 cm</b> '
                              '(o raio vai do centro até a borda)<br>'
                              '<b>π</b> (pi): o número dos círculos; aqui <b>π = 3</b><br>'
                              'a migalha cai <b>ao acaso</b>: qualquer ponto do chão tem a mesma chance<br><br>'
-                             'quer: <b>P</b>, a chance de a migalha cair no rosa'),
+                             'quer: <b>P</b>, a chance de a migalha cair no vermelho'),
     ('um exemplo de chance', desenho(176, PARTE_UM_QUARTO, rotulo(X0 + 120, 54, 'suja', 20), largura=300)
      + 'exemplo: se o sujo fosse <b>1</b> de <b>4</b> partes iguais da sala'
      + eq(('P', 'chance de cair no sujo'), '=', (fr(1, 4), '1 parte em 4 partes'))),
     ('a chance com letras', 'a mesma conta, com os nomes da questão'
      + eq(('P', 'chance'), '=', (fr('S', 'T'), 'sujo sobre total'))
      + '<b>S</b>: chão <b>sujo</b>, o que o robô não alcança<br><b>T</b>: chão <b>total</b>, a sala inteira'),
-    ('o chão da sala toda', '<b>1 m = 100 cm</b>: o raio veio em cm, então a sala também'
+    ('o chão da sala toda', '<b>1 m = 100 cm</b>: o raio veio em cm, então a sala também<br>chão total: <b>T = LADO × LADO</b>'
      + contas(('o lado', [('LADO', '2 × 100'), ('LADO', '<b>200 cm</b>')]),
-              ('chão total', [('T', 'LADO × LADO'), ('T', '200 × 200'), ('T', '2 × 100 × 2 × 100'),
+              ('chão total', [('T', '200 × 200'), ('T', '2 × 100 × 2 × 100'),
                               ('T', '4 × 10 000'), ('T', '<b>40 000 cm²</b>')]))
      + '2 × 2 = 4 e 100 × 100 = 10 000<br><b>cm²</b>: quadradinhos de 1 cm de lado que cabem'),
     ('a área do círculo', desenho(120, circulo(195, 60, 50, AZUL), traco(195, 60, 245, 60), f'<circle cx="195" cy="60" r="3" style="fill:#333"/>',
@@ -169,10 +169,10 @@ aula = [
     ('o quarto no quadradinho', fig_quarto
      + 'no quadradinho cabe <b>1</b> dessas 4 partes: <b>L = 300 cm²</b>'),
     ('o sujo do canto', fig_sobra
-     + '<b>N</b>: o que o robô <b>não alcança</b> em 1 canto (rosa)'
+     + '<b>N</b>: o que o robô <b>não alcança</b> em 1 canto (amarelo)'
      + contas(('N de 1 canto', [('N', 'Q − L'), ('N', '400 cm² − 300 cm²'), ('N', '<b>100 cm²</b>')]))),
     ('os 4 cantos', SALA_100
-     + 'os 4 cantos são iguais: mesmo robô, mesmas 2 paredes'
+     + 'os 4 cantos são iguais: mesmo robô, mesmas 2 paredes<br>'
      + '<b>S</b>: o sujo dos 4 cantos juntos'
      + contas(('o sujo', [('S', 'N + N + N + N'), ('S', '4 × 100 cm²'), ('S', '<b>400 cm²</b>')]))),
     ('a chance com números', eq(('P', 'chance'), '=', (fr('S', 'T'), 'sujo sobre total'))

@@ -3,7 +3,7 @@
   "id": "d2-banco-mat-cob-01",
   "materia": "Matemática",
   "tema": "Geometria Plana",
-  "enunciado": "Um robô aspirador redondo, de raio 20 cm, limpa uma sala quadrada de 2 m de lado. Ele anda encostado nas paredes, mas, por ser redondo, nunca alcança o fundo dos 4 cantos. Uma migalha cai num ponto qualquer do chão, ao acaso. Use π = 3.\nA probabilidade de a migalha cair num lugar que o robô não alcança é de",
+  "enunciado": "Um robô aspirador redondo, de raio 20 cm, limpa uma sala quadrada de 2 m de lado. Ele passa por todo o resto do chão, com a borda encostando nas paredes, mas, por ser redondo, nunca alcança o fundo dos 4 cantos. Uma migalha cai num ponto qualquer do chão, ao acaso. Use π = 3.\nA probabilidade de a migalha cair num lugar que o robô não alcança é de",
   "A": "0,25%",
   "B": "1%",
   "C": "3%",
