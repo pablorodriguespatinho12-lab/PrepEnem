@@ -45,6 +45,9 @@ const FOLGA = 14;
       // Regra 60 (Pablo, 10/12/2026): letra repetida se junta (t², 3t²), só a definição "t² é t × t" pode.
       const solta = s.textContent.replace(/[²2] é \p{L} × \p{L}/gu, '').match(/(?<!\p{L})(\p{L}) × (?:\d+ × )?\1(?!\p{L})/u);
       if (solta) out.push(`letra repetida solta (regra 60): "${solta[0]}", escreva com ²`);
+      // 25/12/2026: frase nova sem <br> gruda na anterior ("paredesS:" na aula do robô).
+      const grudada = s.innerHTML.match(/[\p{Ll}).:;,]<b>\p{L}{1,3}<\/b>:/u);
+      if (grudada) out.push(`frases grudadas: "${grudada[0]}", falta <br>`);
       // Pablo 09/12: rótulo nunca toca traço nem outro texto (checagem criada em 10/12/2026).
       for (const svg of s.querySelectorAll('svg')) {
         const sb = svg.getBoundingClientRect();
